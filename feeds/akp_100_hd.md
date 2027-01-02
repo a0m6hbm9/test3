@@ -298,19 +298,19 @@ Share to ៖​
 
 柬新社金边，2026年4月1日——
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨首相 洪玛奈 于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -388,23 +388,23 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75"></div>
 
 Share to ៖​
 
 柬新社金边，2026年3月2日——
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=1200&ssl=1&quality=75"></div>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -420,7 +420,7 @@ Share to ៖​
 
 *2026-03-02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fakp.gov.kh%2Ffronts%2Fimg%2Fakp-english.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=1200&ssl=1&quality=75"></div>
 
 Share to ៖​
 
@@ -488,13 +488,13 @@ Share to ៖​
 
 柬新社金边，2026年2月18日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75"></div>
 

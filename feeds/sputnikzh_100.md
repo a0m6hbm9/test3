@@ -718,13 +718,41 @@ The architecture has been inpired by Perepolice
 
 
 ---
+### 俄国防部：乌军违反停火协议6770次
+
+*2027-01-02 22:45｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+
+俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
+
+俄罗斯卫星通讯社莫斯科1月2日电 据俄罗斯国防部表示，在特别行动军事区域停火协议生效期间记录到乌方共发生6770次违规行为。 2027年1月2日, 俄罗斯卫星通讯社
+
+2027-01-02T22:45+0800
+
+俄罗斯相关部门的通报称，“在特别军事行动区域停火协议实施期间共记录到乌方违反该协议6770次”。
+
+© Sputnik / Stanislav Krasilnikov
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074487257_0:161:3071:1888_1920x0_80_0_0_ebba61d1504fc2de97d8bafd6705eae2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：乌军违反停火协议6770次 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+
+俄罗斯卫星通讯社莫斯科1月2日电 据俄罗斯国防部表示，在特别行动军事区域停火协议生效期间记录到乌方共发生6770次违规行为。
+
+俄罗斯相关部门的通报称，“在区域停火协议实施期间共记录到乌方违反该协议6770次”。
+
+標籤：俄罗斯、乌克兰
+
+
+---
 ### 俄国防部：防空值班部队夜间击落91架乌克兰无人机
 
 *2027-01-02 22:17｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -736,7 +764,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Stanislav Krasilnikov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074487818_0%3A0%3A3071%3A1728_1920x0_80_0_0_734a0c69633a65dd4788bf08c421a520.jpg.webp&q=75"></div><p align="center"><em>俄国防部：防空值班部队夜间击落91架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074487818_0:0:3071:1728_1920x0_80_0_0_734a0c69633a65dd4788bf08c421a520.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：防空值班部队夜间击落91架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 俄罗斯卫星通讯社莫斯科1月2日电 俄罗斯国防部于1月2日通报，防空值班部队过去一夜间在俄罗斯上空击落91架乌克兰无人机。
 
@@ -765,20 +793,6 @@ LiveInternet counter /LiveInternet
 俄国防部宣布特别军事行动区战斗接触线全线和乌克兰全境在新年和圣诞节节日期间进入停火状态，系俄总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话时达成的协议。双方商定三个停火时间段：西方基督徒庆祝圣诞节期间（12月24日零时至12月25日24时）、新年（莫斯科时间12月31日0时01分至1月2日0时01分）、东正教圣诞节（莫斯科时间1月6日0时01分至1月8日0时01分）。
 
 標籤：停火、炮击、违规
-
-
----
-### 俄国防部：停火前一周乌军在“东”集群部队责任区损失超过1070名军人
-
-*2027-01-02 00:41｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科1月1日电 俄罗斯国防部发布消息称，俄军“东”集群部队分队在停火制度生效前一周继续向敌防御纵深推进，并在若干居民点地区打击乌军，敌方损失超过1070名军人。
-
-周战报称：“在停火制度开始前，2026年12月26日至30日……过去一周，‘东’集群部队分队继续向敌防御纵深推进，控制了扎波罗热州新卡西亚诺夫卡居民点。打击了乌军一个机械化旅、四个空中突击旅、一个空中机动旅、一个突击旅和两个突击团的有生力量和技术装备。”
-
-俄国防部补充说：“在‘东部’部队集群责任区，乌军总共损失超过1070名军人、10辆装甲战车、34辆汽车、两门野战火炮和五座电子战和反炮兵战站。”
-
-標籤：俄罗斯、乌克兰
 
 
 ---
@@ -1506,6 +1520,20 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄国防部：停火前一周乌军在“东”集群部队责任区损失超过1070名军人
+
+*2027-01-02 00:41｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科1月1日电 俄罗斯国防部发布消息称，俄军“东”集群部队分队在停火制度生效前一周继续向敌防御纵深推进，并在若干居民点地区打击乌军，敌方损失超过1070名军人。
+
+周战报称：“在停火制度开始前，2026年12月26日至30日……过去一周，‘东’集群部队分队继续向敌防御纵深推进，控制了扎波罗热州新卡西亚诺夫卡居民点。打击了乌军一个机械化旅、四个空中突击旅、一个空中机动旅、一个突击旅和两个突击团的有生力量和技术装备。”
+
+俄国防部补充说：“在‘东部’部队集群责任区，乌军总共损失超过1070名军人、10辆装甲战车、34辆汽车、两门野战火炮和五座电子战和反炮兵战站。”
+
+標籤：俄罗斯、乌克兰
+
+
+---
 ### 俄联邦税务局：金砖国家纳税人支持网络自2027年起正式运行
 
 *2027-01-01 23:38｜俄罗斯卫星通讯社*
@@ -1526,7 +1554,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1572,7 +1600,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1584,7 +1612,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Stanislav Krasilnikov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074487257_0%3A161%3A3071%3A1888_1920x0_80_0_0_ebba61d1504fc2de97d8bafd6705eae2.jpg&q=75"></div><p align="center"><em>俄国防部：停火前一周乌军在“北”集群负责战区损失超过595名武装分子 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074487257_0:161:3071:1888_1920x0_80_0_0_ebba61d1504fc2de97d8bafd6705eae2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：停火前一周乌军在“北”集群负责战区损失超过595名武装分子 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 俄罗斯卫星通讯社莫斯科1月1日电 俄罗斯国防部1月1日发布消息称，在停火制度开始前的一周内，乌军在俄军“北部”集群行动区损失超过595名武装分子。
 
@@ -1622,7 +1650,7 @@ LiveInternet counter /LiveInternet
 
 国防部通报称：“根据俄罗斯联邦武装力量最高统帅的命令，特别军事行动区所有部队集群自2026年12月31日00:01起严格遵守停火制度，并留在此前驻守的防线和阵地。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F08%2F12%2F1043169103_0%3A298%3A3112%3A1543_1920x0_80_0_0_e67ea2f0bad23e55bfb5d00a0f502ff7.jpg&q=75"></div><p align="center"><em>俄国防部：特别军事行动区已停火 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/08/12/1043169103_0:298:3112:1543_1920x0_80_0_0_e67ea2f0bad23e55bfb5d00a0f502ff7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：特别军事行动区已停火 - 俄罗斯卫星通讯社, 1920, 31.12.2026</em></p>
 
 据俄国防部消息，根据俄罗斯联邦武装力量最高统帅的决策，莫斯科时间2026年12月31日0时01分至2027年1月2日0时01分，特别军事行动区实施制度。
 
@@ -1710,7 +1738,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯总统弗拉基米尔·普京在克里姆林宫向俄罗斯公民发表传统的新年致辞。普京恭贺即将到来的2027年。此次俄总统的新年致辞持续了3分25秒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1f%2F1074907223_0%3A0%3A0%3A0_600x0_80_0_0_3c1011af76d7163a5fe891e7bb41d854.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1f/1074907223_0:0:0:0_600x0_80_0_0_3c1011af76d7163a5fe891e7bb41d854.png?w=800&ssl=1&quality=70"></div>
 
 普京2027年新年致辞全文：“尊敬的俄罗斯公民！亲爱的朋友们！距离2027年到来只剩几分钟。按照传统，我们与我们最亲近的人一起迎接新年。即使他们当中有人此刻不在身边，他们也始终与我们同在，在我们心中。在这个激动人心的时刻，在两个年度的交汇处，我们每个人都怀着善行善念，相信美好。在童年起就喜爱的温馨新年之夜氛围中，我们思考着内心最珍视的事，许下愿望，相信它们一定会实现。因为这些梦想激励着我们。而凭借我们的坚韧和劳动，曾经看似不可能、遥不可及的事正在变为现实。在任何时代，我们的个人追求都与共同计划、与对祖国的关怀和责任密不可分、紧密相连：对俄罗斯，对其安全和成功发展。爱国情感、团结、对祖国和祖先的自豪，过去是、现在仍然是我们的主要遗产、文化密码和国家主权的基础。感谢你们的团结，感谢你们善于有尊严地应对时代的挑战，感谢你们始终准备捍卫俄罗斯的利益，始终与她同在。感谢你们对特别军事行动参与者的真诚、全民支持。而你们，我们的英雄们，请接受特别的祝贺和最温暖、最诚挚的感谢之词。你们挺身保卫祖国，以荣誉和勇气完成最复杂的任务。你们是祖国真正的儿女。我们为你们感到骄傲，铭记你们的功绩。我们知道，我们团结一致必将胜利。亲爱的朋友们，新年之夜这些珍贵的分分秒秒充满了真诚、温暖的情感和心灵的慷慨。我们不仅感受到最亲近之人的关注和体贴，也感受到我们全体人民的团结，感受到缔造千年俄罗斯的许多代祖先的团结。最重要的是，我们相信自己，相信自己的力量，相信自己的祖国。相信只有团结在一起，我们才能将既定计划变为现实。朋友们，还有几秒钟，去拥抱所爱之人，对他们说出最重要的话。愿父母永远被关怀环绕。愿有尽可能多的孩子、孙辈和曾孙出生。愿他们在和睦、幸福的家庭中成长。愿他们像我们一样热爱我们的国家。我们唯一的、独一无二的、永恒的俄罗斯。新年快乐，亲爱的朋友们！2027年新年快乐！”
 
@@ -1784,7 +1812,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Dmitry Korobeynikov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069616143_0%3A51%3A1024%3A627_1920x0_80_0_0_59028e01c8e6479d6e5660e52c442b0c.jpg&q=75"></div><p align="center"><em>克里姆林宫 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069616143_0:51:1024:627_1920x0_80_0_0_59028e01c8e6479d6e5660e52c442b0c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克里姆林宫 - 俄罗斯卫星通讯社, 1920, 30.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月30日电 据克里姆林宫新闻局消息，俄罗斯总统普京向中国国家主席习近平和印度总理莫迪致以新年祝贺。
 
@@ -2076,7 +2104,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Sergey Bobylev
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F0c%2F1065447178_0%3A0%3A3072%3A1728_1920x0_80_0_0_84aca1c2917365c7f2dc3cbcfa3844f9.jpg&q=75"></div><p align="center"><em>伊朗总统：伊朗将让美国和以色列后悔发动袭击 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/0c/1065447178_0:0:3072:1728_1920x0_80_0_0_84aca1c2917365c7f2dc3cbcfa3844f9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗总统：伊朗将让美国和以色列后悔发动袭击 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 伊朗总统马苏德·佩泽希齐扬表示，伊朗武装力量将让美国和以色列后悔发动袭击。
 
@@ -2098,7 +2126,7 @@ LiveInternet counter /LiveInternet
 
 伊朗伊斯兰革命卫队：若敌人哪怕进行有限挑衅，将面临多战线打击
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102884%2F48%2F1028844848_0%3A160%3A3073%3A1888_1920x0_80_0_0_c0f67cb32a360c56d0e67a9c89dcfef5.jpg&q=75"></div><p align="center"><em>伊朗伊斯兰革命卫队：若敌人哪怕进行有限挑衅，将面临多战线打击 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102884/48/1028844848_0:160:3073:1888_1920x0_80_0_0_c0f67cb32a360c56d0e67a9c89dcfef5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗伊斯兰革命卫队：若敌人哪怕进行有限挑衅，将面临多战线打击 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 伊朗伊斯兰革命卫队准将莫赫比表示，如果敌人哪怕进行有限挑衅或鲁莽举动，它应该知道，它无法控制事态如何收场。它将面临多线打击，包括军事和经济方面。
 
@@ -2178,7 +2206,7 @@ LiveInternet counter /LiveInternet
 
 该司令部警告伊朗平民采取预防措施并留在掩体内。美国和以色列于周六夜间开始对伊朗发动新的军事行动。伊朗军方则宣布实施报复性打击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A70%3A1201%3A745_1920x0_80_0_0_13f42718a027d60dd9ca0c8819294413.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:70:1201:745_1920x0_80_0_0_13f42718a027d60dd9ca0c8819294413.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 五角大楼中央司令部宣布，美国针对伊朗的大规模行动仍在继续。
 
@@ -2238,7 +2266,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Ohad Zwigenberg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F15%2F1066980135_0%3A71%3A1350%3A830_1920x0_80_0_0_10556ae700b968e2159333904d27f04e.jpg&q=75"></div><p align="center"><em>媒体：以色列曾试图刺杀一名伊朗高级领导人 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/15/1066980135_0:71:1350:830_1920x0_80_0_0_10556ae700b968e2159333904d27f04e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>媒体：以色列曾试图刺杀一名伊朗高级领导人 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 据西方媒体报道，伊朗马什哈德的袭击系以色列所为，据称目的是清除一名伊朗高级官员。
 
@@ -2318,7 +2346,7 @@ LiveInternet counter /LiveInternet
 
 “或者我们可以斗上两年。这大概不是理想的选择，”美国总统补充道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F05%2F1064369394_0%3A100%3A1920%3A1180_1920x0_80_0_0_008c66d9400e55c40b60a2616b2c59ab.jpg&q=75"></div><p align="center"><em>特朗普：希望与民主党人合作 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/05/1064369394_0:100:1920:1180_1920x0_80_0_0_008c66d9400e55c40b60a2616b2c59ab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：希望与民主党人合作 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行的新年招待会上表示，希望与在国会选举中获胜的民主党人合作。
 
@@ -2342,7 +2370,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kostis Ntantamis
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F0b%2F11%2F1045574579_0%3A25%3A1397%3A811_1920x0_80_0_0_2ced0cdad0d1ecb8fc6bba0c9dabf322.jpg&q=75"></div><p align="center"><em>阿曼湾一艘油轮遭到不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/0b/11/1045574579_0:25:1397:811_1920x0_80_0_0_2ced0cdad0d1ecb8fc6bba0c9dabf322.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿曼湾一艘油轮遭到不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 01.01.2027</em></p>
 
 英国海事贸易行动办公室通报称，在阿曼湾，一艘油轮被不明来源的炮弹击中后发生爆炸。
 
@@ -2405,23 +2433,3 @@ LiveInternet counter /LiveInternet
 他此前宣布，自2027年1月1日起，将对加拿大汽车、汽车零部件和钢铁等产品的进口关税提高至50%。此前美加贸易谈判破裂，加拿大总理马克·卡尼随后宣布，自2026年9月8日起实施报复性关税。
 
 標籤：国际、美国、加拿大、汽车、关税
-
-
----
-### 媒体：哈马斯将在加沙停火两周后开始解除武装
-
-*2027-01-01 07:58｜俄罗斯卫星通讯社*
-
-据《以色列今日报》报道，以色列必须先在加沙地带停止定点清除两周，此后巴勒斯坦运动哈马斯将开始逐步解除武装。
-
-报道称："以色列必须先在加沙停止清除行动两周，只有在此之后，哈马斯才会开始逐步解除武装的进程。"
-
-据该报消息，官员与加沙"和平委员会"代表在会议上决定，从1月15日开始启动哈马斯解除武装的进程。
-
-以色列于11月29日同意在加沙有限度地初步部署国际部队，条件是这支部队的行动以解除哈马斯武装为目标。
-
-"和平委员会"是应特朗普倡议成立的国际机构，负责在其20点和平计划框架内协调加沙地带的战后重建与治理。
-
-特朗普于2025年11月通过的加沙和平计划规定：停火、建立新的技术官僚政权来管理加沙地带、解除武装团体的武装，并在加沙地带部署国际部队。
-
-標籤：国际、哈马斯、加沙地带

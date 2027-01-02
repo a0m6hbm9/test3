@@ -150,6 +150,48 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 
 ---
+### 民航管理局指示航空公司·重评估西亚航线营运风险
+
+*2027-01-02 18:32｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6e1cb581148599948c684fdef70ac85a5ea9612cd34ef&q=75"></div>
+
+（雪邦2日马新社讯）随着西亚军事冲突升级，马来西亚民航管理局（CAAM）已发布安全指令，提醒国内所有航空营运商和飞行运行人员，注意西亚民航营运所面临日益加剧的安全和保安风险。
+
+民航管理局总执行长拿督诺阿兹曼机长在今天发布的安全资讯，强烈建议在该区域或邻近地区营运的大马航空公司，立即重新评估营运风险。
+
+“鉴于近期中东军事冲突升级，民航管理局强烈建议执飞或计划执飞往返或途经中东地区航班，包括受影响的邻近空域的大马航空营运商，立即重新评估相关安全和保安风险。
+
+“即使没有公布空域限制措施，也不代表有关空域适合安全执行预定飞行任务。”
+
+诺阿兹曼强调，这场冲突具有不可预测性，当地安全局势依然动荡，并可能在短时间内恶化，对民航营运的安全和永续造成重大影响。
+
+“民航管理局敦促大马航空营运商提高警惕，并随着局势发展持续重新评估运营风险。
+
+“若已鉴定的风险无法充分缓解，航空营运商受促避免执飞受影响的航班；至于已在飞行途中的航班，则应立即采取适当的应急措施。”
+
+根据该指令，民航营运可能面临多种风险，包括导弹和无人机活动、防空军事行动、坠落残骸、民航飞机遭误判、航空基础设施受到威胁，以及全球导航卫星系统（GNSS）受到干扰。
+
+民航管理局指出，美国国务院已将巴林、约旦、科威特、阿曼、卡塔尔、沙地阿拉伯和阿联酋的旅行劝告提升至第四级（切勿前往）。
+
+该局也提及英国外交、联邦及发展事务部针对空域关闭和航班营运受影响所发布的警告，以及欧洲航空安全局目前仍生效的冲突地区资讯通报。
+
+民航管理局指示航空营运商重新评估预定航线和飞行高度层的适宜性，重新审视目的地机场和备降机场，并将燃油需求和有限的备降选项纳入考量，同时确保机组人员充分了解GNSS和通讯可能受到影响的情况。
+
+另一方面，据马新社今天在吉隆坡国际机场（KLIA）进行查访发现，飞往西亚和欧洲的航班大致上如期运行，不过，部分飞往海湾地区的航班已取消，涉及的航班日期直至明天。
+
+查询KLIA第一航站楼的离境航班时间表发现，取消的航班主要涉及大马航空飞往沙地阿拉伯和卡塔尔的航班，包括飞往吉达（MH150和MH156）、麦地那（MH152和MH158），以及多哈（MH160）的航班。
+
+较早前，原定飞往多哈的MH164航班因空域关闭，被迫改道飞往印度孟买。
+
+而卡塔尔航空、阿联酋航空和沙地阿拉伯航空等中东主要航空公司，仍按原定时间表从KLIA起飞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
+
+標籤：民航管理局指示航空公司·重评估西亚航线营运风险、news malaysia
+
+
+---
 ### 卫生部：全国724元旦宝宝迎2027
 
 *2027-01-02 14:50｜BERNAMA*
@@ -272,15 +314,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 ---
 ### 去年售21万5642车·宝腾销量史上第四高
 
-*2027-01-02 12:44*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-02/01/2027 12:44 PM
+*2027-01-02 12:44｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1f38844d688cc1ff73ca5a3c2b0e660d61cd6fe90a7ff&q=75"></div>
 
@@ -310,67 +344,7 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 “因此，xEV车款目前占宝腾整体销量近20%，使公司提前达到政府为大马原始设备制造商（OEM）设定的2030年目标。”
 
-KEYWORDS
-
-<h4><a href="https://bernama.com/man/news.php?id=2654323">民航管理局指示航空公司·重评估西亚航线营运风险</a></h4>
-
-3h ago
-
-<h4><a href="https://bernama.com/man/news.php?id=2654275">巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</a></h4>
-
-6h ago
-
-<h4><a href="https://bernama.com/man/news.php?id=2654258">卫生部：全国724元旦宝宝迎2027</a></h4>
-
-7h ago
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-<h4>Maklum Balas Pelanggan 2023</h4>
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2654204#) helpdesk\[at\]bernama.com
-
-<h4>新闻</h4>
-
-<h4>Microsite</h4>
-
-<h4>其他</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：去年售21万5642车·宝腾销量史上第四高、news malaysia
 
 
 ---
@@ -478,17 +452,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 ---
 ### 开学倒数两天：首相提醒家长检查书包健康卫生【视频】
 
-*2027-01-02 09:00*
-
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
-
-普通新闻
-
-02/01/2027 09:00 AM
+*2027-01-02 09:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f67570417dc69b3ef143f6a6d9dbe3965ee703ded797&q=75"></div>
 
@@ -500,8 +464,6 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “其他事情就别想了，大家改天再想，留给我明天去想。但今天，一定要好好准备。”
 
-出席者包括全国总警长丹斯里莫哈末卡立。
-
 安华也提醒，政府向每名学生发放200令吉开学援助金，以协助他们做好开学准备，家长也须在家督促及关心孩子。
 
 他说，若家长未尽本分，确保孩子在开学前提早做好准备，政府提供的援助将无法完全达到预期目标。
@@ -512,67 +474,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 教育部财务组秘书雅耶阿都干尼周二说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放，发放期限直至2月28日。
 
-KEYWORDS
-
-<h4><a href="https://bernama.com/man/news.php?id=2654323">民航管理局指示航空公司·重评估西亚航线营运风险</a></h4>
-
-3h ago
-
-<h4><a href="https://bernama.com/man/news.php?id=2654275">巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关</a></h4>
-
-6h ago
-
-<h4><a href="https://bernama.com/man/news.php?id=2654258">卫生部：全国724元旦宝宝迎2027</a></h4>
-
-7h ago
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-<h4>Maklum Balas Pelanggan 2023</h4>
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[\[click here\]](https://bernama.com/man/news.php?id=2653980#) helpdesk\[at\]bernama.com
-
-<h4>新闻</h4>
-
-<h4>Microsite</h4>
-
-<h4>其他</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
-
-Post
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+標籤：开学倒数两天：首相提醒家长检查书包健康卫生【视频】、news malaysia
 
 
 ---
@@ -663,6 +565,42 @@ Post
 “MASFIH认为，这项进展是为受影响家属带来明确消息的重要一步。只要仍有家属在等待，MASFIH就会继续努力寻求真相、捍卫家属权益，并协助将他们挚爱的人带回家。”
 
 標籤：尼泊尔山洪： 2失踪大马人身份经DNA比对确认、news malaysia
+
+
+---
+### 巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关
+
+*2027-01-02 15:42｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd8619462eec2428d3a68be7a3acbe46b5f321c6954d9e&q=75"></div>
+
+（布城2日马新社讯）交通部长陆兆福指出，巴生港口2026年集装箱吞吐量创下历史新高，达到1608万标准箱（TEU），首次突破1600万标准箱。
+
+他在文告中说，这项成绩比2025年的1514万标准箱增长6.2%。
+
+“考虑到当前地缘政治的不确定性、全球贸易格局的变迁，以及国际供应链的持续调整，这项成绩尤为令人鼓舞。
+
+“这凸显马来西亚海事与物流领域的韧性，也反映国际航运公司及港口用户持续对巴生港口保持信心。”
+
+他说，西港的集装箱吞吐量为1165万标准箱，比2025年的1133万标准箱增长2.8%；北港则从前一年的380万标准箱，增加16.3%至443万标准箱。
+
+在货物组成方面，他说，转运业务占巴生港口集装箱总吞吐量的55.6%，进口及出口业务分别占22.4%及22%。
+
+他说，集装箱吞吐量持续增长，凸显扩大港口处理能力的必要性，以确保基础设施限制不会阻碍马来西亚经济增长。
+
+“西港第二期扩建计划将在满足巴生港口中期处理能力需求及加强区域竞争力方面发挥关键作用。”
+
+陆兆福也祝贺巴生港务局、西港及北港，并赞扬海事及物流业界，尤其是数以千计的港口作业人员，为确保贸易活动顺利进行作出贡献。
+
+谈及长期扩建计划时，他说，政府在凯利岛兴建第三座港口码头的筹备工作已进入最后阶段，目前正敲定港口私营化模式。
+
+“交通部也将优先提升营运效率、推动数码化及自动化，并加强铁路连接，同时采用节能设备及推动更环保的港口作业。”
+
+他强调，这些措施旨在巩固马来西亚作为全球航运公司及物流投资首选目的地的地位，同时让本地企业及出口商能够高效且具竞争力地将货物运往国际市场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium&q=75"></div>
+
+標籤：巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关、news malaysia
 
 
 ---

@@ -140,73 +140,11 @@
 
 
 ---
-### JJ Gabriel "tunaikan impian" dengan perpindahan ke Real Madrid
-
-*2027-01-01 14:19｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T221738.405.jpg&q=75"></div>
-
-LONDON, 1 Jan: JJ Gabriel memberitahu penyokong Real Madrid bahawa beliau sedang “menunaikan impian” dengan berpindah ke Bernabeu pada usia 16 tahun, lapor PA Media/dpa.
-
-Gergasi Sepanyol itu mendapatkan pemain muda itu daripada Manchester United, selepas Gabriel meninggalkan pasukan The Red Devils pada September berikutan pertikaian mengenai peluang dalam skuad utama.
-
-Pemain antarabangsa remaja England itu memohon agar pendaftarannya bersama United dibatalkan dan satu perjanjian dimuktamadkan antara kedua-dua kelab.
-
-Gabriel, yang belum pernah beraksi dalam perlawanan bola sepak senior kompetitif, memuat naik sebuah video kepada sejuta pengikut Instagramnya yang memaparkan beliau menukar jersi kepada jersi Real sambil bertutur dalam Bahasa Sepanyol dengan sari kata Bahasa Inggeris.
-
-“Hello Madridistas. Hari ini saya menunaikan impian. Menandatangani kontrak bersama Real Madrid adalah satu penghormatan besar,” katanya.
-
-“Saya tahu apa maksud lencana ini dan juga sejarah di sebaliknya. Terima kasih atas sokongan anda. Kini tiba giliran saya untuk memberikan segalanya untuk anda. Hala Madrid.”
-
-Satu kenyataan daripada United berbunyi: “JJ Gabriel bersetuju untuk berpindah ke Real Madrid, tertakluk kepada pelepasan antarabangsa dan pendaftaran.”
-
-“Kebajikan JJ sentiasa menjadi keutamaan mutlak kelab dan semua warga di Manchester United mendoakan yang terbaik buatnya bagi fasa seterusnya dalam kariernya.”
-
-Gabriel, yang belum beraksi dalam perlawanan kompetitif skuad utama, menyertai United pada usia 10 tahun.
-
-Persatuan Akhbar difahamkan United berminat untuk mengekalkannya tetapi, memandangkan pemain itu menyatakan hasratnya untuk pergi dengan jelas dan memiliki pasport Kesatuan Eropah (EU) melalui ibunya, kelab menerima bahawa memanjangkan keadaan bukanlah demi kepentingan terbaik mana-mana pihak.
-
-United seterusnya berunding untuk mendapatkan pakej kewangan yang mereka yakini kukuh, termasuk yuran perpindahan dan klausa jualan semula yang signifikan, dengan hubungan sedia ada yang positif bersama Real membantu melancarkan proses itu.
-
-Satu kenyataan daripada kelab Sepanyol itu berbunyi: “Real Madrid mengumumkan bahawa, sebagai sebahagian daripada hubungannya yang cemerlang dengan Manchester United, kedua-dua kelab mencapai persetujuan yang akan membolehkan pemain JJ Gabriel menyertai akademi di Real Madrid.”
-
-Penampilan terakhir Gabriel mewakili United hadir apabila beliau menjaringkan hatrik pada penampilan sulungnya dalam Liga Pemuda UEFA menentang Sabah pada 10 September.
-
-Meskipun menyerlah dalam perlawanan itu, wakilnya dilaporkan kecewa kerana pemain muda itu tidak didaftarkan untuk aksi Liga Juara-Juara skuad senior menentang kelab Azerbaijan itu pada hari yang sama.
-
-Difahamkan kelab itu merancang untuk memberikan peluang kepada remaja berkenaan dalam perlawanan Piala Carabao menentang Brighton pada minggu berikutnya, yang akan menjadikannya pemain skuad utama termuda kelab namun pada ketika itu beliau sudah memilih untuk keluar.
-
-Sekalipun kecewa dengan pemergian Gabriel, United merasakan mereka melakukan segala yang termampu untuk mengekalkan pemain itu dan bertindak demi kepentingan terbaiknya sepanjang masa. -TVS
-
-
----
-### Angka korban nahas jalan raya Tahun Baharu Thailand cecah 109 orang dalam tiga hari
-
-*2027-01-01 14:47｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FAFP__20261231__E3QQ8KQ__v3__MidRes__TopshotThailandNewYear2027.jpg&q=75"></div>
-
-BANGKOK, 1 Jan: Sambutan cuti Tahun Baharu di Thailand dicemari oleh kemalangan jalan raya yang meragut 109 nyawa dan mencederakan 502 orang dalam tempoh tiga hari pertama kempen keselamatan jalan raya tujuh hari negara itu, dengan memandu laju serta memandu di bawah pengaruh alkohol antara punca utama.
-
-Dalam laporan pada Jumaat, Pusat Pencegahan dan Pengurangan Kemalangan Jalan Raya (RAPRC) memaklumkan sebanyak 532 kemalangan direkodkan antara 29 hingga 31 Dis, dengan 47 orang terbunuh dan 169 cedera dalam 188 kemalangan pada malam ambang Tahun Baharu sahaja.
-
-“Punca utama ialah memandu laju (38.30 peratus), memandu di bawah pengaruh alkohol (23.94 peratus) dan memotong barisan secara berbahaya (21.81 peratus), manakala motosikal merangkumi 68.95 peratus daripada kenderaan yang terlibat,” menurut laporan itu.
-
-Kegagalan memakai topi keledar merupakan tingkah laku berisiko yang paling biasa, merangkumi 56.02 peratus daripada kes kecederaan dan kematian.
-
-Sepanjang tempoh tiga hari itu, Chiang Rai mencatatkan jumlah kemalangan dan kecederaan tertinggi masing-masing sebanyak 26 dan 25 kes, manakala Bangkok dan Songkhla masing-masing melaporkan enam kematian. Sebanyak 24 wilayah tidak merekodkan sebarang kematian akibat nahas jalan raya.
-
-Pusat itu memaklumkan pihak berkuasa telah mempergiat pengurusan trafik dan penguatkuasaan terhadap pemanduan berisiko susulan peningkatan pergerakan sempena Hari Tahun Baharu, khususnya ke lokasi keagamaan dan destinasi pelancongan.
-
-Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menyediakan pemeriksaan kenderaan, pembaikan asas dan kawasan rehat, manakala pihak berkuasa turut memperkukuh sekatan jalan raya komuniti serta menguatkuasakan larangan penjualan alkohol kepada individu di bawah umur 20 tahun. -TVS
-
-
----
 ### Kepelbagaian budaya, keramahan rakyat pikat pelancong asing ke Malaysia
 
 *2027-01-01 23:38｜Lukman Mohd Amin*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-KL-TVS-PELANCONGASING-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-KL-TVS-PELANCONGASING-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 2 Jan: Kemeriahan suasana ibu kota, kepelbagaian budaya dan keramahan masyarakat antara faktor yang menjadikan Kuala Lumpur pilihan pelancong asing untuk menyambut ketibaan tahun 2027.
 
@@ -268,7 +206,31 @@ Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026�
 
 他希望通过这些持续性的活动，进一步促进社区之间的交流与联系，让不同背景的居民都能感受到佳节的温馨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-08.33.31-1.jpeg&q=75"></div><p align="center"><em>简单的一份心意，让人民与团队关系更加贴近。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-08.33.31-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>简单的一份心意，让人民与团队关系更加贴近。</em></p>
+
+
+---
+### 大马旅业表现亮眼 去年访客料破4000万
+
+*2027-01-02 04:27｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240802-KL-ENVATO.jpg&q=75"></div>
+
+（诗巫2日讯）马来西亚旅游业表现亮眼，预计2026年全年访客人次将突破4000万。数据显示，去年1月到11月，马来西亚已录得3951万访客人次。
+
+此外，国内旅游业同样表现强劲，截至2026年9月，国内访客人次已超过2亿2800万。
+
+马来西亚旅游局广告与数码旅游组主任莫哈末依扎尔指出，随着12月份数据还未敲定，预计全年访客人次将进一步提高。
+
+“我们还有12月份数据尚未纳入统计，预计全年游客人次将超过4000万。至于国内访客方面，截至第三季度，即9月份，我们已录得2亿2810万国内访客人次。”
+
+莫哈末依扎尔在周五于诗巫机场举行的2027年新年迎宾活动上，接受媒体访问时透露，以上数据是来自马来西亚统计局。
+
+配合新年庆祝活动，当局准备了800份纪念品礼包，赠送给搭乘四趟主要航班抵达的访客，航班分别来自吉隆坡、新加坡及柔佛新山。
+
+另外，砂旅游、艺术及文化部副部长拿督玛章仁伊也亲临现场，向抵达机场访客派发纪念品礼包。这项活动由马来西亚旅游局联同砂旅游单位合作举办，并同步在全国12个国际机场入境处展开。
+
+该倡议旨在迎接国际游客、国内访客，以及在新年第一天返国马来西亚公民，同时进一步扩大2026至2027马来西亚旅游年宣传活动影响力。我国放眼通过这项旅游推广活动，在2027年吸引4700万国际访客人次。
 
 
 ---
@@ -276,7 +238,7 @@ Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026�
 
 *2027-01-02 00:31｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-TEHRAN-AFP-IRAN-FIREBALL-DRONESTRIKE.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-TEHRAN-AFP-IRAN-FIREBALL-DRONESTRIKE.jpg?w=1200&ssl=1&quality=75"></div>
 
 ISTANBUL/HAMILTON, 2 Jan: Amerika Syarikat (AS) dan Israel melancarkan gelombang baharu serangan ketenteraan di seluruh Iran awal Sabtu, mendorong Tehran membalas dengan siri serangan peluru berpandu berturut-turut ke atas Israel ketika kedua-dua pihak kembali terlibat dalam pertempuran berskala besar, lapor Anadolu Ajansi (AA).
 
@@ -329,6 +291,34 @@ Perdana Menteri Britain Andy Burnham “mendesak agar semua pilihan lain” sela
 Kementerian Luar Britain kemudian menasihatkan rakyatnya supaya mengelak perjalanan ke Israel kecuali atas urusan penting, selain mengekalkan amaran supaya mengelak sebarang perjalanan ke beberapa kawasan tertentu di negara itu.
 
 Menteri Luar Itali Antonio Tajani menggesa “semua pihak supaya mengelak daripada memburukkan lagi ketegangan” di rantau itu susulan serangan bersama AS dan Israel. – TVS
+
+
+---
+### PM Anwar ucap takziah atas pemergian Thareq Kemal Habibie
+
+*2027-01-01 22:54｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-FB-ANWARIBRAHIM-THAREQHABIBIE-01.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 2 Jan: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan ucapan takziah kepada keluarga bekas Presiden Indonesia Allahyarham B.J. Habibie atas pemergian anak lelaki tokoh tersebut Thareq Kemal Habibie.
+
+Menerusi hantaran di Facebook, Anwar berkata beliau dan isteri Datuk Seri Dr Wan Azizah Wan Ismail turut merasai kesedihan yang menyelubungi keluarga besar Allahyarham Habibie, ketika ini.
+
+Beliau berkata persahabatan akrab yang terjalin dengan Allahyarham Habibie semasa hayatnya telah mengeratkan hubungan kedua-dua keluarga dalam ikatan persaudaraan yang kekal akrab meskipun selepas pemergian bekas Presiden Indonesia itu.
+
+“Menatap kembali gambar ini, ingatan saya menerawang kepada sekian banyak kenangan bersama-sama keluarga besar Habibie.
+
+“Saya dan Azizah turut merasai duka yang menyelubungi keluarga besar Habibie saat ini. Kepada seluruh ahli keluarga, kami titipkan salam takziah dan doa dari kejauhan,” katanya dalam hantaran yang diringi sekeping gambar bersama dengan Allahyarham Thareq Kemal.
+
+Anwar turut mendoakan agar Allah SWT melimpahkan rahmat dan keampunan-Nya terhadap roh Allahyarham Thareq Kemal serta mempertemukannya kembali dengan ayahanda dan bonda tercinta di syurga.
+
+Sementara itu, dalam hantaran berasingan, Perdana Menteri turut merakamkan ucapan takziah kepada keluarga Pegawai Askar Timbalan Setia Negeri Johor (ATSNJ) Leftenan Muhamad Farid Embok Mosik yang terkorban dalam nahas jalan raya bersama dengan dua anak lelakinya di Yong Peng, Batu Pahat, Johor pada Khamis.
+
+Anwar berkata beliau berasa sayu menerima berita menyedihkan itu dan berharap ahli keluarga Allahyarham dikurniakan ketabahan dan kekuatan oleh Allah SWT.
+
+Dalam kemalangan melibatkan tiga kenderaan itu, Muhamad Farid, 34, serta dua anaknya, Andik Muhammad Danial, 4, serta Andik Muhammad Danish, 1, maut, manakalanya isterinya berusia 40 tahun cedera parah di kepala.
+
+Jenazah tiga beranak itu selamat dikebumikan di dalam satu liang lahad di Tanah Perkuburan Islam Kampung Parit Kerimon, Benut, Johor pada 3 petang Jumaat. – TVS
 
 
 ---
@@ -502,27 +492,25 @@ Menteri Luar Itali Antonio Tajani menggesa “semua pihak supaya mengelak daripa
 
 
 ---
-### 大马旅业表现亮眼 去年访客料破4000万
+### Angka korban nahas jalan raya Tahun Baharu Thailand cecah 109 orang dalam tiga hari
 
-*2027-01-02 04:27｜Dawson*
+*2027-01-01 14:47｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240802-KL-ENVATO.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/AFP__20261231__E3QQ8KQ__v3__MidRes__TopshotThailandNewYear2027.jpg?w=1200&ssl=1&quality=75"></div>
 
-（诗巫2日讯）马来西亚旅游业表现亮眼，预计2026年全年访客人次将突破4000万。数据显示，去年1月到11月，马来西亚已录得3951万访客人次。
+BANGKOK, 1 Jan: Sambutan cuti Tahun Baharu di Thailand dicemari oleh kemalangan jalan raya yang meragut 109 nyawa dan mencederakan 502 orang dalam tempoh tiga hari pertama kempen keselamatan jalan raya tujuh hari negara itu, dengan memandu laju serta memandu di bawah pengaruh alkohol antara punca utama.
 
-此外，国内旅游业同样表现强劲，截至2026年9月，国内访客人次已超过2亿2800万。
+Dalam laporan pada Jumaat, Pusat Pencegahan dan Pengurangan Kemalangan Jalan Raya (RAPRC) memaklumkan sebanyak 532 kemalangan direkodkan antara 29 hingga 31 Dis, dengan 47 orang terbunuh dan 169 cedera dalam 188 kemalangan pada malam ambang Tahun Baharu sahaja.
 
-马来西亚旅游局广告与数码旅游组主任莫哈末依扎尔指出，随着12月份数据还未敲定，预计全年访客人次将进一步提高。
+“Punca utama ialah memandu laju (38.30 peratus), memandu di bawah pengaruh alkohol (23.94 peratus) dan memotong barisan secara berbahaya (21.81 peratus), manakala motosikal merangkumi 68.95 peratus daripada kenderaan yang terlibat,” menurut laporan itu.
 
-“我们还有12月份数据尚未纳入统计，预计全年游客人次将超过4000万。至于国内访客方面，截至第三季度，即9月份，我们已录得2亿2810万国内访客人次。”
+Kegagalan memakai topi keledar merupakan tingkah laku berisiko yang paling biasa, merangkumi 56.02 peratus daripada kes kecederaan dan kematian.
 
-莫哈末依扎尔在周五于诗巫机场举行的2027年新年迎宾活动上，接受媒体访问时透露，以上数据是来自马来西亚统计局。
+Sepanjang tempoh tiga hari itu, Chiang Rai mencatatkan jumlah kemalangan dan kecederaan tertinggi masing-masing sebanyak 26 dan 25 kes, manakala Bangkok dan Songkhla masing-masing melaporkan enam kematian. Sebanyak 24 wilayah tidak merekodkan sebarang kematian akibat nahas jalan raya.
 
-配合新年庆祝活动，当局准备了800份纪念品礼包，赠送给搭乘四趟主要航班抵达的访客，航班分别来自吉隆坡、新加坡及柔佛新山。
+Pusat itu memaklumkan pihak berkuasa telah mempergiat pengurusan trafik dan penguatkuasaan terhadap pemanduan berisiko susulan peningkatan pergerakan sempena Hari Tahun Baharu, khususnya ke lokasi keagamaan dan destinasi pelancongan.
 
-另外，砂旅游、艺术及文化部副部长拿督玛章仁伊也亲临现场，向抵达机场访客派发纪念品礼包。这项活动由马来西亚旅游局联同砂旅游单位合作举办，并同步在全国12个国际机场入境处展开。
-
-该倡议旨在迎接国际游客、国内访客，以及在新年第一天返国马来西亚公民，同时进一步扩大2026至2027马来西亚旅游年宣传活动影响力。我国放眼通过这项旅游推广活动，在2027年吸引4700万国际访客人次。
+Menurutnya, sebanyak 150 pusat khidmat telah dibuka di seluruh negara bagi menyediakan pemeriksaan kenderaan, pembaikan asas dan kawasan rehat, manakala pihak berkuasa turut memperkukuh sekatan jalan raya komuniti serta menguatkuasakan larangan penjualan alkohol kepada individu di bawah umur 20 tahun. -TVS
 
 
 ---

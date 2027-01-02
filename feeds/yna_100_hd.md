@@ -1,10 +1,32 @@
+### 2027年1月3日韩国历史上的今天
+
+*2027-01-03 00:00｜李政芸*
+
+1923年 大韩民国临时政府在上海举行国民代表会议，探讨抗日独立运动的发展方向。1989年 大宇株式会社利用韩朝直接贸易方式从朝鲜进口612件工艺品。2002年 陆军大校梁承淑被提...
+
+1923年 大韩民国临时政府在上海举行国民代表会议，探讨抗日独立运动的发展方向。
+
+1989年 大宇株式会社利用韩朝直接贸易方式从朝鲜进口612件工艺品。
+
+2002年 陆军大校梁承淑被提拔为准将，成为韩国历史上第一位女将军。
+
+2003年 独岛首次启用邮政编码：799-805。
+
+2018年 韩朝双方重新开通板门店直通电话渠道。
+
+2022年 韩国首次报告2例感染新冠变异株“奥密克戎”后死亡病例。这2例病例均为90多岁，均在光州市南区的一家疗养设施确诊感染。
+
+2025年 韩国高级公职人员犯罪调查处（公调处）对时任总统尹锡悦执行拘留程序，但遭到总统警卫处的阻拦，最终停止执行程序。
+
+
+---
 ### 一周韩娱：EXO三名成员将退出组合　YG娱乐新人男女团体将出道
 
 *2027-01-02 08:00｜边龙珠*
 
 韩联社首尔1月2日电 【要闻回顾】SM娱乐宣布EXO三名成员将退出组合；金俊秀翻唱版《落笔成书》成中国周庄旅游宣传曲；SM新男团XTNS1月11日正式出道；YG娱乐新人男女团体今年将双双出道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_08_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_08_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片 韩联社/各经纪公司供图（图片严禁转载复制）
 
@@ -12,7 +34,7 @@
 
 SM娱乐近日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系将于2027年1月7日到期终止。因此，自1月8日起，三人将不再是EXO成员。由此，EXO将以六人阵容继续活动。SM娱乐表示，自1月8日起，EXO官方Weverse频道的成员名单及个人资料中将不再显示三人的信息。公司向一直以来支持EXO的粉丝表达感谢，希望大家今后继续给予EXO支持与厚爱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：CHEN（左起）、伯贤和XIUMIN 韩联社
 
@@ -22,7 +44,7 @@ SM娱乐近日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关�
 
 由金俊秀和金在中组成的小分队“JX”去年11月举行亚洲巡演澳门站和台北站演出，金俊秀用中文演唱了《落笔成书》。金俊秀翻唱版去年12月29日率先在中国主要音源平台公开，随后在全球音源平台上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：金俊秀 PALMTREE ISLAND供图（图片严禁转载复制）
 
@@ -30,7 +52,7 @@ SM娱乐近日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关�
 
 XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在“SMTOWN LIVE 2025”演唱会上登台献唱。XTNS寓意着怀揣炽热的能量与坚定的决心（eXtreme），保持珍视梦想、友谊、好奇心与冒险精神的少年之心（TeeNage），并以同心同德的精神（Spirit）凝聚在一起。继NCT WISH之后，这将是SM娱乐时隔近三年再推新男团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_06_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 男团XTNS SM娱乐供图（图片严禁转载复制）
 
@@ -106,7 +128,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 朝中社当天还单独报道了俄罗斯联邦共产党中央委员会主席根纳季·久加诺夫向金正恩发送贺电的内容。他在贺电中评价称，去年俄朝关系按照全面战略伙伴关系的精神持续向前发展，并取得多方面成果。他还再次感谢朝鲜向库尔斯克地区派兵。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F03%2FPYH2026120300960004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120300960004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：朝中社2026年12月3日报道称，朝鲜国务委员会委员长金正恩（左）夫妇前一天在北京与中国国家主席习近平夫妇茶叙，并共进午餐。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -120,7 +142,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 韩联社首尔1月1日电 朝鲜今年再次在平壤五一体育场举行大型新年庆祝活动，国务委员会委员长金正恩出席活动，借此凝聚民心。金正恩的女儿金主爱（音）亮相观礼席中央位置，备受外界关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103800004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103800004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩（左三）在平壤五一体育场观看了新年庆祝演出。金正恩夫人李雪主（左一）、女儿金主爱（音）同行。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -128,7 +150,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 他还表示，相信即将开始的2027年也将以人民的伟大欣欣向荣，我们推动变革与进步的步伐将以更大动力加速前进。朝鲜人民的英雄斗争必将再次证明，新的一年续写国家繁荣和后代幸福的华彩篇章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103960004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103960004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩（前）在平壤五一体育场观看了新年庆祝演出，并发表讲话。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -138,13 +160,13 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 分析认为，朝鲜旨在将去年九大提出的农业、工业和地方发展建设等各领域发展规划首年目标的完成归功于民众，并借此激发民众的爱国热情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103830004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103830004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩在平壤五一体育场观看了新年庆祝演出。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 此外，平壤还举办了往年惯常举行的新年庆祝活动。午夜零时，金日成广场升起朝鲜国旗，同时响起新年钟声，现场燃放烟花。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103920004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103920004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩（右）在平壤五一体育场观看了新年庆祝演出。金正恩女儿金主爱（音）同行。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -184,7 +206,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 金正恩在上月29日举行的最高人民会议上发表施政演说时，严厉谴责美国空袭古巴，称美国再次越过了国际关系中不应逾越的红线。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2018%2F11%2F07%2FPYH2018110702310004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2018/11/07/PYH2018110702310004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：2018年11月6日，时任古巴国务委员会主席兼部长会议主席迪亚斯–卡内尔结束为期三天的访朝行程，启程回国。图为金正恩（左）在平壤机场为他送行。 韩联社/《劳动新闻》（图片仅限韩国国内使用，严禁转载复制）
 
@@ -280,7 +302,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 韩联社首尔12月31日电 韩国全国高校总学生会31日表示，若政界不对学生们提出的反对弹劾大法院（最高法院）院长曹喜大的意见作出回应，将于下月8日再次举行大规模集会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123111090001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111090001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月31日，在首尔东大门的韩国外国语大学，全国高校学生会联合组成的“维护民主宪政秩序全国高校学生会共同行动”代表们发布会议结果。 韩联社
 
@@ -294,7 +316,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 截至当天下午3时，全国已有75所大学学生会通过谴责国会通过弹劾曹喜大的决议案。通过学生大会、全体学生投票等方式参与表决并赞成谴责决议的学生人数已超过10万人。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324590001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324590001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，在国会前，大学生团体集会反对弹劾最高法院院长。 韩联社
 
@@ -354,7 +376,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 今年8月26日，尼泊尔与中国接壤的喜马拉雅山区发生特大洪灾，位于尼泊尔中北部巴格马蒂省拉苏瓦地区上崔树里1号水电站施工现场遭遇洪水冲击，导致现场9名韩国工作人员失踪，其中包括6名斗山能源公司所属员工和3名韩国南东发电公司员工。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F09%2F09%2F56%2FPCM20260909000056990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/09/09/56/PCM20260909000056990_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：当地时间9月8日，在尼泊尔拉苏瓦地区，韩国应急救援队（KDRT)队员们与当地军人商讨搜寻方案。 韩联社/韩国应急救援队供图（图片严禁转载复制）
 
@@ -404,7 +426,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 该委员会此次重新审查了前身机构“广电通信委员会”于2024年2月7日作出的相关批准。此前，首尔行政法院去年11月就YTN员工持股会提起的撤销批准诉讼作出判决，认为当时广电通信委员会仅有5名委员中的2人参与表决，存在严重程序违法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123017660001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月30日，在中央政府果川办公大楼，广电媒体通信委员会委员长金钟铁出席第62次会议并发言。 韩联社
 
@@ -922,7 +944,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 光化门、明洞一带以及东大门设计广场（DDP）也将举办新年倒计时活动；中区政府还将在明洞乐天百货Young Plaza的巨型电子显示屏前举办“2027明洞广场跨年庆典”；首尔广场滑冰场当天将延长开放时间30分钟，营业至次日凌晨1时；光化门广场南侧的“光化门集市”也将营业至次日凌晨0时30分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F01%2FPYH2026010100330001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/01/PYH2026010100330001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：往年的普信阁跨年敲钟仪式 韩联社
 
@@ -930,7 +952,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 为方便深夜参加活动的市民返家，首尔市将延长地铁及途经活动场地周边的市内公交车运营时间，公交车延长运营至次日凌晨2时，地铁末班车则将确保于次日凌晨2时抵达终点站。此外，途经弘大入口站、江南站、钟路二街等11个主要站点的87条公交线路也将延长末班车运营时间。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122704790001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122704790001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月27日，在首尔普信阁，工作人员正在设置安全护栏。 韩联社
 
@@ -1042,7 +1064,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 韩国外交部30日发表评论，对美古局势进一步升级的可能性表示担忧，并呼吁有关各方通过外交手段和平解决问题。这是自美国空袭古巴之后，韩国政府首次就此发表评论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230004300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月30日报道，朝鲜第十五届最高人民会议第二次会议于28日至29日在平壤议事堂举行，国务委员会委员长金正恩发表施政演说。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -1054,7 +1076,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 韩联社首尔12月30日电 韩国性平等家庭部和雇佣劳动部30日发行了《2026年女性经济活动白皮书》。据《白皮书》，去年女性就业率为55.3%，较2015年上升5.2个百分点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F27%2FPYH2026082712720001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082712720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：2026首尔招聘博览会现场 韩联社
 
@@ -1066,7 +1088,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 另外，去年领取育儿假工资的男性共6.72万人，同比增加60.7%，创下历史新高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F30%2FACK20261230001500881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/30/ACK20261230001500881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 2025年男女平均时薪资料，紫色为男性，青绿色为女性。 《2026年女性经济活动白皮书》截图（图片严禁转载复制）
 
@@ -1158,7 +1180,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 国会弹劾检控团和曹喜大的代理律师团当天3时出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次碰面。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229004300881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229004300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。图为国会弹劾检控团（上）和曹喜大的法律代理人团出庭。 韩联社
 
@@ -1170,7 +1192,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 宪法法院将于下月12日下午再次举行庭前会议，就证据采纳和证人选定等进行讨论。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122915900001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915900001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，在首尔钟路区的宪法裁判所，曹喜大弹劾审判首次庭前会议举行。 韩联社/联合采访团
 
@@ -1182,7 +1204,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 韩联社首尔12月29日电 韩国法务部出入境相关网页遭遇外部攻击，约39.8万条外国人个人信息外泄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122407610001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122407610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：首尔景福宫附近，大批外国人前来旅游。 韩联社
 
@@ -1208,7 +1230,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 航铁委计划综合委托研究结果和事故原因分析结果，并听取包括遇难者家属在内的利害关系人和专家等各方意见，于明年上半年编制最终报告草案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122911540005400_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122911540005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，在全南光州务安机场，济州航空空难遇难者遗属举行追悼活动，要求严惩责任人员。 韩联社/全南光州摄影记者团
 
@@ -1236,7 +1258,7 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 
 韩国国防部一名负责人29日表示，将与美方就尽早签署关于韩方出于军事目的使用核燃料的协议进行磋商。该负责人称，韩方需将核燃料用于核动力潜艇这一军事装备，因此韩美需要就此另行签署协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F29%2FACK20261229003100881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/29/ACK20261229003100881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月29日，在位于首尔市钟路区的宪法裁判所，韩国大法院院长曹喜大弹劾审判首次庭前会议举行。图为负责梳理弹劾案审理争点的“受命法官”郑亨植（右）和郑桂先出席会议。 韩联社/联合采访团
 
@@ -1265,28 +1287,6 @@ KOSDAQ开盘报741.53点，较前一交易日上升3.83点。
 国会弹劾检控团和曹喜大的代理律师团当天下午出席在宪法裁判所（宪法法院）举行的庭前会议。这是控辩双方自弹劾审判程序启动以来首次相见。检控团和律师团全部成员均出庭，检控委员和曹喜大本人则缺席。
 
 据预计，会上将就主要争议焦点、证据、法理、审判日程安排等进行讨论。（完）
-
-
----
-### 韩济州航空空难两周年 遗属举办悼念活动
-
-*2026-12-29 14:52｜张黎莉*
-
-韩联社务安12月29日电 29日，韩国济州航空12·29空难迎来两周年，遗属们在全南光州务安机场举行悼念仪式。
-
-12·29务安机场济州航空客机事故遗属协议会和市民对策委员会当天在机场航站楼举行了悼念仪式，遇难者遗属、国务总理韩圣淑、世越号（又译“岁月号”）事故和梨泰院踩踏事故遇难者遗属等700多人出席活动。
-
-遗属协议会方面呼吁政府正式承认国家的错误和对事故应负的责任并道歉，同时要求政府全面改革调查机制，透明地公开调查资料和计划，保障遇难者家属实际参与调查。
-
-韩圣淑在致悼词时表示，政府在遇难者遗体收敛和给予应有礼遇方面的工作不到位，她代表政府再次致歉。她强调，将彻查事故原因，并明确追究事故善后过程中出现问题所涉及的责任。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F29%2FPYH2026122905980001300_P4.jpg&q=75"></div>
-
-12月29日，在务安机场，韩圣淑在12·29空难两周年悼念活动上向遗属鞠躬致歉。 韩联社
-
-政府原计划继去年之后，今年再次举办追悼仪式，但因遗属协议会决定缺席而取消。协议会认为，在政府宣布事故善后工作结束后，仍又发现并收敛了143名遇难者的1420件遗骸，而事故虽已过去两年，却无一名相关责任人被起诉。协议会对政府事故处理不力表示不满，并决定联合民众自行举办悼念活动。
-
-2024年12月29日，从泰国曼谷起飞的韩国济州航空7C2216号航班在务安机场降落时坠毁，造成179人遇难。（完）
 
 
 ---

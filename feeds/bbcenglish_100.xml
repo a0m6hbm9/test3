@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T14:13:22+00:00</updated>
+  <updated>2027-01-02T15:11:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -121,14 +121,24 @@
     <published>2027-01-02T06:59:27+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck0557qgqrppo</id>
+    <title>Burnham says UK does not support US-Israel strikes on Iran</title>
+    <updated>2027-01-02T15:11:15+00:00</updated>
+    <content type="html"><![CDATA[<p>In a statement, the prime minister said "more conflict in the Middle East is not the answer".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck0557qgqrppo"/>
+    <summary>In a statement, the prime minister said "more conflict in the Middle East is not the answer".</summary>
+    <published>2027-01-02T15:11:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cx7vv79ge32yo</id>
     <title>What is the 'Mother of All Bombs' and how powerful is this US weapon?</title>
-    <updated>2027-01-02T13:42:07+00:00</updated>
+    <updated>2027-01-02T15:08:12+00:00</updated>
     <content type="html"><![CDATA[<p>The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cx7vv79ge32yo"/>
     <summary>The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.</summary>
-    <published>2027-01-02T13:42:07+00:00</published>
+    <published>2027-01-02T15:08:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggry0lkxgo</id>
@@ -143,22 +153,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw77715y23r2o</id>
     <title>UK flights to Middle East disrupted as travel warnings issued</title>
-    <updated>2027-01-02T14:13:22+00:00</updated>
+    <updated>2027-01-02T14:40:58+00:00</updated>
     <content type="html"><![CDATA[<p>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw77715y23r2o"/>
     <summary>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.</summary>
-    <published>2027-01-02T14:13:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
-    <title>Burnham urged alternative to Iran strikes in Trump call, No 10 says</title>
-    <updated>2027-01-02T12:43:59+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC News has been told British bases were not used in the US strikes on Friday evening.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
-    <summary>BBC News has been told British bases were not used in the US strikes on Friday evening.</summary>
-    <published>2027-01-02T12:43:59+00:00</published>
+    <published>2027-01-02T14:40:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o</id>
@@ -311,33 +311,13 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no</id>
-    <title>My family received death threats - Calvert-Lewin</title>
-    <updated>2027-01-01T23:00:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.
+    <id>https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do</id>
+    <title>Who shone on landmark day and who was rusty? Brighton v Man Utd ratings</title>
+    <updated>2027-01-02T14:28:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no"/>
-    <summary>Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.</summary>
-    <published>2027-01-01T23:00:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o</id>
-    <title>'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach</title>
-    <updated>2027-01-02T06:33:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o"/>
-    <summary>Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.</summary>
-    <published>2027-01-02T06:33:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo</id>
-    <title>The sidearm men - meet England's secret weapons</title>
-    <updated>2027-01-02T06:41:20+00:00</updated>
-    <content type="html"><![CDATA[<p>How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo"/>
-    <summary>How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.</summary>
-    <published>2027-01-02T06:41:20+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do"/>
+    <summary>Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.</summary>
+    <published>2027-01-02T14:28:09+00:00</published>
   </entry>
 </feed>

@@ -84,19 +84,25 @@
 
 
 ---
-### 汤东线地铁服务发生严重延误 乌节至滨海湾花园站双向停运
+### 汤东线列车一度故障停运 地铁服务已恢复正常
 
 *2027-01-02 21:39｜李庚洧*
+
+汤申—东海岸线地铁列车星期六（1月2日）晚上约8时20分在欧南园站发生故障，导致加利谷站至滨海湾花园站之间的地铁服务受到影响而停运。列车服务于晚上10时左右逐步恢复。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa190951d51eb97ae5a4a5428de37cf5eeafdfe82847138b63b053a084a42f325%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 SMRT星期六（1月2日）晚上9时15分在旗下社交媒体通报，汤申—东海岸线（TEL）乌节站至滨海湾花园站之间的列车服务双向暂停。 （档案照片）
 
-汤申—东海岸线地铁服务发生严重延误，乌节站至滨海湾花园站双向停运。
+地铁列车星期六（1月2日）晚上约8时20分在欧南园站发生故障，导致加利谷站至滨海湾花园站之间的地铁服务受到影响而停运。列车服务于晚上10时左右逐步恢复。
 
-SMRT星期六（1月2日）晚上9时15分在旗下社交媒体通报，汤申—东海岸线（TEL）乌节站至滨海湾花园站之间的列车服务双向暂停。
+星期六晚上9时15分在旗下社交媒体通报，汤申—东海岸线（TEL）发生严重延误（major delay），乌节站至滨海湾花园站之间的列车服务双向暂停。
 
-SMRT建议乘客改搭其他地铁线路，或乘坐往返于滨海湾花园站和加利谷站之间的免费接驳巴士。公众也可通过谷歌地图应用查询替代路线。
+SMRT地铁有限公司总裁蓝晓开在10时08分发出的声明中指出，当晚约8时20分，一列列车在欧南园站发生故障。部分列车须停在站内，等候故障列车被移走，这导致加利谷站至滨海湾花园站之间的列车服务一度中断。
+
+SMRT在受影响路线的指定巴士站提供免费巴士服务，并建议前往市区的乘客改搭南北线、滨海市区线或环线。
+
+根据SMRT在脸书发布的消息，地铁服务在晚上9时57分逐步恢复，并于10时零2分确认乌节站至滨海湾花园站之间的双向列车服务陆续恢复。免费接驳巴士服务于10时零6分结束。
 
 標籤：汤申—东海岸线、SMRT、地铁故障
 
@@ -386,6 +392,30 @@ SMRT建议乘客改搭其他地铁线路，或乘坐往返于滨海湾花园站�
 
 
 ---
+### 香港去年平均气温24.8摄氏度 为142年来最暖年份之一
+
+*2027-01-02 22:47｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b8a4502344fdd5d950b23bb7d980220bf8399c080c6c1763542b8cbf994c69e?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港天文台通报，2026年12月22日最高气温约20摄氏度，日间短暂时间有阳光。图为民众穿着轻便装束在香港中环出行。 （中新社）</em></p>
+
+香港官方通报，香港2026年平均气温24.8摄氏度，为142年来最暖的年份之一。
+
+香港天文台星期五（2027年1月1日）在脸书发文，刚过去的2026年全年平均气温达24.8摄氏度，成为香港自1884年以来其中一个最暖的年份。
+
+天文台预计，2027年1至3月，香港的气温正常至偏高，雨量正常至偏多。受冬季季候风及广阔云带影响，这几日天气显著转凉，吁请市民记得注意保暖。
+
+另据香港《明报》报道，除了全年平均气温外，2026年也录得多项天气纪录，包括6月18日首次一天两度发出黑雨警告；天文台尖沙咀总部录得8月9日气温为36.9摄氏度，成为历来最热一天；9至11月平均气温26.6摄氏度，为历来最暖秋季；天文台首次在12月发出黄雨警告、录得雷暴。
+
+另外，天文台总部录得7月总雨量790.3毫米，较正常值385.8毫米高逾一倍，是有纪录以来7月的第二高。
+
+翻查资料，2024年全年平均气温也是24.8摄氏度，较1991至2020年正常值高1.3摄氏度，是香港有纪录以来最暖的一年，且全年平均最低气温22.8摄氏度、平均最高气温27.3摄氏度，分别是历来最高及第二高。
+
+受冬季季候风影响，天文台预测香港星期天（1月3日）气温续降，市区最低气温13摄氏度，新界普遍寒冷，多区跌至10或11摄氏度，随后两三日早晚仍相当清凉。
+
+標籤：香港、天气
+
+
+---
 ### 中国首部AI法草案强调以人为本 地方AI晚会遭批“缺人味儿”
 
 *2027-01-02 22:18｜刘莎*
@@ -402,9 +432,9 @@ SMRT建议乘客改搭其他地铁线路，或乘坐往返于滨海湾花园站�
 
 晚会播出的同一天，中国全国人大常委会公布了《 人工智能法（草案） 》 全文 。这份共六章81条的草案已提请初审，正向社会公开征求意见，至1月29日截止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3fc493f28f3ca1b388686cfa8ff1e317d00a50873d2e70ba2bcb15bc4b30f9e7&q=75"></div><p align="center"><em>中国公布AI法草案 拟防范失控等极端风险</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3fc493f28f3ca1b388686cfa8ff1e317d00a50873d2e70ba2bcb15bc4b30f9e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国公布AI法草案 拟防范失控等极端风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77f60d82585fbf7869fc45789036973b87d2bd51d0ba96f891e06ee612578e68&q=75"></div><p align="center"><em>中国AI跨年晚会节目 主持人演员观众都是AI</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/77f60d82585fbf7869fc45789036973b87d2bd51d0ba96f891e06ee612578e68?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国AI跨年晚会节目 主持人演员观众都是AI</em></p>
 
 草案强调统筹发展和安全，AI要“以人为本”“造福人类”，鼓励技术创新和产业发展的同时，也要求AI开发者采取严格措施，防控“自主逃逸、操纵人类等失控风险”。
 
@@ -438,7 +468,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 21:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方数据显示，台湾地方民代女性当选比例创24年新高。图为台北地标建筑台北101大楼。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=1200&ssl=1&quality=75"></div><p align="center"><em>官方数据显示，台湾地方民代女性当选比例创24年新高。图为台北地标建筑台北101大楼。 （路透社）</em></p>
 
 官方数据显示，台湾地方民代女性当选比例创24年新高。
 
@@ -460,7 +490,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 21:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd03fe5b66ba3e39da6427ad1c8ff57b13844516d6caee5cc2920a34c140fe485%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国知名经济学者茅于轼在加拿大温哥华病逝，享年98岁。 （人文经济学会）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d03fe5b66ba3e39da6427ad1c8ff57b13844516d6caee5cc2920a34c140fe485?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国知名经济学者茅于轼在加拿大温哥华病逝，享年98岁。 （人文经济学会）</em></p>
 
 （温哥华／香港综合讯）中国知名经济学者茅于轼在加拿大温哥华病逝，享年98岁。他生前致力推广自由市场经济理念，被视为中国改革开放后极具代表性的自由派学者之一。
 
@@ -484,7 +514,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 20:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 一名中国大陆女子到香港跨年，准备返回深圳时遇到车祸，昏迷送院后抢救无效身亡，涉事司机被捕。
 
@@ -514,7 +544,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 20:07｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bc4df1c433abf80e2549e44f457672d4b2bd6affdaead16c4dc51a2fe450279%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>网上热传中印士兵在边境对唱宝莱坞情歌的视频，有的版本还打上歌词的字幕。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bc4df1c433abf80e2549e44f457672d4b2bd6affdaead16c4dc51a2fe450279?w=1200&ssl=1&quality=75"></div><p align="center"><em>网上热传中印士兵在边境对唱宝莱坞情歌的视频，有的版本还打上歌词的字幕。 （视频截图）</em></p>
 
 （香港／新德里综合讯）中国和印度军人频频在有主权争议的边境发生对峙，网上近日热传一段据称是两国士兵在边境对唱宝莱坞情歌的视频，却展现出罕见的轻松氛围。
 
@@ -526,9 +556,9 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 报道称，特别引起印度网民注意的是，中国士兵对这首印地语歌曲很熟悉，毫不费力地跟着唱了起来。不少网民惊讶于双方士兵在敏感边境地区展现出的友好互动，认为这段视频为紧张局势带来一丝缓和与幽默感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45481ba0cd8403c30ae570354d9e5f8709daf207c81bcb6860457e36b8ec7712&q=75"></div><p align="center"><em>印度指中国军队改变巡逻方式 北京吁共同维护边境和平</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45481ba0cd8403c30ae570354d9e5f8709daf207c81bcb6860457e36b8ec7712?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度指中国军队改变巡逻方式 北京吁共同维护边境和平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F038f74c1452292799a708adb58bc6fcb2e3998ae4fe1554beffac54d6cb1d290&q=75"></div><p align="center"><em>中国指印度对有主权争议地点更名非法无效</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/038f74c1452292799a708adb58bc6fcb2e3998ae4fe1554beffac54d6cb1d290?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国指印度对有主权争议地点更名非法无效</em></p>
 
 不过，这段视频的确切拍摄日期、地点和具体情况仍然未知，中印两国官方均未确认视频的真实性。
 
@@ -542,7 +572,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 19:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5d463f24a055a872c839145e5ca83f5efef8e7ef422911f239a446f1affd0550%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗红新月会星期六（2027年1月2日）发布的照片显示，美国和以色列联手向伊朗发动新一轮军事行动后，搜救人员在遭遇空袭的伊朗马什哈德市一处住宅区废墟中寻找生还者。 （伊朗红新月会／法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d463f24a055a872c839145e5ca83f5efef8e7ef422911f239a446f1affd0550?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗红新月会星期六（2027年1月2日）发布的照片显示，美国和以色列联手向伊朗发动新一轮军事行动后，搜救人员在遭遇空袭的伊朗马什哈德市一处住宅区废墟中寻找生还者。 （伊朗红新月会／法新社）</em></p>
 
 在美国与以色列向联手向伊朗发动新一轮攻击后，中国官方发文，提醒中国公民暂时不要前往伊朗。
 
@@ -554,9 +584,9 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 中国外交部发言人星期六在官网答记者问时，谴责美国和以色列对伊朗发动新一轮军事打击，强调军事手段解决不了问题，对话谈判是唯一的正确道路，因此敦促立即停止军事行动，避免局面进一步恶化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf9e9a33e7f66e79c9c0fbb771e0da16df911cf5725be9b6c057f83b79043033&q=75"></div><p align="center"><em>中国谴责美以再度袭击伊朗 敦促立即停止军事行动</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf9e9a33e7f66e79c9c0fbb771e0da16df911cf5725be9b6c057f83b79043033?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国谴责美以再度袭击伊朗 敦促立即停止军事行动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4faed56594a652557d6db1438b68515c203aed36bda6f2249f24c379fbb6e93&q=75"></div><p align="center"><em>中国驻伊朗、以色列等多国使馆提醒公民加强安全防范</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4faed56594a652557d6db1438b68515c203aed36bda6f2249f24c379fbb6e93?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻伊朗、以色列等多国使馆提醒公民加强安全防范</em></p>
 
 美国和以色列星期六重启对伊朗的军事打击，伊朗多地传出爆炸声。知情人士称，新一轮军事打击预计将持续多日。
 
@@ -602,7 +632,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 18:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e978f6beb289651322352e9e333f86054e10ccc773401f69fab9ba3fe0850ea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海南临高县教育局去年9月在微信公众号发布的照片显示，临高县新盈中学的校徽含蓝色的北美洲地图。 （取自临高县教育局微信公众号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e978f6beb289651322352e9e333f86054e10ccc773401f69fab9ba3fe0850ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海南临高县教育局去年9月在微信公众号发布的照片显示，临高县新盈中学的校徽含蓝色的北美洲地图。 （取自临高县教育局微信公众号）</em></p>
 
 中国海南一所中学的校徽含北美洲地图，但这所学校没有国际办学背景，因此有网民据报质问校方为何采用此校徽。校方回应时说，设计初衷为放眼世界，并宣布启动校徽优化整改工作。
 
@@ -624,7 +654,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 17:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F311726ef7e322688d6747627f2d408c937e37879ba0fbbbd24903e7f0b9fbea6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>2027年1月2日，示威者在伊朗首都德黑兰街头手持伊朗国旗，抗议以色列和美国对伊朗发动的新一轮军事打击。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/311726ef7e322688d6747627f2d408c937e37879ba0fbbbd24903e7f0b9fbea6?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，示威者在伊朗首都德黑兰街头手持伊朗国旗，抗议以色列和美国对伊朗发动的新一轮军事打击。 （路透社）</em></p>
 
 美国和以色列对伊朗发动新一轮军事打击、伊朗展开反击后，中国外交部说，军事手段解决不了问题，对话谈判是唯一的正确道路，并敦促立即停止军事行动，避免局势进一步恶化。
 
@@ -638,7 +668,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232&q=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
 
 美以新一轮军事打击的目标也包括伊朗政权高层人物，伊朗最高领袖穆杰塔巴目前生死未卜。《纽约时报》引述两名伊朗高官报道，穆杰塔巴及伊朗伊斯兰革命卫队总司令瓦希迪（Ahmad Vahidi）可能在此次袭击中遇袭，目前尚无两人下落的确切消息。
 
@@ -650,25 +680,153 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 
 ---
-### 中共河北省委常委王立彤履新省委政法委书记
+### 特朗普：美对伊朗最新打击规模远超去年
 
-*2027-01-02 17:10｜联合早报*
+*2027-01-02 22:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd9fda7f9c057781b3ecc77f22f1188272a84f8a3418e7216d7e4f9ef8db535e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+美国总统特朗普说，美军最新一轮对伊朗的袭击，令去年2月起对伊朗发动的打击行动相形见绌。
 
-当选中共河北省委常委约一个月后，王立彤已出任省委政法委书记。 （互联网）
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e90ed2e9ecddd5f521acc45199d2b7203a6ada3271f95e87eca62e5446c04576?w=1200&ssl=1&quality=75"></div>
 
-当选中共河北省委常委约一个月后，王立彤已出任省委政法委书记。
+美国总统特朗普星期六（1月2日）在佛罗里达州棕榈滩的海湖庄园举行记者会。 （法新社）
 
-据微信公众号“河北信访”消息，2026年12月30日，中央信访工作联席会议全体会议后，河北省委常委、政法委书记王立彤主持召开省信访工作联席会议2026年第六次会议，总结2026年推进信访工作法治化情况，研究部署2027年工作。
+美国总统特朗普说，，令去年2月起对伊朗发动的打击行动相形见绌。
 
-上述消息显示，王立彤已履新河北省委政法委书记。
+法新社报道，特朗普当地时间星期六（1月2日）早上（新加坡时间星期六晚上）在佛罗里达州海湖庄园举行记者会，通报美国与以色列对伊朗的打击行动。
 
-公开资料显示，现年58岁的王立彤曾任河北省邯郸市委副书记、市长，河北省纪委副书记、省纪委常务副书记、省监委副主任，以及廊坊市委书记等职。2023年1月，王立彤升任河北省副省长，后兼任省公安厅党委书记、厅长。
+他在会上说，星期五（1日）晚上的袭击“使我们的首轮打击相形见绌”，已对伊朗造成极其严重且永久性的破坏。
 
-2026年11月29日，王立彤在中共河北省委十一届一次全会上当选省委常委。
+他所指的首轮打击，是去年2月发动的、被华盛顿称为“史诗狂怒行动”（Operation Epic Fury）的军事行动。
 
-標籤：河北、中国政坛人事
+特朗普也说，针对伊朗的经济制裁将会持续很长一段时间。
+
+美军袭击伊朗所用的“炸弹之母”到底是什么？
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93df9009aca2b983f1dd8b8e58ec841aeef8c2f49ca8b56761810e230bdbda70?w=1200&ssl=1&quality=75"></div>
+
+舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75"></div>
+
+他也表示，美国国会的相关委员会将听取与伊朗有关的情报简报。
+
+標籤：特朗普、美伊冲突、伊朗
+
+
+---
+### 伊拉克遭袭42死165伤 什叶派最高领袖谴责美以
+
+*2027-01-02 22:41｜联合早报*
+
+在美国和以色列轰炸邻国伊朗之际，伊拉克全国自星期六（1月2日）黎明以来接连遭袭，已造成42人死亡、165人受伤。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e9bc9e1814d0bc715a87fc2abfb6150ea39e23a6d2078d72e3af48ecc2d7bef?w=1200&ssl=1&quality=75"></div>
+
+星期六（1月2日），伊拉克首都巴格达卡齐米亚区（Kadhimiya）一栋建筑在空袭中损毁。 （路透社）
+
+，伊拉克全国自星期六（1月2日）黎明以来接连遭袭，已造成42人死亡、165人受伤。
+
+法新社引述伊拉克政府安全通讯小组说：“根据卫生部的最新数据，伤亡人数已升至42人殉难、165人受伤，其中包括安全部队成员和平民。”
+
+而据伊朗媒体报道，美国和以色列当天对伊朗多地发动的空袭，已造成至少161人死亡。
+
+伊拉克什叶派最高宗教领袖西斯塔尼（Ayatollah Ali al-Sistani）同日发表声明，谴责伊拉克的卡尔巴拉（Karbala）、卡齐米亚（Kadhimiya）以及伊朗的马什哈德（Mashhad）三座圣城遭袭，并将矛头指向美国和以色列。
+
+西斯塔尼在声明中说，“美国及其盟友以色列正在实施的残暴军事侵略”已扩大至卡尔巴拉、卡齐米亚和马什哈德等宗教圣城，并呼吁“所有具影响力的国际力量，尤其是伊斯兰国家，尽一切努力立即制止这一行动”。
+
+標籤：美伊冲突、伊拉克
+
+
+---
+### 元旦停火刚届满 俄恢复空袭乌克兰
+
+*2027-01-02 22:39｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d346960e314ab2b899b86870030522447dc1ed6617919052e76e0c300552534?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰国家应急服务局星期六（1月2日）拍摄和发布的照片显示，元旦停火协议届满后，东北部城市苏梅一栋九层楼住宅遭俄军袭击，消防员展开救援工作。有13人在袭击中受伤。 （法新社）</em></p>
+
+（基辅/莫斯科综合电） 俄罗斯和乌克兰的48小时元旦临时停火协议 刚于星期五届满，俄罗斯数小时后即恢复对乌克兰的空袭，并宣称在黑海击中一艘乌军货运船只。俄乌当天也相互指责对方在停火期间违反停火协议数千次。
+
+这次停火于格林尼治时间星期五（1月1日）晚9时（新加坡时间星期六清晨5时）结束。在期限届满前几秒，基辅即响起防空警报，但警报在几分钟后解除。法新社记者星期六早上听到无人机飞越基辅上空。
+
+乌克兰紧急服务部门星期六（2日）通报，俄军连夜空袭乌克兰东北部城市苏梅，击中一栋九层住宅楼，造成13人受伤，其中包括两名儿童。
+
+乌克兰外长瑟比加在X平台发文谴责：“俄罗斯在元旦停火刚结束就对乌克兰发动新一轮夜袭。莫斯科此举表明，它无意将短暂的停火转化为真正的和平努力，相反，俄罗斯只想继续制造恐怖。”
+
+另一方面，据俄罗斯国际文传电讯社引述国防部称，俄军在黑海击中一艘为乌克兰军方运载货物的船只。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b25c1c4d121715b438cdc3672ffdfcb165e80af526ab3dbd94d90a58ef42128a?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰指俄军违反新年停火协议 已致六名平民死亡</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ae0f3fbfb80be8e7e9754edbe167b917db75ff400e4da99147d6aa4fc211689?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯拒永久停火 称乌克兰将借机整军</em></p>
+
+在刚刚结束的48小时停火期间，俄乌虽都声称严格遵守协议，却互相指责对方数千次违反协议。
+
+乌克兰军方星期六说，截至星期五傍晚，俄军共违约9775次，造成16名平民丧生、44人受伤。乌军称，俄军虽未动用导弹或航空炸弹，但仍使用无人机，并持续炮击乌军阵地与居民区。
+
+俄罗斯国防部则称记录到乌军6770次违约，但强调“总体而言，停火协议得到遵守”，并称俄乌双方均未动用导弹部队、军机、远程精确武器或无人机发动打击。
+
+负责监督停火的美国欧洲司令部发言人承认前线仍有交火，但说：“自停火开始以来，没有发生重大远程打击，这是一个显著的里程碑。”
+
+发言人称，此次停火是迈向第三次停火及最终结束俄乌战争的重要互信措施。
+
+根据美国斡旋的安排，俄乌第三次节日临时停火定于1月6日至8日生效，以配合东正教圣诞节。
+
+战火也再次波及邻国空域。罗马尼亚国防部星期六证实，军方当天在靠近乌克兰边境的东南部图尔恰县，出动防空系统击落一架闯入领空的无人机。
+
+罗马尼亚与乌克兰接壤边界长达614公里，自2022年 俄乌战争 爆发以来，多次通报俄罗斯无人机闯入领空。罗马尼亚去年开始拦截闯入领空的无人机，在星期六之前已出动战机击落至少八架。
+
+標籤：俄乌战争、俄乌冲突、停火协议、停火、空袭
+
+
+---
+### 首相：英国不支持也未参与美以袭击伊朗行动
+
+*2027-01-02 22:25｜联合早报*
+
+英国首相伯纳姆发表声明说，英国没有参与美国和以色列对伊朗的新一轮袭击，也不支持相关行动。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68821b3bc54aef74094f3b51fe06fcda4843df9314451aeb96c31dd3a03a862c?w=1200&ssl=1&quality=75"></div>
+
+图为去年12月22日，英国首相伯纳姆在威尔士昆布兰一家工厂视察时与员工交谈。 （路透社档案照片）
+
+英国首相伯纳姆发表声明说，英国没有参与，也不支持相关行动。
+
+法新社报道，伯纳姆星期六（1月2日）主持政府安全委员会紧急会议后发表声明指出：“英国没有参与这些袭击，我们也不支持这些行动。”
+
+他透露，自己星期五（1日）晚上曾与美国总统特朗普通话，呼吁美方改而采取新一轮持续的经济施压。
+
+“新的军事行动将危及生命，阻碍展开有意义谈判的前景，且不符合任何人的利益。”
+
+另一方面，唐宁街也表示，伯纳姆在同塞浦路斯总统赫里斯托祖利季斯（Nikos Christodoulides）通电话时强调，英国设在塞浦路斯的军事基地“并未被用于这次袭击”。
+
+標籤：美伊冲突、英国
+
+
+---
+### 伊朗官媒：革命卫队将领伊本雷扎在袭击中身亡
+
+*2027-01-02 22:23｜联合早报*
+
+伊朗官媒证实，革命卫队将领马吉德·伊本雷扎（Majid Ebnelreza）在美国和以色列的袭击中身亡。
+
+法新社星期六（1月2日）引述伊朗国家电视台报道这个消息。
+
+电视台报道称：“前代理国防部长、革命卫队将领马吉德·伊本雷扎及其妻子，在美国与犹太复国主义敌人发动的袭击中殉难。”
+
+他的前任在中东战事爆发初期遇袭身亡后，伊本雷扎曾担任代理国防部长数月。
+
+伊朗此前也证实，曾任核谈判代表及代理外交部长、自2025年8月起担任最高国家安全委员会副秘书的高级官员阿里·巴盖里（Ali Bagheri），以及曾任首席核谈判代表及总统候选人的赛义德·贾利利（Saeed Jalili）也与妻儿在美国和以色列新一轮袭击中身亡。
+
+报复美以新一轮袭击 伊朗向至少七国发动打击
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff688e6bf0d59b0adbecb4399b5b7835c4866d8b8c97d2af1d9201a1057ecde6?w=1200&ssl=1&quality=75"></div>
+
+美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div>
+
+平民伤亡方面，伊朗卫生部说，美国和以色列当天对伊朗多地发动的空袭，已造成至少97人死亡、389人受伤。
+
+標籤：伊朗、美伊冲突
 
 
 ---
@@ -676,7 +834,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 21:54｜蔡添成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faa34dc3a2fc9bb262223012bd8e48777afca8c834074ab10cea8a4dc83b47130%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗民众星期六（1月2日）在德黑兰的恩格拉布广场（Enghelab Square）参加反美示威活动。美国和以色列当天早些时候对伊朗发动猛烈攻击，目标直指伊朗高层官员和领导人，招致德黑兰对周边邻国的美国设施展开猛烈报复。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aa34dc3a2fc9bb262223012bd8e48777afca8c834074ab10cea8a4dc83b47130?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗民众星期六（1月2日）在德黑兰的恩格拉布广场（Enghelab Square）参加反美示威活动。美国和以色列当天早些时候对伊朗发动猛烈攻击，目标直指伊朗高层官员和领导人，招致德黑兰对周边邻国的美国设施展开猛烈报复。 （法新社）</em></p>
 
 （利雅得/迪拜综合电） 美国以色列二度更强重击 激起伊朗全面反击， 冲突外溢至中东多国 ；伊朗瞄准沙特阿拉伯、科威特、卡塔尔和阿拉伯联合酋长国等中东多国的美军基地发动攻势，据称也摧毁了以色列国防部以及帕勒马希姆和海法的军事基地。
 
@@ -720,7 +878,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 21:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29fdaf27f940533de3bdaef0b81f302e5b9d4b7ba7f133b8b501c572fb01cec0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（1月2日）在伊朗首都德黑兰的革命广场举行的反美示威上，一名男子手持标语牌，上面印有已故伊朗伊斯兰共和国创始人霍梅尼（左）、现任最高领袖穆杰塔巴（中）和前任最高领袖哈梅内伊的肖像。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29fdaf27f940533de3bdaef0b81f302e5b9d4b7ba7f133b8b501c572fb01cec0?w=1200&ssl=1&quality=75"></div><p align="center"><em>星期六（1月2日）在伊朗首都德黑兰的革命广场举行的反美示威上，一名男子手持标语牌，上面印有已故伊朗伊斯兰共和国创始人霍梅尼（左）、现任最高领袖穆杰塔巴（中）和前任最高领袖哈梅内伊的肖像。 （法新社）</em></p>
 
 伊朗资深消息人士透露，由于深居简出的伊朗最高领袖穆杰塔巴成为美国和以色列袭击的目标，一旦他被证实身亡，一个由资深安全官员组成的秘密核心小组将接管国家。
 
@@ -776,7 +934,7 @@ AI对就业的冲击也纳入立法考量。草案提出，支持开展AI对就�
 
 *2027-01-02 21:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F348384f0bfb373bfde0319bfd12a327cc48a843f0b16d240e0b82170580fbdea%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国空军于2017年4月13日发布的照片，显示2003年3月11日在某未公开地点，一枚GBU-43/B型“炸弹之母”原型在击中目标前的画面。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/348384f0bfb373bfde0319bfd12a327cc48a843f0b16d240e0b82170580fbdea?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国空军于2017年4月13日发布的照片，显示2003年3月11日在某未公开地点，一枚GBU-43/B型“炸弹之母”原型在击中目标前的画面。 （法新社档案照片）</em></p>
 
 美国与以色列对伊朗发动新一轮袭击之际 ，美军宣布动用了号称“炸弹之母”（Mother of All Bombs）的最大型非核武器。
 
@@ -830,7 +988,7 @@ Dynetics网站资料显示，这款炸弹最初是为了伊拉克战争初期的
 
 *2027-01-02 21:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff04c575eeb7557558b459b9558a5bdb3f93dc1aa901c50cbd9d9f5078ae1b022%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>古巴遭美军打击军工设施的负责人星期五（1月1日）带领记者参观受损的建筑，展示里头的无人机，并否认那里存在美国总统特朗普所说、对美国构成威胁的武器。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f04c575eeb7557558b459b9558a5bdb3f93dc1aa901c50cbd9d9f5078ae1b022?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴遭美军打击军工设施的负责人星期五（1月1日）带领记者参观受损的建筑，展示里头的无人机，并否认那里存在美国总统特朗普所说、对美国构成威胁的武器。 （路透社）</em></p>
 
 （华盛顿/哈瓦那综合电）《华尔街日报》引述消息报道， 美国 正在部署进攻型军事装备，以便在总统 特朗普 下令时，对 古巴 发动第二轮打击。不过，特朗普尚未决定是否采取进一步军事行动，并希望为外交斡旋留出空间。
 
@@ -842,9 +1000,9 @@ Dynetics网站资料显示，这款炸弹最初是为了伊拉克战争初期的
 
 近几周来，特朗普要求官员拟定对古巴施压的新方案，收到的建议包括抓捕或击毙古巴高层、加大经济施压力度等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384&q=75"></div><p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a1cc1260bbe9d256fd11881f6aee48478e12bd0baad6204ea3b37566caba384?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗否认向古巴提供军事援助 驳斥美国空袭理由</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407&q=75"></div><p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em></p>
 
 知情官员并未透露第二轮打击的潜在目标或具体时间表。
 
@@ -872,7 +1030,7 @@ Dynetics网站资料显示，这款炸弹最初是为了伊拉克战争初期的
 
 西班牙南部发生冬季少见的林火，迫使两个聚落的居民疏散，而强风也加大了消防员控制火势的难度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42f96c3000d4be349c249e05516825645240719684dfd6ec47d2a8125adab4ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42f96c3000d4be349c249e05516825645240719684dfd6ec47d2a8125adab4ae?w=1200&ssl=1&quality=75"></div>
 
 图为2025年8月15日，西班牙加利西亚奥伦塞省的居民用树枝试图扑灭林火。 （示意图/路透社档案照片）
 
@@ -886,169 +1044,13 @@ Dynetics网站资料显示，这款炸弹最初是为了伊拉克战争初期的
 
 当地林火消防部门指出，消防员彻夜在恶劣条件下奋战，阵风时速高达90公里，陡峭的地形也增加了灭火难度。约50名消防员正在一架重型直升机、三辆消防车和一支专业医疗队的支援下全力灭火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2&q=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bf0655ee99c0a335b230c80a7e1953b9ebabce8b2b3cc3182514c983628315d&q=75"></div><p align="center"><em>西班牙多个政府机构及企业遭网络袭击</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bf0655ee99c0a335b230c80a7e1953b9ebabce8b2b3cc3182514c983628315d?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙多个政府机构及企业遭网络袭击</em></p>
 
 报道指出，西班牙南部冬季较少发生林火，多数火灾集中在春夏季节。
 
 標籤：西班牙、林火
-
-
----
-### 伊朗总统：我们的国家依然坚不可摧
-
-*2027-01-02 18:57｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8104cec5818560edc40190e93783508bc2674217896ddda461f4ceb5e9d2f98%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-图为民众星期六（1月2日）凌晨在伊朗首都德黑兰的革命广场（Enghelab Square）参加反美示威。 （法新社）
-
-美国和以色列对伊朗发动新一轮袭击后，伊朗总统佩泽希齐扬誓言，任何针对伊朗的侵略都将遭到毁灭性回击，并强调伊朗将依然坚不可摧。
-
-路透社报道，佩泽希齐扬在星期六（1月2日）的军事打击发生后说：“任何针对伊朗的侵略都将遭到毁灭性回击，我们的国家将依然坚不可摧。”
-
-他进一步指出：“制裁、暗杀、企图分裂我国人民、军事侵略、经济封锁，乃至‘炸弹之母’，都无法让你们更接近目标。”
-
-一名伊朗高级官员星期六也说，伊朗已修订军事目标清单，如果针对伊朗的袭击持续，伊朗已决定将港口基础设施、石油终端、海底互联网基础设施及其他地区设施列为打击目标，并加大对船只的袭击力度。
-
-这名高级官员也说，伊朗已就军事目标清单修订向部分邻国发出警告。
-
-標籤：美伊冲突、伊朗、袭击
-
-
----
-### 欧盟领导人吁各方克制 强调伊朗绝不能拥核
-
-*2027-01-02 18:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ad213c311eff42dcd81022a739a9289b120a78e85ce7742a9be464f4372f6c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-图为欧盟委员会主席冯德莱恩去年12月17日在塞尔维亚讨论欧盟援助后，在贝尔格莱德的记者会上发言。 （路透社档案照片）
-
-美国和以色列对伊朗发动新一轮袭击后，欧盟领导人吁各方克制，并强调伊朗绝不能拥核。
-
-路透社报道，欧盟委员会主席冯德莱恩和欧洲理事会主席科斯塔星期六（1月2日）呼吁，各方应保持最大限度克制，打破暴力循环，并重返外交谈判，以解决伊朗的核计划和弹道导弹计划问题。
-
-他们也说，极其严肃地看待伊朗对波斯湾油轮发出的威胁。
-
-標籤：美伊冲突、欧盟、冯德莱恩、美国、伊朗
-
-
----
-### 美以袭击伊朗冲击航空业 多国关闭领空多家航司停飞
-
-*2027-01-02 18:13｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F676d401f2b2ea80ef82acd6535ee3947d4264c0fb10e450ddef076ae7b33469b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为去年12月3日，一架迪拜航空客机从阿联酋迪拜国际机场起飞后，从一座回教堂宣礼塔后方飞过。 （路透社档案照片）</em></p>
-
-美国和以色列对伊朗发动新一轮袭击后 ，中东多国立刻作出反应，关闭部分或全部领空，并暂停机场运作，迫使多家国际与区域航空公司取消、暂停或改道航班。
-
-综合路透社和法新社报道，伊拉克民航局宣布，伊拉克领空对所有航班关闭24小时。
-
-叙利亚也在星期六（1月2日）宣布，暂时关闭南部领空，并暂停大马士革国际机场所有进出港航班24小时。
-
-叙利亚国家电视台报道，以色列防空系统此前从南部“德拉省上空向伊朗火箭弹开火”。
-
-受局势影响，多家欧洲航空公司迅速调整航班安排。英国航空星期六说，已取消当天往返特拉维夫、安曼、迪拜和多哈的航班，目前正联系受影响乘客以告知替代出行选择。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
-
-汉莎航空则宣布，即时起暂停飞往特拉维夫、贝鲁特、迪拜、安曼、埃尔比勒和巴格达的航班，为期72小时，直至星期一（1月4日）。
-
-区域和亚洲航司同样受挫。卡塔尔航空网站信息显示，航司已取消飞往伊拉克、科威特和巴林所有目的地，以及大马士革、安曼和贝鲁特的航班。
-
-总部设在阿联酋的阿拉伯航空说，受当前地区局势影响，部分往返阿联酋的航班可能出现延误。阿联酋航空也说，受当前局势影响，部分航班已被取消。
-
-印度航空也说，由于西亚局势不断演变以及由此导致的领空关闭，公司部分航班已改道，另有多个航班被取消。
-
-標籤：美伊冲突、伊朗、航空业、中东局势
-
-
----
-### 美以发动新一轮袭击 伊朗新任最高领袖命运成谜
-
-*2027-01-02 18:08｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d7de2a6120129df6158e9a1ea2dbb5b5c81e9812a31a6d3eae80edeb51b49bd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>民众星期六（1月2日）在伊朗德黑兰聚集，抗议以色列和美国对伊朗发动袭击，一名示威者抱着伊朗最高领袖穆杰塔巴·哈梅内伊的照片。 （路透社）</em></p>
-
-美国和以色列对伊朗发动新一轮袭击 ，并以深居简出的伊朗新任最高领袖穆杰塔巴为打击目标，令他的生死与下落成谜。
-
-美国总统特朗普告诉《纽约时报》，空袭击中了一场据信有穆杰塔巴和伊朗伊斯兰革命卫队司令参加的会议。
-
-特朗普称，两人都已丧命的概率“五五开，或许是七三开”。他说：“我们或许会在24至48小时内知道结果。”
-
-路透社报道指出，10个月前，穆杰塔巴的父亲兼前任最高领袖阿里·哈梅内伊在开战首日遭导弹击毙，穆杰塔巴随后获任命接班。自那以后，他从未公开露面，甚至连照片或录音也未曾发布。
-
-据高级消息人士透露，57岁的穆杰塔巴在导致父亲丧命的同一场袭击中受重伤且面部毁容，此后仅通过书面信息与伊朗民众沟通。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79&q=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
-
-伊朗官员一再说，尽管身负重伤，但随着这个自1979年革命以来建立的伊斯兰共和国正经历最严峻的挑战，穆杰塔巴仍在领导层中发挥积极作用。
-
-去年春天的第一轮袭击导致大批伊朗高官和将领丧生，并重创军事设施，但伊朗随后在波斯湾发动袭击并封锁霍尔木兹海峡，使战事陷入胶着僵局。在此期间，包括革命卫队将领和高级神职人员在内的一批幸存高级官员，一直主导着伊朗的战时战略。
-
-长期被视为与革命卫队关系密切的穆杰塔巴，多年来也一直掌管父亲权势显赫的“拜特”（bayt）办公室，借此将最高领袖的影响力延伸至整个权力体系。
-
-伊朗高级消息人士去年3月告诉路透社，是革命卫队力推穆杰塔巴出任最高领袖，认为他比他的父亲更温顺，且会支持卫队的强硬政策。
-
-不过，在伊朗神权体制中，穆杰塔巴受委时的宗教学识资历其实有限。但在获任命为最高领袖的同时，他也从较低阶的“霍贾特伊斯兰”神职头衔晋升为“阿亚图拉”，不过官方对此并未作出说明。
-
-作为最高领袖，穆杰塔巴对包括外交政策、国家安全和伊朗核计划在内的所有国家大事拥有最终决定权。
-
-然而，伊朗近期屡屡爆发反政府大规模抗议，穆杰塔巴却完全绝迹于公众视野，引发外界对他健康状况及执政能力的广泛猜测。
-
-穆杰塔巴1969年出生于什叶派圣城马什哈德，星期六的部分袭击也集中在这里。尽管在父亲执政期间颇具影响力，但穆杰塔巴在获最高领袖任命前，从未担任过正式政府职务；虽然他有时会出席亲建制派的集会，但极少公开发言。
-
-美国财政部2019年对穆杰塔巴实施制裁，指他尽管从未通过选举或任命担任政府职务，却以官方身份代表最高领袖行事。
-
-標籤：伊朗、穆杰塔巴、美伊冲突、美国、以色列
-
-
----
-### 舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统
-
-*2027-01-02 18:07｜冯嘉年*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee0aaa06c5c4f96ee26926e976c9deb8d57b6b4ae4a923adb217b83796048bb0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普下令美军重新打击伊朗，德黑兰民众周六上街抗议，践踏画有特朗普肖像的旗帜。 （路透社）</em></p>
-
-（华盛顿综合电）美国总统 特朗普 赶在民主党正式接掌国会不到两天前 再向伊朗重拳出击 ，舆论指特朗普这一步意在高调宣示，哪怕美伊战争让他失去民心、让共和党在中期选举惨败、失掉国会控制权，他依然能牢牢主导国家议程，绝不会在最后两年任期沦为“跛脚鸭”总统。
-
-特朗普在岁末年初之际短短一周内先后出手打击古巴和伊朗，《纽约时报》发表分析报道点出，这凸显他不甘于接受美国选民的裁决，而是选择在余下两年任期一开始就动用职权甚至超越职权的力量，猛烈出击。
-
-即便中期选举结果已显示美国民众不支持对伊朗开战，早期民调也反映民众对美国向古巴开战同样不买账。但特朗普拒绝接受这个现实，反而加倍下注。
-
-曾在多位总统任内参与中东和平谈判的卡内基国际和平基金会资深学者米勒（Aaron David Miller）在社媒X写道：“讽刺的是，新一届民主党国会的到来，结果并不是约束，反而成了刺激诱因。特朗普赶在1月3日之前动手，宣示自己不会成为跛脚鸭，也不会受国内政治现实掣肘。”
-
-曾任白宫和国务院伊朗事务顾问的大西洋理事会研究员斯旺森（Nate Swanson）向《卫报》指出，特朗普的盘算明显受国内政治主导，要让民主党掌控的新一届国会措手不及。“他想要展示，自己不是跛脚鸭。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffddf69890fcf804fa22050e7fb2b5323bbdf5c38457366f2b6e0c528d9bb5e92&q=75"></div><p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
-
-民主党人承诺，就任后将动用国会权力对特朗普的军事行动展开强力调查，也将投票切断美国对伊朗和古巴发动进攻性军事行动的资金。民主党众议员卡纳更提出，将以非法动用美国军力为由，对特朗普启动弹劾。
-
-就在特朗普宣布对伊朗开打不久后，白宫幕僚长米勒在社媒X贴文称：“总统刚刚解密的情报显示，伊朗已展开大规模行动，企图刺杀美国公职人员，民主党的第一个官方回应却是要迫使美国向策划这些袭击的伊斯兰主义者投降。”
-
-英国广播公司新闻（BBC News）分析指，这是特朗普发出的信号：他已准备好、也决意对国会采取强硬姿态。特朗普或许乐见这样一场政治斗争，因为它可能也会像以往的弹劾动议那样，帮助他把保守派重新凝聚到自己身边。
-
-特朗普总统任期还有两年，已不必再面对选民，从星期五再次出手打击伊朗来看，他心中挂念的现实似乎只是自己的政治遗产，以及历史对他的评价。
-
-《卫报》分析指，特朗普正把这股塑造政治遗产的渴望推向全新而危险的极端。这在华府引发担忧，他已丧失了任何自我约束的意识，决定孤注一掷，重新与伊朗交战。
-
-然而，就在美国发动袭击数小时后，伊朗已展示它的报复能力丝毫未减。
-
-约翰斯·霍普金斯大学的伊朗问题专家纳斯尔告诉《卫报》：“美伊战争去年2月开打时，所有人都以为伊朗只会被动承受美以的轰炸，后来我们才发现，伊朗人自有一套战略。”
-
-纳斯尔说：“他们会再打出自己手中的牌，新一轮战争可能将整个中东拖入灾难，也可能让美国一无所获，处境不比之前更好。我们甚至不知道，美国是否有足够的弹药再与伊朗陷入一场长期缠斗。”
-
-宁夏大学中国阿拉伯国家研究院院长牛新春向新华社指出，未来走势的关键在于美以会不会打击伊朗能源基础设施，以及伊朗会不会打击海湾六国的能源基础设施。若真的走到这一步，“战争规模将大大扩大，远超去年的规模，并对整个中东地区和全球能源格局形成重大影响”。
-
-標籤：美伊冲突、美国、伊朗、以色列、特朗普
 
 
 ---
@@ -2708,6 +2710,28 @@ CR13与CR14两站之间的钻掘隧道土木工程合约颁给了大林集团（
 
 
 ---
+### 中共河北省委常委王立彤履新省委政法委书记
+
+*2027-01-02 17:10｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd9fda7f9c057781b3ecc77f22f1188272a84f8a3418e7216d7e4f9ef8db535e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+当选中共河北省委常委约一个月后，王立彤已出任省委政法委书记。 （互联网）
+
+当选中共河北省委常委约一个月后，王立彤已出任省委政法委书记。
+
+据微信公众号“河北信访”消息，2026年12月30日，中央信访工作联席会议全体会议后，河北省委常委、政法委书记王立彤主持召开省信访工作联席会议2026年第六次会议，总结2026年推进信访工作法治化情况，研究部署2027年工作。
+
+上述消息显示，王立彤已履新河北省委政法委书记。
+
+公开资料显示，现年58岁的王立彤曾任河北省邯郸市委副书记、市长，河北省纪委副书记、省纪委常务副书记、省监委副主任，以及廊坊市委书记等职。2023年1月，王立彤升任河北省副省长，后兼任省公安厅党委书记、厅长。
+
+2026年11月29日，王立彤在中共河北省委十一届一次全会上当选省委常委。
+
+標籤：河北、中国政坛人事
+
+
+---
 ### 中国国产宽体客机C929迎来国家评审转段
 
 *2027-01-02 16:10｜联合早报*
@@ -2778,7 +2802,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 萧美琴星期六下午在台北宾馆与媒体茶叙时透露，此次访问是在台湾总统赖清德的支持下，应奥地利友台协会主席艾蒙邀请成行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8844fa65b526332ca4b0d7ab8c3dcb4133529262133e6ba8d84437f8c6f91f8b&q=75"></div><p align="center"><em>台湾副总统萧美琴罕见访奥地利 台媒：突破北京外交封锁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8844fa65b526332ca4b0d7ab8c3dcb4133529262133e6ba8d84437f8c6f91f8b?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴罕见访奥地利 台媒：突破北京外交封锁</em></p>
 
 萧美琴说，她在奥地利期间与当地政治、文化、学术、宗教等各界人士交流，希望通过此次文化外交深化台奥情谊。
 
@@ -2862,7 +2886,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 14:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6faea376bc6bfdd7749ca62dc1d9ec2a840ce50b85d40439cd54da18437e3e11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着全球加强人工智能（AI）技术监管的呼声日益高涨，中国公布AI法草案并向社会公开征求意见，要求AI开发者采取措施，防范AI脱离人类控制等极端风险。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6faea376bc6bfdd7749ca62dc1d9ec2a840ce50b85d40439cd54da18437e3e11?w=1200&ssl=1&quality=75"></div><p align="center"><em>随着全球加强人工智能（AI）技术监管的呼声日益高涨，中国公布AI法草案并向社会公开征求意见，要求AI开发者采取措施，防范AI脱离人类控制等极端风险。 （路透社）</em></p>
 
 随着全球加强人工智能（AI）技术监管的呼声日益高涨，中国公布AI法草案并向社会公开征求意见，要求AI开发者采取措施，防范AI脱离人类控制等极端风险。
 
@@ -2874,7 +2898,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 草案还说，国家将建立AI统筹协调机制，统筹推进相关政策规划、组织实施和国际合作等工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16121a475ffaafe0b43baaafd10e0e1c59514aa986249beca6569e4dd3f1b215&q=75"></div><p align="center"><em>中国AI法草案提请人大常委会初审 构建全生命周期安全体系</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16121a475ffaafe0b43baaafd10e0e1c59514aa986249beca6569e4dd3f1b215?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国AI法草案提请人大常委会初审 构建全生命周期安全体系</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
 
@@ -2890,7 +2914,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 14:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F592c21098ea9ba4210ad2d7098565c6adfcef16740a30ab4912ff4142b30a630%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国驻古巴使馆官网星期六（1月2日）发布的照片显示，驻古巴大使华昕星期五（1月1日）在太阳能光伏电站设备项目竣工仪式上致辞。 （中国驻古巴使馆官网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/592c21098ea9ba4210ad2d7098565c6adfcef16740a30ab4912ff4142b30a630?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻古巴使馆官网星期六（1月2日）发布的照片显示，驻古巴大使华昕星期五（1月1日）在太阳能光伏电站设备项目竣工仪式上致辞。 （中国驻古巴使馆官网）</em></p>
 
 中国驻古巴大使华昕在元旦（1月1日）出席太阳能光伏电站设备项目竣工仪式，并强调中国坚定支持古巴捍卫国家主权、安全和尊严。
 
@@ -2902,9 +2926,9 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 华昕也在星期四（12月31日）举行的记者会上，“强烈谴责美国对古巴发动军事打击，对古国家和人民表达坚定支持”，并说中国将继续加大对古帮扶，助力改善古社会民生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1243ff0615d69cabf6e9a6f30a74ac30b89a32998db6525783bcef2b11d24a7&q=75"></div><p align="center"><em>中国驻古巴大使批美：“洗衣粉”事件换一副面孔重演</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1243ff0615d69cabf6e9a6f30a74ac30b89a32998db6525783bcef2b11d24a7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国驻古巴大使批美：“洗衣粉”事件换一副面孔重演</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff7dac02695c84ef50975cf7c7573fa752e59554dc53d2fb74cce1c8e05262230&q=75"></div><p align="center"><em>彭博：美军打击加经济制裁 考验中国对古巴的能源支持</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7dac02695c84ef50975cf7c7573fa752e59554dc53d2fb74cce1c8e05262230?w=1200&ssl=1&quality=75"></div><p align="center"><em>彭博：美军打击加经济制裁 考验中国对古巴的能源支持</em></p>
 
 据彭博社曾报道，中国自2020年以来一直是古巴最大贸易伙伴，向古巴供应工业机械、巴士和卡车等物资。随着华盛顿寻求扩大对古巴经济影响力，美国也在逐步缩小与中国在对古贸易规模上的差距。
 
@@ -2916,7 +2940,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 14:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff18129d279f0a9b6d46f97fe0619a15aeba666e52989ce09314c57c4701f1346%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>出生于1901年1月1日的四川南充老妇邱柴氏刚度过126岁生日，家族六世同堂，最小的孙女也已61岁。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f18129d279f0a9b6d46f97fe0619a15aeba666e52989ce09314c57c4701f1346?w=1200&ssl=1&quality=75"></div><p align="center"><em>出生于1901年1月1日的四川南充老妇邱柴氏刚度过126岁生日，家族六世同堂，最小的孙女也已61岁。 （视频截图）</em></p>
 
 （成都综合讯）中国四川省126岁人瑞邱柴氏日前迎来生日。据家人透露，老妇心态乐观，生活简单有规律，饮食以粗粮为主，适量搭配猪油。
 
@@ -2946,7 +2970,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 13:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 两名中国游客在尼泊尔费瓦湖乘船时落水，其中一人遇难、一人获救。
 
@@ -2964,7 +2988,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 13:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 中国广西来宾市警方通报，伤人致死后潜逃的韦姓嫌犯已投案。当地曾悬赏10万元（人民币，下同，约1万9528新元）征集嫌疑人线索。
 
@@ -2986,7 +3010,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 12:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
 
 美国和以色列重启打击伊朗，中国驻伊朗、以色列等多国使馆分别发文，提醒在当地的中国公民提高警惕，加强安全防范。
 
@@ -3022,7 +3046,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 12:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1a56a7f14475e20f031ea1abcc85383790a0cf009dce92f4af9090251ef97c4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。图为2026年12月24日在厦门鼓浪屿参加“琴岛盟约”集体颁证活动的新人。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1a56a7f14475e20f031ea1abcc85383790a0cf009dce92f4af9090251ef97c4?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。图为2026年12月24日在厦门鼓浪屿参加“琴岛盟约”集体颁证活动的新人。 （中新社）</em></p>
 
 中国上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。
 
@@ -3034,7 +3058,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 中国民政部统计数据显示，2016年至2018年，全国每年结婚登记数量均超过1000万对，2019年起跌破1000万对。冠病疫情后，2023年结婚登记数量为768.2万对，2024年进一步降至610.6万对，2025年则回升至676.3万对。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb19ba9c411f28e68f07beeb35affe573e6f820989dc9822b0b6af521261dcd04&q=75"></div><p align="center"><em>不婚化加剧 中国上半年结婚登记同比下降7.46%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b19ba9c411f28e68f07beeb35affe573e6f820989dc9822b0b6af521261dcd04?w=1200&ssl=1&quality=75"></div><p align="center"><em>不婚化加剧 中国上半年结婚登记同比下降7.46%</em></p>
 
 中国民政部自2021年起在部分地区开展婚姻登记“跨省通办”试点；新修订的《婚姻登记条例》在2025年4月6日公布，同年5月10日起施行，民众办理结婚登记不再受户籍地限制，也无需出示户口本。这些改革旨在简化登记手续、降低办事成本，提高民众结婚登记的意愿。
 
@@ -3046,7 +3070,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 11:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
 
 美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。
 
@@ -3064,27 +3088,159 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 
 ---
-### 国台办主任：2027续促两岸交流合作 坚决打击台独分裂
+### 伊朗总统：我们的国家依然坚不可摧
 
-*2027-01-02 10:48｜联合早报*
+*2027-01-02 18:57｜联合早报*
 
-中国大陆国台办主任宋涛在致台湾民众的新年寄语中说，新的一年将持续促进两岸交流合作，并坚决打击台独分裂，反对外来干涉。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8104cec5818560edc40190e93783508bc2674217896ddda461f4ceb5e9d2f98%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-宋涛在2027年第1期《台湾工作通讯》杂志发表新年寄语，一开始便提及中共总书记、中国大陆国家主席习近平不久前在新年贺词中强调，“希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来”。
+图为民众星期六（1月2日）凌晨在伊朗首都德黑兰的革命广场（Enghelab Square）参加反美示威。 （法新社）
 
-根据“中国台湾网”星期六（1月2日）刊登的新年寄语全文，宋涛说，习近平领航掌舵，“会见中国国民党主席郑丽文引领两岸关系发展方向，与美国总统特朗普四度会晤就台湾问题阐明原则立场，在纪念孙中山先生诞辰160周年大会上向海内外中华儿女发出为实现国家统一、民族复兴团结奋斗的伟大号召，产生了重大深远影响”。
+美国和以色列对伊朗发动新一轮袭击后，伊朗总统佩泽希齐扬誓言，任何针对伊朗的侵略都将遭到毁灭性回击，并强调伊朗将依然坚不可摧。
 
-宋涛也说，中国大陆牢牢把握两岸关系主导权和主动权，推动对台工作取得新进展新成效。
+路透社报道，佩泽希齐扬在星期六（1月2日）的军事打击发生后说：“任何针对伊朗的侵略都将遭到毁灭性回击，我们的国家将依然坚不可摧。”
 
-宋涛强调，新的一年，中国大陆将深入贯彻落实新时代中共解决台湾问题的总体方略，坚持一个中国原则和九二共识，持续促进两岸交流合作，深化两岸融合发展。坚决打击台独分裂，反对外来干涉，“坚定支持岛内爱国统一力量，团结广大台湾同胞，推进祖国统一大业”。
+他进一步指出：“制裁、暗杀、企图分裂我国人民、军事侵略、经济封锁，乃至‘炸弹之母’，都无法让你们更接近目标。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
+一名伊朗高级官员星期六也说，伊朗已修订军事目标清单，如果针对伊朗的袭击持续，伊朗已决定将港口基础设施、石油终端、海底互联网基础设施及其他地区设施列为打击目标，并加大对船只的袭击力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5&q=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
+这名高级官员也说，伊朗已就军事目标清单修订向部分邻国发出警告。
 
-他也说，2027年中国大陆将迎来中共二十一大和中国人民解放军建军100周年。“在以习近平同志为核心的中共中央坚强领导下，以中国式现代化全面推进强国建设、民族复兴必将迈出更坚实步伐，实现祖国完全统一必将具备更强大能力。希望广大台湾同胞与我们一道乘势而上、阔步向前，共创中华民族绵长福祉，共享民族复兴伟大荣光。”
+標籤：美伊冲突、伊朗、袭击
 
-標籤：国台办、台独
+
+---
+### 欧盟领导人吁各方克制 强调伊朗绝不能拥核
+
+*2027-01-02 18:28｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ad213c311eff42dcd81022a739a9289b120a78e85ce7742a9be464f4372f6c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+图为欧盟委员会主席冯德莱恩去年12月17日在塞尔维亚讨论欧盟援助后，在贝尔格莱德的记者会上发言。 （路透社档案照片）
+
+美国和以色列对伊朗发动新一轮袭击后，欧盟领导人吁各方克制，并强调伊朗绝不能拥核。
+
+路透社报道，欧盟委员会主席冯德莱恩和欧洲理事会主席科斯塔星期六（1月2日）呼吁，各方应保持最大限度克制，打破暴力循环，并重返外交谈判，以解决伊朗的核计划和弹道导弹计划问题。
+
+他们也说，极其严肃地看待伊朗对波斯湾油轮发出的威胁。
+
+標籤：美伊冲突、欧盟、冯德莱恩、美国、伊朗
+
+
+---
+### 美以袭击伊朗冲击航空业 多国关闭领空多家航司停飞
+
+*2027-01-02 18:13｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F676d401f2b2ea80ef82acd6535ee3947d4264c0fb10e450ddef076ae7b33469b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为去年12月3日，一架迪拜航空客机从阿联酋迪拜国际机场起飞后，从一座回教堂宣礼塔后方飞过。 （路透社档案照片）</em></p>
+
+美国和以色列对伊朗发动新一轮袭击后 ，中东多国立刻作出反应，关闭部分或全部领空，并暂停机场运作，迫使多家国际与区域航空公司取消、暂停或改道航班。
+
+综合路透社和法新社报道，伊拉克民航局宣布，伊拉克领空对所有航班关闭24小时。
+
+叙利亚也在星期六（1月2日）宣布，暂时关闭南部领空，并暂停大马士革国际机场所有进出港航班24小时。
+
+叙利亚国家电视台报道，以色列防空系统此前从南部“德拉省上空向伊朗火箭弹开火”。
+
+受局势影响，多家欧洲航空公司迅速调整航班安排。英国航空星期六说，已取消当天往返特拉维夫、安曼、迪拜和多哈的航班，目前正联系受影响乘客以告知替代出行选择。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
+
+汉莎航空则宣布，即时起暂停飞往特拉维夫、贝鲁特、迪拜、安曼、埃尔比勒和巴格达的航班，为期72小时，直至星期一（1月4日）。
+
+区域和亚洲航司同样受挫。卡塔尔航空网站信息显示，航司已取消飞往伊拉克、科威特和巴林所有目的地，以及大马士革、安曼和贝鲁特的航班。
+
+总部设在阿联酋的阿拉伯航空说，受当前地区局势影响，部分往返阿联酋的航班可能出现延误。阿联酋航空也说，受当前局势影响，部分航班已被取消。
+
+印度航空也说，由于西亚局势不断演变以及由此导致的领空关闭，公司部分航班已改道，另有多个航班被取消。
+
+標籤：美伊冲突、伊朗、航空业、中东局势
+
+
+---
+### 美以发动新一轮袭击 伊朗新任最高领袖命运成谜
+
+*2027-01-02 18:08｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d7de2a6120129df6158e9a1ea2dbb5b5c81e9812a31a6d3eae80edeb51b49bd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>民众星期六（1月2日）在伊朗德黑兰聚集，抗议以色列和美国对伊朗发动袭击，一名示威者抱着伊朗最高领袖穆杰塔巴·哈梅内伊的照片。 （路透社）</em></p>
+
+美国和以色列对伊朗发动新一轮袭击 ，并以深居简出的伊朗新任最高领袖穆杰塔巴为打击目标，令他的生死与下落成谜。
+
+美国总统特朗普告诉《纽约时报》，空袭击中了一场据信有穆杰塔巴和伊朗伊斯兰革命卫队司令参加的会议。
+
+特朗普称，两人都已丧命的概率“五五开，或许是七三开”。他说：“我们或许会在24至48小时内知道结果。”
+
+路透社报道指出，10个月前，穆杰塔巴的父亲兼前任最高领袖阿里·哈梅内伊在开战首日遭导弹击毙，穆杰塔巴随后获任命接班。自那以后，他从未公开露面，甚至连照片或录音也未曾发布。
+
+据高级消息人士透露，57岁的穆杰塔巴在导致父亲丧命的同一场袭击中受重伤且面部毁容，此后仅通过书面信息与伊朗民众沟通。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90bc393d4869fcf441f8385d1a86fa59fabb091422b6490bd0f8bf100d9cd91d&q=75"></div><p align="center"><em>舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79&q=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
+
+伊朗官员一再说，尽管身负重伤，但随着这个自1979年革命以来建立的伊斯兰共和国正经历最严峻的挑战，穆杰塔巴仍在领导层中发挥积极作用。
+
+去年春天的第一轮袭击导致大批伊朗高官和将领丧生，并重创军事设施，但伊朗随后在波斯湾发动袭击并封锁霍尔木兹海峡，使战事陷入胶着僵局。在此期间，包括革命卫队将领和高级神职人员在内的一批幸存高级官员，一直主导着伊朗的战时战略。
+
+长期被视为与革命卫队关系密切的穆杰塔巴，多年来也一直掌管父亲权势显赫的“拜特”（bayt）办公室，借此将最高领袖的影响力延伸至整个权力体系。
+
+伊朗高级消息人士去年3月告诉路透社，是革命卫队力推穆杰塔巴出任最高领袖，认为他比他的父亲更温顺，且会支持卫队的强硬政策。
+
+不过，在伊朗神权体制中，穆杰塔巴受委时的宗教学识资历其实有限。但在获任命为最高领袖的同时，他也从较低阶的“霍贾特伊斯兰”神职头衔晋升为“阿亚图拉”，不过官方对此并未作出说明。
+
+作为最高领袖，穆杰塔巴对包括外交政策、国家安全和伊朗核计划在内的所有国家大事拥有最终决定权。
+
+然而，伊朗近期屡屡爆发反政府大规模抗议，穆杰塔巴却完全绝迹于公众视野，引发外界对他健康状况及执政能力的广泛猜测。
+
+穆杰塔巴1969年出生于什叶派圣城马什哈德，星期六的部分袭击也集中在这里。尽管在父亲执政期间颇具影响力，但穆杰塔巴在获最高领袖任命前，从未担任过正式政府职务；虽然他有时会出席亲建制派的集会，但极少公开发言。
+
+美国财政部2019年对穆杰塔巴实施制裁，指他尽管从未通过选举或任命担任政府职务，却以官方身份代表最高领袖行事。
+
+標籤：伊朗、穆杰塔巴、美伊冲突、美国、以色列
+
+
+---
+### 舆论：特朗普重打伊朗 是为宣示自己非“跛脚鸭”总统
+
+*2027-01-02 18:07｜冯嘉年*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee0aaa06c5c4f96ee26926e976c9deb8d57b6b4ae4a923adb217b83796048bb0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普下令美军重新打击伊朗，德黑兰民众周六上街抗议，践踏画有特朗普肖像的旗帜。 （路透社）</em></p>
+
+（华盛顿综合电）美国总统 特朗普 赶在民主党正式接掌国会不到两天前 再向伊朗重拳出击 ，舆论指特朗普这一步意在高调宣示，哪怕美伊战争让他失去民心、让共和党在中期选举惨败、失掉国会控制权，他依然能牢牢主导国家议程，绝不会在最后两年任期沦为“跛脚鸭”总统。
+
+特朗普在岁末年初之际短短一周内先后出手打击古巴和伊朗，《纽约时报》发表分析报道点出，这凸显他不甘于接受美国选民的裁决，而是选择在余下两年任期一开始就动用职权甚至超越职权的力量，猛烈出击。
+
+即便中期选举结果已显示美国民众不支持对伊朗开战，早期民调也反映民众对美国向古巴开战同样不买账。但特朗普拒绝接受这个现实，反而加倍下注。
+
+曾在多位总统任内参与中东和平谈判的卡内基国际和平基金会资深学者米勒（Aaron David Miller）在社媒X写道：“讽刺的是，新一届民主党国会的到来，结果并不是约束，反而成了刺激诱因。特朗普赶在1月3日之前动手，宣示自己不会成为跛脚鸭，也不会受国内政治现实掣肘。”
+
+曾任白宫和国务院伊朗事务顾问的大西洋理事会研究员斯旺森（Nate Swanson）向《卫报》指出，特朗普的盘算明显受国内政治主导，要让民主党掌控的新一届国会措手不及。“他想要展示，自己不是跛脚鸭。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffddf69890fcf804fa22050e7fb2b5323bbdf5c38457366f2b6e0c528d9bb5e92&q=75"></div><p align="center"><em>美媒：美军酝酿对古巴发动第二轮打击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1796050334a8ff066b100e358e1e094c331c241104f2a9f612cbd0a4d33683aa&q=75"></div><p align="center"><em>穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解</em></p>
+
+民主党人承诺，就任后将动用国会权力对特朗普的军事行动展开强力调查，也将投票切断美国对伊朗和古巴发动进攻性军事行动的资金。民主党众议员卡纳更提出，将以非法动用美国军力为由，对特朗普启动弹劾。
+
+就在特朗普宣布对伊朗开打不久后，白宫幕僚长米勒在社媒X贴文称：“总统刚刚解密的情报显示，伊朗已展开大规模行动，企图刺杀美国公职人员，民主党的第一个官方回应却是要迫使美国向策划这些袭击的伊斯兰主义者投降。”
+
+英国广播公司新闻（BBC News）分析指，这是特朗普发出的信号：他已准备好、也决意对国会采取强硬姿态。特朗普或许乐见这样一场政治斗争，因为它可能也会像以往的弹劾动议那样，帮助他把保守派重新凝聚到自己身边。
+
+特朗普总统任期还有两年，已不必再面对选民，从星期五再次出手打击伊朗来看，他心中挂念的现实似乎只是自己的政治遗产，以及历史对他的评价。
+
+《卫报》分析指，特朗普正把这股塑造政治遗产的渴望推向全新而危险的极端。这在华府引发担忧，他已丧失了任何自我约束的意识，决定孤注一掷，重新与伊朗交战。
+
+然而，就在美国发动袭击数小时后，伊朗已展示它的报复能力丝毫未减。
+
+约翰斯·霍普金斯大学的伊朗问题专家纳斯尔告诉《卫报》：“美伊战争去年2月开打时，所有人都以为伊朗只会被动承受美以的轰炸，后来我们才发现，伊朗人自有一套战略。”
+
+纳斯尔说：“他们会再打出自己手中的牌，新一轮战争可能将整个中东拖入灾难，也可能让美国一无所获，处境不比之前更好。我们甚至不知道，美国是否有足够的弹药再与伊朗陷入一场长期缠斗。”
+
+宁夏大学中国阿拉伯国家研究院院长牛新春向新华社指出，未来走势的关键在于美以会不会打击伊朗能源基础设施，以及伊朗会不会打击海湾六国的能源基础设施。若真的走到这一步，“战争规模将大大扩大，远超去年的规模，并对整个中东地区和全球能源格局形成重大影响”。
+
+標籤：美伊冲突、美国、伊朗、以色列、特朗普
 
 
 ---
@@ -3264,7 +3420,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 15:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0dcbd913deab4bf0af423f764f737b52094c1232b55cf23be141e0f2b502319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0dcbd913deab4bf0af423f764f737b52094c1232b55cf23be141e0f2b502319?w=1200&ssl=1&quality=75"></div>
 
 图为伊朗总统佩泽希齐扬去年12月4日在德黑兰出席第18届经济合作组织成员国国家元首和政府首脑峰会。 （路透社档案照）
 
@@ -3286,7 +3442,7 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 
 *2027-01-02 15:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a47eed318c3e5216769b9edc8b61d9bc84895b3b1a05668357b2c7190c29805%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a47eed318c3e5216769b9edc8b61d9bc84895b3b1a05668357b2c7190c29805?w=1200&ssl=1&quality=75"></div>
 
 伊朗最高国家安全委员会副秘书巴盖里是伊朗政界资深人物，被视为已故前最高领袖哈梅内伊的核心圈子成员。 （路透社档案照片）
 
@@ -3307,117 +3463,5 @@ C929是中国自主研制的首款双通道远程宽体客机，与主要用于�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75"></div>
 
 贾利利是伊朗极端保守派代表人物，曾在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。
-
-標籤：美伊冲突、伊朗
-
-
----
-### 伊媒：美以袭击已致至少14死25伤
-
-*2027-01-02 14:33｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F959fd0b68e32010fab954aebb2c02f1c3c289fd12d3899474d59d7a9ce12a6bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美以星期六（1月2日）凌晨对伊朗发动新一轮打击，。社媒视频显示，伊朗马什哈德市发生爆炸，燃起大火。 （路透社）
-
-伊朗媒体报道，美国和以色列对伊朗的新一轮袭击已造成至少14人死亡、25人受伤。
-
-新华社引述伊朗媒体报道，新加坡时间星期六（1月2日）下午1时，美以袭击已导致至少14人死亡、25人受伤；伊朗红新月会说，全国31个省份中，有27个省遭到袭击。
-
-伊朗媒体称，伊朗南部法尔斯省遭袭，至少13人死亡、20多人受伤；位于法尔斯省的设拉子大学一个科研中心遇袭，但无学生受伤。
-
-此外，伊朗媒体引述地方安全官员报道，美以对伊朗胡齐斯坦省的袭击已造成一人死亡、五人受伤。
-
-伊朗伊斯兰革命卫队发表声明称，美以袭击目标包括科学界和政界多名人士，以及桥梁和发电站等民用基础设施。
-
-標籤：美伊冲突、伊朗
-
-
----
-### 伊朗禁止所有油轮停靠波斯湾和阿曼湾码头
-
-*2027-01-02 14:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ea64e05e3b04d6224d7246911bbbe6e1a0a99772114488a14ea36e5c125184c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-自2026年2月底美以对伊朗发动战争以来，霍尔木兹海峡一直是冲突热点区域。美国中央司令部12月6日发布的卫星照片显示，在阿曼湾水域，一枚发射物正在逼近一艘悬挂安哥拉国旗的液化石油气运输船。 （路透社）
-
-伊朗伊斯兰革命卫队宣布，为回应美国和以色列的最新袭击，伊朗将把任何停靠在波斯湾和阿曼湾码头的油轮列为打击目标。
-
-伊朗半官方梅尔通讯社（Mehr News Agency）报道，革命卫队星期六（1月2日）发表声明说，自当地时间当天下午5时起（当晚9时起），禁止所有油轮在上述区域停靠。
-
-卫队说，任何违反禁令的油轮，“都会被我们视为合法打击目标”。
-
-自2026年2月底美以对伊朗发动战争以来，霍尔木兹海峡一直是冲突热点区域，美伊都在争夺对这条关键石油航道的控制权。
-
-美以星期六凌晨对伊朗启动新一轮军事打击。革命卫队说，美以袭击针对多名平民身份的科学界和政界人士，以及包括桥梁和变电站在内的民用基础设施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
-
-美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div>
-
-“如果针对民用基础设施和个人的袭击持续下去，我们接下来的反击将以（对方的）基础设施为目标。”
-
-標籤：美伊冲突、波斯湾、石油、中东冲突、伊朗
-
-
----
-### 伊朗要求联合国安理会召开紧急会议
-
-*2027-01-02 13:18｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F764a6013b78a8e646e77658bfc5e34c45f4ff9635e12177211ecdf2971a345b5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（联合早报）</em></p>
-
-美国和以色列重启对伊朗军事打击后，伊朗呼吁联合国安全理事会召开紧急会议。
-
-美以星期六（1月2日）凌晨对伊朗实施大规模打击，引爆新一轮战事。伊朗军方随后启动报复袭击行动，周边多个国家受到影响。
-
-伊朗常驻纽约联合国代表团随后在社媒平台X上发表声明说，伊方已致信联合国安理会轮值主席，呼吁召开紧急会议。
-
-声明写道：“伊朗重申，联合国安理会在维护国际和平与安全方面负有首要责任；我们呼吁召开紧急会议，以应对这一侵略行径及对和平的公然破坏，同时要求采取立即行动制止该侵略行为，并确保相关责任方承担全部责任。”
-
-標籤：美伊冲突、伊朗、联合国安理会、联合国安全理事会
-
-
----
-### 特朗普：对伊朗打击非常成功 今晚召开记者会
-
-*2027-01-02 12:25｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a7a2b71df9b95fc9ed9055918d4146c93580372ca67ab1d1fe8b83e1dc0ef39%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-特朗普宣布，将在佛罗里达州的海湖庄园召开关于本次对伊朗行动的记者会。图为1月1日晚间的海湖庄园。 （法新社）
-
-美国和以色列对伊朗重启军事打击，美国总统特朗普声称这次打击非常成功，他会就这次行动在海湖庄园召开记者会。
-
-特朗普在自己的社媒账号发文说，他会在新加坡时间星期六（1月2日）晚上10时召开记者会，通报对伊朗“非常成功的打击行动”。
-
-特朗普称，美国战争部长赫格塞斯、美军参谋长联席会议主席凯恩、中央情报局局长拉特克利夫，以及国家情报总监克莱顿，都会出席这场记者会。
-
-美以袭击过后，伊朗武装部队宣布启动代号为“明确胜利”的军事行动，对美以目标发动反击。
-
-曾领导伊朗与美国谈判的伊朗伊斯兰议会议长卡利巴夫说，伊朗再次遭到袭击后，德黑兰会对美国、以色列及它们的盟友给予“毁灭性打击”。
-
-標籤：美伊冲突、特朗普
-
-
----
-### 伊朗南部阿巴斯港四人遭袭死亡
-
-*2027-01-02 12:14｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bf37a7d09a2c6ecfd6dd0f818daa491e4711ee44bc716ad2ff1b6ba11a954d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-阿巴斯港靠近至关重要的霍尔木兹海峡，图为12月31日阿巴斯港沿岸停泊多艘船只。 （法新社）
-
-伊朗国家电视台报道，南部港口城市阿巴斯港的一处居民区遭到美以袭击，造成四人死亡。
-
-美以联军星期六（1月2日）凌晨对伊朗发动新一轮军事行动，伊朗国家电视台引述当地官员报道，阿巴斯港（Bandar Abbas）一个居民区遭袭，四名死者中包括两名成年女性、一名15岁青少年，以及一名一岁幼儿。
-
-《纽约时报》报道，伊朗官方媒体在袭击后发布声明说，伊朗网络安全部门已针对本轮攻击发布“红色警报”。
-
-互联网监测机构NetBlocks早些时候说，伊朗正经历近乎全面的互联网中断。目前还不清楚导致此次中断的原因。
 
 標籤：美伊冲突、伊朗

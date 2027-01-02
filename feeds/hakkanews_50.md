@@ -944,7 +944,7 @@ Te Hiku Media的經驗說明，社區媒體可以成為語料的守護者，條�
 
 本次影展策展人葉天倫導演更以片中梁朝偉飾演的聾啞角色比喻台灣，直言台灣至今在歷史與母語表達上仍處於「失語」狀態，並期盼未來能有更多以二二八事件為題材的影視作品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08220.webp&q=75"></div><p align="center"><em>全國客家日／客委會辦影展討論語言復振 古秀妃：這條路我們不會停止努力</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-dsc08220.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>全國客家日／客委會辦影展討論語言復振 古秀妃：這條路我們不會停止努力</em></p>
 
 金馬影后陳淑芳出生於電影拍攝地九份，在片中飾演林家大哥（陳松勇飾）的老婆。她回想，當年九份繁華興盛，有「小上海」之稱，片中的街景與生活景象勾起許多往事，「我每次看每次哭，感觸很多。」
 
@@ -1950,7 +1950,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 <p align="center"><em>講客廣播電臺</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-29-dsc08220.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-29-dsc08220.webp?w=800&ssl=1&quality=75"></div>
 
 【李宥妍、蔡依璇／台北報導】今（12月28）天是全國客家日，客家委員會首度用「語言復振影展」紀念這一天。客委會主委古秀妃表示，用電影討論語言復振是個嘗試，許多電影表面和語言復振無關，但語言卻是鑲在其中，看不太清楚，但又很關鍵。她強調，語言復振議題沒有結束的一天，「全球少數的語言一直在消失，台灣的平埔族、原住民的語言也面臨到同樣的困難。所以，在這條路上我們不會停止努力。」
 

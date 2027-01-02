@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T21:58:00+08:00</updated>
+  <updated>2027-01-02T22:55:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,10 +11,59 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883798-20270102.htm</id>
+    <title>特朗普：美軍將繼續打擊伊朗　直至達成所有軍事目標</title>
+    <updated>2027-01-02T22:55:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883798_1_20270102230206.jpg&q=75">
+</div>
+<p>特朗普在佛羅里達州海湖莊園舉行記者會。（路透社）
+</p>
+<p>美國總統特朗普表示，美軍將繼續打擊伊朗，直至達成所有軍事目標，摧毀伊朗的戰爭機器，指出伊朗永遠不會擁有核武就是戰事的勝利。 特朗普當地星期六率領國務卿魯比奧及國防部長赫格塞思等官員，在佛羅里達州海湖莊園舉行記者會，介紹對伊朗新一輪軍事打擊的情況。特朗普說，這次對伊朗的軍事打擊行動規模遠遠超過「史詩怒火」軍事行動初期，已對伊朗構成極其嚴重及永久的破壞。美軍在最新一輪行動中動用大量軍機、導彈和無人機以及太空和海上作戰力量，又說與以色列總理艾森科特保持密切聯繫。 另外，他強調對伊朗的經濟制裁將持續很長一段時間。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883798-20270102.htm"/>
+    <summary>美國總統特朗普表示，美軍將繼續打擊伊朗，直至達成所有軍事目標，摧毀伊朗的戰爭機器，指出伊朗永遠不會擁有核武就是戰事的勝利。 特朗普當地星期六率領國務卿魯比奧及國防部長赫格塞思等官員，在佛羅里達州海湖莊園舉行記者會，介紹對伊朗新一輪軍事打擊的...</summary>
+    <published>2027-01-02T22:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883797-20270102.htm</id>
+    <title>foodpanda香港發生資料外洩事故　涉逾6萬人個人資料</title>
+    <updated>2027-01-02T22:55:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883797_1_20270102225539.jpg&q=75">
+</div>
+<p>私隱專員公署上月23日接獲外賣平台foodpanda香港營運方公司的資料外洩事故通報，指上月15日偵測到一宗保安事故。（港台圖片）
+</p>
+<p>私隱專員公署上月23日接獲外賣平台foodpanda香港營運方公司的資料外洩事故通報，指上月15日偵測到一宗保安事故，涉及系統內儲存的個人資料遭未獲授權取覽，事故影響超過61600人。 初步調查發現，黑客利用foodpanda送遞員申請系統中存在授權漏洞的內部應用程式介面API端點，取覽並存取香港送遞員及送遞員申請人的個人資料。根據初步資料，涉及的資料可能包括姓名、香港身份證號碼、出生日期、電郵地址、電話號碼、地址、年齡、性別、國籍、健康資料、財務資料、工作許可證詳情、駕駛執照到期日、車輛登記號碼，以及車輛保險到期日與狀況等。有關資料亦可能包括緊急聯絡人的姓名及電話號碼。 公署認為，事故涉及極大範圍的個人資料，並已按既定機制就相關事故展開調查，提醒受影響人士保持警覺，提防有人利用外洩資料進行詐騙，檢視銀行帳戶交易紀錄，並考慮更改帳戶密碼。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883797-20270102.htm"/>
+    <summary>私隱專員公署上月23日接獲外賣平台foodpanda香港營運方公司的資料外洩事故通報，指上月15日偵測到一宗保安事故，涉及系統內儲存的個人資料遭未獲授權取覽，事故影響超過61600人。 初步調查發現，黑客利用foodpanda送遞員申請系統...</summary>
+    <published>2027-01-02T22:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883790-20270102.htm</id>
+    <title>巴基斯坦外長同伊朗外長通電話　籲各方保持克制</title>
+    <updated>2027-01-02T22:26:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883790_1_20270102194348.jpg&q=75">
+</div>
+<p>伊朗外長阿拉格齊（左）與巴基斯坦副總理兼外長達爾通電話。（法新社資料圖片）
+</p>
+<p>美國和以色列再次對伊朗發動軍事打擊後，伊朗外長阿拉格齊與巴基斯坦副總理兼外長達爾通電話。 巴基斯坦早前一直在伊美之間斡旋。巴基斯坦外交部發表聲明，表示達爾與阿拉格齊在當地星期六進行的通話中討論了地區局勢最新發展，引述阿拉格齊表示，這次無端襲擊發生在伊朗星期日將於德黑蘭主辦與巴基斯坦、沙特阿拉伯、土耳其、埃及和卡塔爾外長的會議之際。阿拉格齊將與達爾保持密切聯繫，分享局勢發展最新信息。 達爾則呼籲衝突各方保持克制，緩和地區緊張局勢。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883790-20270102.htm"/>
+    <summary>美國和以色列再次對伊朗發動軍事打擊後，伊朗外長阿拉格齊與巴基斯坦副總理兼外長達爾通電話。 巴基斯坦早前一直在伊美之間斡旋。巴基斯坦外交部發表聲明，表示達爾與阿拉格齊在當地星期六進行的通話中討論了地區局勢最新發展，引述阿拉格齊表示，這次無端襲...</summary>
+    <published>2027-01-02T22:26:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm</id>
     <title>伊朗稱美以空襲釀97死近400傷　美駐中東多國大使館通報遇襲</title>
-    <updated>2027-01-02T21:58:00+08:00</updated>
+    <updated>2027-01-02T15:09:59.341297+00:00</updated>
     <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883796_1_20270102223113.jpg&q=75">
+</div>
+<p>伊朗發動攻擊後，位於伊拉克巴格達的美國大使館園區冒出濃煙。（路透社）
+</p>
 <p>美國總統特朗普指控德黑蘭研發化武和策劃暗殺他和美國官員，聯同以色列再向伊朗發動空襲，目標包括一場相信有伊朗最高領袖穆傑塔巴及伊斯蘭革命衛隊總司令瓦希迪參與的會議。 瓦希迪其後否認有關穆傑塔巴喪生的報道。穆傑塔巴的社交平台亦更新動態，發布帖文呼籲民眾繼續保持警惕，積極投身於維護伊朗利益的行動。以色列政府說，目前無法確定穆傑塔巴的生死。 伊朗衛生部表示，美以空襲已造成至少97人死亡，近400人受傷，包括多名伊斯蘭革命衛隊成員。伊朗隨後反擊，美國駐卡塔爾、伊拉克及沙特的大使館都通報，遭無人機襲擊。 革命衛隊海軍又下令所有運油輪駛離波斯灣和阿曼灣的碼頭。英國海上貿易行動辦公室通報，一艘運油輪在阿曼灣航行時被不明發射物擊中。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm"/>
@@ -24,7 +73,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm</id>
     <title>尖沙咀諾士佛臺有酒吧起火無人傷</title>
-    <updated>2027-01-02T21:41:00+08:00</updated>
+    <updated>2027-01-02T13:41:00+00:00</updated>
     <content type="html"><![CDATA[
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883795_1_20270102214138.jpg&q=75">
 </div>
@@ -39,8 +88,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm</id>
     <title>伊朗伊斯蘭革命衛隊總司令否認有關最高領袖遇襲喪生報道</title>
-    <updated>2027-01-02T13:05:00+00:00</updated>
+    <updated>2027-01-02T15:09:59.341297+00:00</updated>
     <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883794_1_20270102223403.jpg&q=75">
+</div>
+<p>美以對伊朗發動襲擊，西部地區有導彈發射器被破壞。（路透社）
+</p>
 <p>伊朗伊斯蘭革命衛隊總司令瓦希迪向伊朗國營電視台否認有關最高領袖穆傑塔巴在近期襲擊中喪生的報道。 美國與以色列再向伊朗發動空襲，紐約時報較早時報道，美國總統特朗普表示，空襲擊中一場相信有穆傑塔巴及瓦希迪參與的會議，兩人在襲擊中都身亡的機會有五成，甚至七成。 瓦希迪表示，敵人指穆傑塔巴與他已死，是為了給那些企圖製造混亂、破壞伊朗國內局勢的人帶來希望。他又說，將再次聽到敵人絕望和懇求結束戰爭的聲音，只有伊朗人民才能決定戰爭的結束。 伊朗武裝部隊總參謀長阿卜杜拉希亦說，在最高領袖的領導和指揮下，美以的所有目標和利益都將遭到伊朗猛烈和毀滅性打擊，武裝部隊將用比以往更強大的力量保衛伊朗。 以色列政府發言人當地星期六在記者會則說，目前無法確定穆傑塔巴的生死。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm"/>
@@ -686,50 +739,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883730-20270102.htm"/>
     <summary>英超獨腳戲，列斯聯主場3:1擊敗愛華頓，全取3分，升上聯賽榜第四位。 主隊一開賽就採取主動，奧卡科9分鐘帶球殺入禁區射地波入網，協助列斯聯先開紀錄。 列斯聯之後繼續控制大局，24分鐘透過一次前場迫搶，憑朗史達夫在禁區邊彎入，將優勢擴大到兩球...</summary>
     <published>2027-01-02T06:36:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883729-20270102.htm</id>
-    <title>去年訪港旅客按年升一成一超預期　羅淑佩指旅遊業豐收冀再創高峰</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883729_1_20270102062156.jpg&q=75">
-</div>
-<p>羅淑佩說，當局會持續做好文體旅融合、盛事經濟和票尾經濟，期望再創高峰。（路透社資料圖片）
-</p>
-<p>入境處初步數字，2026年訪港旅客累計達5549萬人次，按年升11%，超過預期。 文化體育及旅遊局局長羅淑佩形容是香港旅遊業豐收的一年，當局會持續做好文體旅融合、盛事經濟和票尾經濟，期望再創高峰。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883729-20270102.htm"/>
-    <summary>入境處初步數字，2026年訪港旅客累計達5549萬人次，按年升11%，超過預期。 文化體育及旅遊局局長羅淑佩形容是香港旅遊業豐收的一年，當局會持續做好文體旅融合、盛事經濟和票尾經濟，期望再創高峰。 編輯：鍾慧儀</summary>
-    <published>2027-01-02T06:21:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883728-20270102.htm</id>
-    <title>伊朗高級官員：若敵人發動新的侵略　將面臨伊朗前所未有的反擊</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883728_1_20270102061515.jpg&q=75">
-</div>
-<p>雷扎伊警告，如果敵人發動新的侵略，他們將面臨來自伊朗武裝部隊的前所未有攻擊。（法新社資料圖片）
-</p>
-<p>美國總統特朗普據報與以色列總理艾森科特通話，討論伊朗議題。消息人士說，如果特朗普最終決定對伊朗採取軍事行動，以色列預計將會參與。 以色列傳媒報道，若果美以對伊朗發動軍事行動，將不以更迭伊朗政權為目標，而是展開一次精準和有限的行動，目標可能是伊朗的核設施、基礎和能源設施。 伊朗最高國家安全委員會秘書雷扎伊警告，如果敵人發動新的侵略，他們將面臨來自伊朗武裝部隊的前所未有攻擊。 英國外交部宣布，鑑於當前形勢，決定撤離在伊朗的工作人員。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883728-20270102.htm"/>
-    <summary>美國總統特朗普據報與以色列總理艾森科特通話，討論伊朗議題。消息人士說，如果特朗普最終決定對伊朗採取軍事行動，以色列預計將會參與。 以色列傳媒報道，若果美以對伊朗發動軍事行動，將不以更迭伊朗政權為目標，而是展開一次精準和有限的行動，目標可能是...</summary>
-    <published>2027-01-02T06:08:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm</id>
-    <title>美國據報準備對古巴的第二輪打擊　中方指中古合作不威脅任何人</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883727_1_20270102054107.jpg&q=75">
-</div>
-<p align="center"><em>古巴當局向傳媒展示無人機。（路透社）</em>
-</p>
-<p>《華爾街日報》引述美國官員透露，美國正針對古巴的潛在第二輪打擊做準備，並已經向古巴領導人重申一系列全面要求，五角大樓正部署進攻性軍事裝備，以便在總統特朗普下令時，發動新一輪打擊。 古巴政府星期五帶領傳媒視察日前被美軍轟炸的軍工複合體，軍方官員證實，其中一座完全被毀的廠房用於生產小型海上裝備和無人機，但這些裝備不具進攻性，是用於自衛。 另外，美國情報機構表示，古巴過去一年積極發展無人機，防範美國的軍事行動，並高度依靠中國發展無人機系統，但未有提供證據，顯示古巴正計劃發動迫在眉睫的攻擊。 中方回應說，中古合作不針對第三方，亦不會對任何人構成威脅。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm"/>
-    <summary>《華爾街日報》引述美國官員透露，美國正針對古巴的潛在第二輪打擊做準備，並已經向古巴領導人重申一系列全面要求，五角大樓正部署進攻性軍事裝備，以便在總統特朗普下令時，發動新一輪打擊。 古巴政府星期五帶領傳媒視察日前被美軍轟炸的軍工複合體，軍方官...</summary>
-    <published>2027-01-02T05:41:00+08:00</published>
   </entry>
 </feed>

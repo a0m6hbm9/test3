@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T21:58:00+08:00</updated>
+  <updated>2027-01-02T22:55:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,10 +11,59 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883798-20270102.htm</id>
+    <title>特朗普：美軍將繼續打擊伊朗　直至達成所有軍事目標</title>
+    <updated>2027-01-02T22:55:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883798_1_20270102230206.jpg&q=75">
+</div>
+<p>特朗普在佛羅里達州海湖莊園舉行記者會。（路透社）
+</p>
+<p>美國總統特朗普表示，美軍將繼續打擊伊朗，直至達成所有軍事目標，摧毀伊朗的戰爭機器，指出伊朗永遠不會擁有核武就是戰事的勝利。 特朗普當地星期六率領國務卿魯比奧及國防部長赫格塞思等官員，在佛羅里達州海湖莊園舉行記者會，介紹對伊朗新一輪軍事打擊的情況。特朗普說，這次對伊朗的軍事打擊行動規模遠遠超過「史詩怒火」軍事行動初期，已對伊朗構成極其嚴重及永久的破壞。美軍在最新一輪行動中動用大量軍機、導彈和無人機以及太空和海上作戰力量，又說與以色列總理艾森科特保持密切聯繫。 另外，他強調對伊朗的經濟制裁將持續很長一段時間。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883798-20270102.htm"/>
+    <summary>美國總統特朗普表示，美軍將繼續打擊伊朗，直至達成所有軍事目標，摧毀伊朗的戰爭機器，指出伊朗永遠不會擁有核武就是戰事的勝利。 特朗普當地星期六率領國務卿魯比奧及國防部長赫格塞思等官員，在佛羅里達州海湖莊園舉行記者會，介紹對伊朗新一輪軍事打擊的...</summary>
+    <published>2027-01-02T22:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883797-20270102.htm</id>
+    <title>foodpanda香港發生資料外洩事故　涉逾6萬人個人資料</title>
+    <updated>2027-01-02T22:55:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883797_1_20270102225539.jpg&q=75">
+</div>
+<p>私隱專員公署上月23日接獲外賣平台foodpanda香港營運方公司的資料外洩事故通報，指上月15日偵測到一宗保安事故。（港台圖片）
+</p>
+<p>私隱專員公署上月23日接獲外賣平台foodpanda香港營運方公司的資料外洩事故通報，指上月15日偵測到一宗保安事故，涉及系統內儲存的個人資料遭未獲授權取覽，事故影響超過61600人。 初步調查發現，黑客利用foodpanda送遞員申請系統中存在授權漏洞的內部應用程式介面API端點，取覽並存取香港送遞員及送遞員申請人的個人資料。根據初步資料，涉及的資料可能包括姓名、香港身份證號碼、出生日期、電郵地址、電話號碼、地址、年齡、性別、國籍、健康資料、財務資料、工作許可證詳情、駕駛執照到期日、車輛登記號碼，以及車輛保險到期日與狀況等。有關資料亦可能包括緊急聯絡人的姓名及電話號碼。 公署認為，事故涉及極大範圍的個人資料，並已按既定機制就相關事故展開調查，提醒受影響人士保持警覺，提防有人利用外洩資料進行詐騙，檢視銀行帳戶交易紀錄，並考慮更改帳戶密碼。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883797-20270102.htm"/>
+    <summary>私隱專員公署上月23日接獲外賣平台foodpanda香港營運方公司的資料外洩事故通報，指上月15日偵測到一宗保安事故，涉及系統內儲存的個人資料遭未獲授權取覽，事故影響超過61600人。 初步調查發現，黑客利用foodpanda送遞員申請系統...</summary>
+    <published>2027-01-02T22:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883790-20270102.htm</id>
+    <title>巴基斯坦外長同伊朗外長通電話　籲各方保持克制</title>
+    <updated>2027-01-02T22:26:00+08:00</updated>
+    <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883790_1_20270102194348.jpg&q=75">
+</div>
+<p>伊朗外長阿拉格齊（左）與巴基斯坦副總理兼外長達爾通電話。（法新社資料圖片）
+</p>
+<p>美國和以色列再次對伊朗發動軍事打擊後，伊朗外長阿拉格齊與巴基斯坦副總理兼外長達爾通電話。 巴基斯坦早前一直在伊美之間斡旋。巴基斯坦外交部發表聲明，表示達爾與阿拉格齊在當地星期六進行的通話中討論了地區局勢最新發展，引述阿拉格齊表示，這次無端襲擊發生在伊朗星期日將於德黑蘭主辦與巴基斯坦、沙特阿拉伯、土耳其、埃及和卡塔爾外長的會議之際。阿拉格齊將與達爾保持密切聯繫，分享局勢發展最新信息。 達爾則呼籲衝突各方保持克制，緩和地區緊張局勢。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883790-20270102.htm"/>
+    <summary>美國和以色列再次對伊朗發動軍事打擊後，伊朗外長阿拉格齊與巴基斯坦副總理兼外長達爾通電話。 巴基斯坦早前一直在伊美之間斡旋。巴基斯坦外交部發表聲明，表示達爾與阿拉格齊在當地星期六進行的通話中討論了地區局勢最新發展，引述阿拉格齊表示，這次無端襲...</summary>
+    <published>2027-01-02T22:26:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm</id>
     <title>伊朗稱美以空襲釀97死近400傷　美駐中東多國大使館通報遇襲</title>
-    <updated>2027-01-02T21:58:00+08:00</updated>
+    <updated>2027-01-02T15:09:59.341297+00:00</updated>
     <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883796_1_20270102223113.jpg&q=75">
+</div>
+<p>伊朗發動攻擊後，位於伊拉克巴格達的美國大使館園區冒出濃煙。（路透社）
+</p>
 <p>美國總統特朗普指控德黑蘭研發化武和策劃暗殺他和美國官員，聯同以色列再向伊朗發動空襲，目標包括一場相信有伊朗最高領袖穆傑塔巴及伊斯蘭革命衛隊總司令瓦希迪參與的會議。 瓦希迪其後否認有關穆傑塔巴喪生的報道。穆傑塔巴的社交平台亦更新動態，發布帖文呼籲民眾繼續保持警惕，積極投身於維護伊朗利益的行動。以色列政府說，目前無法確定穆傑塔巴的生死。 伊朗衛生部表示，美以空襲已造成至少97人死亡，近400人受傷，包括多名伊斯蘭革命衛隊成員。伊朗隨後反擊，美國駐卡塔爾、伊拉克及沙特的大使館都通報，遭無人機襲擊。 革命衛隊海軍又下令所有運油輪駛離波斯灣和阿曼灣的碼頭。英國海上貿易行動辦公室通報，一艘運油輪在阿曼灣航行時被不明發射物擊中。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883796-20270102.htm"/>
@@ -24,7 +73,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883795-20270102.htm</id>
     <title>尖沙咀諾士佛臺有酒吧起火無人傷</title>
-    <updated>2027-01-02T21:41:00+08:00</updated>
+    <updated>2027-01-02T13:41:00+00:00</updated>
     <content type="html"><![CDATA[
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883795_1_20270102214138.jpg&q=75">
 </div>
@@ -39,8 +88,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm</id>
     <title>伊朗伊斯蘭革命衛隊總司令否認有關最高領袖遇襲喪生報道</title>
-    <updated>2027-01-02T13:05:00+00:00</updated>
+    <updated>2027-01-02T15:09:59.341297+00:00</updated>
     <content type="html"><![CDATA[
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883794_1_20270102223403.jpg&q=75">
+</div>
+<p>美以對伊朗發動襲擊，西部地區有導彈發射器被破壞。（路透社）
+</p>
 <p>伊朗伊斯蘭革命衛隊總司令瓦希迪向伊朗國營電視台否認有關最高領袖穆傑塔巴在近期襲擊中喪生的報道。 美國與以色列再向伊朗發動空襲，紐約時報較早時報道，美國總統特朗普表示，空襲擊中一場相信有穆傑塔巴及瓦希迪參與的會議，兩人在襲擊中都身亡的機會有五成，甚至七成。 瓦希迪表示，敵人指穆傑塔巴與他已死，是為了給那些企圖製造混亂、破壞伊朗國內局勢的人帶來希望。他又說，將再次聽到敵人絕望和懇求結束戰爭的聲音，只有伊朗人民才能決定戰爭的結束。 伊朗武裝部隊總參謀長阿卜杜拉希亦說，在最高領袖的領導和指揮下，美以的所有目標和利益都將遭到伊朗猛烈和毀滅性打擊，武裝部隊將用比以往更強大的力量保衛伊朗。 以色列政府發言人當地星期六在記者會則說，目前無法確定穆傑塔巴的生死。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883794-20270102.htm"/>
@@ -1424,46 +1477,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883669-20270101.htm"/>
     <summary>國家主席習近平向瑞士新任聯邦主席卡西斯致賀電。 習近平指出，中瑞創新戰略伙伴關係歷經10多年發展，始終走在中歐關係前列，成為不同大小、不同社會制度國家交往合作的典範。去年10月，雙方簽署自貿協定升級議定書，向國際社會發出兩國支持開放自由合作...</summary>
     <published>2027-01-01T12:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883667-20270101.htm</id>
-    <title>元旦起本港多項公共服務陸續調整收費</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883667_1_20270101134509.jpg&q=75">
-</div>
-<p>房委會轄下停車場的收費今日起加價。(港台圖片)
-</p>
-<p>元旦起，本港多項公共服務陸續調整收費。房委會轄下停車場的收費加價，其中私家車月租車位加130至150元。電力公司方面，中電及港燈電費分別按年加1.8%和7.9%，但與上月相比，港燈電費下調 2.2%。 3間巴士公司會在後日加價，加幅7.3%至9%，絕大部分通勤路線每程加2元或以下。天星小輪就會在本月25日加價。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883667-20270101.htm"/>
-    <summary>元旦起，本港多項公共服務陸續調整收費。房委會轄下停車場的收費加價，其中私家車月租車位加130至150元。電力公司方面，中電及港燈電費分別按年加1.8%和7.9%，但與上月相比，港燈電費下調 2.2%。 3間巴士公司會在後日加價，加幅7.3%...</summary>
-    <published>2027-01-01T12:28:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883666-20270101.htm</id>
-    <title>中大醫院一名男嬰凌晨零時零分零秒順產出生</title>
-    <updated>2027-01-01T06:48:02.317083+00:00</updated>
-    <content type="html"><![CDATA[
-<p>踏入2027年，中大醫院迎來首名元旦嬰兒。男嬰凌晨零時零分零秒順產出生，重約3.04公斤，是蔡生蔡太的第三胎。 蔡生蔡太都是37歲、土生土長的香港人。男嬰預產期原為1月21日，蔡太在12月31日入院，由「作動」到兒子出生約4小時，她對兒子在元旦出生感到驚喜和興奮，感恩生產順利。她說，與丈夫都喜歡小朋友，已有5歲及2歲的女兒，相信3名小朋友會令家庭更熱鬧及圓滿，期望三姊弟健康和睦，兒子成熟穩重、容易相處、快樂成長。 爸爸蔡先生表示，見證太太三次懷胎的辛苦，很感謝太太，形容兒子在特別時刻出生，是上天給予的禮物。他指，近年人工智能崛起，環境急速變化，期盼兒子終身學習，應付各種挑戰，已為兒子改名為「昊峯」，寓意胸襟廣闊、格局大，遇困難能迎難而上，希望兒子做正面的人、找到人生方向，有能力讓自己快樂，並帶到幸福給身邊人。 第二名或排序更後的在港出生子女，可獲政府的3萬元新生嬰兒獎勵金，蔡先生說，打算儲起作兒子的教育基金，又說小朋友由太太全職照顧，有聘請外傭及請家人間中協助。他說，香港有不少雙職家庭，認為若有更多支援支援，例如增設託兒中心等，可以減輕父母負擔，有助提高生育率。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883666-20270101.htm"/>
-    <summary>踏入2027年，中大醫院迎來首名元旦嬰兒。男嬰凌晨零時零分零秒順產出生，重約3.04公斤，是蔡生蔡太的第三胎。 蔡生蔡太都是37歲、土生土長的香港人。男嬰預產期原為1月21日，蔡太在12月31日入院，由「作動」到兒子出生約4小時，她對兒子在...</summary>
-    <published>2027-01-01T12:27:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883664-20270101.htm</id>
-    <title>截至今早10時逾29萬人次出入境　抵港內地客逾5.4萬人次</title>
-    <updated>2027-01-02T11:18:15.818147+00:00</updated>
-    <content type="html"><![CDATA[
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883664_1_20270101123624.jpg&q=75">
-</div>
-<p>元旦假期首日，截至早上10時，有29萬多人次出入境。（郭志強攝）
-</p>
-<p>元旦假期首日，截至早上10時，有29萬多人次出入境，出境有超過18萬3000人次，入境就有10萬8000多人次。 入境的內地訪客有5萬4000多人次，出境的香港居民有8萬9000多人次。 最多人經羅湖及皇崗管制站出入境，分別有6萬4000多人次及5萬1000多人次。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883664-20270101.htm"/>
-    <summary>元旦假期首日，截至早上10時，有29萬多人次出入境，出境有超過18萬3000人次，入境就有10萬8000多人次。 入境的內地訪客有5萬4000多人次，出境的香港居民有8萬9000多人次。 最多人經羅湖及皇崗管制站出入境，分別有6萬4000多...</summary>
-    <published>2027-01-01T11:59:00+08:00</published>
   </entry>
 </feed>

@@ -86,9 +86,17 @@ Emma Raducanu returns from a near-seven month injury lay-off to help Great Brita
 
 
 ---
+### Burnham says UK does not support US-Israel strikes on Iran
+
+*2027-01-02 15:11*
+
+In a statement, the prime minister said "more conflict in the Middle East is not the answer".
+
+
+---
 ### What is the 'Mother of All Bombs' and how powerful is this US weapon?
 
-*2027-01-02 13:42*
+*2027-01-02 15:08*
 
 The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.
 
@@ -104,17 +112,9 @@ The president has launched major military actions in Cuba and Iran just days bef
 ---
 ### UK flights to Middle East disrupted as travel warnings issued
 
-*2027-01-02 14:13*
+*2027-01-02 14:40*
 
 British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
-
-
----
-### Burnham urged alternative to Iran strikes in Trump call, No 10 says
-
-*2027-01-02 12:43*
-
-BBC News has been told British bases were not used in the US strikes on Friday evening.
 
 
 ---
@@ -238,24 +238,8 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
-### My family received death threats - Calvert-Lewin
+### Who shone on landmark day and who was rusty? Brighton v Man Utd ratings
 
-*2027-01-01 23:00*
+*2027-01-02 14:28*
 
-Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.
-
-
----
-### 'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach
-
-*2027-01-02 06:33*
-
-Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.
-
-
----
-### The sidearm men - meet England's secret weapons
-
-*2027-01-02 06:41*
-
-How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.
+Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.

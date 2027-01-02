@@ -270,11 +270,55 @@
 
 
 ---
+### 百年手工艺村借力乡村旅游探索发展新路径
+
+*2027-01-02 22:00*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-ca-mau-tiep-noi-di-san-tram-nam-cua-nghe-dan-dat-truyen-thong-9066860-2920.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传统手工艺村为当地约500名闲散劳动力提供了稳定的就业机会。图片： 越通社</em></p>
+
+据越通社报道，历经一个多世纪的发展的金瓯省福隆福美村的传统竹编手工艺村不仅为一代又一代水乡居民提供了生计，也保留了当地独具特色的文化风貌。面对市场机制变化和劳动力结构转移带来的影响，将手工艺村保护与价值发挥同乡村旅游发展相结合，正成为延续这一百年传统手工艺生命力的新方向。
+
+福美村（原名美一村）竹编手工艺村于2009年获原薄辽省人委会认定为传统手工艺村。目前，全村900多户居民中，近250户直接从事竹编。据福隆乡人委会的报告，近两年来，该手工艺村年营业收入约为34亿越盾，常年为当地约500名劳动者提供就业岗位，其中主要是妇女、老年人和闲散劳动力。
+
+手工艺村能够历经数代传承并保持活力，离不开一代代手艺人坚守传统、倾注心血。现年70岁的福美村村民范达一家已有三代从事竹编。他从14至15岁起便开始学习这门技艺，亲眼见证了手工艺村的鼎盛时期。当时，村里几乎家家户户都种植竹子、劈竹篾、削竹片，整个村庄呈现出一派热火朝天的劳动景象。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc8J_thFc1HmtntcwMgiTr4eJG5JhMbywcFRC712_4B1EnB3YvhFHCPv6VyNzHs47pkGaQm0pezv46fI0GFkiqcLA4XXOvytrrlySC6Al5OhY150MtgFOL6IweFBXadBAG7bhgiVEpY5_SZgV5jEuyNk/vnanet_potal-chuyen-doi-mo-hinh-de-bao-ton-va-phat-trien-nghe-dan-dat-tram-nam-o-ca-mau-9225694.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+福隆乡福美村村民的范文达先生多年来坚持从事传统竹编手艺。图片：越通社
+
+范达介绍说，以前，手工艺村的产品种类十分丰富，包括晒谷竹席、簸箕、竹筐、储物篮以及捕鱼用的竹罩、鱼篓等。这些用品与农村居民的日常生活和生产活动密切相关。在手工艺村发展鼎盛时期，产品吸引了整个南圻六省地区的商贩前来收购。每户人家每月都能生产数百件产品，不仅获得稳定收入、养家糊口，还能供子女上学。
+
+面对市场变化，许多传统产品逐渐被其他商品取代。为适应新形势，手工艺村主动调整生产方向，将竹筐作为主要产品，目前这一产品的销路相对稳定。福美竹筐受到西区多个省市商贩的收购，主要用于运输水果、水产品和商品鳗鱼。
+
+70多岁的福美村村民黎氏水从事竹编手艺已有50多年。目前，她仍在经营一家规模较大的生产作坊，常年雇用10多名工人，每月生产约1000个竹筐。然而，据她介绍，由于收入不高，目前大多数家庭只把竹编作为副业。她的家庭仍决心坚持这门手艺，不仅为了维持生计，更希望保护祖辈传承下来的传统技艺，留住家乡记忆，并将制作技艺传授给年轻一代。
+
+尽管竹编手工艺村仍为当地居民提供就业岗位和收入来源，但福美村目前正面临不少困难，其中最令人担忧的是后继人才不足。由于这门手艺的收入吸引力有限，许多年轻劳动力选择离开家乡外出谋生，而不是接续家庭传统手艺。
+
+范达表示，当地政府曾组织竹编技术培训和传艺班，因此大多数居民都掌握了竹编技艺。然而，由于收入不高，许多处于劳动年龄段的人仍不愿长期从事这一行业。他认为，应出台支持学习传统手艺和坚持传统手工艺生产的人员的政策，以此吸引更多年轻劳动力留在家乡发展。
+
+除劳动力问题外，原材料供应也是一大障碍。目前，当地竹子种植面积仅约15公顷，无法满足生产需求，各生产户不得不从外省采购原材料，增加了生产成本。同时，产品款式不够丰富，获得优惠贷款的渠道有限，机械设备更新缓慢。这些因素制约了生产规模扩大和大批量订单的承接能力。尤其是在工业制品种类日益丰富、使用更加便捷的情况下，传统手工产品面临着越来越大的市场竞争压力。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc8J_thFc1HmtntcwMgiTr4eJG5JhMbywcFRC712_4B1EnB3YvhFHCPv6VyNzHs47pkGaQm0pezv46fI0GFkiqcLA4XXOvytrrlySC6Al5OhY150MtgFOL6IweFBXadBAG4JTAiJZPe7wRiyW4BSqoKo/vnanet_potal-chuyen-doi-mo-hinh-de-bao-ton-va-phat-trien-nghe-dan-dat-tram-nam-o-ca-mau-9225689.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+游客参观福隆乡竹编产品展区。图片：越通社
+
+针对上述情况，福隆乡人委会正在全面梳理当地在资金、技术和职业培训方面的需求，以制定相应的扶持措施。在继续开办传统技艺传授班的同时，当地政府还注重帮助产品拓展销路，并研究将手工艺村与生态旅游、乡村旅游相结合的模式，把传统文化保护与可持续新农村建设有机结合起来。
+
+其中一项具体举措是，2024年，当地政府拨款建设了一座面积约70平方米的产品展示馆，为游客参观、了解和体验手工艺村独特的传统手工文化提供场所。当地希望以此为基础，逐步开展体验式旅游活动，让游客更加深入地了解竹编产品的制作过程以及当地居民的文化生活。
+
+福隆乡人委会主席阮晋识表示，当地政府将继续与居民携手，帮助他们解决传统手工艺传承和发展过程中遇到的困难。具体而言，乡政府将在居民有需求时协助对接资金，向上级部门申请设备支持，进一步组织技术培训和职业培训班，并积极寻找产品销售市场。同时，当地也将研究、借鉴其他地方发展手工艺村与乡村旅游相结合的模式，选择适合本地实际的实施方向。
+
+在地方政府的支持以及长期坚守传统手艺的工匠们的共同努力下，福美竹编手工艺村正逐步探索新的发展路径。将传统手工艺保护与乡村旅游相结合，不仅有助于拓宽居民增收渠道、提升产品价值，也将为传承地方文化特色、推动当地经济社会发展注入新的动力。
+
+標籤：金瓯、福隆、福美、传统竹编手工艺村、特色文化、手工艺村、乡村旅游、手艺人、南圻六省、传统技艺
+
+
+---
 ### 寻味澳大利亚街头的越南面包
 
 *2027-01-02 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fvna-potal-hanh-trinh-banh-mi-viet-chinh-phuc-thuc-khach-australia-9258192-223.jpg&q=75"></div><p align="center"><em>澳大利亚广播公司（ABC）近日在“2026年最佳精选文章”栏目中，再次推介了关于澳大利亚人喜爱越南面包（Bánh mì）的报道。（屏幕截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/vna-potal-hanh-trinh-banh-mi-viet-chinh-phuc-thuc-khach-australia-9258192-223.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚广播公司（ABC）近日在“2026年最佳精选文章”栏目中，再次推介了关于澳大利亚人喜爱越南面包（Bánh mì）的报道。（屏幕截图）</em></p>
 
 据越通社报道，每逢午餐时分，在澳大利亚新南威尔士州悉尼市西部的马里克维尔（Marrickville）伊拉瓦拉路（Illawarra Road），一家越南面包店门前总能见到排起的长队。对许多悉尼市民而言，光顾熟悉的越南面包店已成为他们日常生活中的一部分。
 
@@ -296,13 +340,13 @@
 ---
 ### 元旦假期 大勒游客络绎不绝
 
-*2027-01-02 20:30｜段坚*
+*2027-01-02 20:30｜更新：2027-01-02 21:50｜段坚*
 
 1月2日，林同省大勒市旅游气氛依然热闹，元旦假期间，前来旅游的游客人数持续增加。
 
 市中心区的车流量较平日大幅增加，导致多处街道通行困难，尤其是陈国瓒街（春香湖周边）、雄王街、范鸿泰街，以及林园广场周边区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fda-lat-dong-khach-1383.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/da-lat-dong-khach-1383.jpg?w=1200&ssl=1&quality=75"></div>
 
 1月2日傍晚，道翁桥交通枢纽区域车流量大，车辆往来频繁。图：段坚
 
@@ -310,13 +354,13 @@
 
 林园—大勒坊爱情谷旅游区（TTC World）总经理丁俊英表示，元旦假期第二天，旅游区接待游客超过6300人次，比2026年同期增加逾5倍。这也是2027年开年传来的喜讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fda-lat-dong-khach-1-1990.jpg&q=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/da-lat-dong-khach-1-1990.jpg"></div>
 
 游客在春香湖畔悠闲休憩。图片：段坚
 
 在古镇乐虚（春长—大勒坊）、达坦拉（Datanla）瀑布、大勒缆车（春香—大勒坊）、狗狗农场及大勒花卉高原（甘莉—大勒坊）等景点，均有数千名游客前来参观体验。在不少时段，游客须排长队等候使用各项服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fda-lat-dong-khach-2-7323.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/da-lat-dong-khach-2-7323.jpg?w=1200&ssl=1&quality=75"></div>
 
 爱情谷旅游区1月2日迎来大批游客。
 
@@ -330,7 +374,7 @@
 
 1月2日，越南公安部交通警察局表示，当天全国交通事故的三项主要指标均较2026年同期有所下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fanh-man-hinh-2027-01-01-luc-161552-3606png-5104.jpg&q=75"></div><p align="center"><em>1月2日，交通状况总体稳定。图：顺安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/anh-man-hinh-2027-01-01-luc-161552-3606png-5104.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月2日，交通状况总体稳定。图：顺安</em></p>
 
 据悉，全国共发生51起交通事故，造成26人死亡、30人受伤。与2026年同期相比，事故起数减少14起，死亡人数减少19人，受伤人数减少12人。
 
@@ -352,7 +396,7 @@
 
 *2027-01-02 19:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fanh-3719.jpg&q=75"></div><p align="center"><em>2027年1月2日，伊朗首都德黑兰，美国和以色列对伊朗多地发动大规模空袭后，一名遇难者遗体被从Shahid Kharrazi综合区抬出。图自AA/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/anh-3719.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，伊朗首都德黑兰，美国和以色列对伊朗多地发动大规模空袭后，一名遇难者遗体被从Shahid Kharrazi综合区抬出。图自AA/越通社</em></p>
 
 越通社河内 ——据伊朗媒体和国际消息，美国和以色列1月2日的空袭在伊朗一些地方造成伤亡。然而，德黑兰尚未公布死亡和受伤人数的完整统计。
 
@@ -368,7 +412,7 @@
 
 *2027-01-02 18:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hai-quan-khu-vuc-iii-dam-bao-hoat-dong-thong-suot-9256316-2595.jpg&q=75"></div><p align="center"><em>海防市Hateco国际港口。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hai-quan-khu-vuc-iii-dam-bao-hoat-dong-thong-suot-9256316-2595.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海防市Hateco国际港口。图自越通社</em></p>
 
 据越通社 报道，海防市继续成为越南全国吸引外商直接投资（FDI）的亮点，得益于该市坚定优先引进高质量项目，并确保行政审批流程顺畅、透明。一系列高科技、环境友好型项目投入运营，为这座港口城市迈入2027年进一步增强了内生动力。
 
@@ -400,7 +444,7 @@
 
 2027年1月2日，伊朗继续向以色列发射导弹，以回应美国和以色列的新一轮袭击。与此同时，约旦宣布拦截了从伊朗方向发射的导弹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-iran-keu-goi-cac-nuoc-trong-khu-vuc-khong-ho-tro-chien-dich-tan-cong-cua-my-va-israel-9259678-1309.jpg&q=75"></div><p align="center"><em>2027年1月2日，从伊朗发射、飞向以色列的导弹出现在特拉维夫市上空，以色列防空系统启动拦截行动。图：AA/越通社提供</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-iran-keu-goi-cac-nuoc-trong-khu-vuc-khong-ho-tro-chien-dich-tan-cong-cua-my-va-israel-9259678-1309.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，从伊朗发射、飞向以色列的导弹出现在特拉维夫市上空，以色列防空系统启动拦截行动。图：AA/越通社提供</em></p>
 
 1月2日，从伊朗发射、飞向以色列的导弹出现在特拉维夫市上空，以色列防空系统随即启动拦截行动。
 
@@ -432,27 +476,27 @@
 
 2027年新年伊始，数万名工人和工程师仍坚守岗位，在安江省富国特区各项服务于亚太经合组织（APEC）领导人会议周的工程项目工地上紧凑施工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259676-2140.jpg&q=75"></div><p align="center"><em>富国APEC会议与展览中心（右）及多功能表演馆（左）工程全景。图：越通社提供</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259676-2140.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国APEC会议与展览中心（右）及多功能表演馆（左）工程全景。图：越通社提供</em></p>
 
 在太阳集团（Sun Group）投资并承建的各个项目工地上，从富国国际机场、轻轨线路（LRT）到APEC会议中心，新年伊始便呈现紧张繁忙的施工景象。据太阳集团富国建设部门介绍，2027年元旦当天，已有超过1.8万名工人、工程师及管理人员同时进驻各重点工地。数千机械设和施工队伍已投入作业，维持富国岛南面APEC大型建设工地的施工运转。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-5624.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-5624.jpg?w=1200&ssl=1&quality=75"></div>
 
 劳动者在富国APEC大工场（安江省富国特区）施工。图：越通社提供
 
 太阳集团领导表示，新年第一天仍维持大规模施工队伍，不仅体现责任精神，也为工程建设营造“新春开工”的热烈氛围，激发工人的干劲与热情，为整个项目加快建设进度、实现突破奠定基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259680-1682.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259680-1682.jpg?w=1200&ssl=1&quality=75"></div>
 
 作为迎接2027年APEC国际代表团的主要门户，富国国际机场扩建项目施工现场一片繁忙，超过5850名工人正在现场作业。该项目由太阳集团投资，投资总额超过58万亿元。几乎所有工人和工程师都主动登记，选择在2027年元旦假期间留守工地继续施工。在航站楼内部，各施工班组使用升降设备安装装饰结构，并进行室内装修及技术系统完善工作。T2航站楼两大建筑亮点——曲线造型天花板和大面积玻璃幕墙，也正在逐步完工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259679-5766.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259679-5766.jpg?w=1200&ssl=1&quality=75"></div>
 
 工人在富国APEC大工场（安江省富国特区）施工。图：越通社提供
 
 新年伊始，工地灯火通明，施工班次接连不断，充分展现出各方加快推进2027年APEC配套项目建设的决心。在投资方、承包商及劳动者共同努力下，富国岛正集中资源完善基础设施体系，为2027年11月举行的重要对外活动做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fpotal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259677-9424.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-hang-chuc-nghin-nguoi-lao-dong-hang-say-tren-dai-cong-truong-apec-phu-quoc-dau-nam-moi-2027-9259677-9424.jpg?w=1200&ssl=1&quality=75"></div>
 
 工人在安江省富国特区的轻轨线路（LRT）工地施工。图：越通社提供
 
@@ -468,15 +512,15 @@
 
 据记者在新富永旺梦乐城（AEON Mall，位于新山二坊）、崛起Vincom购物中心（西贡坊）等大型购物中心、超市及其他购物场所观察，从清早，前来游玩、购物的客人已明显增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393jpg-5837.jpg&q=75"></div><p align="center"><em>客人在新富AEON Mall餐饮区排队等候。图：诗红</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393jpg-5837.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>客人在新富AEON Mall餐饮区排队等候。图：诗红</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-1jpg-9728.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-1jpg-9728.jpg?w=1200&ssl=1&quality=75"></div>
 
 新富AEON Mall的自动扶梯区和溜冰场客人众多。图：诗红
 
 购物中心内的美食区和餐厅在用餐高峰时段经常座无虚席。不少食客要提前预订，或排队等候30分钟至近1小时才能入座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-2jpg-9754.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-tai-khu-vuc-an-uong-o-aeon-mall-7393-2jpg-9754.jpg?w=1200&ssl=1&quality=75"></div>
 
 新富AEON Mall餐饮区人潮拥挤。图：诗红
 
@@ -486,19 +530,19 @@
 
 来自兴安省的阮文云表示，游客来到遗迹区可以通过3D影片、电子沙盘参观“1961至1972年解放区”，以及体验各项传统手工艺活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Ftham-quan-cu-chi-2125jpg-2339.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/tham-quan-cu-chi-2125jpg-2339.jpg?w=1200&ssl=1&quality=75"></div>
 
 游客参观古芝地道历史遗迹区。图：明心
 
 除了历史价值，古芝还提供多种娱乐活动，如高空滑索、水上游戏、动物园、露营、河畔民宿住宿及品尝当地美食。阮文云表示：“历史、文化与生态相结合，形成了这个旅游目的地独有的吸引力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fsoi-tien-21-1040jpg-6195.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/soi-tien-21-1040jpg-6195.jpg?w=1200&ssl=1&quality=75"></div>
 
 游客在2027年新年期间参观仙泉文化旅游区。图：亲爱
 
 在元旦假期间，估计过去两天前往仙泉文化旅游区游玩的游客人数较平日大幅增加。园区已更新多个高速游乐设施群、综合娱乐区，并升级户外表演节目等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_02%2Fkhach-xep-hang-mua-ve-tai-thao-cam-vien-9870jpg-1743.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/khach-xep-hang-mua-ve-tai-thao-cam-vien-9870jpg-1743.jpg?w=1200&ssl=1&quality=75"></div>
 
 游客在西贡动物园排队购票。图：廷裕
 
@@ -518,11 +562,11 @@
 
 此前，1月1日晚上11时35分左右，接到KH 91580 TS号渔船在船柴岛西南方向5海里处海域捕捞作业时起火的报讯后，8001号海警船立即与职能力量配合展开搜寻和救援工作。渔船上16名船员全部安全获救。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fmo-lung-2939jpg-178.jpg&q=75"></div><p align="center"><em>紧急营救遇险渔民。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/mo-lung-2939jpg-178.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紧急营救遇险渔民。</em></p>
 
 据初步消息，火势最初从机舱内燃起，随后迅速蔓延至船上其他区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fkiem-tra-suc-khoe-cho-cac-ngu-dan-4843jpg-1972.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/kiem-tra-suc-khoe-cho-cac-ngu-dan-4843jpg-1972.jpg?w=1200&ssl=1&quality=75"></div>
 
 军医组为渔民检查健康状况。
 
@@ -542,7 +586,7 @@
 
 具体而言，北部和中部北面地区天气寒冷。预计从1月2日夜间起，北部丘陵及山区将出现严寒，部分地方出现寒冷。广治省至顺化市区域夜间和清晨天气寒冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fdu-bao-thoi-tiet-11-12-ha-noi-ret-muot-them-vai-ngay-truoc-khi-tang-nhiet-1-qozojpg-7387.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/du-bao-thoi-tiet-11-12-ha-noi-ret-muot-them-vai-ngay-truoc-khi-tang-nhiet-1-qozojpg-7387.jpg?w=1200&ssl=1&quality=75"></div>
 
 在这股冷空气中，北部地区最低气温普遍为11至14摄氏度，山区有地方低于8摄氏度；中部北面地区普遍为13至16摄氏度；广治省至顺化市区域普遍为17至20摄氏度。河内市无雨，但天气寒冷。
 
@@ -550,7 +594,7 @@
 
 南部气象水文台也表示，周末南部地区以晴天为主。中午和下午阳光强度有所增强。南部东区部分地方，如西宁省、同奈市以及胡志明市北面地区，可能出现高温天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fyqdxlbjwq%2F2027_01_02%2Fimg-5425-8463jpeg-8376-639.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/img-5425-8463jpeg-8376-639.jpg?w=1200&ssl=1&quality=75"></div>
 
 河内市无雨，有轻雾和云雾。预报今晚和明天天气寒冷，气温为15至16摄氏度。图：福厚
 
@@ -576,7 +620,7 @@
 
 据观察，在春和坊、盘棋坊、头顿坊、三胜坊等地，多家餐馆和面包店每份餐食涨价3000至5000元；部分化妆品店也宣布根据新的进货价格调整售价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2Fimg-0119-2009.jpeg&q=75"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0119-2009.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
 
 对于建房或装修的居民来说，税费差额更加明显。西宁省环草乡建筑承包商吴军云分析，一栋临街房屋的主体工程及材料总费用约10亿元，过去按8%税率缴税为8000万元，如今税率升至10%，税款增至1亿元，额外增加2000万元。此外，沙石、水泥的运输费用也随车次上涨，迫使不少家庭削减工程项目或推迟施工计划。
 
@@ -718,40 +762,6 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
-### 2027年丁未春节阮惠花街：展现城市发展新貌
-
-*2027-01-01 15:18｜更新：2027-01-01 16:42｜清协*
-
-2027年丁未春节胡志明市花街（阮惠花街）迎来第24届，在艺术创作理念上呈现诸多新意，通过彰显传统手工艺村文化遗产，展现一座充满活力、现代化且富有人情味的城市发展愿景。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0082-5275.jpeg&q=75"></div><p align="center"><em>Van_hoa</em></p>
-
-2027年胡志明市花街夜景设计配景图。组委会供图
-
-以“新运绽放·福临万户”为主题，花街的每一处大型及小型景观，都将共同讲述城市在新时代的发展面貌与特色。
-
-今年，花街在吉祥物造型设计理念上有所创新。设计师不再单纯着眼于东方文化中动物的外在美，而是选取山羊的两大特性——群体性与适应能力，传达城市的发展历程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0083-7619.jpeg&q=75"></div>
-
-胡志明市花街2027年丁未春节迎春山羊吉祥物设计配景图。组委会供图
-
-其中一大亮点，是将传统手工艺村的文化特色融入当代艺术造型。
-
-富平灯笼村的特色，通过红、黄、橙等鲜艳色彩的吉祥物造型呈现。𦰡蓧陶瓷工艺则以泥土之美、陶瓷纹饰及冰裂纹釉面展现。富和东米纸村的文化特色，则通过纸浆塑形材料及模拟传统米纸晾晒竹帘的图案融入艺术空间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0084-4692.jpeg&q=75"></div>
-
-2027年胡志明市花街夜景设计配景图。组委会供图
-
-此外，以福海渔村为灵感设计的帆船景观，将设置在不同高度的空间，并采用透光材料，重现船队扬帆出海的景象，寄托胡志明市迈向海洋超级都市的发展愿景。
-
-“情义胡志明市”小景观及“情义燕子——汇聚爱心，点亮城市”活动，也是本届花街的一大人文亮点。游客可通过扫描二维码参与慈善捐助，以实际行动传递爱心，弘扬互助互爱的精神。
-
-標籤：阮惠花街、丁未春节、胡志明市、春节花街、富平灯笼、𦰡蓧陶瓷、富和东米纸、福海渔村、传统手工艺、城市景观
-
-
----
 ### 中东冲突再度升级 越南2027年经济面临风险
 
 *2027-01-02 16:01｜香水/越通社综合*
@@ -831,34 +841,6 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 迄今，伊斯勒已试潜100多次，其中一次持续41分钟。这位76岁的科学家拥有20多年水下洞穴探险经历，目前正在寻求资助，以前往热带海域与座头鲸一同畅游。据New Atlas报道，这项发明为人们观察水下世界，同时能够最大限度地减少对自然栖息环境的干扰。
 
 標籤：呼吸装置、潜水员、瑞士科学家、水下呼吸装置、海洋生物、二氧化碳、吸收过滤器、气体、气泡、潜水时间
-
-
----
-### 丐密-氏槐港区迎来2027年首批"冲年喜"大型集装箱船
-
-*2027-01-02 12:31｜成辉*
-
-2027年新年伊始，胡志明市丐密-氏槐港区的深水港接连迎来大型集装箱船靠港“冲年喜”，为繁忙的航运之年拉开序幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fcang-quoc-te-sai-gon-ssa-chao-don-zim-mount-vinson-chuyen-tau-container-mo-man-nam-moi-8136.jpg&q=75"></div><p align="center"><em>西贡—SSA国际港迎来新年首艘集装箱船ZIM MOUNT VINSON号。图：成辉</em></p>
-
-2027年元旦当天，西贡—SSA国际港（SSIT）迎来了集装箱船ZIM MOUNT VINSON号。
-
-这是一艘使用液化天然气（LNG）绿色燃料的新一代大型母船，船长366米，载箱量达1万5124标准箱（TEU）。该船属于ZXB/EMERALD服务航线，这艘船延续了连接越南同美国东岸地区直接通商的海上航程。
-
-新年首日即迎来大型母船，有助于肯定SSIT港在接纳大型绿色船舶方面的运营能力和服务质量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fboc-xep-container-len-xuong-tau-zim-mount-vinson-tai-cang-ssit-trong-ngay-dau-nam-3222.jpg&q=75"></div>
-
-新年首日，在SSIT港装卸ZIM MOUNT VINSON号货轮上的集装箱。图：成辉
-
-与此同时，新港—丐密国际港（TCIT）迎来两艘集装箱船，开启2027年的吞吐作业。
-
-具体而言，KYOTO EXPRESS 2530E号货轮（HLC公司，运营AA7航线）船长335.47米，载重吨位为10万3890吨，于2026年12月31日上午7时30分靠港，并于2027年1月1日凌晨3时离港，装卸量达2412个集装箱，相当于约4284标准箱（TEU）。
-
-随后，ZEAL LUMOS 019E号货轮（ONE船公司，运营EC3航线）船长366米，载重吨位为15万8097吨，于2026年12月31日晚上7时30分靠泊，预计于2027年1月2日上午10时离港，进出口装卸量达5293个集装箱，相当于9529标准箱（TEU）。
-
-標籤：丐密-氏槐港区、深水港、集装箱船、西贡—SSA国际港、新港—丐密国际港、ZIM MOUNT VINSON号、液化天然气、绿色燃料、标准箱、装卸作业
 
 
 ---
@@ -1474,7 +1456,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -1486,7 +1468,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=1200&ssl=1&quality=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
@@ -1500,7 +1482,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_30%2F2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg&q=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
 
 继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
 
@@ -1524,7 +1506,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -1546,7 +1528,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 据越通社报道，在世界各地喜迎2027新年的氛围中，广义省昆普隆乡的莫南族（Mơ Nâm，色当族的一个支系）以悠扬的铜锣声、欢快的爽舞（Xoang）和动听的莫南族民歌等富有民族文化特色的方式迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0108-14.jpeg&q=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0108-14.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>莫南人在广义省森林间喜迎2027新年。图自越通社</em></p>
 
 早在12月31日晚，昆普隆乡的莫南族同胞便纷纷汇聚于东长山美食文化空间。在松林掩映下，伴着微凉的夜风，乡亲们共同欣赏了由昆普隆乡人委会举办的“迎接2027新年”文艺表演。
 
@@ -1554,7 +1536,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 昆普隆乡居民阿稳说：“当地居民都十分兴奋，还专门献上了一场铜锣表演。大家盼望2027年平安幸福，家家户户丰衣足食，山地庄稼喜获丰收。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0109-7283.jpeg&q=75"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0109-7283.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
 
 莫南人以悠扬的铜锣声、欢快的爽舞以及动听的莫南民歌等富有民族文化特色的方式迎接新年。图自越通社
 
@@ -1576,7 +1558,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 阮氏凤（证件姓名：Nguyễn Thị Phượng），40岁，与家人居住在永隆省（原茶荣省）小芹乡孝忠邑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fzdjwptrnw%2F2026_12_29%2Fimg-6863-1152.jpeg&q=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/zdjwptrnw/2026_12_29/img-6863-1152.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阮氏凤（右）与年迈体弱的父母。求助者供图</em></p>
 
 早在2022年3月之前，阮氏凤已患上子宫癌，但当时并不知情，只在当地诊所服药治疗。直到2022年3月，她突然出现腹痛及呼吸困难等症状，病情急剧恶化。当地诊所随即建议她转往芹苴市医院接受治疗。经过紧急抢救及检查，确诊为子宫癌，医生随即为她进行手术。
 
@@ -1610,7 +1592,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 自2026年12月21日至2026年12月25日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给阮氏波 : 许福麟 200万元；郭燕银、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆、 梁普自 各 50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi、李文丽、Kitty-定慧(回向已故先姐)、Thái Minh Hưng 30万元；陈坚强、宗惠琼、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；福名氏 (编号999)、迥向已故父母 各15 万元；标哥、福名氏 (编号1002)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、锺秀娴、陈宅 各10万元；合共1110万元。
 
@@ -1656,21 +1638,21 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 此次活动主要关怀当地孤寡老人、残疾人士及贫困家庭，共派发160份爱心礼物，每份包括日常必需品及各类食品，总价值达9000万元。同时，活动还安排中午爱心餐，让受惠者感受到社会的温暖与新年的喜庆气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075167-6169.jpg&q=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075167-6169.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
 
 堤岸坊越南祖国阵线委员会主席武明哲表示，感谢华人方济各（圣心）教堂积极配合坊开展关爱贫困户活动，充分体现华人团体热心公益、关怀社区的精神。此次活动不仅为弱势群体送上物质上的帮助，也让他们感受到社会各界的关爱与温暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075168-3496.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075168-3496.jpg?w=1200&ssl=1&quality=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075170-8252.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075170-8252.jpg?w=1200&ssl=1&quality=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图：心雨
 
 现场气氛温馨热闹，个个笑逐颜开，充分感受到社会各界的关爱与新年的喜庆气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_26%2F1000075169-3241.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_26/1000075169-3241.jpg?w=1200&ssl=1&quality=75"></div>
 
 老人们中午爱心餐。
 
@@ -1686,13 +1668,13 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 富国是多个民族群体共同生活的地方，形成了丰富多样的文化生活，在语言、服饰、风俗习惯和信仰等方面各具特色。其中，与海洋密切相连的居民文化尤为突出，反映了当地居民的劳动历程以及适应海岛自然环境的过程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fphuqoc-4-2946.jpg&q=75"></div><p align="center"><em>“珍珠岛”富国。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/phuqoc-4-2946.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“珍珠岛”富国。图自越通社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fngu-dan-phu-quoc-6746.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/ngu-dan-phu-quoc-6746.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fngudanphuquoc-8771.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/ngudanphuquoc-8771.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fngu-dan-phu-quoc-7445-4691.jpg&q=75"></div><p align="center"><em>捕鱼和海产养殖是富国居民的生计方式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/ngu-dan-phu-quoc-7445-4691.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>捕鱼和海产养殖是富国居民的生计方式。图自越通社</em></p>
 
 世世代代以来，捕鱼和水产养殖一直是富国居民熟悉的生计方式。与海洋风浪相伴的生活，塑造了当地居民豁达、重情义、热情好客的性格。大海不仅为人们提供生计来源，也深深融入社区的精神生活和信仰之中。世代延续的节庆和仪式，既表达了对祖先的敬意，也寄托着人们对出海平安、海面风平浪静以及生活富足的美好愿望。
 
@@ -1700,11 +1682,11 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 根据民间观念，鲸鱼是渔民信仰中的神圣象征。相传，出海远洋捕鱼的人们遇到风暴时，鲸鱼常会出现并救助他们。基于这种信念，鲸鱼崇拜习俗逐渐形成，并延续至今，成为沿海居民，尤其是富国渔民文化生活的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1phu-quoc-4228.jpg&q=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 5</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1phu-quoc-4228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 5</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-phu-quoc-1991.jpg&q=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 7</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-phu-quoc-1991.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 7</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-phu-quoc-5758.jpg&q=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 8</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-phu-quoc-5758.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 8</em></p>
 
 富国渔民信仰生活中具有代表性的节庆是求鱼节，又称迎翁节，通常于每年农历八月中旬举行。图：越通社
 
@@ -1714,17 +1696,17 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 此外，富国还有许多具有历史和精神信仰意义的文化活动。每年在民族英雄阮忠直祠举行的阮忠直节，是当地居民缅怀和感念其功绩的机会，同时也教育年轻一代传承爱国传统，增强维护海岛主权的意识。丁岑节于农历十月十五日至十六日举行，通过各种仪式尊崇玉娘娘及庇护渔民的诸神，祈求风调雨顺、大海平静。而赛船节通常在4月30日前后举行，展现团结精神，为社区营造热烈欢快的氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyentrungtruc-5565-1294.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyentrungtruc-5565-1294.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-4698-9041.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-4698-9041.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-2457-5563.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-2457-5563.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyentrungtruc-3470.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyentrungtruc-3470.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-7021-3362.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-7021-3362.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-3112.jpg&q=75"></div><p align="center"><em>民族英雄阮忠直传统庙会。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-3112.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民族英雄阮忠直传统庙会。图：越通社</em></p>
 
 每个节庆都有自己的特色，但都反映了富国居民丰富的精神生活、对先辈的感恩之情以及对海岛的热爱。这些文化活动赋予这片土地深厚的文化内涵，使其魅力不仅来自自然景观，也来自社区世代守护的传统价值。
 
@@ -1732,17 +1714,17 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 提到富国，人们自然会想到传统鱼露制作业。这一产品与珍珠岛的声誉密不可分。经过200多年的形成与发展，富国鱼露凭借精细的手工生产工艺和独特风味赢得了声誉。新鲜凤尾鱼和天然盐经过12至15个月的腌制发酵，制成具有独特色泽、香气和浓郁口感的产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmam-phuquoc-1082-9770.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmam-phuquoc-1082-9770.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmam-phuquoc-6515.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmam-phuquoc-6515.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocman-phu-quoc-5323.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocman-phu-quoc-5323.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmamphuquoc-3286.jpg&q=75"></div><p align="center"><em>富国黄科（Huỳnh Khoa）45度蛋白含量传统鱼露达到国家级五星级“一乡一品”产品标准。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmamphuquoc-3286.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国黄科（Huỳnh Khoa）45度蛋白含量传统鱼露达到国家级五星级“一乡一品”产品标准。图：越通社</em></p>
 
 鱼露制作业不仅创造经济价值，也保存了世代相传的生产经验。这一传统行业的价值通过一系列重要里程碑得到认可：2012年，富国鱼露成为越南和东盟首个获得欧盟（EU）地理标志保护（PGI）的产品；2021年，“富国鱼露制作技艺”被列为国家级非物质文化遗产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmam-phu-quoc-3067.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmam-phu-quoc-3067.jpg?w=1200&ssl=1&quality=75"></div>
 
 富国鱼露制作业形成并发展已有200多年历史，并于2021年被列为国家级非物质文化遗产。图：越通社
 
@@ -1758,7 +1740,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 传统节庆和历史悠久的手工艺村是构成富国海岛文化特色的重要元素。如果说节庆反映了信仰、道德观念和社区凝聚力，那么传统手工艺村则保存了劳动生产经验以及当地特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Ftt-vn-diem-den-ruby-9508.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/tt-vn-diem-den-ruby-9508.jpg?w=1200&ssl=1&quality=75"></div>
 
 将文化价值融入旅游活动，使游客不仅能够观光、休闲度假，还有机会了解当地风俗和信仰，体验居民的日常生活。从参加节庆活动，到参观鱼露酿造作坊、珍珠养殖场或传统胡椒园，每一种体验都让珍珠岛之旅更加丰富多彩。
 
@@ -1766,7 +1748,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 富国的独特魅力不仅体现在碧蓝的海水、美丽的沙滩和自然风光中，也体现在信仰、节庆以及世代伴随当地居民发展的传统行业之中。正是这些价值赋予珍珠岛深厚的文化内涵，使富国不仅作为休闲度假胜地为人们所熟知，也成为一片具有鲜明海岛文化特色的土地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fphuquoc-2078.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/phuquoc-2078.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：传统节庆、手工艺村、富国海岛、文化特色、鱼露、珍珠养殖、珍珠首饰加工、胡椒王国、民族英雄、阮忠直
 
@@ -1778,7 +1760,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 据越通社报道，在全球旅游业增长放缓的背景下，越南继续跻身全球国际游客增长最快的目的地行列。加之在多项国际奖项中斩获权威荣誉，这些成果正为越南旅游业扩大合作、吸引投资及开拓潜在客源市场创造更多优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0100-944.jpeg&q=75"></div><p align="center"><em>游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0100-944.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社</em></p>
 
 据越南国家旅游局统计，2026年，全国预计接待国际游客2400万人次，同比增长13.2%；国内游客1.52亿人次，同比增长9.4%；旅游总收入预计达1125万亿元，同比增长12.5%。越南被联合国旅游组织评为全球国际游客增速最高的国家之一。
 
@@ -1788,7 +1770,7 @@ Hydrophilis重约10公斤，由一个小型气瓶和贴合身体的玻璃纤维�
 
 与此同时，越南旅游业竞争力持续提升。根据世界经济论坛（WEF）发布的2026年《旅游业发展指数》（TTDI），越南在110个经济体中排名第52位，较2024年评估期上升7位，得分为4.15分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0101-7157.jpeg&q=75"></div><p align="center"><em>Du_lich</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0101-7157.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Du_lich</em></p>
 
 夕阳西下映照在接吻桥上的壮丽景象，已成为富国岛的“宣传大使”，为富国岛增光添彩。图自越通社
 
@@ -1978,7 +1960,7 @@ quangcaohoavan09@gmail.com;
 
 针对有关美国和以色列据称于1月2日对伊朗发动军事行动的消息，德黑兰、卡拉季、库姆和马什哈德等地接连传出爆炸声。1月2日中午，越南国家航空公司（Vietnam Airlines）代表在接受越通社记者采访时表示，目前该公司飞往欧洲的航班正常运营，未受冲突地区影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fpotal-san-bay-noi-bai-dong-nghet-nguoi-chieu-mung-5-tet-8600715-2-8888.jpeg&q=75"></div><p align="center"><em>内牌机场的飞机。图：国庆／越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-san-bay-noi-bai-dong-nghet-nguoi-chieu-mung-5-tet-8600715-2-8888.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>内牌机场的飞机。图：国庆／越通社</em></p>
 
 除了越南国家航空公司之外，越捷航空（Vietjet）、太阳富国航空（Sun PhuQuoc Airways）、VietPhoenixAir、越竹航空（Bamboo Airways）等其他越南航空公司，目前均未运营途经以色列和伊朗领空的航线。
 
@@ -2318,7 +2300,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 当地时间2027年1月1日零时（越南时间上午7时），随着午夜钟声敲响，英国与葡萄牙、爱尔兰、西班牙、冰岛等国一同正式迈入2027年。截至此时，全球已有超过150个国家和地区先后迎来了新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-05-07-118-4600.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-05-07-118-4600.png?w=1200&ssl=1&quality=75"></div>
 
 在英国首都伦敦，约10万名民众涌上泰晤士河两岸，共同观赏了一场持续12分钟的跨年烟花表演。组织方表示，这是欧洲规模最大的年度烟花盛典。
 
@@ -2394,7 +2376,7 @@ TS Lombard经济学家达里奥·珀金斯认为，如果人工智能热潮演�
 
 在除夕跨年之际（即越南时间22时），日本各地的寺庙都会按照佛教传统敲响108下钟声，回荡全国，以此驱散邪祟，寄托对平安与幸福生活的期盼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-06-04-346-705.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-21-06-04-346-705.png?w=1200&ssl=1&quality=75"></div>
 
 大批日本民众涌向首都东京的明治神宫，为自己和家人祈求健康、幸福与财运。日本迎接2027年新年的实况，焦点是位于京都的佛教寺院知恩院传统的除夕之钟（Joya no kane）仪式，同时涵盖东京的跨年倒计时活动。
 
@@ -3165,3 +3147,31 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 胡志明市人委会主席黎国峰向青年征集良策，共解城市四大难题
 
 標籤：2027跨年倒计、烟花盛典
+
+
+---
+### 为在广治省牺牲的40名烈士遗骸举行追悼及安葬仪式
+
+*2026-12-31 18:00｜文胜*
+
+12月31日上午，广治省兆丰乡党部、人民议会、人委会和越南祖国阵线委员会在兆丰烈士陵园举行40具烈士遗骸吊唁、追悼并安葬仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1-7880.jpg&q=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
+
+这些遗骸是广治省军事指挥部第二烈士遗骸搜与寻归集队的干部、战士在开展“推进寻找、归集和确认烈士遗骸500个昼夜战役”第二阶段期间寻获并归集。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F2-9434.jpg&q=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
+
+送别英雄烈士前往兆丰烈士陵园安息。
+
+兆丰乡人委会副主席陶氏明红在仪式上致悼词时强调，近期烈士遗骸搜寻与归集工作得到了地方党委、政府、历史见证者和民众的积极配合与辅助，同时也离不开第二烈士遗骸搜寻与归集队干部、战士的努力。每一具被寻获的烈士遗骸，都代表着一段人生、一个命运，以及一段为祖国英勇牺牲的故事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F3-9318.jpg&q=75"></div>
+
+广治省领导送别各位英雄烈士前往兆丰烈士陵园安息。
+
+陶氏明红副主席表示，地方将继续与各机关、单位配合，加大搜寻归集工作力度，确认尚缺乏信息的烈士遗骸身份；关心和照顾烈士、荣军、病兵家庭以及革命有功者的生活。
+
+追悼仪式结束后，40具烈士遗骸被安葬在兆丰烈士陵园。
+
+標籤：烈士遗骸、兆丰烈士陵园、广治省军事指挥部、烈士遗骸搜寻队、烈士遗骸身份、英雄烈士、革命有功者、吊唁、追悼并安葬仪式
