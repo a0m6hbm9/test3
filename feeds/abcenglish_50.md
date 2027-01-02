@@ -6,7 +6,6 @@ US President Donald Trump says the Supreme Leader of Iran and the head of the Is
 
 標籤：Unrest, Conflict and War、World Politics
 
-
 ---
 ### Cummins fronts sandpaper forum as CEO says saga has taken a toll on players
 
@@ -15,7 +14,6 @@ US President Donald Trump says the Supreme Leader of Iran and the head of the Is
 Cricket Australia boss Todd Greenberg has conceded the renewed ball-tampering furore would have taken a toll on players, with Pat Cummins having now fronted the sport's truth forum.
 
 標籤：Cricket、Sport
-
 
 ---
 ### Trump delivered a lethal message to Iran in defiance of new Congress
@@ -26,7 +24,6 @@ The global scepticism about what is driving Donald Trump's international actions
 
 標籤：War、World Politics
 
-
 ---
 ### Sydney rock oyster has new competition in Queensland
 
@@ -35,7 +32,6 @@ The global scepticism about what is driving Donald Trump's international actions
 Queensland has found an alternative to the Sydney rock oyster -- a native species that loves the heat.
 
 標籤：Food and Drink、Climate Change、Small Businesses、Hospitality Industry、Fishing and Aquaculture Industry
-
 
 ---
 ### Union boss outraged at 'appalling' rush to condemn police over death in custody
@@ -46,7 +42,6 @@ The president of the Police Association of SA has released a statement defending
 
 標籤：Black Deaths In Custody、Police
 
-
 ---
 ### Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87
 
@@ -55,7 +50,6 @@ The president of the Police Association of SA has released a statement defending
 John Nicholls, the Australian Football Hall of Fame Legend who was widely regarded as one of the most skilful and brilliant players in the game's history, has died at the age of 87.
 
 標籤：AFL、Sport、Australian Rules Football
-
 
 ---
 ### Alleged New Year's assault victim wakes from coma
@@ -66,7 +60,6 @@ A man who was allegedly punched in the head in the early hours of New Year's Day
 
 標籤：Assault
 
-
 ---
 ### Community in shock, arrest video released after woman killed in random attack
 
@@ -75,7 +68,6 @@ A man who was allegedly punched in the head in the early hours of New Year's Day
 A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.
 
 標籤：Crime、Police、Homicide、Assault
-
 
 ---
 ### NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve
@@ -86,7 +78,6 @@ The wellbeing of players, coaches and referees, following an abusive moment in t
 
 標籤：Basketball、Sport
 
-
 ---
 ### Data centre satellites are shaping up to be the next space race
 
@@ -95,7 +86,6 @@ The wellbeing of players, coaches and referees, following an abusive moment in t
 As tech companies face increasing pushback on building data centres on land, they are looking to space for the solution: orbital data centres.
 
 標籤：AI、Space、Technology
-
 
 ---
 ### Carlton and AFL pay tribute to legend John Nicholls
@@ -106,7 +96,6 @@ Legendary Carlton footballer John Nicholls, labelled by the club as its greatest
 
 標籤：AFL、Sport、Australian Rules Football
 
-
 ---
 ### What we know about the latest US-Israel strikes against Iran
 
@@ -115,7 +104,6 @@ Legendary Carlton footballer John Nicholls, labelled by the club as its greatest
 The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.
 
 標籤：Unrest, Conflict and War、World Politics
-
 
 ---
 ### Tourists enjoy 'old school luxury' when fuelling up
@@ -126,7 +114,6 @@ Once part-and-parcel of fuelling up, a full driveway service station is now hard
 
 標籤：History、Human Interest
 
-
 ---
 ### Man charged with murdering woman at Adelaide unit
 
@@ -135,7 +122,6 @@ Once part-and-parcel of fuelling up, a full driveway service station is now hard
 Police say a man has been arrested and charged with murder after a domestic incident in the early hours of Saturday morning.
 
 標籤：Police
-
 
 ---
 ### Sport steeped in tradition makes bid to feature at Brisbane Olympics
@@ -146,7 +132,6 @@ Western Australian Adriana Della Franca has competed in horseback archery around
 
 標籤：Sport、Olympic Games、Archery、Equestrian
 
-
 ---
 ### Perth hits 44C as summer showcases extremes of life in Western Australia
 
@@ -155,7 +140,6 @@ Western Australian Adriana Della Franca has competed in horseback archery around
 The city swelters through its hottest day of summer so far after December wasted little time reminding Western Australians just how intense the season can be — with our readers' photographs telling the story.
 
 標籤：Weather、Photography
-
 
 ---
 ### Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'
@@ -166,7 +150,6 @@ Iranian news sources say explosions have been heard in Iran's capital, Tehran, a
 
 標籤：Unrest, Conflict and War、World Politics
 
-
 ---
 ### These kelpies and their owners are training for success
 
@@ -175,7 +158,6 @@ Iranian news sources say explosions have been heard in Iran's capital, Tehran, a
 On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.
 
 標籤：Livestock Farming、Dogs
-
 
 ---
 ### Fake reviews can sound more human than human. Here's how to spot them
@@ -186,7 +168,6 @@ Generative AI models can produce persuasive reviews in seconds. They can add ent
 
 標籤：Internet Culture、Science and Technology、Internet
 
-
 ---
 ### Alcaraz 'feeling ready' to defend Australian Open crown
 
@@ -195,7 +176,6 @@ Generative AI models can produce persuasive reviews in seconds. They can add ent
 Carlos Alcaraz plays down concerns over a right-knee ailment and believes his Australian Open defence is right on course.
 
 標籤：Tennis、Sport
-
 
 ---
 ### UK enacts groundbreaking law to create smoke-free generation
@@ -206,7 +186,6 @@ The UK has rung in the new year with a law to snuff out smoking for an entire ge
 
 標籤：Smoking、Health Policy
 
-
 ---
 ### Why Adelaide 36ers' shock coaching call is paying dividends
 
@@ -215,7 +194,6 @@ The UK has rung in the new year with a law to snuff out smoking for an entire ge
 Adelaide has managed four wins from four under new coach Marko Marinović. With 11 games left, the 36ers are in a race against the clock to prove sacking Trevor Gleeson was the right call.
 
 標籤：NBL、Basketball、Sports Coaching
-
 
 ---
 ### The unlikely pair of friends with a passion for pigeons
@@ -226,7 +204,6 @@ While the number of pigeon fanciers is dwindling across the nation, two unlikely
 
 標籤：Birds、Human Interest、Lifestyle and Leisure、Hobbies
 
-
 ---
 ### Dual tropical systems form near Queensland as weekend storms expected
 
@@ -235,7 +212,6 @@ While the number of pigeon fanciers is dwindling across the nation, two unlikely
 Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday.
 
 標籤：Weather、Public Emergencies
-
 
 ---
 ### Orchestra mentoring program helping aspiring soloist 'realise her dream'

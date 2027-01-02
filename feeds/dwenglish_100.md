@@ -6,7 +6,6 @@ Germany's auto industry forecast a 31% rise in electric car registrations in 202
 
 標籤：News
 
-
 ---
 ### From asylum rules to citizenship: How Europe has changed for migrants
 
@@ -15,7 +14,6 @@ Germany's auto industry forecast a 31% rise in electric car registrations in 202
 Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.
 
 標籤：World
-
 
 ---
 ### India news: Modi calls for de-escalation amid renewed Iran war
@@ -26,7 +24,6 @@ PM Narendra Modi called for restrain as a conflict in the Middle East could rais
 
 標籤：News
 
-
 ---
 ### US, Israel launch new strikes on Iran
 
@@ -35,7 +32,6 @@ PM Narendra Modi called for restrain as a conflict in the Middle East could rais
 Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.
 
 標籤：News
-
 
 ---
 ### US, Israel launch strikes on Iran, Trump and Israeli military say
@@ -46,7 +42,6 @@ Blasts have been reported in Iran's capital and second-largest city. The explosi
 
 標籤：News
 
-
 ---
 ### Severe storm washes out New Year celebrations across California
 
@@ -55,7 +50,6 @@ Blasts have been reported in Iran's capital and second-largest city. The explosi
 A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.
 
 標籤：News
-
 
 ---
 ### Cuba marks revolution anniversary amid questions over US strikes
@@ -66,7 +60,6 @@ Cuban officials said a US-struck facility made drones for defense. A US intellig
 
 標籤：News
 
-
 ---
 ### Storm Eric disrupts New Year travel, cuts power across France
 
@@ -75,7 +68,6 @@ Cuban officials said a US-struck facility made drones for defense. A US intellig
 Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.
 
 標籤：News
-
 
 ---
 ### Murder of 9-year-old Roma girl shocks Hungary
@@ -86,7 +78,6 @@ The murder of a Roma girl in Hungary has brought back memories of a previous ser
 
 標籤：World
 
-
 ---
 ### UN peacekeepers begin withdrawal from Lebanon amid security tensions
 
@@ -95,7 +86,6 @@ The murder of a Roma girl in Hungary has brought back memories of a previous ser
 The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an abrupt security transition.
 
 標籤：News
-
 
 ---
 ### Pope Leo calls for peace and salvation in New Year's message
@@ -106,7 +96,6 @@ The first US pope said neither "the worship of power" nor accelerating technolog
 
 標籤：News
 
-
 ---
 ### Europe's crucial elections: What to expect in 2027
 
@@ -115,7 +104,6 @@ The first US pope said neither "the worship of power" nor accelerating technolog
 Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?
 
 標籤：World
-
 
 ---
 ### Family killed as Israeli strikes on Gaza continue
@@ -126,7 +114,6 @@ Israeli strikes killed at least 14 people in Gaza, including seven from one fami
 
 標籤：News
 
-
 ---
 ### Can Japan break China's grip on rare earths?
 
@@ -135,7 +122,6 @@ Israeli strikes killed at least 14 people in Gaza, including seven from one fami
 With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.
 
 標籤：World
-
 
 ---
 ### New Year's Eve: How the world ushered in 2027
@@ -146,7 +132,6 @@ From the Pacific islands to New York's Times Square, people around the world bid
 
 標籤：News
 
-
 ---
 ### Switzerland remembers Crans-Montana bar fire victims 1 year on
 
@@ -155,7 +140,6 @@ From the Pacific islands to New York's Times Square, people around the world bid
 The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.
 
 標籤：News
-
 
 ---
 ### US raises tariffs on Canadian vehicles, auto parts
@@ -166,7 +150,6 @@ Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, sa
 
 標籤：News
 
-
 ---
 ### Trump revives anti-communist Cold War law
 
@@ -175,7 +158,6 @@ Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, sa
 US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.
 
 標籤：News
-
 
 ---
 ### Turkey: LGBTQ+ community under pressure expects worse in 2027
@@ -186,7 +168,6 @@ This year has been tough for Turkey's LGBTQ+ people. Activists fear the situatio
 
 標籤：World
 
-
 ---
 ### Germany's foreign policy bets on Ukraine and new alliances
 
@@ -195,7 +176,6 @@ This year has been tough for Turkey's LGBTQ+ people. Activists fear the situatio
 Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.
 
 標籤：Germany
-
 
 ---
 ### The world celebrates Beethoven's bicentennial
@@ -206,7 +186,6 @@ The bicentennial of Beethoven's passing will be marked by extraordinary concerts
 
 標籤：Culture
 
-
 ---
 ### Why the synthesizer is the 2027 Instrument of the Year
 
@@ -215,7 +194,6 @@ The bicentennial of Beethoven's passing will be marked by extraordinary concerts
 The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.
 
 標籤：Culture
-
 
 ---
 ### Germany's Bundeswehr races to rearm — but at what cost?
@@ -226,7 +204,6 @@ Germany's armed forces will have more money than ever in 2027. But the record bu
 
 標籤：Germany
 
-
 ---
 ### Ban on Czech beer? Government looks to restrict alcohol sales
 
@@ -235,7 +212,6 @@ Germany's armed forces will have more money than ever in 2027. But the record bu
 Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees.
 
 標籤：World
-
 
 ---
 ### Less sugar at an early age reduces risk of cancer
@@ -246,7 +222,6 @@ It's worth reducing sugar intake during pregnancy and feeding your infant only s
 
 標籤：Science
 
-
 ---
 ### Germany 2027: A fateful year for Chancellor Merz?
 
@@ -255,7 +230,6 @@ It's worth reducing sugar intake during pregnancy and feeding your infant only s
 It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD.
 
 標籤：Germany
-
 
 ---
 ### 'Germany sticks together,' says Merz in New Year's address
@@ -266,7 +240,6 @@ German Chancellor Friedrich Merz said the country should be proud of how its peo
 
 標籤：Germany
 
-
 ---
 ### How the quest for immortality gave us fireworks
 
@@ -275,7 +248,6 @@ German Chancellor Friedrich Merz said the country should be proud of how its peo
 Fireworks have celebrated peace, projected power and inspired awe. But the pyrotechnic mixture within emerged from an unlikely pursuit: the search for eternal life.
 
 標籤：Culture
-
 
 ---
 ### 9 anticipated cultural highlights of 2027
@@ -286,7 +258,6 @@ Fans of David Bowie and Beethoven already know that 2027 will be special. Here a
 
 標籤：Culture
 
-
 ---
 ### The battles of a female, hijab-wearing referee in Germany
 
@@ -295,7 +266,6 @@ Fans of David Bowie and Beethoven already know that 2027 will be special. Here a
 Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.
 
 標籤：Sports
-
 
 ---
 ### How has 20 years in the EU changed Bulgaria and Romania?
@@ -306,7 +276,6 @@ January 1 marks 20 years since Bulgaria and Romania joined the European Union, o
 
 標籤：World
 
-
 ---
 ### After sweeping victories, Serbia's Student List must now get to work
 
@@ -315,7 +284,6 @@ January 1 marks 20 years since Bulgaria and Romania joined the European Union, o
 Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.
 
 標籤：World
-
 
 ---
 ### More than just doner: 65 years of Turkish cuisine in Germany
@@ -326,7 +294,6 @@ Turkish immigrants have enriched Germany’s food culture far beyond the doner k
 
 標籤：World
 
-
 ---
 ### 5 global economic risks in 2027
 
@@ -335,7 +302,6 @@ Turkish immigrants have enriched Germany’s food culture far beyond the doner k
 Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?
 
 標籤：Business
-
 
 ---
 ### Germany news: Several still missing after Leverkusen building collapse
@@ -346,7 +312,6 @@ Rescuers are searching for several missing after an an apartment building in Lev
 
 標籤：News
 
-
 ---
 ### Why Cuba's economy is collapsing
 
@@ -355,7 +320,6 @@ Rescuers are searching for several missing after an an apartment building in Lev
 Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.
 
 標籤：Business
-
 
 ---
 ### Women finally compete at Four Hills ski jumping tournament
@@ -366,7 +330,6 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 
 標籤：Sports
 
-
 ---
 ### Beau Greaves: History-making darts player breaks through on big stage
 
@@ -375,7 +338,6 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?
 
 標籤：Sports
-
 
 ---
 ### Mukbang: The psychology of watching strangers eat
@@ -386,7 +348,6 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 
 標籤：Science
 
-
 ---
 ### Serbia's student movement declares victory in presidential election
 
@@ -395,7 +356,6 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
 
 標籤：News
-
 
 ---
 ### Ukraine: Zelenskyy warns of large Russian strikes before New Year
@@ -406,7 +366,6 @@ The Ukrainian president warned that "massive" Russian strikes are possible befor
 
 標籤：News
 
-
 ---
 ### Russians snap up new homes built on Ukraine 'graveyard'
 
@@ -415,7 +374,6 @@ The Ukrainian president warned that "massive" Russian strikes are possible befor
 Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?
 
 標籤：World
-
 
 ---
 ### How Europe's far-right parties compare to Germany's hardline AfD
@@ -426,7 +384,6 @@ Far-right parties are gaining ground across Europe, with some already in governm
 
 標籤：World
 
-
 ---
 ### Falling birth rates: Russia's controversial anti-abortion drive
 
@@ -435,7 +392,6 @@ Far-right parties are gaining ground across Europe, with some already in governm
 Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?
 
 標籤：World
-
 
 ---
 ### Georgia's surrogacy industry is booming but at what cost?
@@ -446,7 +402,6 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 
 標籤：World
 
-
 ---
 ### Why the AfD wants to unravel the COVID debate again
 
@@ -455,7 +410,6 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.
 
 標籤：Germany
-
 
 ---
 ### Steinmeier: German democracy 'stronger than some believe'
@@ -466,7 +420,6 @@ In his final Christmas address as German president, Frank-Walter Steinmeier expr
 
 標籤：TOP STORIES
 
-
 ---
 ### AfD remigration plans in Saxony-Anhalt: How far can they go?
 
@@ -475,7 +428,6 @@ In his final Christmas address as German president, Frank-Walter Steinmeier expr
 In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a "remigration coordination office." Not all of its proposals are feasible, but challenging them in court could be a problem.
 
 標籤：Germany
-
 
 ---
 ### German cities turn to controversial tax to bolster budgets
@@ -486,7 +438,6 @@ Many German state governments have large budget deficits, and they are raising t
 
 標籤：Business
 
-
 ---
 ### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
 
@@ -495,7 +446,6 @@ Many German state governments have large budget deficits, and they are raising t
 A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
 
 標籤：World
-
 
 ---
 ### Spending Christmas alone: How loneliness affects us
@@ -506,7 +456,6 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 
 標籤：Germany
 
-
 ---
 ### Christmas comes early for Spain's El Gordo lottery winners
 
@@ -515,7 +464,6 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
 
 標籤：News
-
 
 ---
 ### Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'
@@ -526,7 +474,6 @@ Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen la
 
 標籤：Germany
 
-
 ---
 ### Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
 
@@ -535,7 +482,6 @@ Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen la
 Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
 
 標籤：Sports
-
 
 ---
 ### How AI is raising cybersecurity risks for digital banking
@@ -546,7 +492,6 @@ Rapid advances in artificial intelligence are exposing vulnerabilities in online
 
 標籤：Business
 
-
 ---
 ### Germany news: Merz rejects joint working group on AfD ban
 
@@ -555,7 +500,6 @@ Rapid advances in artificial intelligence are exposing vulnerabilities in online
 Chancellor Merz has ruled out federal involvement in a working group to examine a possible ban of the far-right AfD. Police have arrested 27 people near a notorious Berlin squat. DW has more.
 
 標籤：News
-
 
 ---
 ### Buying salmon? Here's what the label doesn't tell you
@@ -566,7 +510,6 @@ Warming waters could make it harder to keep farmed salmon healthy. What does tha
 
 標籤：Environment
 
-
 ---
 ### Germany: Resistance mounts against far-right AfD
 
@@ -575,7 +518,6 @@ Warming waters could make it harder to keep farmed salmon healthy. What does tha
 For the first time, Germany's far-right AfD party has taken control of a state government. Now, independent media, churches and grassroots groups are joining forces to push back against its authoritarian policies.
 
 標籤：Germany
-
 
 ---
 ### Iceland kills two stray polar bears over public safety concerns
@@ -586,7 +528,6 @@ Icelandic authorities have killed two polar bears, believed to be a mother and h
 
 標籤：News
 
-
 ---
 ### Germany's women's handball shines abroad, but home league struggles
 
@@ -595,7 +536,6 @@ Icelandic authorities have killed two polar bears, believed to be a mother and h
 Germany lost the Euro final to France but had plenty to celebrate. Two major finals in just 12 months mark a historic achievement, yet women's handball still faces major challenges at home.
 
 標籤：Sports
-
 
 ---
 ### Toxic toys: Why Christmas gifts can seriously harm your children
@@ -606,7 +546,6 @@ For kids, presents are meant to be a source of happiness and fun. But some plast
 
 標籤：Science
 
-
 ---
 ### Ukrainian Holodomor survivor, 102, remembers losing family to famine
 
@@ -615,7 +554,6 @@ For kids, presents are meant to be a source of happiness and fun. But some plast
 It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.
 
 標籤：World
-
 
 ---
 ### Ukraine says fresh strikes on Crimean Bridge have fully cut transport
@@ -626,7 +564,6 @@ Ukraine says its latest attacks have fully cut transport links between Russia an
 
 標籤：News
 
-
 ---
 ### Austrian aid group supports Romania's poorest children
 
@@ -635,7 +572,6 @@ Ukraine says its latest attacks have fully cut transport links between Russia an
 Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.
 
 標籤：World
-
 
 ---
 ### Christmas in Ukraine: Bombarded by Russia and hoping for a miracle
@@ -646,7 +582,6 @@ In spite of power outages and the biting winter winds, Ukrainians are doing thei
 
 標籤：World
 
-
 ---
 ### Doctors, police urge ban on New Year's Eve fireworks in Germany
 
@@ -655,7 +590,6 @@ In spite of power outages and the biting winter winds, Ukrainians are doing thei
 A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with the pyrotechnics industry association, remain firmly opposed.
 
 標籤：Germany
-
 
 ---
 ### Viktor Orban weaved a repressive web of state surveillance in Hungary
@@ -666,7 +600,6 @@ According to a recently declassified national security report, Hungary's domesti
 
 標籤：World
 
-
 ---
 ### Germany calls for 'safe sea routes' amid Ukraine, Iran wars
 
@@ -675,7 +608,6 @@ According to a recently declassified national security report, Hungary's domesti
 German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.
 
 標籤：News
-
 
 ---
 ### Berlin Christmas market attack reshaped how Germany confronts terror
@@ -686,7 +618,6 @@ How has Germany's security situation evolved in the decade since the terror atta
 
 標籤：Germany
 
-
 ---
 ### Are Serbia and the EU turning a new page?
 
@@ -695,7 +626,6 @@ How has Germany's security situation evolved in the decade since the terror atta
 The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?
 
 標籤：World
-
 
 ---
 ### How much power does Germany's first AfD state premier have?
@@ -706,7 +636,6 @@ The AfD's Ulrich Siegmund is the first far-right head of government in Germany s
 
 標籤：Germany
 
-
 ---
 ### Germany: Former transport minister sentenced for deceiving parliament
 
@@ -715,7 +644,6 @@ The AfD's Ulrich Siegmund is the first far-right head of government in Germany s
 Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.
 
 標籤：Germany
-
 
 ---
 ### What Trump's TRIPP trade corridor means for Russia, Turkey and Iran
@@ -726,7 +654,6 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 
 標籤：Business
 
-
 ---
 ### Can Peruvians force a German energy giant to pay for climate risks?
 
@@ -735,7 +662,6 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 A group of Andean villagers has filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
 
 標籤：Climate
-
 
 ---
 ### ECB raises interest rates again amid Iran war energy inflation
@@ -746,7 +672,6 @@ The European Central Bank has raised its benchmark interest rates for the eurozo
 
 標籤：News
 
-
 ---
 ### Is China's AI boom starting to show signs of being a bubble?
 
@@ -755,7 +680,6 @@ The European Central Bank has raised its benchmark interest rates for the eurozo
 China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?
 
 標籤：Business
-
 
 ---
 ### MLS Final: Müller's Whitecaps fight for more than a title
@@ -766,7 +690,6 @@ A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Tho
 
 標籤：Sports
 
-
 ---
 ### Why your parking spot could soon cost more in Germany
 
@@ -775,7 +698,6 @@ A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Tho
 Car owners in German cities can essentially "rent" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.
 
 標籤：Environment
-
 
 ---
 ### Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others
@@ -786,7 +708,6 @@ Nine Olympic sports — including field hockey, golf and equestrian events — c
 
 標籤：Sports
 
-
 ---
 ### Ukraine wants to boost mobilization despite war fatigue
 
@@ -795,7 +716,6 @@ Nine Olympic sports — including field hockey, golf and equestrian events — c
 So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
 
 標籤：World
-
 
 ---
 ### Shamonda: A cattle virus has infected humans for the first time
@@ -806,7 +726,6 @@ A virus that circulates in European cattle has infected humans for the first tim
 
 標籤：Science
 
-
 ---
 ### Cricket: Why IPL players are being poached by Pakistan
 
@@ -815,7 +734,6 @@ A virus that circulates in European cattle has infected humans for the first tim
 Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
 
 標籤：Sports
-
 
 ---
 ### EVs are booming in Europe, but German carmakers are falling behind
@@ -826,7 +744,6 @@ Germany's car industry risks being left behind in the shift to electric mobility
 
 標籤：Business
 
-
 ---
 ### EU sanctions bar Russia's flag and anthem at sports events
 
@@ -835,7 +752,6 @@ Germany's car industry risks being left behind in the shift to electric mobility
 EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.
 
 標籤：Sports
-
 
 ---
 ### Is green flying a myth or a real possibility
@@ -846,7 +762,6 @@ Flying comes with heavy climate costs. Yet airlines already have tools at their 
 
 標籤：Environment
 
-
 ---
 ### Frozen dreams: Walt Disney myths and the science of cryonics
 
@@ -855,7 +770,6 @@ Flying comes with heavy climate costs. Yet airlines already have tools at their 
 Walt Disney died 65 years later. An urban legend claims he was cryogenically preserved. Why the myth still fascinates the public and scientists alike.
 
 標籤：Culture
-
 
 ---
 ### Why earthlings want new rules to keep companies from cluttering space
@@ -866,7 +780,6 @@ As ever more satellites and debris clutter outer space, calls for stricter rules
 
 標籤：Science
 
-
 ---
 ### FIFA Women's World Cup draw: USA face Sweden rematch
 
@@ -875,7 +788,6 @@ As ever more satellites and debris clutter outer space, calls for stricter rules
 The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
 
 標籤：Sports
-
 
 ---
 ### Sindarov wins World Chess Championship
@@ -886,7 +798,6 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 
 標籤：Sports
 
-
 ---
 ### Nazis in video games: What they can teach us about history
 
@@ -895,7 +806,6 @@ A hard-fought draw in the 13th game was all it took to clinch the title for the 
 Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.
 
 標籤：Culture
-
 
 ---
 ### Can humans have babies on Mars? Why science isn't ready yet
@@ -906,7 +816,6 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 
 標籤：Science
 
-
 ---
 ### Guggenheim Abu Dhabi opens after two decades in the making
 
@@ -915,7 +824,6 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
 標籤：Culture
-
 
 ---
 ### Women's football: Study finds 1 in 5 players unpaid for country
@@ -926,7 +834,6 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 
 標籤：Sports
 
-
 ---
 ### How China's WTO membership changed global trade forever
 
@@ -935,7 +842,6 @@ As FIFA gears up for the draw for next year's Women's World Cup, a survey shows 
 The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
 
 標籤：Business
-
 
 ---
 ### Bayern Munich reeling as problems pile up
@@ -946,7 +852,6 @@ Bayern Munich are used to breaking records but a shock Champions League defeat s
 
 標籤：Sports
 
-
 ---
 ### G20 summit: Can it overcome growing geopolitical divisions?
 
@@ -955,7 +860,6 @@ Bayern Munich are used to breaking records but a shock Champions League defeat s
 As trade disputes and geopolitical tensions deepen, experts say the G20 remains vital for global economic cooperation. But can leaders deliver meaningful results?
 
 標籤：Business
-
 
 ---
 ### Far-right AfD threatens to cut funding for 'modern-thinking' culture
@@ -966,7 +870,6 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 
 標籤：Culture
 
-
 ---
 ### Who owns what? Humboldt Forum explores responsibility issues
 
@@ -976,7 +879,6 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 
 標籤：Culture
 
-
 ---
 ### Ethiopian athlete, 20, dies with husband named as suspect
 
@@ -985,7 +887,6 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.
 
 標籤：Sports
-
 
 ---
 ### Soaring prices: Can central banks bring inflation under control?

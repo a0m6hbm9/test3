@@ -20,7 +20,6 @@
 
 標籤：China、Goal 17: Partnerships for the goals、Partnerships
 
-
 ---
 ### 联合国开发计划署庆祝成立60周年｜开启在华可持续发展合作新篇章
 
@@ -52,7 +51,6 @@
 
 標籤：China、Goal 17: Partnerships for the goals、Partnerships、Sustainable Development Goals、Sustainable development
 
-
 ---
 ### 联合国开发计划署与中国签署意向声明，共同建立全球可持续发展中心
 
@@ -75,7 +73,6 @@
 中华人民共和国商务部部长王文涛表示：“中方支持在上海设立联合国开发计划署全球可持续发展中心，愿分享中方在绿色、数字、贸易等领域的发展经验，呼应全球南方国家实现绿色、数字转型发展的迫切需求，更好帮助发展中国家加快落实联合国2030年可持续发展议程。”
 
 標籤：China、Goal 17: Partnerships for the goals、Partnerships、Sustainable Development Goals
-
 
 ---
 ### Re:Think 2025在成都开幕：创意引领可持续未来

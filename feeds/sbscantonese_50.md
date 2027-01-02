@@ -2,112 +2,91 @@
 
 *2027-01-02 10:29*
 
-近年澳洲掀起一股塔州旅遊熱，本地旅客外，香港及台灣亦視之為熱門旅遊目的地，塔州到底有何吸引之處？ #sbsaudiopodcast #sbscantonese #cantonese
-
+近年澳洲掀起一股塔州旅遊熱，本地旅客外，香港及台灣亦視之為熱門旅遊目的地，塔州到底有何吸引之處？
 
 ---
 ### SBS廣東話新聞（2027 年 1 月 2 日）
 
 *2027-01-02 10:13*
 
-2027 年 1 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2027 年 1 月 2 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### SBS廣東話新聞（2027 年 1 月 1 日）
 
 *2027-01-01 09:48*
 
-2027 年 1 月 1 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2027 年 1 月 1 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### 【環球薈報】年輕人政治冷感？南韓大學生寒冬上街捍衛司法獨立
 
 *2026-12-31 18:39*
 
-誰說年輕人只顧玩手機、追星，不關心政治？南韓最近一場政治風波，令全國多所大學的學生在寒冬走上街頭，甚至不惜冒著被父母責罵的風險，也要表達自己的政治立場。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 31 日)
-
-*2026-12-31 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
+誰說年輕人只顧玩手機、追星，不關心政治？南韓最近一場政治風波，令全國多所大學的學生在寒冬走上街頭，甚至不惜冒著被父母責罵的風險，也要表達自己的政治立場。
 
 ---
 ### 造硬幣成本高過面值？澳洲鑄幣收益創近10年新高
 
 *2026-12-31 17:27*
 
-鑄造 5 仙和 10 仙硬幣的成本，高過幣值本身？ #sbsaudiopodcast #sbscantonese #cantonese
-
+鑄造 5 仙和 10 仙硬幣的成本，高過幣值本身？
 
 ---
 ### 【新年投資前瞻】AI巨頭到期交成績表？澳洲市場有何暗湧？
 
 *2026-12-31 16:31*
 
-全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意多個關鍵窗口，以了解新一年市場的實際變化。 #sbsaudiopodcast #sbscantonese #cantonese
-
+全球投資者剛經歷充滿變數的一年，踏入 2027 年，有分析機構建議投資者可留意多個關鍵窗口，以了解新一年市場的實際變化。
 
 ---
 ### 【收入版圖一分為二】西雪梨居民年薪低其他地區2.3萬元
 
 *2026-12-31 13:07*
 
-數據顯示，過去五年雪梨各區收入均有增長，但西區與其他地區的年薪差距沒有收窄，反而自 2021 年以來，進一步擴大超過 3,500 元。 #sbsaudiopodcast #sbscantonese #cantonese
-
+數據顯示，過去五年雪梨各區收入均有增長，但西區與其他地區的年薪差距沒有收窄，反而自 2021 年以來，進一步擴大超過 3,500 元。
 
 ---
 ### 2026澳洲及國際新聞大事回顧
 
 *2026-12-31 12:07*
 
-今集【大眾論壇】，鄺美玲和梁焱剛為大家回顧過去一年本地及世界大事。 #sbsaudiopodcast #sbscantonese #cantonese
-
+今集【大眾論壇】，鄺美玲和梁焱剛為大家回顧過去一年本地及世界大事。
 
 ---
 ### 【新州 HSC】父母零施壓 成滿分港產女狀元「最強後盾」
 
 *2026-12-31 11:57*
 
-今年新州高中文憑試（HSC）考獲 ATAR 滿分及 7 科全優的港產女狀元鄭康瑜（Abigail），在接受【職．夢．人】專訪時，分享了她對父母「零施壓」的感激之情，否則她未必能考取佳績。 #sbsaudiopodcast #sbscantonese #cantonese
-
+今年新州高中文憑試（HSC）考獲 ATAR 滿分及 7 科全優的港產女狀元鄭康瑜（Abigail），在接受【職．夢．人】專訪時，分享了她對父母「零施壓」的感激之情，否則她未必能考取佳績。
 
 ---
 ### SBS廣東話新聞 (2026 年 12 月 31 日)
 
 *2026-12-31 11:06*
 
-2026 年 12 月 31 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 31 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### 【新年新改革】2027年澳洲稅務及民生政策更新
 
 *2026-12-31 10:12*
 
-2027 年澳洲出現多項重大政策轉變，涵蓋稅務、置業投資、退休金、醫療福利、教育及留學簽證等多個範疇，部份影響小市民稅款與收入，SBS 廣東話節目為大家逐一介紹各項政策新安排。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2027 年澳洲出現多項重大政策轉變，涵蓋稅務、置業投資、退休金、醫療福利、教育及留學簽證等多個範疇，部份影響小市民稅款與收入，SBS 廣東話節目為大家逐一介紹各項政策新安排。
 
 ---
 ### SBS九點半新聞 (2026 年 12 月 31 日)
 
 *2026-12-31 09:39*
 
-2026 年 12 月 31 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 31 日 SBS 廣東話節目九點半新聞報道。
 
 ---
 ### 【2026全球經濟回顧】通脹反撲、加息重臨 市場估錯了甚麼？
 
 *2026-12-31 09:00*
 
-減息憧憬落空、AI 基建投資急增、全球債務問題升溫。回顧 2026 年，哪些經濟變化出乎市場預期？澳洲如何在抗通脹與維持經濟增長之間取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
-
+減息憧憬落空、AI 基建投資急增、全球債務問題升溫。回顧 2026 年，哪些經濟變化出乎市場預期？澳洲如何在抗通脹與維持經濟增長之間取得平衡？
 
 ---
 ### 【長壽麵迎接新一年】蒜油紫菜鮮蝦蕎麥麵
@@ -116,262 +95,208 @@
 
 今集【好煮意】，Anne Chen 和蔡苡雯會教大家自家煮「蒜油紫菜鮮蝦蕎麥麵」。詳盡食譜請參考以下網頁內容。 #sbsaudiopodcast #sbscantonese #cantonese
 
-
----
-### SBS 晚間新聞 (2026 年 12 月 30 日)
-
-*2026-12-30 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
 ---
 ### 澳洲潮差最大達12米 專家提醒海邊活動慎防潮漲
 
 *2026-12-30 17:27*
 
-澳洲在聖誕新年假期正值夏季，不少人趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。 #sbsaudiopodcast #sbscantonese #cantonese
-
+澳洲在聖誕新年假期正值夏季，不少人趁假期到海邊活動。前香港天文台李偉才博士提醒，出發到海邊活動前，最好先查閱當地潮汐表，了解漲潮及退潮時間，以免發生意外，保障水上安全。
 
 ---
 ### 本地首次檢獲「Happy Water」 警方籲派對期間提高警覺
 
 *2026-12-30 13:00*
 
-澳洲聯邦警察首次在本地檢獲合成毒品「Happy Water」，籲民眾提高警覺。 #sbsaudiopodcast #sbscantonese #cantonese
-
+澳洲聯邦警察首次在本地檢獲合成毒品「Happy Water」，籲民眾提高警覺。
 
 ---
 ### Summer English: Festive moments | Sharing family culture through food (Med) - 夏日英語《節日歡聚篇》 | 以美食分享文化
 
 *2026-12-30 12:17*
 
-Let's learn how to share and describe food that is special to your family and culture. - 一起學習如何用英語介紹對自己家庭和文化別具意義的特色美食。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
-
+Let's learn how to share and describe food that is special to your family and culture. - 一起學習如何用英語介紹對自己家庭和文化別具意義的特色美食。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。
 
 ---
 ### 【毛孩天地】寵物外遊及寄養須知 旅行前要做好哪些準備？
 
 *2026-12-30 11:59*
 
-規劃出外度假，千萬不要忘記為寵物作好準備。 #sbsaudiopodcast #sbscantonese #cantonese
-
+規劃出外度假，千萬不要忘記為寵物作好準備。
 
 ---
 ### SBS廣東話新聞 (2026 年 12 月 30 日)
 
 *2026-12-30 11:03*
 
-2026 年 12 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 30 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### Woolworths受網絡攻擊 人臉識別試行計劃受阻
 
 *2026-12-30 10:07*
 
-超市巨頭 Woolworths 近期遭受網絡襲擊，影響不少客戶外，公司剛開始試行的人臉識別系統計劃，亦要暫停，直到電腦中央系統恢復。 #sbsaudiopodcast #sbscantonese #cantonese
-
+超市巨頭 Woolworths 近期遭受網絡襲擊，影響不少客戶外，公司剛開始試行的人臉識別系統計劃，亦要暫停，直到電腦中央系統恢復。
 
 ---
 ### 識加數又懂概率？長頸鹿數學天份或超乎想像
 
 *2026-12-30 09:33*
 
-識加數又懂概率？長頸鹿的數學能力有多強？ #sbsaudiopodcast #sbscantonese #cantonese
-
+識加數又懂概率？長頸鹿的數學能力有多強？
 
 ---
 ### SBS九點半新聞 (2026 年 12 月 30 日)
 
 *2026-12-30 09:30*
 
-2026 年 12 月 30 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 30 日 SBS 廣東話節目九點半新聞報道。
 
 ---
 ### Summer English: Everyday moments | Verbs about breathing - 夏日英語《生活日常篇》 | 呼吸用語都有意思 ?
 
 *2026-12-30 09:12*
 
-Learn the meaning of panting, sniffing, snorting, yawning, snoring and more. - 今集會帶你認識不同形容身體動作及聲音的英語詞彙。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
-
+Learn the meaning of panting, sniffing, snorting, yawning, snoring and more. - 今集會帶你認識不同形容身體動作及聲音的英語詞彙。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。
 
 ---
 ### 【今日偷資料 將來才解密？】量子電腦萬億商機與網絡安全危機
 
 *2026-12-30 09:00*
 
-黑客今日無法破解的加密資料，不代表將來無法破解。甚麼是「Q-Day」？為何量子電腦尚未成熟，全球已需要為加密系統升級作準備？量子電腦會否成為繼人工智能後的投資熱潮？ #sbsaudiopodcast #sbscantonese #cantonese
-
+黑客今日無法破解的加密資料，不代表將來無法破解。甚麼是「Q-Day」？為何量子電腦尚未成熟，全球已需要為加密系統升級作準備？量子電腦會否成為繼人工智能後的投資熱潮？
 
 ---
 ### Summer English: Everyday moments | Verbs about walking - 夏日英語《生活日常篇》 | 行路動詞識多啲
 
 *2026-12-30 08:35*
 
-Learn the meaning of hiking, strolling, power-walking, climbing, trudging, strutting, toddling and more. - 今集會帶你認識不同形容走路方式的英語動詞。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 29 日)
-
-*2026-12-29 19:09*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
+Learn the meaning of hiking, strolling, power-walking, climbing, trudging, strutting, toddling and more. - 今集會帶你認識不同形容走路方式的英語動詞。 Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。
 
 ---
 ### 【醫家等你Call】醫護要求購買禮品卡？十居其九屬騙局
 
 *2026-12-29 17:57*
 
-家庭醫生致電關心病人健康，本來是平常不過的事，但對方突然要求病人到超級市場購買禮品卡，再將卡上密碼交給他，就要提高警覺，這很可能是一場精心策劃的騙局。 #sbsaudiopodcast #sbscantonese #cantonese
-
+家庭醫生致電關心病人健康，本來是平常不過的事，但對方突然要求病人到超級市場購買禮品卡，再將卡上密碼交給他，就要提高警覺，這很可能是一場精心策劃的騙局。
 
 ---
 ### 【2027年新措施】收緊政治捐獻及博彩廣告 福利金上調護照加價
 
 *2026-12-29 15:00*
 
-踏入 2027 年，澳洲多項新法例及政府政策，由 1 月 1 日起陸續生效，涵蓋博彩廣告、政治捐款、房屋、福利津貼、學徒培訓及護老服務等。 #sbsaudiopodcast #sbscantonese #cantonese
-
+踏入 2027 年，澳洲多項新法例及政府政策，由 1 月 1 日起陸續生效，涵蓋博彩廣告、政治捐款、房屋、福利津貼、學徒培訓及護老服務等。
 
 ---
 ### 【物價上漲】同樣100元 一年間超市買到的卻越來越少
 
 *2026-12-29 14:52*
 
-一些商品價格較 2026 年初有所上漲，專家認為，部份食品價格在 2027 年可能繼續攀升。 #sbsaudiopodcast #sbscantonese #cantonese
-
+一些商品價格較 2026 年初有所上漲，專家認為，部份食品價格在 2027 年可能繼續攀升。
 
 ---
 ### 美國空襲古巴軍事設施 特朗普警告切勿報復
 
 *2026-12-29 12:32*
 
-美國與古巴長達數十年的敵對關係，演變成軍事衝突。特朗普在社交平台 Truth Social 宣布，美軍在美國東岸時間 2026 年 12 月 28 日凌晨 2 時展開「精準打擊」，摧毀夏灣拿港口的軍事設施及海軍造船廠。 #sbsaudiopodcast #sbscantonese #cantonese
-
+美國與古巴長達數十年的敵對關係，演變成軍事衝突。特朗普在社交平台 Truth Social 宣布，美軍在美國東岸時間 2026 年 12 月 28 日凌晨 2 時展開「精準打擊」，摧毀夏灣拿港口的軍事設施及海軍造船廠。
 
 ---
 ### SBS廣東話新聞（2026 年 12 月 29 日）
 
 *2026-12-29 11:06*
 
-2026 年 12 月 29 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 29 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### 【人物誌】超市「半價」未必最抵 ? 移澳科技總監寫App追蹤價格
 
 *2026-12-29 10:00*
 
-面對生活開支壓力，如何避免在超市墮入「假特價」陷阱？科技總監 Andrew Chau 開發格價應用程式，追蹤五大零售商價格走勢。分享如何透過「折扣稀有度」判斷入貨時機，以及日常精明購物的心得。 #sbsaudiopodcast #sbscantonese #cantonese
-
+面對生活開支壓力，如何避免在超市墮入「假特價」陷阱？科技總監 Andrew Chau 開發格價應用程式，追蹤五大零售商價格走勢。分享如何透過「折扣稀有度」判斷入貨時機，以及日常精明購物的心得。
 
 ---
 ### SBS九點半新聞 (2026 年 12 月 29 日)
 
 *2026-12-29 09:36*
 
-2026 年 12 月 29 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 29 日 SBS 廣東話節目九點半新聞報道。
 
 ---
 ### 聖誕新年燈飾搜尋網站 助你節日打卡
 
 *2026-12-29 08:30*
 
-今集【澳洲專線】，鄺美玲和西澳通訊員梁增榮為大家介紹一個聖誕燈飾搜尋網站，方便市民搜尋各區的燈飾熱點，趁假期與家人一同外出欣賞燈飾，感受節日氣氛。 #sbsaudiopodcast #sbscantonese #cantonese
-
+今集【澳洲專線】，鄺美玲和西澳通訊員梁增榮為大家介紹一個聖誕燈飾搜尋網站，方便市民搜尋各區的燈飾熱點，趁假期與家人一同外出欣賞燈飾，感受節日氣氛。
 
 ---
 ### Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲
 
 *2026-12-29 07:00*
 
-Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 今集會帶你認識不同進食方式的英語動詞！ Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。 #sbsaudiopodcast #sbslearnenglish
-
-
----
-### SBS晚間新聞 (2026 年 12 月 28 日)
-
-*2026-12-28 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
+Let's practise using verbs related to eating. Learn the meaning of slurp, crunch, munch, chew, lick, nibble, swallow, burp, gulp and more. - 今集會帶你認識不同進食方式的英語動詞！ Keep practising the phrases from this episode and test what you’ve learned with our quiz HERE . #sbsaudiopodcast #sbslearnenglish - 練習今集學到的實用英語，透過我們的 測驗 ，測試你的學習成果。
 
 ---
 ### 冷鋒本周中橫掃東岸 除夕外出倒數要帶遮
 
 *2026-12-28 12:54*
 
-澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯預料天晴炎熱，元旦最高氣溫接近 40 度。 #sbsaudiopodcast #sbscantonese #cantonese
-
+澳洲各地除夕及元旦天氣預測各異，東岸多個首府城市預料有驟雨及雷暴，可能影響戶外跨年活動；珀斯預料天晴炎熱，元旦最高氣溫接近 40 度。
 
 ---
 ### 【假期出遊自保】提防黑客AI詐騙 假網站及公共Wi-Fi
 
 *2026-12-28 11:54*
 
-網絡攻擊消息不斷，對於計劃假期出國旅遊的澳洲國民，網絡安全已成為不可忽視的風險。官方海外旅遊建議服務 Smartraveller 呼籲國民出發前，做好準備。 #sbsaudiopodcast #sbscantonese #cantonese
-
+網絡攻擊消息不斷，對於計劃假期出國旅遊的澳洲國民，網絡安全已成為不可忽視的風險。官方海外旅遊建議服務 Smartraveller 呼籲國民出發前，做好準備。
 
 ---
 ### SBS廣東話新聞（2026 年 12 月 28 日）
 
 *2026-12-28 11:32*
 
-2026 年 12 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 28 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### 【單月升溫2.05度】全球氣溫偏差創新高 2027可能更熱？
 
 *2026-12-28 11:01*
 
-全球單月氣溫升幅在哥白尼氣候紀錄中，首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年是否很可能更熱？ #sbsaudiopodcast #sbscantonese #cantonese
-
+全球單月氣溫升幅在哥白尼氣候紀錄中，首次突破攝氏 2 度，全球暖化遇上厄爾尼諾現象， 2027 年是否很可能更熱？
 
 ---
 ### 【潮玩科技】回看2026年：科技改變世界 也改變了我們？
 
 *2026-12-28 09:45*
 
-2026 年即將畫上句號。過去一年，見證科技急速發展，除了技術上的突破，人類本身又有多少改變？今年最後一集《潮玩科技》與大家一起回顧與反思，科技進步的意義。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年即將畫上句號。過去一年，見證科技急速發展，除了技術上的突破，人類本身又有多少改變？今年最後一集《潮玩科技》與大家一起回顧與反思，科技進步的意義。
 
 ---
 ### SBS九點半新聞 (2026 年 12 月 28 日)
 
 *2026-12-28 09:33*
 
-2026 年 12 月 28日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 28日 SBS 廣東話節目九點半新聞報道。
 
 ---
 ### 【文化360】中國古代婦女的職業（一）
 
 *2026-12-27 10:00*
 
-「男耕女織」是中國古代傳統的家庭分工模式，但古代婦女的工作又是否只局限於家庭之中？從紡織、農耕到經商，古代女性亦參與不同的經濟活動，維持生計。究竟中國古代婦女可以從事哪些職業？本集《文化360》，陳玉清將帶大家認識中國古代婦女的職業，從她們的謀生方式，了解昔日女性的生活及社會地位。 #sbsaudiopodcast #sbscantonese #cantonese
-
+「男耕女織」是中國古代傳統的家庭分工模式，但古代婦女的工作又是否只局限於家庭之中？從紡織、農耕到經商，古代女性亦參與不同的經濟活動，維持生計。究竟中國古代婦女可以從事哪些職業？本集《文化360》，陳玉清將帶大家認識中國古代婦女的職業，從她們的謀生方式，了解昔日女性的生活及社會地位。
 
 ---
 ### SBS廣東話新聞（2026 年 12 月 27 日）
 
 *2026-12-27 09:51*
 
-2026 年 12 月 27 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年 12 月 27 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### 【創業搵食GUIDE】2026職場大事回顧 哪些變化最影響打工仔？
 
 *2026-12-27 09:15*
 
-2026 年澳洲職場出現不少新變化。由勞工政策到招聘市場，哪些發展最值得關注？今集【創業搵食GUIDE】與你回顧。 #sbsaudiopodcast #sbscantonese #cantonese
-
+2026 年澳洲職場出現不少新變化。由勞工政策到招聘市場，哪些發展最值得關注？今集【創業搵食GUIDE】與你回顧。
 
 ---
 ### 陳列28年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
@@ -380,18 +305,16 @@ Let's practise using verbs related to eating. Learn the meaning of slurp, crunch
 
 聖誕樹大家見得多，利用人體取出膽結石砌成的聖誕樹，相信未必見過。 #sbsaudiopodcast #sbscantonese #cantonese
 
-
 ---
 ### SBS廣東話新聞（2026 年 12 月 26 日）
 
 *2026-12-26 10:21*
 
-2026 年 12 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast
-
+2026 年 12 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。
 
 ---
 ### 5%首期上車樓價即跌 兩成首置者恐淪為負資產
 
 *2026-12-25 21:59*
 
-根據估算，使用政府 5% 首期計劃的首次置業買家中，近兩成人淪為負資產。而央行估計，負資產按揭人士不足 1%。 #sbsaudiopodcast #sbscantonese #cantonese
+根據估算，使用政府 5% 首期計劃的首次置業買家中，近兩成人淪為負資產。而央行估計，負資產按揭人士不足 1%。

@@ -46,7 +46,6 @@
 
 慢性腎臟病患者飲食禁忌多，是不是少吃點就不會有問題？
 
-
 ---
 ### 【誤導】網傳台灣取消中國貨品輸入限制？什麼都能寄？仍有諸多限制！務必先至國貿署官網查詢
 
@@ -71,7 +70,6 @@ MyGoPen 檢視網傳訊息貼文者，發現出自 Facebook 用戶「」，這�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixfn3sQYKe7mSeX3AcAgAc_WjvK7DVedHhfXmKiACU5QTwcoPbLE7i6G2OHmlqEB3i6Zl4vGWouPX2cs3pg-SPig2nvMwMTWXhNo-eiv7TWKwZvJNYHU-GY1q926Pgi5DWr2DlUW0-0JqRJ-7zdl-rzsvbIQ4fSNHCwpIHSP7tj5ObLl-9TEPBDxeNdms%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202027-01-01%2520%25E4%25B8%258B%25E5%258D%25886.15.17.png&q=75"></div>
 
 建議民眾從中國購買任何商品，可先至國貿署「」，確認是否合規再行購買
-
 
 ---
 ### 【易誤解】網傳1220遊行雇主團體比移工團體更早申請路權？與事實不符！申請時間相差約半個月
@@ -101,7 +99,6 @@ MyGoPen 檢視網傳訊息所附影片，可以找到「社團法人台灣失能
 移工團體則是在 11 月時即申請集會遊行，不過在 12 月 12 日時，通知將集合地點，從東一門改往西三門，但按照時序來看，移工團體確實較早提出集會申請
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi9wKkeMCMptFf44JzoZcrSZaK2poRuRk1KBMhOu0XbPY0bpDci5HAK25niMMZNAuuojXV4hPWb202Uhr02gL0opakN2h9ZLG9Vss9x5njLs4wn_4sOTcJM8TeeAAjJ13zyMDhtgReXHaLqmsmnBmZug6gZhVj7E74Pd_MvSpIw4DPxDMW0-DJ5-cEH6q8%2Fs1237%2Fimage1.jpg&q=75"></div><p align="center"><em>台北車站遊行路線與兩團體集會地點比較圖</em></p>
-
 
 ---
 ### 【錯誤】英法通聯紀錄曝光？密謀拖延烏俄戰事到2029年？網傳通聯紀錄日文錯誤百出
@@ -139,7 +136,6 @@ UK and France offer blundering justifications for leaking Burnham’s conversati
 A joint statement from Downing Street and the Élysée Palace: 4 December 2026
 
 Déclaration conjointe de Downing Street et du Palais de l’Élysée.
-
 
 ---
 ### 【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
@@ -190,7 +186,6 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 《受聘僱從事就業服務法第四十六條第一項第八款至第十一款規定工作之外國人臨時安置作業要點》
 
-
 ---
 ### 【查證】網傳住院整合照護153家醫院名單、每日自費0至1050元？政策屬實！應確認病房與收費條件
 
@@ -234,7 +229,6 @@ MyGoPen 查詢健保署公布的，。 醫院依病人病情與需求配置護�
 
 各年度核定院所、病房、收費、服務內容及適用條件，請以、及醫院最新說明為準，實際床位請直接向院方確認
 
-
 ---
 ### 【查證】網傳「13家銀行盜轉案一次看懂」影片？多為誤載不明App！非銀行系統遭駭
 
@@ -261,7 +255,6 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 中央社引述金管會銀行局 12 月 8 日的說明
 
 網傳所稱的 418 人，是另一起永豐銀行新網銀交易系統遭駭事件的受影響客戶數，不能與前述 13 家銀行的通報混為一談
-
 
 ---
 ### 【錯誤】突發心肌梗塞不能平躺？速效救心丸能救命？醫揭保命關鍵：速打119啟動「7D」搶救
@@ -302,7 +295,6 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 
 硝酸甘油是用來搶命、急救用的，絕對不能亂吃，上述提到左心與右心的問題，硝酸甘油比較適合左側心肌梗塞的病人；但如果是右心的冠狀動脈塞住，基本上就不能吃硝酸甘油，因為硝酸甘油會擴張血管，吃了血液反而更回不到心臟、會更不舒服
 
-
 ---
 ### 【誤導】社群大量流傳普發現金1萬元登記與領取時程表？非官方資訊！應以財政部公告為主
 
@@ -327,7 +319,6 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「時事懶
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhP86lpaypoQhSAlHVulJc2bEXgmtm-JAPvbjccX-2wcqgiypzXdwHAXGsDHUNhTX0T1X95IcRvwUog6RCpfdDMSyonKBbUQ3gFAGVxggknFi-iGoOmwKlETM-nB3M54d8k26LqRgsjEQvMtPhdbFlMmYXvePBK21xSyu1nH53skwpDQfH69rG5tv9MZ74%2Fs1600%2F958232319_17965098321267470_3087989293702915836_n.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiJbVnSS87a8C8N4QwcNJ8EWYqW9Gi0X9eZ3-EMTb7Hal-CMYlsoNwsiMZlonS5Dacqyj4C7IjQeaSj2ZltdTYVWePooS6cS2R8QHxLt-cM_K7aTeAJGZBbWF4dzO1G4fYOkgYaaUnOh0ANg5T33Apr1Ds2MNd8mDpN1cSmQw4KSeeEnI900uH13BaKHo8%2Fs1600%2F970465943_1637182035116523_6716884788364365564_n.jpg&q=75"></div>
-
 
 ---
 ### 【查證】網傳台灣市面出現新型偽造千元鈔票？確實為假鈔！謹記防偽辨識三口訣
@@ -359,7 +350,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到網�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj99Swo2ZV6pVzRNMckXuIMd8678al0zYkSgg0G2cQrqzZ1tiqJmE8NES5-DvKRUuUfF87_L_EcnF4MlBFARVukoGzqfSmvHeBIhTDz720ffXAsBFyP3Op7XA3uq9vwmbY44IyvkucyHiUHekaVMbxSSmgGHcDI3cv-G9LIifmKSajof3mFOex_J_oVKM4%2Fs1920%2Fimage3.jpg&q=75"></div><p align="center"><em>MyGoPen：真假千元鈔票辨識對照圖</em></p>
 
 《金融機構處理偽造變造仿造新臺幣券幣辦法》
-
 
 ---
 ### 【詐騙】統一發票逾期還能補領？還要求加財政部LINE帳號？假冒財政部騙個資！無此機制
@@ -400,7 +390,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，可以找到網�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0aDPRQo0OKgPzf6y0z9veDRhPT2C1FqKVSt3iRTK8g1CghapZHs64AGBIuM1oYs6vTvgvVR_Pdi5pJyl6XQyotuYwoFuxTukKF9h2AYxu4XZhQ5eqsbEEwsbvyis8ssg2C9yGbXk_FNSFFeOVj_GJungPjZ3l1kbLers7ZalddRFkyY9sAwNc5jDq3Oo%2Fs1600%2Fimage2.jpg&q=75"></div><p align="center"><em>MyGoPen 發票逾期補領詐騙防範圖卡</em></p>
 
-
 ---
 ### 【易誤解】川普稱北京若攻台「距離太遠、無能為力」？非近日公開談話！省略美記者轉述脈絡
 
@@ -431,7 +420,6 @@ TVBS 新聞的 Facebook 原始貼文
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEje4giC6bj2yEf4Ll9IuKLIpeMskoazIIuqwg72hmAtRb15wkhNZbApA4A4b7Ihpbw68ZYXB2xckD4-a_Vusg-BPhzrZFJD_b2g68qBG0vBBwsbNPW3V2OA6h_pd_l7WajUydElmIVjZV7da3FVGA8o5kOb5qxlmVpKyBR_2g1TUlyIaEUHn48BdHxKpQc%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-30%2520%25E4%25B8%258B%25E5%258D%25885.45.01.png&q=75"></div>
 
 美記者揭川普「台灣真心話」 認：離台太遠、北京動手也無能為力
-
 
 ---
 ### 【錯誤】世衛組織X平台發布最新警告？全球新冠疫情急遽升溫？非官方帳號！近期並無相關疫情警示
@@ -466,7 +454,6 @@ WHO COVID-19 dashboard
 
 WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
 
-
 ---
 ### 【資安】親友在LINE傳「2027年最新稅務審查通告」壓縮檔給你？當心惡意程式！別下載或用電腦開啟
 
@@ -499,7 +486,6 @@ WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1
 若執行了附件內的檔案，立即中斷該裝置的 Wi-Fi 或有線網路，找資訊人員或可信任的技術支援協助
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgFrZn39AUWne7jENeipK8VEiIvaGxLU5_47fTzH2N3Kh1bfKrAYZD8Tz8p7nXCj4mSFHvVJYnn90xedHOvozIXe5V430FK8AO1i38EjqdVBa33V5x6b7fKS_mtiAVeG-BaA1eYhq8IPEzKEtzoGZLSZokOTwmKwdQVoL-PaDz5rNbkPDmvOPWlXWVtY68%2Fs1600%2Fline.jpg&q=75"></div>
-
 
 ---
 ### 【查證】LINE沒綁電話會被刪、網頁版明年停用？整理3大官方公告與帳號檢查重點
@@ -535,7 +521,6 @@ LINE 推出帳號設定檢查，並將在2026年底刪除僅連結臉書、未�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh6qBEW0aPsYsfmExVzz_syJ65bHPb53eS6CyxKlnINaRIw1s9zVsm_-xtQWFVWmlA0dfb1Na81xxVK5p43kMjgiZVUdEtby4jtrf2M06kej-FVjWjv_pUlaRS3iRdUuN1s88azYnQLPFM9azkDE0R1YIBkgd_iuTB57ISbr2cJtWIjLRNq189XcoPkjMU%2Fs1600%2Fimage2.png&q=75"></div>
 
 Chrome 版及 Whale 版 LINE 將於 2027 年初退場
-
 
 ---
 ### 【易誤解】枸杞泡水喝不到玉米黃素？枸杞乾比護眼保健品有效？研究劑量不同！不能直接比較
@@ -590,7 +575,6 @@ Chrome 版及 Whale 版 LINE 將於 2027 年初退場
 
 糖尿病患本身的血糖控制不佳，造成了眼睛黃斑部病變，如果為了改善黃斑部去吃含糖量高的枸杞，結果反而讓原本的血糖病情更嚴重
 
-
 ---
 ### 【錯誤】網傳西門町大批印度移工載歌載舞影片？誤導描述！實為奎師那學會壇車節活動
 
@@ -621,7 +605,6 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 Facebook 粉專「雜質�
 目前台灣引進印度移工的數量仍為 0 人，傳言聲稱「10 月開始引進印度勞工」的說法，與實際情況不符
 
 C0006｜A91｜遊行跳舞｜20261206_Ratha Yatra｜Chariot Parade in Taipei Taiwan｜Hare Krishna Taipei｜壇車節｜ISKCON｜
-
 
 ---
 ### 【易誤解】網傳影片：臺灣沐浴乳甲醛標準是歐盟100倍？混淆總量上限與警語門檻
@@ -654,7 +637,6 @@ C0006｜A91｜遊行跳舞｜20261206_Ratha Yatra｜Chariot Parade in Taipei Tai
 
 消基會：2026 化粧品類防腐劑調查測試
 
-
 ---
 ### 【錯誤】網傳賴清德出席紅毛港保安堂日軍慰靈祭照片？合成影像！賴清德未出席過相關活動
 
@@ -681,7 +663,6 @@ MyGoPen 檢視網傳訊息所附圖片，確認這是社群平台 Threads 的發
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi7izyhVHpphj18b8bqvxa1-tMTC88n-Qk815bmsSDu5H51BJdxWD1uRf6g7DOz2iie0ooqBlDnydlLpCNLJZvFSDLl7uLvYQb2c6xuqivWD9kZotWWOi-PGgY7JlqbeYz9h0XrhJbKGFy1mZz0YRiJXSAwo_QNR08uJ1oKQbhYL6KaHm7lEgGcnciDho4%2Fs1920%2Fimage1.jpg&q=75"></div><p align="center"><em>網傳合成圖片與賴清德向八田與一銅像獻花的原始照片對照</em></p>
 
 台灣部分如、、等人也曾出席過相關活動，但賴清德過去並沒有參與保安堂的活動
-
 
 ---
 ### 【易誤解】桃園招募僑外生開公車、每人領33萬？去脈絡化描述！省略補助內容與資格條件
@@ -722,7 +703,6 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 畢業僑外生覓職期間延長居留參與本市大客車駕駛培訓就業計畫
 
-
 ---
 ### 【錯誤】媒體捕捉G20峰會上川普餵習近平吃蛋糕？AI生成影像！穿著打扮與真實畫面不符
 
@@ -747,7 +727,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh0t_-voT8W7e-ahqNVmZhbvIreJqbj-8-fT1p83e43N7_Hbzxr8AzV9la_lQFSpnevFqU_f7f-9WiusGqmobYErGcCSIxft_R_g_oFdXsfg_H2aa35gmyHNFEOrtNAKIsL9SvK2hYu7ao6ec60Lm3Y7QOWG83cQIVCwmCBkbc2-PJJQpdI7L_Y_pUnsU4%2Fs1920%2Fimage1.jpg&q=75"></div><p align="center"><em>網傳影片連續畫面，顯示習近平的手與盤子重疊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiU_Ur3AuSGZNi9sOylgKbLhkZqefqdmW2uoTRbQHxWEbsL_nYFm_x-1dofoAvFjbCJDmLmckmzvD2j_fooUmBDXX7Ikz956hR2Yut1vCKt_FEMWvY6mD__hLE_wfiLYvD6ePQ7bOvO_Bn_ui6PtysV3mMXXvo97WPRSkdMLaveBgo2grEmxXNg4s6aU2c%2Fs1999%2Fimage3.jpg&q=75"></div><p align="center"><em>Attestiv DeepScan 的網傳影片檢測結果</em></p>
-
 
 ---
 ### 【詐騙】收到蝦皮、台灣Pay異常消費通知？當心假客服LINE騙你「取消扣款」！看懂官方公告與真偽辨識
@@ -784,7 +763,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影�
 
 近期不法人士假冒「台灣 Pay」名義發送異常消費簡訊提醒
 
-
 ---
 ### 【易誤解】網傳兩千移工2027年取得永久居留權？門檻過低？簡化脈絡！須符合多項條件才能申請
 
@@ -810,7 +788,6 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 
 《行政院經濟建設委員會第 1231 次委員會議紀錄》
 
-
 ---
 ### 【錯誤】網傳新冠PJ.2.1變異株喉嚨痛兩倍、是新冠2.0？勿過度解讀！世衛與疾管署澄清
 
@@ -833,7 +810,6 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 傳言提到「口罩戴好、酒精準備好」、「PJ.2.1變異株是新冠 2.0」。MyGoPen 查詢具代表性的公開資料，衛福部疾管署於 12 月 10 日發布，提到： （1）依國內 SARS-CoV-2 變異株監測資料顯示，迄今維持檢出 1 例感染 PJ.2.1 境外移入病例。（2）疾管署並已於今年 12 月 4 日發布新聞稿說明世界衛生組織（WHO）對全球公共衛生造成的額外風險為低，目前國內尚未監測到本土病例。（3）國內供應的 2 種廠牌公費新冠疫苗，對於包含 PJ.2.1在內的目前國內外主流變異株都安全有效。 此外，疾管署也曾於 12 月 4 日發布，提到： （1）新冠病毒 PJ.2.1 變異株於全球病毒定序占比快速上升，由第 33 周的 1.0%上升至第 41周的 11.6%，尤其以美洲及歐洲地區較為明顯。（2）依據 WHO 資料，全球占比以變異株 XFG 為多，其次為 JN.1 及 PJ.2.1；鄰近國家中，香港疫情處低點，汙水監測顯示變異株占比以 PJ.2.1 的 71.4%為主。（3）現有研究顯示，該變異株的免疫逃脫能力並未顯著增加，預期現行新冠疫苗仍具保護力。目前尚無證據顯示該變異株會增加疾病嚴重度、或影響現有抗病毒藥物的療效及快篩檢測效能，但相關研究資料仍有限，須持續監測及評估。（4）我國於 11 月 27 日檢出 1 例自印尼移入的 PJ.2.1 變異株個案，將持續密切監測國內外疫情及病毒變異株流行趨勢。 而媒體也在當天記者會後該名病例： （1）30 多歲本國籍男性，11 月 16 日在印尼當地發病、17 日入境，因發燒、鼻塞等輕微呼吸道症狀，於機場自願接受採檢確診。（2）新變異株 PJ.2.1 是「跳躍式演化」（saltation）的產物，也就是病毒並非在人傳人的過程中一點一點變異，而是在一次演化躍進中出現大量突變，已在全球至少 18 個國家檢出。 由上述官方資料可知，PJ.2.1 的風險仍低，但傳言以口罩、酒精、新冠 2.0 等內容暗示疫情嚴重，傳言錯誤。 傳言提到「比他還可怕兩倍，喉嚨痛兩倍，皮膚碰到水就會痛…」。MyGoPen 查詢發現，世衛於 2026 年 11 月 19 日進行，認為： （1）綜觀現有證據，在低度信心水準下，PJ.2.1在全球造成的額外公共衛生風險被評估為低。Considering the available evidence, the additional public health risk posed by PJ.2.1 is evaluated as low at the global level, with low confidence.（2）目前尚無足夠的臨床數據來確定 PJ.2.1 是否與疾病嚴重程度增加有關。Comparative clinical data are insufficient to determine whether PJ.2.1 is associated with increased disease severity. 此外，美國國家廣播公司 「PJ.2.1 沒有任何特殊的症狀」（no distinctive symptoms），該報導也引述當地醫學中心感染科專家的說法：「感染 PJ.2.1 後的表現與其他 Omicron 變異株非常相似，常見症狀仍以咳嗽、發燒、喉嚨痛、流鼻水為主」。 由上述資料可知，傳言說「比他還可怕兩倍，喉嚨痛兩倍」，傳言為錯誤資訊。 總結而言，網傳「口罩戴好、酒精準備好」，並宣稱 PJ.2.1 變異株是「新冠 2.0」、更可怕兩倍、會導致喉嚨痛與皮膚痛等說法。但根據衛福部疾管署與世界衛生組織的公開資料，PJ.2.1 的「額外公共衛生風險」為「低」，目前無證據顯示會增加疾病嚴重度，現行公費疫苗亦具保護力，傳言為錯誤資訊。
 
 （一）疾管署：WHO 評估為全球額外風險低
-
 
 ---
 ### 【錯誤】網傳移工失聯不算曠職、雇主不能解約的圖卡？不實說法！符合要件可終止契約
@@ -871,7 +847,6 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 12 月 18 日：移工失聯，雇主依法可終止勞動契約
 
 12 月 16 日：家庭幫傭個案及遞補空窗期說明
-
 
 ---
 ### 【誤導】長榮開通印度直航，桃園移民署擠滿辦簽證？偷開放印度移工？混淆航線開通與移工政策
@@ -916,7 +891,6 @@ MyGoPen 檢視網傳訊息所附影片，可以找到於 2026 年 12 月 10 日�
 
 並未公告開放印度為移工來源國，雙邊行政作業及執行細節仍在磋商、評估，沒有引進時間表；在正式公告前，任何人或仲介都不得引進印度移工
 
-
 ---
 ### 【錯誤】網傳GNSS基準站具有高輻射？會發射強電磁波？誤解描述！主要功能為接收訊號
 
@@ -941,7 +915,6 @@ GNSS 基準站會發射強電磁波危害人體？
 與基地台的差別，在於其通訊對象為衛星，電磁波輻射之方向較具侷限性（朝上空中），且為通訊使用，其輻射強度有限，不至於影響人體健康
 
 它比較像一般車輛上的 GPS 接收器，最主要功能是「接收」衛星訊號，這部分並不會向外發射高功率的非游離輻射（電磁波）
-
 
 ---
 ### 【誤導】網傳新北護理之家「地下暗房」黑幕曝光影片？改編案件！事件混雜虛構情節
@@ -982,7 +955,6 @@ GNSS 基準站會發射強電磁波危害人體？
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUQ1R_tCuMhOuZDHuR__e1MeX5OjRDzUheEXyoj4jAqQE5Z7VzHVipb1kIxXLmOEQclk0JSyWOyAG2FWxGKQo_7oek-8EQ4DpKJthE0onaZL9IGlDIbR2tJCg7FhKPzsfkMooSKwygn5Jd8p9faemgSFK97Ib6XVIKdA7xPOtCrdo75ltezxSgE1hCeY8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25885.20.47.png&q=75"></div>
 
-
 ---
 ### 【易誤解】川普與習近平在G20期間談台灣？點名賴清德？混淆中方轉述與川普的公開發言
 
@@ -1022,7 +994,6 @@ President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security 
 
 有關中國官媒於12月16日報導稱川普表示美方對台立場不變，不支持台灣領導人的想法和舉動事，外交部回應如下：
 
-
 ---
 ### 【錯誤】網傳聖誕節、平安夜是八國聯軍攻入北京後所訂？資深謠言！混淆火燒圓明園與八國聯軍之役
 
@@ -1059,7 +1030,6 @@ Solemnity of the Nativity of Our Lord or Christmas
 Highlighting the Holidays: A Tale of Two Publishings
 
 A History of Royal Christmases
-
 
 ---
 ### 【錯誤】網傳幫幼兒打疫苗醫師可賺8萬美元獎金？去脈絡化！曲解預防醫學獎勵機制
@@ -1110,7 +1080,6 @@ Fact check: Physician incentive programs are based on quality measures, not volu
 
 Posts exaggerate insurance incentives for child vaccinations
 
-
 ---
 ### 【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號
 
@@ -1139,7 +1108,6 @@ MyGoPen 以「川普、梁傑財、驅逐出境」等關鍵字進行搜索，發
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjPJiqkvo9FcVUvUYIOfgcGsyQeBUhO5ajvyYmjq5920YAPQoiaH_LA1wJksE4bzzDZf-BqfHI3btTUVZFqgvkvEO6IltEV25iJJYRGi66vLN0D3KjoDl0R8K5g5VsRHpytepiWWGReOod4Ig6EHxionOBBeRZXtdwKXBzThLLiJlxiUz5IXxDCreRPMoY%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-15%2520%25E4%25B8%258B%25E5%258D%25886.13.11.png&q=75"></div>
 
 「@jimmieX07」經常發布未經證實的資訊與陰謀論，他的慣用手法是轉載「@RealMadridxtrac」、「@brimscr10」等模仿帳戶發布的貼文，再以「突發新聞」的方式撰寫虛假報導，或是使用 AI 生成相關內容，「@jimmieX07」發布有關川普的發言片段，都是 AI 影像，不是真實畫面
-
 
 ---
 ### 【錯誤】川普宣布提供永久居留權給梁傑財妻兒？誤導描述！僅批准赴美簽證
@@ -1174,7 +1142,6 @@ Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral
 
 Jacky Liang's 11-year-old son, now in the US, awaits father's funeral after deadly NYC subway attack
 
-
 ---
 ### 【錯誤】社群流傳馬喰町站推人落軌案監視器畫面？AI生成影像！日本警方未公開畫面
 
@@ -1206,7 +1173,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 
 「日本の地下鉄好きで車掌になりたくて留学」と同じ寮の知人、母親との電話の様子も 中国籍の男は反省の言動なし 駅で女性突き落とし
 
-
 ---
 ### 【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習
 
@@ -1237,7 +1203,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 一站式講習開辦後，失聯問題有明顯改善。一站式講習開辦前，2022 年外籍看護的失聯率是 3.85%，一站式講習開辦後，2025 年外籍看護的失聯率下降到 1.81%
 
 針對近期網路流傳關於失聯移工相關言論的聲明
-
 
 ---
 ### 【易誤解】日本店員提醒合利他命EX Plus長期吃會害神經病變？片面解讀！屬指示藥非日常保健品
@@ -1279,7 +1244,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 （三）「飲食攝取上限」國際差異大 美國 100、臺灣 80、澳洲 50、歐盟 12
 
 日常飲食的上限量臺灣是 80 毫克、澳洲 50 毫克，而歐盟食安局（EFSA）的標準更低、上限是每天 12 毫克，相比之下顯得很少，可見各國訂定上限有各種考量
-
 
 ---
 ### 【錯誤】網傳紐約廚師梁傑財之死不存在、實為割器官？陰謀論文章！捐贈器官為家屬決定
@@ -1334,7 +1298,6 @@ Mayor Zohran Kwame Mamdani
 
 'We Hope His Life Can Go On': Slain NYC Chef Jacky Liang's Family Chooses To Donate His Organs To Save Lives
 
-
 ---
 ### 【錯誤】網傳高市早苗痛批中國威脅、評論馬喰町站命案？非近期影片！挪用2024年片段
 
@@ -1362,10 +1325,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳影�
 
 可以找到（ANN News）於 2024 年 9 月 19 日在官方 YouTube 頻道發布的影片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixQiMPmw_8Io2Is81NPOcYIeDWHUouvS-ofv0UO-Mty4IFqqPN-1tckwO-ALgBM5S3tKS-NQV-vTYr2UQt4apUpbzAPUs-EOl9R6r0lqDTWP6ggrnTZgxCwZ5IyEHrcpA7S6dbbg8RpyBY_ze09s1jpr2rM4Kk0hLujVER5F_pYI9sKa03WsjkWPBxlXc%2Fs1600%2Fclipboard.jpeg&q=75"></div><p align="center"><em>2024 年高市早苗原始演說影片截圖</em></p>
-
-時代は誰を求めるか？ 自民党総裁選2024「THE MATCH」について
-
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEixQiMPmw_8Io2Is81NPOcYIeDWHUouvS-ofv0UO-Mty4IFqqPN-1tckwO-ALgBM5S3tKS-NQV-vTYr2UQt4apUpbzAPUs-EOl9R6r0lqDTWP6ggrnTZgxCwZ5IyEHrcpA7S6dbbg8RpyBY_ze09s1jpr2rM4Kk0hLujVER5F_pYI9sKa03WsjkWPBxlXc%2Fs1600%2Fclipboard.jpeg&q=75"></div>
 
 ---
 ### 【查證】網傳LINE「相簿項目資訊」與「聊天室資訊」設定沒關個資外洩？比對官方條款與實際影響
@@ -1406,7 +1366,6 @@ LINE 可依條款使用你傳到 LINE 相簿的新舊照片、影片和附帶的
 
 同意提供相簿項目資訊後可以使用哪些功能？
 
-
 ---
 ### 【查證】網傳鋁箔紙烤雞翅擠檸檬汁會溶出鋁的AI短劇？食藥署提醒：烤熟移除再調味
 
@@ -1433,7 +1392,6 @@ LINE 可依條款使用你傳到 LINE 相簿的新舊照片、影片和附帶的
 食藥署提醒，酸性物質會侵蝕鋁箔紙，建議食材煮熟移除鋁箔紙後，再添加醋、檸檬、番茄醬等酸性物質
 
 （二）酸性食物用鋁製炊具烹調會溶出更多鋁
-
 
 ---
 ### 【易誤解】網傳美民調僅11%支持出兵、不值得為台開戰的報導？去脈絡標題！77%受訪者支持不同形式援台
@@ -1467,7 +1425,6 @@ Responsible Statecraft 原文
 標題卻省略這個條件，並把個人引語擺在「民調」前
 
 YouGov 民調原始題目與結果（第 4 頁、第 24 題）
-
 
 ---
 ### 【詐騙】收到Apple、和欣客運、國泰航空iMessage異常扣款通知？當心偽冒LINE客服！教你設定保護自己
@@ -1514,7 +1471,6 @@ YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 若無使用 iMessage，建議直接關閉
 
-
 ---
 ### 【錯誤】網傳手指突然出現這種小水泡是大病前兆？無關內臟毒素！皮膚科醫：實為汗皰疹
 
@@ -1552,7 +1508,6 @@ YouGov 民調原始題目與結果（第 4 頁、第 24 題）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiwy2eML66d6FEDPS9GPoDKdX6IDv4J72ApZ3ytPB1fAaxVfs8g-rSF7OGqa-8Xipw8tFvXTN01SzzFt5WUK4kb6zRum5GwmsYEedbeFNh772jyewougIUVtASzWiuIVLnVulHlQ_zrG3sDHSWhaPJLnlvQwplfQibU-bshwGq2gUoI1Q9ep2_Z5Srqr6Y%2Fs1600%2Fclipboard.png&q=75"></div><p align="center"><em>食藥署汗皰疹衛教插圖</em></p>
 
-
 ---
 ### 【錯誤】網傳「賴清德下令直接打」開火權下放？共軍一越界就打？虛構內容！出自YouTube農場頻道影片
 
@@ -1581,7 +1536,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEia-DwPSjFjISkQxK446zVWf6-2eCi1lDJoBgW8_wp9bEFx7mWB77UkUoFucp94f_SDvSovwl77itlm-EAath4ZX8YKs2F9pxQ4AQ4-SlyW_mVzkoGRbuC3A2lNhVIv-uWjR2UjsTnwhNa-llflsO-H9vfETs8RuOYdrQrHJ7RTbI2CSj9YvSxKPLC6M2c%2Fs1600%2Fclipboard.jpeg&q=75"></div><p align="center"><em>YouTube 頻道截圖</em></p>
 
 並沒有找到總統府、國防部有發布過相關新聞稿，台灣的電視媒體與報章雜誌亦無刊登報導，可以得知「賴清德下令開火權下放」的說法，並無任何實質證據可以佐證
-
 
 ---
 ### 【詐騙】Threads流傳當選市長就送筆電？留言加LINE好友？當心釣魚網站！假客服誘騙轉帳
@@ -1636,7 +1590,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 
 凡非現場親自贈與，而是要求在網路上加私人 LINE 帳號聯繫領獎者，極高機率就是詐騙陷阱
 
-
 ---
 ### 【易誤解】新北江翠國中投開票所亂開票？現場不給攝影？實為加快流程調整分工！因拍特定人員才遭制止
 
@@ -1657,7 +1610,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhv0_BsA17hIl57OFxh5IyQ3-LR9npH0CuD7L_gHlk1yj-DZpYH5bmQ3eMn8GuY2M_d5EoQ-yj1TArKFFqGDM44hLdkdIsPj1l4Ebk57N21Gje6w1A83C0R14quDZ0bE-yP7jqyrCbHoYGs4fopXDC6ptlqu6-nlE3JR6r2XbJhyphenhyphen7LkNowPq9f8iF35Cjo%2Fs1216%2Fjiangcui-polling-screenshot.jpg&q=75"></div><p align="center"><em>江翠國中投開票所影片的社群流傳截圖</em></p>
 
 以「江翠國中、開票」等關鍵字進行搜索，發現網傳影片於 YouTube、Facebook 等社群平台皆有流傳，內容聲稱新北江翠國中投開票所發生選舉舞弊，有選務人員開票時整個人趴在選票箱內，難保有作票嫌疑，且現場一度不讓民眾錄影。 檢視新北市選委會公布的「」，光從影片畫面無法判斷使哪一投開票所發生的事情。 MyGoPen 實際詢問新北市選舉委員會，副總幹事黃堯章表示，經板橋區公所確認，，有關選務人員壓低身資一事，該投開票所主任管理員與主任監察員表示，該選務人員壓低身姿進票匭裡面檢票，是因票匭較深，必須彎腰進票匭內取票，位加速開票流程，由 1 位檢票員從票匭取出選票，交予唱票員身旁的管理員收取選票，再逐張給予唱票員唱票，投票匭開票完畢，也有向參觀席參觀民眾展示空票匭 新北市選委會表示，。 檢視規定，開票時每組分配原則是檢票員 1 人、唱票員 1 人、記票員 1 人、整票計票員 1 人，主任管理員得視人力多寡分配之。檢票管理員職務是「投票匭啟封後，將選舉票及公投票逐張檢取，立即轉交唱票管理員唱呼」。 上述可知，手冊規定檢票員 1 人，且選舉票因「逐張檢取」並立即轉交唱票員。不過實務上為了加速開票流程，主任管理員可以調整人力，以 1123 投開票所為例，因票匭深度較深，為避免檢票員不斷彎腰，因此分配一人在票箱檢票，交給旁邊的管理員後，再由管理員交給唱票員唱票。 部分民眾認為檢票員拿著「一疊選票」，再逐張給唱票員唱票，即為「先整票再唱票」，屬於違規行為，但實務上規範的違規整票方式，是唱票前「先把選票分類」再交由唱票員唱票。部分開票現場為了加快開票流程，手持一疊選票的作法，屬於選務瑕疵，尚難認選舉舞弊。 攝影方面，手冊也有「開票期間民眾攝影注意事項」規定，開票期間民眾攝影不得有下列行為： 1. 使用閃光燈、補光燈或其他光源。2. 攝影民眾或其所持有之器材越過參觀席。3. 攝影器材阻擋其他觀看開票民眾視線。4. 以言語、手勢等方式，指揮、干擾或中斷開票作業。5. 針對特定開票所工作人員進行拍攝。1123 投開票所最終開票結果，1 號蘇巧慧拿到 527 票，3 號李四川拿到 472 票。 總結來說，網傳影片是新北市板橋區 1123 投開票所的畫面，為了加快開票流程，設 3 個人負責檢票與唱票作業，攝影部分則是因主任管理員認為有民眾針對個人進行拍攝，因此出言制止。
-
 
 ---
 ### 【錯誤】網傳日本眼科醫師推「葉黃素噴劑」治白內障、免開刀？違背醫學原理！眼科醫師詳解
@@ -1720,7 +1672,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twhealth.org.tw%2Fuploadfiles%2Fimages%2FCP%25202018-05-16%25201.17.24.jpg&q=75"></div><p align="center"><em>正常眼睛及白內障示意圖</em></p>
 
-
 ---
 ### 【查證】網傳台中市長選舉出現重大缺失？唱票計票不一？屬選務瑕疵，已當場更正且核對無誤
 
@@ -1741,7 +1692,6 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 MyGoPen 檢視網傳畫面，可以得知拍攝地點在台中市北屯區 1175 投開票所，畫面顯示唱票員唸了兩次「3 號江啟臣一票」，但記票員卻記在何欣純的投票欄位，後續民眾出聲制止才修正，聲稱是嚴重選舉舞弊。 以「台中 1175 投開票所」等關鍵字進行搜索，發現 Threads、Facebook 等社群平台皆有流傳。根據台中市選委會於 11 月 30 日發布的聲明稿，。 台中市選委會說明，該投開票所於市長選舉開票期間，經現場民眾反映何候選人計票紙上多劃記 2 票，主任管理員隨即向在場民眾說明，並補劃記江候選人應有票數，同時留意先前多劃記何候選人的 2 票。後來實際開出何欣純選票 2 張時，有再次向民眾說明，將該 2 張實際開出選票，對應先前已劃記的票數，避免重複計入。 後續市長選舉開票完成後，該投開票所再次清點各候選人選票，逐一核對計票紙劃記數字，確認得票數與實際選票相符。1175 投開票所最終票數，何欣純 437 票，江啟臣 436 票。 總結來說，網傳影片屬於選務瑕疵，民眾出聲制止後已隨即中斷唱票，後續核對選票張數與選舉計票紙後，確認得票數與實際選票相同。
 
 表示經北屯區選務作業中心向該投開票所主任管理員查證，確認現場曾出現計票劃記與實際唱票進度不一致的情形，經現場即時說明及開票結束後重新核對，確認各候選人得票數與實際選票相符，尚無發現影響計票公正性的情況
-
 
 ---
 ### 【查證】LINE將於2026年底刪除「僅連結臉書、未綁定電話」的帳號？官方證實與3步驟綁定教學
@@ -1791,7 +1741,6 @@ LINE 將清除「僅連結 FB」且未綁定電話的帳號
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNFd8eayd0fA0DNztB5xT3X2RiPZCe0IXBBYuqIuf2KD38QCLG1O36O-LHYKfvzfhBxD8JwNxtRhXq6C95oi3WzA1IobEXHC_qaXPghELh3gfAInucvMD-Owie9YVa7NLqZX48wODST_ERMr0QBXvh3lYmTpxCoHRfFyyZbsVUzQXTXWPj5iTFCzCW2Vw%2Fs585%2Fmygopen-line-fb-525397-setting.png&q=75"></div><p align="center"><em>LINE 我的帳號設定畫面</em></p>
 
 所有的綁定動作都只需要在自己手機的 LINE App 裡面操作就好，完全不需要透過任何「網頁」進行認證
-
 
 ---
 ### 【誤導】網傳洛杉磯強風和暴雨如世界末日畫面？非真實災情紀錄！影片實為AI生成

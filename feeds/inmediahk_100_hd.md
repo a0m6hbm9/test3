@@ -2,9 +2,7 @@
 
 *2026-12-31 15:30｜G點電視*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/2026Recap_0.jpg"></div>
-
-製圖：Ｇ點電視 編輯：Mo
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/2026Recap_0.jpg"></div><p align="center"><em>製圖：Ｇ點電視 編輯：Mo</em></p>
 
 2026年快要過去了。這一年，香港的平權運動經歷了不少低潮：立法會否決同性伴侶關係登記條例草案、同志遊行繼續停辦、一些熟悉的同志空間悄然結業……面對種種挫折，我們有時也會感到無力。但Ｇ點電視的成員們，依然在日常生活中，堅持著微小而重要的嘗試。
 
@@ -96,9 +94,7 @@
 
 在工作坊中，我們看見年輕一代對性別議題的熱情與創意。他們用影像、文字、藝術，表達自己對多元與包容的想像。這讓我們相信，未來依然充滿希望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-19.png&q=75"></div>
-
-<p align="center"><em>Ｇ點成員在工作坊中分享影像製作經驗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdottv.com%2Fmain%2Fwp-content%2Fuploads%2F2026%2F12%2F%25E5%259C%2596%25E7%2589%2587-19.png&q=75"></div><p align="center"><em>Ｇ點成員在工作坊中分享影像製作經驗。</em></p>
 
 12. 新聞速報與國際視野
 
@@ -140,7 +136,6 @@
 
 本文原刊於 Ｇ點電視 ，經作者授權轉載。文章內容僅代表作者個人觀點，不代表本網立場。
 
-
 ---
 ### 西班牙網球女將布沙獲批「優才」 成為香港居民
 
@@ -154,9 +149,7 @@
 
 根據國際女子網球協會，布沙目前在女雙世界排名11、女單世界排名47。此外，她曾獲得2024年巴黎奧運女雙銅牌，並在去年香港網球公開賽女單獲得亞軍。入境處則表示，將繼續歡迎各界別高水平、有熱誠的人才來港。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55734463836_163574a603_b.jpg&q=75"></div>
-
-<p align="center"><em>入境處圖片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55734463836_163574a603_b.jpg&q=75"></div><p align="center"><em>入境處圖片</em></p>
 
 入境處自2006年6月28日推出「優秀人才入境計劃」，最初每年配額僅1,000個，自2023年起取消年度配額限制，2024年11月1日起再優化評核機制，將原有的「綜合計分制」逐項計分改為12項評核準則，只要符合其中6項即可申請。
 
@@ -166,15 +159,12 @@
 
 入境處Insatgram
 
-
 ---
 ### 【北都收地】古董巴士車場被逼搬遷 團體自行覓地重置 堅持在地保育
 
 *2026-12-29 03:48｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612297.png"></div>
-
-IVB成員Yonie、David、Philip（左至右）
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612297.png"></div><p align="center"><em>IVB成員Yonie、David、Philip（左至右）</em></p>
 
 【獨媒報導】北都收地正在推進，本地古董巴士保育團體 Island Vintage Bus（IVB）的巴士車場原本位於牛潭尾，現因北環綫收地，已重置至新界北區另一地點。成員 Yonie 慨嘆，今年年初方被通知收地遷出期限，需要自行覓地重置已非易事，卻被政府部門三番四次催促他們遷出，令情況「百上加斤」。
 
@@ -252,9 +242,7 @@ Yonie 慨嘆，古董巴士在北京、英國、澳洲等地都可以巡遊或�
 
 Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但這是一個荒謬的誤解。他續說，香港沒有汽車製造業，幾乎所有車輛都由外國生產，唯獨部分巴士和貨車的車身是在香港裝嵌。車廠從外地進口巴士「車骨」，再在本地把組件和外殼組裝，「調番轉，最有香港味道嘅係巴士同貨車⋯⋯同一款車喺英國唔係咁嘅樣，喺香港揾到呢個樣嘅車，喺全世界任何地方都揾唔到。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55733033789_eef88b6e2a_z.jpg&q=75"></div>
-
-<p align="center"><em>Yonie</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55733033789_eef88b6e2a_z.jpg&q=75"></div><p align="center"><em>Yonie</em></p>
 
 他深信，保育古董巴士是保存香港歷史的一部分。巴士的車廂裝置、樣貌轉變，反映了香港不同年代的機械技術和生活質素的變遷。古董巴士既可以連繫香港人，也可以是推行特色旅遊的資本。
 
@@ -264,15 +252,12 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55733033799_f45ff95e3f_z.jpg&q=75"></div>
 
-
 ---
 ### 【台灣核電公投（下）】地震與海嘯來襲時，核電廠能保持安全嗎？
 
 *2026-12-29 03:00｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612294.png"></div>
-
-圖：核電廠的緊急應變計畫區圖示，指「聽到核子事故警報時，請儘速離開緊急應變區範圍（距電廠8公里內），避免受到放射性物質污染。」
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612294.png"></div><p align="center"><em>圖：核電廠的緊急應變計畫區圖示，指「聽到核子事故警報時，請儘速離開緊急應變區範圍（距電廠8公里內），避免受到放射性物質污染。」</em></p>
 
 台灣去年達到「非核家園」（零核電），最近全民公投卻選擇了重新用核電。《獨媒》這個專題在 上篇 呈現了擁核方的考量及核電的成本問題，下篇則主要探討核能的安全問題。
 
@@ -290,9 +275,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 斷層 是指岩層斷裂、錯動的地方，也是地震釋放能量的主要地方。大地震時，位於「斷層」上的建築物尤其危險，可發生大廈傾倒、橋樑斷裂的情況。政府至今公布了36條「活動斷層」（即十萬年內曾活動的斷層，未來很可能再次活動）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753880_4a9103bc1a_z.jpg&q=75"></div><p align="center"><em>2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753880_4a9103bc1a_z.jpg&q=75"></div><p align="center"><em>圖：台灣活動斷層分布圖；28是距離核三廠1公里的恆春斷層（來源：經濟部地質調查及礦業管理中心）</em></p>
 
-<p align="center"><em>圖：台灣活動斷層分布圖；28是距離核三廠1公里的恆春斷層（來源：經濟部地質調查及礦業管理中心）</em></p>
+<p align="center"><em>2</em></p>
 
 斷層何時會錯動？大地震何時會發生？其實目前難有精確預測，因造成地震的板塊運動在地底，無法一眼望穿。地質學家只能 預估20年至50年內 斷層發震的機率和規模。因此，核電廠的選址非常重要。
 
@@ -300,17 +285,17 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 葉宗洸指，核電廠不應建在活動斷層的正上方。目前來說，台灣沒有核電廠興建在政府公告的活動斷層正上方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546609_82868fe340_z.jpg&q=75"></div><p align="center"><em>3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546609_82868fe340_z.jpg&q=75"></div><p align="center"><em>圖：葉宗洸在清華大學原子科學院</em></p>
 
-<p align="center"><em>圖：葉宗洸在清華大學原子科學院</em></p>
+<p align="center"><em>3</em></p>
 
 不過，台灣海洋大學研究員、地球科學博士王守誠指出，核電廠下方有「未排除活動性的斷層」，比如核二廠下方有「唭哩岸斷層」。他指，有些近期發現的斷層過往研究很少，因此還沒有排除活動性。
 
 核四下方的「S斷層」是否具活動性，過去也曾引發爭論， 當時專家指需更多資料才能判斷 ，因核四沒有續建，調查也沒繼續。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342651_ef8e78ef4d_z.jpg&q=75"></div><p align="center"><em>4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342651_ef8e78ef4d_z.jpg&q=75"></div><p align="center"><em>圖：王守誠在今年11月的公投意見發表會，代表反核方（受訪者提供）</em></p>
 
-<p align="center"><em>圖：王守誠在今年11月的公投意見發表會，代表反核方（受訪者提供）</em></p>
+<p align="center"><em>4</em></p>
 
 至於核三， 監察院2025年的報告指出 ，核三距離「恆春斷層」（政府公告的活動斷層）700米。王守誠指這個距離太近。另外， 前屏東縣環保局長魯台營曾質疑 ，核三下方可能有另一條斷層穿過。
 
@@ -324,9 +309,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 國際原子能機構關於福島核災的報告指出 ，災害原因有文化與組織因素。在核災前，日本的核電廠被假定是安全的，東京電力對核電廠過於自信，監管機關也傾向不挑戰核電廠的安全性。此外，監管機關只能在特定日子巡查，權力不足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753840_1f28c6e4c8_z.jpg&q=75"></div><p align="center"><em>5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753840_1f28c6e4c8_z.jpg&q=75"></div><p align="center"><em>圖：2013年，國際原子能機構專家在福島第一核電廠（來源： Greg Webb, IAEA ）</em></p>
 
-<p align="center"><em>圖：2013年，國際原子能機構專家在福島第一核電廠（來源： Greg Webb, IAEA ）</em></p>
+<p align="center"><em>5</em></p>
 
 在台灣，核安會的網站 指出 ，預估核二遇到的海嘯最高10.3米、核三最高12.5米，廠址最低處的海拔已超過此高度，說明核電廠是安全的。
 
@@ -336,9 +321,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 甘崇緯則指，日本在311之前，也不認為會發生核災，「再多的防護都有可能百密一疏，更何況這些防護都還包含了人為因素的存在」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546584_d6867370cb_z.jpg&q=75"></div><p align="center"><em>6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720546584_d6867370cb_z.jpg&q=75"></div><p align="center"><em>圖：甘崇緯在台灣綠黨辦公室</em></p>
 
-<p align="center"><em>圖：甘崇緯在台灣綠黨辦公室</em></p>
+<p align="center"><em>6</em></p>
 
 核廢料放哪裏？
 
@@ -362,9 +347,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 高放需要數萬年後，輻射強度才會降至自然背景值。台灣的高放現時貯存在核電廠及乾式貯存設施（可存放40年）。台電在規劃最終處置場，用「 深層地質處置 」的方式，將高放埋在300米至1000米的穩定地層中，預計2055年才能完工啟用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375667_0c7e605e41_z.jpg&q=75"></div><p align="center"><em>8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375667_0c7e605e41_z.jpg&q=75"></div><p align="center"><em>圖：高放射性廢棄物（用過的核燃料棒）最終處置示意圖（來源： 核安會 ）</em></p>
 
-<p align="center"><em>圖：高放射性廢棄物（用過的核燃料棒）最終處置示意圖（來源： 核安會 ）</em></p>
+<p align="center"><em>8</em></p>
 
 王守誠指，高放是「留給下一代的負資產」，不應再繼續增加。
 
@@ -382,9 +367,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 有研究指出 ，台灣的深層地熱能發電容量超過33 GW，相當於台灣現時整體容量約46%。不過，現時地熱能佔台灣發電比例很少，政府2030年的地熱發電容量目標僅 200 MW （即台灣整體容量的0.3%）。過往地熱開發以淺層地熱為主，深層地熱還未達商業規模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342636_eef211cb23_z.jpg&q=75"></div><p align="center"><em>9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342636_eef211cb23_z.jpg&q=75"></div><p align="center"><em>圖：台灣的仁澤地熱發電廠，屬於淺層地熱電廠（來源：宜蘭縣政府， 維基共享資源 ）</em></p>
 
-<p align="center"><em>圖：台灣的仁澤地熱發電廠，屬於淺層地熱電廠（來源：宜蘭縣政府， 維基共享資源 ）</em></p>
+<p align="center"><em>9</em></p>
 
 王守誠除了是大學研究員，也是台灣地熱資源發展協會的常務理事。他指現時發展深層地熱的主要瓶頸在於難以取得前期資金，因為「鑽井不可能每一次都成功」。他指如果鑽10口井的話，成功率超過70%，但問題是前期失敗的話，風險被放大，令投資人卻步。
 
@@ -402,15 +387,12 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 記者、攝影：梁錫嵐
 
-
 ---
 ### 【台灣核電公投（上）】為何有人支持核能？核電較便宜嗎？
 
 *2026-12-29 02:43｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612293.png"></div>
-
-圖：氣候先鋒者聯盟的發起人楊家法（左）、成員江肇元（右）
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612293.png"></div><p align="center"><em>圖：氣候先鋒者聯盟的發起人楊家法（左）、成員江肇元（右）</em></p>
 
 說起核電，不少人馬上想起核災。不過在上月與九合一選舉同日舉行的「廢除非核家園公投」，台灣人在達到零核電一年多後，全民公投的結果卻選擇了重新使用核電。
 
@@ -436,9 +418,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 台灣政府的經濟部今年3月表示 ，台灣的天然氣安全存量為至少11天（即一直確保存量可供應台灣使用11天以上），預計2027年提高至14天，而煤炭安全存量為至少30天。相較之下， 葉宗洸指核燃料的安全存量可達1.5年至3年 ， 核能安全委員會指核燃料棒的更換週期為3年至5年 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342716_302ab1fc3f_h.jpg&q=75"></div><p align="center"><em>2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342716_302ab1fc3f_h.jpg&q=75"></div><p align="center"><em>圖：台電北部展示館的核電廠反應爐模型，下方為核燃料棒</em></p>
 
-<p align="center"><em>圖：台電北部展示館的核電廠反應爐模型，下方為核燃料棒</em></p>
+<p align="center"><em>2</em></p>
 
 中華經濟研究院綠色經濟研究中心副研究員陳中舜在今年的公投意見發表會擔任正方代表，他向《獨煤》指，「減碳」是他支持核能的最重要原因。民間團體「氣候先鋒者聯盟」成員江肇元和楊家法也因環境問題而擁核，指核能除了減碳，也可減少火力發電（包括燃煤和燃氣發電）造成的空氣污染。
 
@@ -450,9 +432,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 楊家法指，火力發電造成的健康危害和死亡人數是各項能源中最高的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753975_0142b36177_z.jpg&q=75"></div><p align="center"><em>3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753975_0142b36177_z.jpg&q=75"></div><p align="center"><em>圖：楊家法</em></p>
 
-<p align="center"><em>圖：楊家法</em></p>
+<p align="center"><em>3</em></p>
 
 根據 Our World in Data 的數據 ，車諾比核災和福島核災的死亡人數合計近三千人，而火力發電每年造成的死亡人數以百萬計（因空氣污染和事故）。不過，核災亦造成巨大社會影響，比如福島核災令16萬人需撤離（專題下篇會再討論）。
 
@@ -468,17 +450,17 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 陳中舜指出，再生能源有間歇性問題，儲能無法完全解決。他指現時主要的商用電池儲能最多儲電4小時，再多則不符合經濟效益。他曾為電力公司計算一個風電場的儲能成本，存一度電的電池需要300美金，必須在一天之內儲電、放電，明天再儲電，才能有效率地運用電池，否則會賠錢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342721_6708001bb7_z.jpg&q=75"></div><p align="center"><em>5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720342721_6708001bb7_z.jpg&q=75"></div><p align="center"><em>圖：陳中舜</em></p>
 
-<p align="center"><em>圖：陳中舜</em></p>
+<p align="center"><em>5</em></p>
 
 陳中舜指，半導體和AI產業需要穩定、低碳的電力。楊家法指，台積電是「吃電怪獸」， 佔台灣用電量超過一成 ，未來台積電和科技大廠的用電量會繼續擴張。經濟部預估，未來十年台灣用電年均成長率將達2.5%，是過去十年的兩倍。
 
 和碩聯合科技董事長童子賢曾表示 ，全球將開徵碳稅，每一度不排碳的電都很重要，主張用核電。 輝達執行長黃仁勳在2025年宣布在台北設海外總部新址 ，並計劃與台灣政府及多家企業合作打造一座AI超級電腦，指超級電腦的最大限制「就是能源供應」，台灣需要核能與再生能源在內的所有能源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375752_2e90e56312_z.jpg&q=75"></div><p align="center"><em>6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719375752_2e90e56312_z.jpg&q=75"></div><p align="center"><em>圖：一天的用電曲線示意圖，顯示再生能源的間歇性。圖片亦顯示，冬季因東北季風，風力發電量佔比能超過一成以上（來源： 台灣經濟部能源署 ）</em></p>
 
-<p align="center"><em>圖：一天的用電曲線示意圖，顯示再生能源的間歇性。圖片亦顯示，冬季因東北季風，風力發電量佔比能超過一成以上（來源： 台灣經濟部能源署 ）</em></p>
+<p align="center"><em>6</em></p>
 
 核電成本較低？
 
@@ -508,9 +490,9 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 葉宗洸認為，核二與核三的停機時間不長，兩年內應可重啟，不過在取得新燃料上可能需時更長，全球核電復甦可能影響交貨時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753950_1aa81b4569_z.jpg&q=75"></div><p align="center"><em>8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720753950_1aa81b4569_z.jpg&q=75"></div><p align="center"><em>圖：葉宗洸</em></p>
 
-<p align="center"><em>圖：葉宗洸</em></p>
+<p align="center"><em>8</em></p>
 
 新建核電廠方面， 葉宗洸傾向支持興建較安全的AP1000反應爐 。
 
@@ -527,7 +509,6 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 專題下篇探討核能安全與核廢料的問題，以及替代性能源的選項。
 
 記者、攝影：梁錫嵐
-
 
 ---
 ### 西九至大角咀海濱行人道開放 市民：部分路段狹窄、沙塵滾滾
@@ -562,29 +543,23 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 居住新界區的羅先生早上看到新聞後特意前來，他表示過往步行往來，至少需約半小時，新路「快過以前好多囉，我哋以前行經常兜過豪宅嗰邊，左轉右轉好麻煩㗎，而家就一條直路，直接啲碼頭一路行，起碼吹住啲海風都舒服啲。」不過他認為新通道不及東岸板道美觀，亦缺乏配套，笑言「真係一條行人徑」。此外部分路段確實較窄：「人少啲冇所謂，人多啲好似頭先架單車（駛過）咁，就真係危險啲啦，你睇吓，三個人行呢條路，有個單車再行，你話係咪好危險？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55730705807_1c302335f0_c.jpg&q=75"></div>
-
-<p align="center"><em>羅先生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55730705807_1c302335f0_c.jpg&q=75"></div><p align="center"><em>羅先生</em></p>
 
 陳氏夫婦同樣在早上從電台得知新通道開放，由K11 MUSEA步行前來。陳先生提及有市民接受訪問電台形容「沙塵滾滾」，笑言「事實上都係，佢真係冇講大話，係好嘈沙塵滾滾，實際上唔係咁好行」，認為公路一則應該加高圍欄，「安全諗住，分分鐘啲石仔飛過嚟」，不過整體體驗尚算良好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55732052140_d7f92c138c_c.jpg&q=75"></div><p align="center"><em>陳氏夫婦</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55732052140_d7f92c138c_c.jpg&q=75"></div><p align="center"><em>陳先生及陳太</em></p>
 
-<p align="center"><em>陳先生及陳太</em></p>
+<p align="center"><em>陳氏夫婦</em></p>
 
 居住大角咀的王先生，恆常每周往來西九文化區3次，今日手推單車試行新通道。他直言「兩邊都係廢氣，一邊係卸貨區嘛，沙塵滾滾，又細又窄呢，去到奧海城嗰度又要行返出嚟，即係好唔連貫。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731854249_f0024619a5_c.jpg&q=75"></div>
-
-<p align="center"><em>王先生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731854249_f0024619a5_c.jpg&q=75"></div><p align="center"><em>王先生</em></p>
 
 路段未見海景 跑友：冇期望就唔會有失望
 
 市民阿嘈特意前來跑步，她平日跑步路線由黃埔出發，途經尖沙咀至西九文化區，全長約12公里，需時1小時多。她對新路段感覺「OK」，但指西九出入口旁邊是巴士站，無可避免有些少狹窄，大家需要互相讓路，又認為跑步不在於路程長短，「都係Explore下周圍邊度有新路，呢度有新路咪試下唔同風景。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731854284_15da0fd5bc_c.jpg&q=75"></div>
-
-<p align="center"><em>阿嘈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731854284_15da0fd5bc_c.jpg&q=75"></div><p align="center"><em>阿嘈</em></p>
 
 新通道不設於海旁，沿途基本看不到海景。阿嘈笑稱「唔會失落，因為本身都知道呢度係貨櫃碼頭，冇期望就唔會有失望，純粹而家睇下最盡可以去到邊。」她建議橋底可增加非座地的藝術裝飾會更加好。
 
@@ -595,7 +570,6 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731794493_ef836b8841_c.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731874539_20bf2f4c30_c.jpg&q=75"></div>
-
 
 ---
 ### 前註冊局主席伍銳明批修訂「扭曲、抹煞社會工作特色」降格成服務提供者
@@ -612,9 +586,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 他續指這是社工獨特地方，其他專業沒有針對社會不公義下，作出提醒的專業責任。他認為今次註冊局修改，「將社會工作嘅特色扭曲、抹煞，係改變緊社會工作本身專業嘅獨特性。會令好多同工憤怒，或者不解點解需要咁做。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674918390_c4de4fc4b0_b.jpg&q=75"></div>
-
-<p align="center"><em>資料圖片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55674918390_c4de4fc4b0_b.jpg&q=75"></div><p align="center"><em>資料圖片</em></p>
 
 伍銳明以宏福苑為例，指社會大形勢下，宏福苑有一戶一社工、不同機構提供服務，「好直接咁講，所有服務都係『服務性質』。」去到牽涉居民對房屋、安置、賠償、追責問題，卻無人處理，正反映社工社會層面被抹煞：「當社工面對呢個情況，大家都唔敢插手，機構亦都某程度指明唔好處理呢方面嘅嘢」。
 
@@ -622,9 +594,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 2017年受邀加入檢討⼯作守則專責⼩組的局外成員鄭鈺鈿認為，與社會有關很多舊有條文刪除，似乎將社工的社會「示警功能」剔除。他指社工直接服務市民，「前線同工掌握好多市民狀況、需要，將問題透過服務構思、倡議、調查研究，將社會狀況帶出嚟，係專業入面好重要角色，亦都係值得被社會認可其中一個好重要功能。唔太理解點解會大幅度將咁重要部分刪除」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731500898_d94510c988_b.jpg&q=75"></div>
-
-<p align="center"><em>伍銳明（上）、鄭鈺鈿（下）視像訪問</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731500898_d94510c988_b.jpg&q=75"></div><p align="center"><em>伍銳明（上）、鄭鈺鈿（下）視像訪問</em></p>
 
 「一直存在緊」字眼不應刪去
 
@@ -644,15 +614,12 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731500888_43af0baabb_b.jpg&q=75"></div>
 
-
 ---
 ### 2017年民選成員曾擬修訂社工守則 歷時四年、諮詢多月 前主席、工作組憶昔日「逐字傾」
 
 *2026-12-28 10:26｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%2810%29_0.png"></div>
-
-伍銳明（上）、鄭鈺鈿（下）視像訪問
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%2810%29_0.png"></div><p align="center"><em>伍銳明（上）、鄭鈺鈿（下）視像訪問</em></p>
 
 （獨媒報導）社工守則修訂不足一個月的 諮詢期 明天（29日）屆滿，守則自2013年沿用至今，但其實於2017年，註冊局民選成員已牽頭修訂守則，提出將人權、社會公義列為社工「核心價值」，由研究到提出定稿歷時逾四年，兩次諮詢分別為期數個月至半年。當時有份參與制定修訂稿的工作組成員鄭鈺鈿指，花了相當長時間就舊有工作守則「逐點傾、逐個字眼傾」，指社工重視倫理價值和道德，希望明確表達同工的責任，在實際應用時有助思考「主次輕重」。
 
@@ -676,9 +643,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 2026版本用字則為，註冊局或紀委會在決定社工是否違紀時，可顧及認為與構成違紀行為有關的《守則》的任何條文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53795631527_a9c47a73dd_b.jpg&q=75"></div>
-
-<p align="center"><em>伍銳明（左上一）於2022年起擔任社工註冊局主席，當時他與其他民選成員被視為「開明派」，但在政府提出修例及改組註冊局後提早離任。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53795631527_a9c47a73dd_b.jpg&q=75"></div><p align="center"><em>伍銳明（左上一）於2022年起擔任社工註冊局主席，當時他與其他民選成員被視為「開明派」，但在政府提出修例及改組註冊局後提早離任。</em></p>
 
 修訂小組成員：重視公義、人權屬國際認同
 
@@ -694,9 +659,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 回顧工作小組，鄭鈺鈿印象最深刻是花了長時間就舊有工作守則「逐點傾、逐個字眼傾」，他指小組有院校老師、前線同工、富行政經驗者，大家會具體思考如何用基本價值應對不同情境，因應各人背景而展開討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731584449_676dc014ac_c.jpg&q=75"></div>
-
-<p align="center"><em>鄭鈺鈿（網上圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731584449_676dc014ac_c.jpg&q=75"></div><p align="center"><em>鄭鈺鈿（網上圖片）</em></p>
 
 開會31次 比對多國守則、回顧投訴個案
 
@@ -704,9 +667,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 知情人士指，2021年註冊局通過修訂稿，首次通知勞福局刊憲，勞福局無回覆。該屆最後一次會議，有註冊局成員提出再審視，註冊局再度通過後，2022年註冊局第二次將修訂交勞福局，勞福局回覆指理解部分成員對通過程序是否恰當有關注，希望註冊局跟進，再次沒有刊憲。2022年註冊局換屆後再開會跟進，惟最終直至改組都無法達成共識。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55730498632_85a6cf351b_b.jpg&q=75"></div>
-
-<p align="center"><em>當年的宣傳片現時已無法在網上播放。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55730498632_85a6cf351b_b.jpg&q=75"></div><p align="center"><em>當年的宣傳片現時已無法在網上播放。</em></p>
 
 兩度諮詢數月 拍宣傳片鼓勵業界了解
 
@@ -716,9 +677,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 伍銳明解釋，以前之所以花多年修訂，是因「成個守則影響唔係淨係社工」，亦影響作為服務對象的市民、機構，因此希望集思廣益，令不同持份者表達意見。他又指社工價值取向重視多元聲音，鼓勵不同人發聲，因此用長時間資料搜集，推動不同人參與，亦是充權的一種。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731621693_ef762ef930_b.jpg&q=75"></div>
-
-<p align="center"><em>社工註冊局2020年舉辦的諮詢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731621693_ef762ef930_b.jpg&q=75"></div><p align="center"><em>社工註冊局2020年舉辦的諮詢。</em></p>
 
 鄭鈺鈿：以前慢工出細貨 而家滾一滾就飲得
 
@@ -734,9 +693,7 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 鄭鈺鈿指，修訂要認真分析條文、考慮個別字眼，要匯聚不同視角「慢工出細貨」，相較今次諮詢期短促，「彷彿寫咗出嚟嘅嘢已經不證自明，清楚明白，但其實唔係。我哋以前覺得慢工出細貨，煲老火湯，點解而家好似生滾湯，滾一滾就可以飲得？之前做咗咁多功夫、用咁多時間、咁多心力完成，最終唔能夠刊憲。而家推出係咪應該比之前更理想嘅版本？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731560139_7e3513f52d_b.jpg&q=75"></div>
-
-<p align="center"><em>社總就今次修訂一事向業界進行的調查結果（部分）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731560139_7e3513f52d_b.jpg&q=75"></div><p align="center"><em>社總就今次修訂一事向業界進行的調查結果（部分）</em></p>
 
 勞福局批疑提倡違規 伍銳明：冇意圖令社工激進、違法
 
@@ -755,7 +712,6 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 作為改組前的末代主席，見證註冊局由民選主導到委任佔多數，如何影響兩次修訂？伍銳明指，「一個唔係民選註冊社工主導、主流嘅情況，社工重視嘅價值取向、工作取向，好容易被另一啲考慮抹煞咗，我覺得今次修訂正正反映呢個情況，係好大嘅一個分別。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731560134_ba06c24d79_b.jpg&q=75"></div>
-
 
 ---
 ### 除夕維港兩岸分階段封路 警方呼籲市民盡量使用公共交通工具
@@ -810,15 +766,12 @@ Yonie 又指，社會部分聲音認為保育古董巴士是「戀殖」，但�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55731699190_bf6d6c317b_b.jpg&q=75"></div>
 
-
 ---
 ### 訪已亡港裔烏軍人Pin的好友：「他是個有正義感的癲佬」
 
 *2026-12-25 10:31｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%287%29_1.png"></div>
-
-Pin去年離開香港前，曾與Monkey、阿崗、阿占和另一名朋友到戶外抱石，並自拍留念。一年後，Pin已不在人世，Monkey、阿崗和阿占帶記者回到同一塊石頭上。
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%287%29_1.png"></div><p align="center"><em>Pin去年離開香港前，曾與Monkey、阿崗、阿占和另一名朋友到戶外抱石，並自拍留念。一年後，Pin已不在人世，Monkey、阿崗和阿占帶記者回到同一塊石頭上。</em></p>
 
 （獨媒報導）2025年11月，潘俊浩（Pin）由香港飛去德國，轉機到波蘭，然後乘順風車前往烏克蘭。到埗後，他一邊辦理入伍手續，一邊和香港的朋友保持聯絡：「個頭盔好撚重啊！」「今日同一部隊有個癲佬，被俄佬打咗七槍都有命返嚟⋯⋯」他還試過錄下砲聲給身在香港的Monkey聽。Monkey問他，何時才會習慣在爆炸聲下入睡？Pin回覆說：「爆炸聲冇問題，無人機聲會驚。」
 
@@ -830,9 +783,7 @@ Pin去年離開香港前，曾與Monkey、阿崗、阿占和另一名朋友到�
 
 （Monkey、阿崗和阿占均為化名。）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55715080679_4026808365_b.jpg&q=75"></div>
-
-<p align="center"><em>一年前，Pin與Monkey、阿崗、阿占和另一名朋友的自拍照；一年後，Monkey、阿崗和阿占「復刻」當時自拍照中的姿勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55715080679_4026808365_b.jpg&q=75"></div><p align="center"><em>一年前，Pin與Monkey、阿崗、阿占和另一名朋友的自拍照；一年後，Monkey、阿崗和阿占「復刻」當時自拍照中的姿勢。</em></p>
 
 因共同興趣認識 友形容性格外向、不怕嘗試
 
@@ -846,9 +797,7 @@ Pin去年離開香港前，曾與Monkey、阿崗、阿占和另一名朋友到�
 
 拼湊三人的描述，Pin是一個有著以下性格的青年：外向且有正義感，對看不過眼的事會主動發聲；對體能有要求而且自律，做到的事會拼盡全力，做不到的事也會先作嘗試。例如，阿占說自己健身時如果「揸流攤」，就會被Pin罵：「我會hea住做gym，佢就超用力，一定係做到力竭先走。」他也記得，試過兩人去泳池游水時，見到一個男人遇溺，Pin立即上前幫救生員把男人拖到岸上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694660698_e92c04ba17_b.jpg&q=75"></div>
-
-<p align="center"><em>訪問當日，阿崗碰巧穿上一件印有「Our friendship will never die」字句的T-shirt。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694660698_e92c04ba17_b.jpg&q=75"></div><p align="center"><em>訪問當日，阿崗碰巧穿上一件印有「Our friendship will never die」字句的T-shirt。</em></p>
 
 18歲赴法國當兵 赴烏克蘭前曾猶豫
 
@@ -864,9 +813,7 @@ Monkey則說，Pin離世之後，他總會想起Pin在出發前一日，被無�
 
 「屌。」這是Pin當時的回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722851412_cc71c6e4c7_b.jpg&q=75"></div>
-
-<p align="center"><em>左圖：Pin離世後，Monkey曾在社交媒體限時動態表達思念；右圖：Pin在香港時與朋友抱石的照片（圖由受訪者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722851412_cc71c6e4c7_b.jpg&q=75"></div><p align="center"><em>左圖：Pin離世後，Monkey曾在社交媒體限時動態表達思念；右圖：Pin在香港時與朋友抱石的照片（圖由受訪者提供）</em></p>
 
 為當地人民走上前線 友從新聞中得悉死訊
 
@@ -882,9 +829,7 @@ Monkey和阿占也是在當日知道消息。那天Monkey不用上班，睡醒�
 
 根據當時的報導，Pin和另一名港裔士兵阿水以及一名捷克籍同袍，是在烏克蘭南部扎波羅熱一個正被俄軍攻擊的烏軍控制區執行任務。三人在任務期間，被俄軍無人機襲擊陣亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713783070_d78e54899d_b.jpg&q=75"></div>
-
-<p align="center"><em>Pin（左）（圖由受訪者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713783070_d78e54899d_b.jpg&q=75"></div><p align="center"><em>Pin（左）（圖由受訪者提供）</em></p>
 
 指Pin曾言戰後留烏不回港 今藉打邊爐懷緬舊友
 
@@ -901,7 +846,6 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 阿占說自己也是這樣：「咩都做咗先囉，雖然好多時都做唔到。以前完全唔想做，但而家會試咗先。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55694552236_904a664e2a_b.jpg&q=75"></div>
-
 
 ---
 ### 【初選47人案】終院明年4.7將辯4項法律議題 惟證據衡量「嚴重不公」投訴全遭駁回
@@ -934,37 +878,27 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 三名法官指出，各名上訴人均指原審法官沒有考慮某項證據，或者投訴在權衡證據比重時出現錯誤，導致定罪的結論不穩妥。在分析各人上訴理據前，三法官指出有兩項證據貫穿各人的案情，首先是他們確實參選初選，以及在報名表格簽署。法官指表格內文第二句明確指出，參選人明確同意和支持協調會的共識，包括「35＋」投票計劃和目標。法官指出該聲明顯示被告不但希望爭取自己當選，而且是爭取立法會過半數的目標，「35＋」一詞正正顯示要取得議會過半數。另外，各名上訴人在報名後均收到一張收據，上面有警示字句列明參選人必須支持「35＋」投票計劃和目標，否則可能不獲退回選舉經費。法官又指原審除了考慮以上各項證據，還考慮區諾軒證供和各人自辯，達至定罪裁決。各名上訴人必須說服終審庭，他們在原審時面對「實質及嚴重不公」，而非單單要求終審庭「重審」證據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50920210598_f5cde33fd2_b.jpg&q=75"></div>
-
-<p align="center"><em>吳政亨（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50920210598_f5cde33fd2_b.jpg&q=75"></div><p align="center"><em>吳政亨（資料圖片）</em></p>
 
 官：吳政亨一方錯解法律原則
 
 就吳政亨，上訴方提出原審錯誤將他的社交媒體帖文視作傳聞證供，在最終考慮比重時錯誤引用法律原則，上訴方稱帖文內容反映「有關事實（res gestae）」。三法官指出，上訴方錯誤理解「有關事實」的法律原則，案例指出一名被浴血的傷者在臨死前向警員透露施襲者身份，由於死者的證供在受襲後數分鐘內作出，該案法官批准證據以「有關事實」方式呈堂和給予比重。相反本案，吳的帖文在3個月期間發生，不能以「有關事實」法律原則指稱內容顯示吳當期時的思想狀態。終院法官又指無論如何，吳政亨相關帖文的內容其實最終予以呈堂，沒有對吳造成不公或損害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53756334206_4e823cfb06_b.jpg&q=75"></div>
-
-<p align="center"><em>鄭達鴻（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53756334206_4e823cfb06_b.jpg&q=75"></div><p align="center"><em>鄭達鴻（資料圖片）</em></p>
 
 儘管多番解釋 官表示不解為何鄭達鴻沒有犯罪意圖
 
 至於鄭達鴻，上訴方提出原審法官忽略鄭自己對憲法的研究，以及忽略向選舉主任回信的內容。三名法官指，原審法官確實沒有在判詞表示有否處理回信，不過交代了曾考慮「所有相關證供」，包括大量證據證明鄭參與了初選計劃。除了簽署報名表格和最終出選外，鄭曾出席港島初選協調會，他曾於2020年6月15日在電台烽煙節目稱35＋的共同目標是動搖政權，又曾在6月19日公民黨的選舉造勢指爭取35＋目標可以令他們否決預算案。對於鄭自己的憲法研究，三法官指即使上訴方大狀不懈地解釋，但法庭仍不知想表達的論點，如果鄭研究的結論屬錯解法律，充其量只能辯稱對法律上無知，不能稱鄭沒有犯罪意圖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53755482097_67f73abab2_b.jpg&q=75"></div>
-
-<p align="center"><em>楊雪盈（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53755482097_67f73abab2_b.jpg&q=75"></div><p align="center"><em>楊雪盈（資料圖片）</em></p>
 
 同意一項指控楊雪盈證據出錯 惟有充足其他證據
 
 就楊雪盈，上訴方投訴控方將一份2021年1月6日在楊辦公室電腦檢取的一份檔案呈堂，上訴方指警方在案發後6個月才在他人電腦檢取，證供鏈存疑。3名法官指，同意原審在沒有證明楊管有或知識該檔案 ，就視作指證楊知悉35＋計劃，做法屬錯誤，不過3名法官提出，到底有沒有其他未受污染的證供達至定罪，結論是有足夠證供。同樣地，楊有簽署初選報名表格，她在2020年7月9日出席候選人記者會，及後她在初選落敗，隨即在社交媒體凝聚支持者繼續其他初選勝選者，支持35＋計劃。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53756391256_eefd66eaac_b.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53756391256_eefd66eaac_b.jpg&q=75"></div><p align="center"><em>黃碧雲（資料圖片）</em></p>
 
-<p align="center"><em>黃碧雲（資料圖片）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50641296341_48c68de3df_b.jpg&q=75"></div>
-
-<p align="center"><em>林卓廷（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50641296341_48c68de3df_b.jpg&q=75"></div><p align="center"><em>林卓廷（資料圖片）</em></p>
 
 黃碧雲林卓廷 無簽「落墨無悔」不能證無意圖
 
@@ -972,9 +906,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 至於林卓廷，3法官指沒有簽署「落墨無悔」聲明，不代表他沒有參與35＋計劃，他既簽署了報名表格，亦出席了6月26日舉行的新東選舉論壇。警方在他住所搜出的一張辯論筆記，顯示他對35＋的立場，和在論壇上的提問和應對，因為他在論壇的表現與筆記相符，原審認為該筆記高度相關，可證明他對35＋的支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F49922811597_90fe1c0c79_b.jpg&q=75"></div>
-
-<p align="center"><em>何桂藍（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F49922811597_90fe1c0c79_b.jpg&q=75"></div><p align="center"><em>何桂藍（資料圖片）</em></p>
 
 何桂藍曾撰文外媒 稱反對派否決預算勢成北京惡夢
 
@@ -982,22 +914,17 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 就陳志全，3名法官認為他雖然沒有親身出席新東協調會，但他派代表出席，並在其後的人民力量管理層會議上向陳志全匯報。法官又指陳與人力副主席譚得志關係密切，譚提倡的正是透過否決預算案癱瘓政府運作，並促使特首下台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53756391231_690b0d6f51_b.jpg&q=75"></div>
-
-<p align="center"><em>陳志全（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53756391231_690b0d6f51_b.jpg&q=75"></div><p align="center"><em>陳志全（資料圖片）</em></p>
 
 鄒家成發起「落墨無悔」 競選口號用「拒絕殖民，民族抗暴」
 
 鄒家成提出的其中一個論點是鄒根本不相信初選案可以落實，因此他從沒有控方所稱的所罪意圖。法官認為此論點重要，並詳細分析其可信性。法官指出，鄒是「落墨無悔」的發起人，亦守護和捍衛該份聲明，從鄒家成和戴耀廷的分歧可見，在2020年6月19日，鄒聯同兩名被告向35＋發起人傳訊息，要求解釋未有要求參與人簽署否決預算案的共識文件。原審正正認為，鄒的意圖是嘗試淡化他創造「落墨無悔」的角色。另外，鄒其中一句初選口號是「拒絕殖民，民族抗暴」，形容香港被中國大陸暴政「殖民」，原審法官認為「偏激」根本不足以形容帖文內容。而鄒亦曾在2020年7月7日表示，他將在議會內盡一切方法癱瘓立法會運作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50847487521_abeded6d18_b.jpg&q=75"></div>
-
-<p align="center"><em>鄒家成（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F50847487521_abeded6d18_b.jpg&q=75"></div><p align="center"><em>鄒家成（資料圖片）</em></p>
 
 陳志全和鄒家成另外就判刑提出上訴，不過3名終院法官表示，終院不是量刑法庭，除非出現「極罕見和極特別情況」，否則一般不會干預下級法院的量刑，而兩人的申請都不足以達至該門檻。
 
 案件編號：FAMC13-20、21/2026
-
 
 ---
 ### 香港地區小型工程的效率：由利東邨道一條樓梯說起
@@ -1084,23 +1011,18 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725806210_816edcf387_h.jpg&q=75"></div><p align="center"><em>利東邨道的樓梯3</em></p>
 
-
 ---
 ### 膳心小館被控無牌食物製造廠等兩罪成 負責人明言提上訴
 
 *2026-12-24 03:48｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%287%29_0.png"></div>
-
-香港文網有限公司董事張子煒（中）、義務顧問陳榮泰（右）
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/%E7%B6%B2%E7%AB%99%E9%A6%96%E5%9C%96%20%287%29_0.png"></div><p align="center"><em>香港文網有限公司董事張子煒（中）、義務顧問陳榮泰（右）</em></p>
 
 （獨媒報導）社企膳心小館2024年8月被食環署查封，並檢走大批月餅，母公司「香港文網有限公司」否認「沒按獲授權人員要求提供備存紀錄以供查閱」，以及「無牌食物製造廠」兩罪。案件周三（12月23日）在九龍城裁判法院裁決，暫委裁判官莊保兒裁定兩罪成立，每項控罪罰款6,000元，合共1.2萬元。莊官指，涉事處所有大批缺乏食物標籤的散裝月餅，並有員工摺疊大量附食物標籤紙盒，考慮現場環境證據的累積效應，合理推斷員工將半製成品放入紙盒，壓倒性顯示當時正進行食物包裝工序。
 
 膳心小館負責人林先生向《獨媒》表示，對於判決感到非常失望，明言將提交上訴通知書。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54575703891_dfcf12ef11_b.jpg&q=75"></div>
-
-<p align="center"><em>資料圖片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54575703891_dfcf12ef11_b.jpg&q=75"></div><p align="center"><em>資料圖片</em></p>
 
 官：環境證據累積效應 壓倒性顯示正進行包裝工序
 
@@ -1142,7 +1064,6 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 案件編號 : KCS3305-6/2025
 
-
 ---
 ### 社總調查指業界近九成反對修訂 批註冊局沖淡社工挑戰制度不公使命
 
@@ -1160,9 +1081,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 調查又發現，38項修訂錄得至少七成受訪者反對，部分內容更得到逾九成人反對，分別是價值觀部分刪除「社會應為其公民謀取最大的福祉」，及與社會相關部分5項條文的刪除，即喚起決策者或公眾關注政策造成困境、倡導修訂政策和法律、促進平等獲取資源、推動大眾尊重不同文化、鼓勵公眾在知情下參與制定和改善社會政策及制度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55723183147_084340770d_b.jpg&q=75"></div>
-
-<p align="center"><em>張志偉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55723183147_084340770d_b.jpg&q=75"></div><p align="center"><em>張志偉</em></p>
 
 指調查結果反映公眾、業界反對顯著
 
@@ -1182,9 +1101,7 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 對於今次修訂的改動，張志偉批評「好似閹割社工嘅社會性」：「咁嘅扭曲我哋非常唔同意。社會工作者點解叫社會工作者，社會兩隻字非常核心。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55723179027_bfc89c9603_b.jpg&q=75"></div>
-
-<p align="center"><em>陳家傑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55723179027_bfc89c9603_b.jpg&q=75"></div><p align="center"><em>陳家傑</em></p>
 
 社總理事兼院校老師陳家傑則表示，修改條文會影響教學層面，因院校社工課程會經過註冊局審核，修改將影響日後院校教學的內容和框架。至於會否擔心過往教學可以提及的案例、社工可組織的爭取權益行動，將來或無法教授，陳家傑表明擔心，指教學會令學生明白社工發展歷史，相信課程會培養學生批判思維，令學生「守法下自決」。
 
@@ -1204,7 +1121,6 @@ Pin和阿水的死訊傳出後，引起港人關注與哀悼。但同一時間�
 
 此外，社總在剛過去的周日（20日）自行舉辦諮詢會，有50多名社工出席。社總曾發信邀請主席許宗盛、副主席兼社福界議員陳文宜、民選成員方富輝、張達明，及專業操守委員會主席黃萬成出席，惟各人均拒絕參與。社總對此表示極度遺憾，認為各種跡象顯示「註冊局上下一致拒絕雙向溝通，令人懷疑旨在匆匆走過所謂諮詢程序」。
 
-
 ---
 ### 明愛夥本地創科團隊推廣東話AI熱線 為情困青年提供支援
 
@@ -1220,17 +1136,13 @@ DSE熱線接160通電話 平均5至6分鐘
 
 由即日起至明年2月28日，明愛聯同Pureverse推出新一輪24小時廣東話AI輔導熱線《戀愛Emo時》，熱線電話為9290 2562，服務對象為16歲或以上及面對戀愛困擾的青少年，服務內容包括24小時全天候支援、提供安全環境以分享敏感話題、提醒網絡陷阱及不恰當的兩性關係，並鼓勵尋求真人協助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724333283_0a10dea8d8_b.jpg&q=75"></div>
-
-<p align="center"><em>陳偉良</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724333283_0a10dea8d8_b.jpg&q=75"></div><p align="center"><em>陳偉良</em></p>
 
 強調AI僅為小助理 難取代真人
 
 明愛青少年及社區服務暨社區發展服務總主任陳偉良指《明愛DSE升學AI熱線》由學校社工提供海量個案，團隊在前期會議將不同個案羅列，總結後再訓練AI不同情況應如何回答。陳又指明愛自2011年成立網上外展服務，當中不少年輕人尋求戀愛服務，團隊將那些戀愛問題變成數據，經統計後再研發《戀愛Emo時》，他強調所有個案資料都是匿名後再交由團隊研發。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724399304_6b49c86c86_b.jpg&q=75"></div>
-
-<p align="center"><em>莊婉華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724399304_6b49c86c86_b.jpg&q=75"></div><p align="center"><em>莊婉華</em></p>
 
 Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴，並不會提供感情意見或診斷。陳偉良則指，求助需要勇氣，部分人士未準備面對真人，或涉及敏感話題可即時向AI熱線求助。
 

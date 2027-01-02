@@ -4382,3 +4382,16 @@ class CanonicalImageHtmlTests(unittest.TestCase):
                       '<p align="center"><em>圖說丙</em></p>', joined)
         self.assertNotIn("![", joined)
         self.assertNotIn("\n圖說丙\n", joined)
+
+    def test_multiple_em_credit_after_image_normalized_to_caption(self):
+        from feed_clean import clean_article_html, render_markdown_body
+        html = ('<div align="center"><img src="https://e.com/a.jpg"></div>'
+                '<p><em>製圖：Ｇ點電視</em><br/><em>編輯：Mo</em></p>'
+                '<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>')
+        out = clean_article_html("inmediahk", html, title="T")
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>'
+                      '<p align="center"><em>製圖：Ｇ點電視 編輯：Mo</em></p>', out)
+        md_lines = render_markdown_body(out, "T", "inmediahk")
+        self.assertIn('<div align="center"><img src="https://e.com/a.jpg"></div>'
+                      '<p align="center"><em>製圖：Ｇ點電視 編輯：Mo</em></p>', "\n".join(md_lines))
+        self.assertNotIn("\n製圖：", "\n".join(md_lines))

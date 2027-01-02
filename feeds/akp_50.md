@@ -38,7 +38,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FN_1.jpg&q=75"></div>
 
-
 ---
 ### 名朝鲜籍男子因涉嫌网络诈骗及洗钱被起诉
 
@@ -49,7 +48,6 @@ Share to ៖​
 柬新社，金边2026年12月31日 -- 据柬埔寨网络诈骗打击委员会秘书处（CCOS）消息，一名25岁的朝鲜籍男子因涉嫌参与针对美国和加拿大公民的网络诈骗及洗钱活动而被正式起诉。 柬埔寨网络诈骗打击委员会秘书处于12月30日发布公告称，在该委员会专业人员与相关机构执法人员联合展开调查后，已将嫌疑人 TONG KANG RYOK 的案件移交金边初级法院检察院处理。 公告指出，嫌疑人属于一个有组织的犯罪网络。该网络分为五个小组，专门诱骗美国和加拿大公民申请银行贷款。 调查还发现，嫌疑人涉嫌从事比特币交易及洗钱活动。在长达1年7个月零12天的时间内，共进行了1,154笔交易，涉及12,888.939211枚比特币，交易总额达1,210,968,496.65美元。 此外，检察院还以使用伪造的老挝护照为由对嫌疑人提起诉讼。该护照使用的姓名为 XAYYASONE PHOUMEK。与此同时，嫌疑人还持有一本以其本人姓名签发的朝鲜民主主义人民共和国护照。 司法警察查获了768,135.96美元现金，以及两辆汽车，分别为2024年款丰田 Alphard 和2025年款 Denza D9，相关财物将移交法院处理。 在审查案件材料、讯问被告并核实现有证据后，预审法官下令对该嫌疑人实施审前羁押。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_145414_5995.jpg&q=75"></div>
-
 
 ---
 ### 新年前夕近3,000名邮轮游客到访柬埔寨
@@ -65,7 +63,6 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_150629_3bb3.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2Fakp_20261231_150629_feab.jpg&q=75"></div>
-
 
 ---
 ### 桔井省启动日产5,000吨水泥生产线
@@ -83,7 +80,6 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_67.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F31%2FN_69.jpg&q=75"></div>
-
 
 ---
 ### 柬埔寨与中国承诺进一步深化双边关系与合作
@@ -109,7 +105,6 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_07.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_08.jpg&q=75"></div>
-
 
 ---
 ### 柬埔寨重申致力于通过和平方式解决与泰国的边界争端
@@ -141,7 +136,6 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_05.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_06.jpg&q=75"></div>
-
 
 ---
 ### “双赢政策”——柬埔寨和平、政治稳定与可持续发展的基石
@@ -182,7 +176,6 @@ Share to ៖​
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F30%2FA_04.jpg&q=75"></div>
 
-
 ---
 ### 马德望省将举办高棉美食、文化表演及烟花活动迎接新年
 
@@ -211,7 +204,6 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2Fakp_20261225_141256_b69e.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2Fakp_20261225_141256_20bb.jpg&q=75"></div>
-
 
 ---
 ### 洪森亲王敦促柬埔寨与老挝力争到2030年将双边贸易额提升至7亿美元
@@ -244,7 +236,6 @@ Share to ៖​
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_18.jpg&q=75"></div>
 
-
 ---
 ### 柬埔寨敦促立即恢复与泰国联合边界委员会的工作
 
@@ -272,7 +263,6 @@ Share to ៖​
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.akp.gov.kh%2Fmedia%2F2026%2FDecember%2F28%2FM_26.jpg&q=75"></div>
 
-
 ---
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
@@ -295,7 +285,6 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
 图片：CMAA
-
 
 ---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
@@ -328,7 +317,6 @@ Share to ៖​
 
 记者：金华良
 
-
 ---
 ### 洪玛奈首相会见亚投行行长兼董事会主席
 
@@ -359,7 +347,6 @@ Share to ៖​
 最新消息
 
 * * *
-
 
 ---
 ### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
@@ -392,7 +379,6 @@ Share to ៖​
 
 图片：Khem Sovannara
 
-
 ---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
@@ -421,7 +407,6 @@ Share to ៖​
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
 （图片：洪玛奈首相官方脸书）
-
 
 ---
 ### 洪森亲王会见法语国家国际组织秘书长
@@ -454,7 +439,6 @@ Share to ៖​
 
 * * *
 
-
 ---
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
@@ -486,7 +470,6 @@ Share to ៖​
 
 * * *
 
-
 ---
 ### 洪玛奈首相出席和平委员会会议
 
@@ -517,7 +500,6 @@ Share to ៖​
 最新消息
 
 * * *
-
 
 ---
 ### 外交部向外国使节通报打击网络犯罪行动情况

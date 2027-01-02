@@ -2,7 +2,7 @@
 
 *2027-01-01 21:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div>
 
 2027年1月1日，臺灣總統賴清德發表新年致辭。 照片：AP / Chiang Ying-ying
 
@@ -47,7 +47,6 @@
 2027年1月1日，臺北標志性建筑101大廈煙花迎接新一年。
 
 照片：Reuters / Tsai Hsin-Han
-
 
 ---
 ### 白宮計劃將加拿大部分汽車關稅提升至35%，卡尼強烈回擊：將采取措施
@@ -166,7 +165,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 該集團負責人帕特里克·安德森（Patrick Anderson）在一封電子郵件中寫道：事態升級只會讓局面陷入更深的困境。
 
-
 ---
 ### 【報道】遭跨省追捕醫生譚秦東病逝：為何引發全網悼念浪潮？
 
@@ -272,9 +270,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 在跨省抓捕譚秦東事件之后，該公司照常經營。根據鳳凰網報道，2024年，該公司的總資產為7.46億元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 冰球女將普蘭、前駐美大使麥肯納以及人權領袖科特勒獲頒加拿大勛章最高榮譽
 
@@ -346,7 +341,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 布利特（Barry Blitt）于9月10日為《紐約客》（The New Yorker）創作的漫畫。
 
-
 ---
 ### 元旦前夕，新一輪關稅威脅籠罩加拿大
 
@@ -401,7 +395,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 魁北克家具制造商協會（Association des fabricants de meubles du Québec）首席執行官佩爾蒂埃（Gilles Pelletier）對行業面臨的關稅高于中國、越南、墨西哥和歐盟家具表示遺憾。
 
 他在聲明中表示： 家具制造商再一次成為其他經濟領域的貿易戰的附帶損害。 他呼吁聯邦政府達成協議，取消針對加拿大家具的關稅壁壘。
-
 
 ---
 ### 2027年影響你錢包的消息
@@ -500,7 +493,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 
 自2025年以來，持有免費 強大加拿大 （Strong Canada Pass）通行證的公民與永久居民，2027年6月18日至9月6日可免費進入全國所有國家公園。
 
-
 ---
 ### 習近平呼吁臺灣同胞“參與兩岸和平發展和祖國統一的大業”
 
@@ -545,7 +537,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 展望未來，習近平表示，執政的中國共產黨將于2027年召開第二十一次全國代表大會，為推進中國式現代化擘畫宏偉藍圖。
 
 外界預計習近平明年將獲得第四個中國共產黨最高領導人任期。他已于2018年取消國家主席任期限制，一些人認為他是自毛澤東以來權力最大的中國領導人。
-
 
 ---
 ### 2026年大事回顧
@@ -597,13 +588,6 @@ Unifor工會主席拉娜·佩恩（Lana Payne）周四發表的聲明稱，特�
 示威者在渥太華游行，要求聯邦政府放棄C-39法案。惟法案最終獲得參眾兩院通過。
 
 照片：La Presse canadienne / Keito Newman
-
-從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
-
-歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 歡迎來到加拿大！
@@ -745,9 +729,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 美國以色列與伊朗戰爭
@@ -1059,9 +1040,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 加拿大大選與中國滲透
@@ -1410,9 +1388,7 @@ NSICOP主席麥堅迪（David McGuinty）為自由黨議員。
 
 特魯多：在2022年的印度尼西亞20國峰會開幕式上，我 當面告訴中國領導人習近平 ：停止干預加拿大民主程序，因為這是當時加拿大人特別關注的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fkenny-chiu-may.png&q=75"></div>
-
-Former Conservative MP Kenny Chiu reads through former governor general David Johnston's first report on election interference. Chiu said he is "disappointed" Johnston didn't recommend a public inquiry. (Ashley Burke/CBC)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fkenny-chiu-may.png&q=75"></div><p align="center"><em>Former Conservative MP Kenny Chiu reads through former governor general David Johnston's first report on election interference. Chiu said he is "disappointed" Johnston didn't recommend a public inquiry. (Ashley Burke/CBC)</em></p>
 
 去年五月，前保守黨議員趙錦榮閱讀前總督約翰遜就外國干擾加拿大大選所作的第一份報告，并表示失望，并推動公開聽證。 照片：(Ashley Burke/CBC)
 
@@ -2430,9 +2406,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 俄羅斯入侵烏克蘭
 
@@ -2852,9 +2825,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
 
@@ -2943,9 +2913,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 公共安全部長阿南達桑加里（Gary Anandasangaree）
 
 照片：La Presse canadienne / Adrian Wyld
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
@@ -3062,9 +3029,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
 
@@ -3164,9 +3128,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
 
@@ -3251,9 +3212,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3341,9 +3299,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 2026年加中關系大事回顧
@@ -3450,9 +3405,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 Radio Canada International.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 加拿大礦業公司在美國空襲古巴后股價暴漲90%
 
@@ -3505,7 +3457,6 @@ Radio Canada International.
 根據美國地質調查局（USGS）的數據，2024年古巴是世界第五大鈷生產國，其鎳礦產量約占全球的1.2%。然而，這兩種金屬的產量在2025年均有所下降。
 
 該機構表示，鎳主要用于制造不銹鋼和電動汽車電池，而鈷則用于可充電電池和耐熱航空航天合金。
-
 
 ---
 ### 網絡攻擊癱瘓預約系統，加拿大血液服務局緊急呼吁民眾獻血
@@ -3563,7 +3514,6 @@ Radio Canada International.
 他表示，雖然目前的本地庫存能夠滿足患者的需求，但他們需要此前已預約的獻血者按時赴約，同時也需要更多免預約的獻血者前來。
 
 找尋就近的捐血中心及開放時間： https://at.blood.ca/updates/ （新窗口）
-
 
 ---
 ### 昔日阿姨輩的打麻將嗜好，成新一代的最強桌游
@@ -3666,7 +3616,6 @@ All Flowers Mahjong 將于3月重啟麻將活動。
 
 俱樂部的岡薩雷斯說，希望與唐人街的其他宗親會臺作更多項目： 所以未來，你們可能會在唐人街的各個角落看到我們的身影。
 
-
 ---
 ### 巴勒斯坦留學申請，法院指移民部不合理拖延，命令30天內必須決定
 
@@ -3735,7 +3684,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 移民部拒絕回答本報道提出的具體問題，僅發聲明表示 致力于維護加拿大移民制度的完整性，并保護申請人的安全、保障和隱私。
 
 該部門表示，無法回答任何有關正在法院審理事項的詢問，并指一旦聯邦法院作出任何裁決并公開發布，部門將進行審查，并 依法采取一切必要行動 。
-
 
 ---
 ### 梁杰財今天舉殯
@@ -3814,9 +3762,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 梁杰財命案：17歲疑犯將在成人法庭受審
 
@@ -3862,7 +3807,6 @@ CBC News 早于2025年7月已采訪過阿拉，此后他已推遲入學。
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-
 ---
 ### 魁北克省不再開放PEQ項目申請
 
@@ -3905,7 +3849,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 讓蒂爾科爾周四在魁北克市向記者表示，其承諾的3.5萬人永久居民配額上限及臨時移民人數削減一半，現已正式生效。
 
 讓蒂爾科爾補充說，移民計劃的完整細節將于2027年2月2日正式提交，表示 特別是在臨時移民方面，還需要多一點時間 。
-
 
 ---
 ### 華裔廚師紐約地鐵被襲命案，13歲男童控罪或上升至謀殺
@@ -3995,7 +3938,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 組織游行的紐約市議員莊文怡（Susan Zhuang）在社交媒體上寫道，約有一萬人參加游行。20歲時從中國移民到美國的莊文怡呼吁，就梁杰財之死展開全面的仇恨犯罪調查。
 
 她寫道： 他的生命并不廉價，我們的生命也不廉價。
-
 
 ---
 ### 2026年與加拿大原住民息息相關的五大事件
@@ -4102,7 +4044,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 魁人黨的主權獨立項目、林業制度改革、祖傳領土保護、預先咨詢以及權利承認，都將成為考驗新政府與第一民族關系的試金石。
 
-
 ---
 ### 美國中期選舉中，原住民女性創造歷史
 
@@ -4190,7 +4131,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 相比之下，此前在 25 個州共有 268 名原住民候選人參選。
 
-
 ---
 ### 卡尼指《印第安人法》是種族主義，對廢除持開放態度
 
@@ -4254,7 +4194,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 對于選擇不出席的魁省新任省長圣皮埃爾· 普拉蒙東（Paul St-Pierre Plamondon），卡尼間接指： 依我的經驗，如果想要執政，就必須出席。必須到場，必須參與，必須傾聽。
 
-
 ---
 ### 曼省省長反對寄宿學校否認主義刑事化，原住民組織指極度失望
 
@@ -4307,7 +4246,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 1894年，國會修訂《印第安人法案》，使入讀寄宿學校成為強制性要求。孩子從家人和文化中被拉走，被迫學習英或法語，接納基督教，并順應白人多數群體的習俗。
 
 國家真相與和解中心已確認有超過4100名在就讀這些學校期間死亡的兒童姓名或信息，其中大多數是因為營養不良或疾病。
-
 
 ---
 ### 加拿大真相與和解日：總督阿爾布稱“直面令人不安的過去至關重要”
@@ -4363,7 +4301,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 在真解委報告發布11年后的今天，其提出的94項 行動呼吁 中，僅有15項得到了落實。
 
 卡尼也在聲明中表示，他的政府欠幸存者的 不僅是緬懷 。
-
 
 ---
 ### 聯合國安理會緊急會議上多國批評美國打擊古巴
@@ -4454,7 +4391,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 多倫多古巴外賣餐廳 Cubano Kings 的老板 Felix King 表示，感受十分復雜。全家人目前仍住在古巴的他說，家人正抱著 期待新事物到來 的希望。雖然擔心空襲會升級為戰爭，但古巴人民同時渴望自由。
 
-
 ---
 ### 加強密碼，怎樣做？
 
@@ -4515,7 +4451,6 @@ AI公司和政府官員一直在警告，目前技術快要破解現代加密系
 他說： 有些人不想把銀行密碼放進去，他們把密碼設置得非常復雜并記到腦中。那是永遠不會進入密碼管理器的東西。
 
 這取決于每個人對個人信息有多謹慎 、是否喜歡這樣做以及其個人面對的特定威脅。
-
 
 ---
 ### 惡劣圣誕天氣襲擊加拿大局部地區
@@ -4581,7 +4516,6 @@ AI公司和政府官員一直在警告，目前技術快要破解現代加密系
 五大湖（Great Lakes）地區的吹雪預計也將限制能見度。強風和強雷暴預計將從五大湖下游地區一直延伸至卡羅來納州和佛羅里達州，而周四夜間開始的大雨，預計將在紐約至緬因州一線引發洪水。
 
 紐約市應急管理局（New York City Emergency Management）報告稱，周四上午高潮期間低洼地區出現沿海洪水，警告居民前往地勢較高處。該機構稱部分地區可能迎來高達10厘米的降雨和時速高達80公里的陣風。
-
 
 ---
 ### Clint Eastwood逝世 ：享年96歲，作品逾百
@@ -4649,7 +4583,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 他支援典型崇尚個人自由的美國傳統，亦因此對槍支懷有濃厚的興趣。但他作品的內在述說的，并非簡單開槍解決一切，而是反戰與好和平的。
 
 即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
-
 
 ---
 ### 2026年國際大事回顧
@@ -4770,9 +4703,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 Radio Canada International.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 11歲男童成蒙古國藏傳佛教領袖
 
@@ -4825,7 +4755,6 @@ Radio Canada International.
 2016年，達賴喇嘛在訪問蒙古期間，宣布已認定第十世博克多格根。中國為表反對，關閉了中蒙邊境。蒙古是一個內陸國家，經濟高度依賴礦產資源出口，臨時限制措施對蒙古造成了沉重打擊。
 
 自1959年達賴喇嘛及其他藏人因西藏爆發武裝沖突而流亡海外后，北京與達賴喇嘛之間的關系緊張。北京將達賴喇嘛視為企圖將西藏從中國分裂出去的危險分子，并對西藏地區的文化與宗教生活實施了嚴格管控。而藏人權利組織則指責中國政府鼓勵其他地區民眾遷入西藏，試圖借此抹殺西藏的佛教文化與語言。
-
 
 ---
 ### 美國空襲古巴：飛往加勒比海及拉丁美洲航班或延長
@@ -4892,7 +4821,6 @@ Radio Canada International.
 
 政府通告還提醒加拿大人，由于燃料以及食品、水等基本生活必需品長期且日益短缺，應避免前往古巴的非必要旅行。 有關警告在今年二月隨著石油禁運已出現 。
 
-
 ---
 ### Boxing Day 減價促銷仍是中小企的王牌
 
@@ -4952,7 +4880,6 @@ Radio Canada International.
 
 為了刺激市道，今年魁北克的零售商首次可以在節禮日選擇最早在清晨6時開門營業，而非過往的下午1時。這個試點項目允許商店在工作日和周末更早開門、更晚關門，日后會再檢討成效決定是否繼續。
 
-
 ---
 ### 美國芯片管制法案：特朗普不簽署亦不否決
 
@@ -4993,7 +4920,6 @@ Radio Canada International.
 最新立法要求出口芯片須包含位置驗證技術等方式，以確保它們不會被不當轉運。立法亦同時加強了罰則，又要求政府與美國盟友更密切合作，以確保有關技術不會出口到特定國家。
 
 立法明言禁止向中國出售英偉達更先進的 Blackwell 芯片，若政府欲向中國出售其他特定芯片時，則須通知國會。
-
 
 ---
 ### 美國向古巴發動"精準打擊"
@@ -5082,7 +5008,6 @@ Radio Canada International.
 
 聯合國以及法國、意大利等部分歐洲國家表示，襲擊違反了國際法。
 
-
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
 
@@ -5157,9 +5082,6 @@ Radio Canada International.
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【報道】加拿大生活成本上漲，華人亦無法獨善其身
@@ -5274,7 +5196,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
-
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
 
@@ -5363,9 +5284,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -5478,9 +5396,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
 
@@ -5559,9 +5474,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
@@ -5652,9 +5564,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
 
@@ -5741,9 +5650,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【報道】CARI圣勞倫移民中心：為新移民提供安居的第一站
@@ -5856,9 +5762,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
 
@@ -5951,9 +5854,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【回顧】總理哈珀以粵語開首就人頭稅道歉，肯尼：那絕對是我的主意
@@ -6190,9 +6090,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
-
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
 
@@ -6273,9 +6170,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。 照片：Radio-Canada / CBC / Eurovision
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Flai-ching-de-70319.jpg&q=75"></div><p align="center"><em>Taiwan's President Lai Ching-te delivers an acceptance speech during his inauguration ceremony in Taipei, Taiwan, Monday, May 20, 2024. Lai Ching-te was sworn in as Taiwan’s new president Monday, beginning a term in which he is expected to continue the self-governing island’s policy of de facto independence from China while seeking to bolster its defenses against Beijing. (AP Photo/Chiang Ying-ying)</em></p>
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”

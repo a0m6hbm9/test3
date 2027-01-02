@@ -2346,13 +2346,13 @@ def _normalize_image_blocks(body, slug="", title=""):
         return bool(src) and (src.startswith("http://") or src.startswith("https://")
                               or src.startswith("//"))
 
-    def _valid_cap(txt):
+    def _valid_cap(txt, check_existing=True):
         if not txt:
             return False
-        key = " ".join(txt.split()).casefold()
+        key = " ".join(html_mod.unescape(txt).split()).casefold()
         if not key or key in _MEANINGLESS_ALT:
             return False
-        if _alt_key(txt) in existing_texts:
+        if check_existing and _alt_key(txt) in existing_texts:
             return False
         if title_key and norm_title_key(txt) == title_key:
             return False
@@ -2453,6 +2453,31 @@ def _normalize_image_blocks(body, slug="", title=""):
     if out_parts:
         out_parts.append(body[last:])
         body = "".join(out_parts)
+    # 緊接圖後、只含 <em>／<br/> 嘅署名圖說段落（例如 inmediahk「製圖…<br/>編輯…」）
+    # 一律正規化做 <p align="center"><em>…</em></p>，唔好留低 plaintext caption。
+    _adj_cap_re = re.compile(
+        r'(<div align="center"><img\b[^>]*></div>)\s*'
+        r'(<p\b[^>]*>)((?:\s|<br\s*/?>|<em\b[^>]*>[^<]*</em>)*)(</p\s*>)',
+        re.S | re.I,
+    )
+
+    def _adj_cap_repl(m):
+        block, p_open, inner, p_close = m.group(1), m.group(2), m.group(3), m.group(4)
+        if "<em" not in inner.lower():
+            return m.group(0)
+        # 已經係正規 <p align="center"><em>單一文字</em></p>：保持原樣（可能係上面
+        # _emit_block 由 img alt 產生嘅圖說，唔好再當重複剔走）
+        if (re.search(r'\balign\s*=\s*["\']?center', p_open, re.I)
+                and re.fullmatch(r'<em\b[^>]*>[^<]*</em>', inner.strip(), re.S | re.I)):
+            return m.group(0)
+        txt = _text_of(inner)
+        if not txt:
+            return block
+        if _valid_cap(txt, check_existing=False):
+            return block + '<p align="center"><em>' + html_mod.escape(txt, quote=False) + "</em></p>"
+        return block
+
+    body = _adj_cap_re.sub(_adj_cap_repl, body)
     # 清走空段落／空 div 包裝
     body = re.sub(r"<p\b[^>]*>\s*</p\s*>", "", body, flags=re.I)
     body = re.sub(r"<div\b[^>]*>\s*</div\s*>", "", body, flags=re.I)
@@ -3095,6 +3120,8 @@ def render_markdown_body(body, title="", slug=""):
             return
         if re.match(r"^\[?googlesitekit[-a-z0-9_]*\]?$", text, re.I):
             return
+        if classify(slug, "text", text) == "junk":
+            return
         if title_key and norm_title_key(text) == title_key:
             return
         if text.startswith("#"):
@@ -3105,7 +3132,8 @@ def render_markdown_body(body, title="", slug=""):
 
     def _html_line(html_text, join_prev_img=False):
         html_text = plaintext_html(html_text)
-        if join_prev_img and lines and lines[-1].startswith('<div align="center"><img'):
+        if (join_prev_img and lines and lines[-1].startswith('<div align="center"><img')
+                and '<p align="center"><em>' not in lines[-1]):
             lines[-1] += html_text
             return
         if lines:
@@ -3154,6 +3182,10 @@ def render_markdown_body(body, title="", slug=""):
 
     def _is_caption_p(el):
         if el.find("img") is not None:
+            return False
+        # 只有正規圖說 <p align="center"><em>…</em></p> 先當 caption；
+        # 普通 <p><em>…</em></p>（例如文末授權聲明）維持純文字，唔好變成圖說。
+        if (el.get("align") or "").strip().lower() != "center":
             return False
         kids = [c for c in el.contents if (getattr(c, "name", None) or str(c).strip())]
         if not kids:

@@ -18,7 +18,6 @@
 
 氣象署提醒民眾要防範低溫，做好保暖，氣象專家也提醒，保暖時使用電器、瓦斯爐與熱水器，都要注意安全。
 
-
 ---
 ### 信義商圈多人控行走空橋遭撞 涉案男子情緒不穩遭強制送醫
 
@@ -46,7 +45,6 @@
 
 整起案件宛如日本撞人族翻版，早在今（2027）年3月，台北的東區商圈也有類似事件，學者分析，背後動機得看他鎖定的族群、場域等等，才能做綜合評估。儘管2名行為人是不同人，但律師也提醒，這樣的行為嚴重恐涉犯傷害罪。
 
-
 ---
 ### 北市推自動駕駛公車 力拼2029年兩條示範路線上路
 
@@ -65,7 +63,6 @@
 台北市立大學前瞻運輸研究中心主任張學孔教授指出，「法規面的這個突破跟鬆綁，那現在交通部已經積極在研議，我個人覺得似乎速度可以再加快一些。」
 
 交通部也預告2029年智慧公車會有階段性里程碑，今（2027）年啟動大規模修法完善法規，目標年底將草案報至行政院。
-
 
 ---
 ### 大湖女童寒風中表演特技疑落淚 苗栗社會處啟動調查
@@ -89,7 +86,6 @@
 苗栗縣社會處長張國棟指出，「就算孩子自己有意願，但是家長或是照顧者，沒有做到適當的保護措施，當然我們還是要去，來請家長來做改善。」
 
 苗栗縣府表示，但任何形式的演出，都必須以兒少身心安全與最佳利益為優先考量；後續也將透過跨局處釐清，若查有違反《兒少權法》或其他法規情事，一定依法處理並追究相關責任。
-
 
 ---
 ### 國民黨公布立委補選名單 彰化選戰形成藍綠白三腳督
@@ -124,7 +120,6 @@
 
 此次8席立委補選，唯一在彰化呈現藍綠白三腳督，對於魏平政的投入，民眾黨彰化立委補選參選人賴銀柱透過聲明表達恭喜，但也質疑他曾多次表態「縣長選輸後不會參選立委」，如今為何轉變？重申自己才是最了解彰化需求、也最有能力改善困境的人選。
 
-
 ---
 ### 台東關山特色彩繪稻田 去年吸逾110萬人次旅遊
 
@@ -143,7 +138,6 @@
 關山鎮農會米國學校校長彭衍芳指出，「他的設計理念就覺得說，那這個年年有餘、豐收的概念，然後讓這個豐富的流動，也帶來人潮、帶來錢潮。」
 
 關山鎮農會表示，去年彩繪稻田，分別在春季以「媽祖」造型、夏季以動漫「吉伊卡哇」的造型，觀賞的遊客就增加了3成左右。而觀光署統計，關山小鎮去年的旅遊人數超過了110萬人次；今年的關山彩繪稻田的展期，會從元旦到3月底，剛好農曆新年也會看得到，米國學校預期遊客人次會再增加。
-
 
 ---
 ### 地方加碼生育津貼 嘉縣3萬、高雄5萬、竹市6萬
@@ -168,7 +162,6 @@
 
 生育率持續低迷，政府不斷強化生育政策，但學者認為，除了減輕家長的經濟負擔，也應完善彈性工時制度、改善職場育兒環境，讓家長更能兼顧工作與家庭。
 
-
 ---
 ### 美國、以色列聯手再襲伊朗 動用「炸彈之母」戰事升級
 
@@ -190,7 +183,6 @@
 
 川普表示，這次軍事行動將持續到達成所有目標，必要時不排除部署B-2轟炸機，並可能進一步攻擊與伊朗核子計畫有關的鎬山地下設施。美國官員及以色列方面評估，戰事可能持續好幾天，恐怕再度衝擊中東局勢及全球能源供應。
 
-
 ---
 ### 英世代禁菸令元旦生效 電子煙未納管存隱憂
 
@@ -210,7 +202,6 @@
 
 除了替代產品疑慮，2024到25年間，非法菸品已佔英國市場約12%，反對者警告，終身禁買令恐進一步助長黑市交易，不但流失稅收、推升犯罪率，來源不明的私菸，更可能嚴重危害健康。英國政府對此承諾，每年投入最高3000萬英鎊查緝私菸，違規販售商家最高可罰2500英鎊。
 
-
 ---
 ### 以色列元旦空襲加薩等地 創新總理上任後單日最多死傷
 
@@ -227,7 +218,6 @@
 加薩居民沙瓦夫表示，「冬天我們飽受淹水之苦，夏天我們被酷暑折磨，如你所見，我們只有帳篷和防水布，春夏秋冬任何季節都起不了作用，我們的生活非常艱難，雨水上漲時，我們渾身濕透。」
 
 面對食物、燃料與藥品全面短缺，加上邊境封鎖與戰火未歇，許多加薩民眾坦言，2027年恐怕與過去2年沒什麼兩樣；在全球互道新年快樂的同時，加薩走廊何時才能迎來真正的和平與重建，依舊遙遙無期。
-
 
 ---
 ### 印屬喀什米爾雪崩村莊遭埋 釀65死、多人失蹤
@@ -258,7 +248,6 @@
 
 而在冬季風暴洗禮下，加州山區降下暴雪，多地嚴重淹水，11萬戶停電，洛杉磯多場跨年晚會取消， 有百年傳統的「玫瑰花車遊行」，也首度因為天氣因素被迫延期。
 
-
 ---
 ### 因服裝參考達賴僧袍引爭議 《沙丘》3中國如期上映
 
@@ -280,7 +269,6 @@
 
 也因為發生差一點被封殺的風波，反而吸引好奇民眾買票進場，預售票房突破2000萬元人民幣。中國是全球第二大電影市場，《沙丘》三部曲系列前2部電影，分別在2021年和2024年在中國上映，取得人民幣將近2.7億元和3.6億元的票房成績。最後篇章表現如何，仍得觀察續航力。
 
-
 ---
 ### 野狼保育有成重返羅馬郊區 人狼共存成新課題
 
@@ -301,7 +289,6 @@
 野狼研究員安東內利說明，「我指的主要是畜牧業者和獵人。透明溝通，與民眾建立互信，是第一步。」
 
 義大利去（2026）年3月跟進歐盟，調降狼的保護等級，讓管控數量更有彈性。不過保育人士認為，與其把焦點放在撲殺，不如設法減少衝突，像是設置圍欄、訓練護畜犬，並及時補償畜牧業者損失。半個世紀的努力，讓狼重新找到容身之處，接下來，人類也得學著跟這位老鄰居和平共處。
-
 
 ---
 ### 基隆新任里長許家睿涉毒駕肇事 訊後6萬交保
@@ -336,7 +323,6 @@
 
 根據統計，去年至少取締67000件的毒、酒駕案件，即便陸續加嚴措施、提高懲罰力道，可違法人數仍居高不下，這回連公務員也涉入其中，國內的毒酒駕問題依舊氾濫。
 
-
 ---
 ### 面對共軍擾台 總統：有信心守護主權、安全
 
@@ -361,7 +347,6 @@
 台大政治系副教授陳世民分析，「尤其21大之前，我相信習近平也不至於說會輕易地對台灣來去發動戰爭。21大之後，就是習近平獲得第四個任期之後，然後到2029年1月川普卸任以前，這段期間，或許我們台灣比較需要關注整個局勢的變化。」
 
 中共今（2027）年將召開21大，攸關習近平爭取第4任的任期，同時，共軍高層還處於整肅狀態；學者認為，習近平避免影響21大的權力布局，貿然犯台的可能性不高，傾向維穩兩岸局勢。
-
 
 ---
 ### 若領國民年金、中低收入補助 普發一萬採直接入帳
@@ -392,7 +377,6 @@
 
 據嘉義市府統計，敬老春節1000元禮金，將從這個（1）月20日開始發放，截至4月1日為止，共有5萬5284人受惠，要讓長輩歡喜迎新年。
 
-
 ---
 ### 元旦假期各地寒冷 明清晨北部低溫恐探10℃以下
 
@@ -411,7 +395,6 @@
 中央氣象署預報員張承傳說，「下週三開始的話，各地的天氣會再度轉為比較寒冷，預計最冷的時間點會在下週五的清晨。預計在整個西半部地區，還有東北部地區，在下週五的清晨有機會出現8到10℃左右的低溫。」
 
 中央氣象署表示，週六和週日中部以北、宜花3000公尺以上高山，可望出現零星雪。下週三、下週四，北部、東北部2000公尺，以及其他3000公尺以上高山，將出現局部雪，想追雪民眾可以把握機會。
-
 
 ---
 ### 台南三合院平房火警 8旬獨居夫妻送醫不治
@@ -440,7 +423,6 @@
 
 學者認為，類似保全概念的連線方式，可主動掌握獨居、雙老等弱勢家庭的狀況，也可提供這些家庭關於家中設備或電器安檢服務，以不同層面的補強居家環境安全。
 
-
 ---
 ### 台中新社某香菇寮 疑施作太陽能板焊接不慎起火
 
@@ -466,7 +448,6 @@
 
 火勢帶來的濃煙，也讓位在下風處的王功、芳苑地區籠罩在煙塵中。彰化消防局緊急出動大批人車，以及無人機與消防機器人搶救，幸好無人傷亡，詳細起火原因仍待後續調查釐清。
 
-
 ---
 ### 川普控古巴資助美境內抗議行動 無人機威脅海湖莊園
 
@@ -491,7 +472,6 @@
 哈瓦那居民羅德里格斯指出，「我們究竟期盼什麼？至少對我這個母親來說，我希望我的孩子們能有藥、有飯吃，有安寧、有安全保障、有房子住。古巴還有很多苦苦掙扎的家庭。」
 
 裝甲車、軍用車輛和防空武器進駐哈瓦那多處戰略要地，瀰漫著戒備氣氛。古巴總統狄亞士卡奈強調，古巴不會向美國屈服，但也願意透過尊重、負責任的對話化解歧見。美古局勢在2027年開年依舊充滿變數。
-
 
 ---
 ### 喀什米爾雪崩釀65死 印度總理莫迪哀悼
@@ -522,7 +502,6 @@ NHK主播提到，「觀測到最大瞬間風速。」
 
 受天候影響，JR北海道已宣布300班列車停駛，日本國內1日也有至少51班航班取消。
 
-
 ---
 ### 川普簽署法案禁中俄、北韓等國 電動車輛進口、製造及銷售15年
 
@@ -533,7 +512,6 @@ NHK主播提到，「觀測到最大瞬間風速。」
 川普簽署的《2026年聯網汽車安全法》，先前在國會以幾近全數贊成通過。這項為期15年的禁令將持續到2042年，未來還可能延長，對中國電動車產業影響極大，因為中國國內銷售成長已經趨緩，現在又等於失去全球第二大汽車市場。
 
 中國外交部昨（31）日已對此表示譴責。而川普在簽署這項法案幾小時後，緊接著宣布將加拿大進口汽車和零件額外加徵10%關稅，使關稅稅率提高到35%。加拿大總理卡尼表示，如果真的實施，加拿大將採取適當行動，保護加拿大勞工及企業。
-
 
 ---
 ### LINE假檔案暗藏木馬 恐竄改防毒設定竊資料
@@ -558,7 +536,6 @@ NHK主播提到，「觀測到最大瞬間風速。」
 
 警方也呼籲，如果收到不明壓縮檔案，民眾務必要先電話跟當事人查證真偽；若是公家機關，包含稅務審查等資訊，務必以官方管道查證，以免誤信詐騙集團，得不償失。
 
-
 ---
 ### 匿名免費梅毒快篩擴至35歲以下 服務院所增至113家
 
@@ -577,7 +554,6 @@ NHK主播提到，「觀測到最大瞬間風速。」
 新光醫院整合醫學中心主任黃建賢指出，「一直都不知道要治療的話，那這些梅毒的螺旋體，有可能感染到我們的這個心血管還有神經的系統。那如果是感染到孕婦的話，有可能讓這個嬰兒被感染，然後變成先天性的梅毒的畸形。」
 
 疾管署強調，梅毒可以治癒，但無法終身免疫，治癒後若再次接觸梅毒螺旋體，就可能再次感染。建議感染者應依照醫囑完成治療及追蹤，並鼓勵伴侶一同接受檢查；若初步篩檢為陽性，可補助當次轉介就醫部分負擔及掛號費。全國提供匿名篩檢服務的醫療院所，也從80家增加到113家。
-
 
 ---
 ### 禁廚餘養豬首日稽查 37場查獲3場違規
@@ -604,7 +580,6 @@ NHK主播提到，「觀測到最大瞬間風速。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
-
 ---
 ### 賴總統首公開表態 符合死刑判決要件就會依法執行
 
@@ -626,7 +601,6 @@ NHK主播提到，「觀測到最大瞬間風速。」
 
 黃國昌則號召對司法改革政策不滿的民眾，1月10日集結司法院前，要求代理院長正面回應質疑跟訴求。
 
-
 ---
 ### Pháo hoa phủ kín bầu trời Đài Loan chào đón năm mới 2027
 
@@ -645,7 +619,6 @@ Bầu trời cảng Victoria tại Hồng Kông vỡ òa trong đại tiệc ph�
 Tại thủ đô Bangkok (Thái Lan), không khí đón giao thừa tập trung tại hai điểm nóng là sân khấu ven sông và khu trung tâm thương mại. Bên bờ Chao Phraya, khu phức hợp ICONSIAM thắp sáng mặt nước bằng màn trình diễn drone nghệ thuật hòa cùng pháo hoa rực rỡ. Ngay phía trên di tích chùa Bình Minh (Wat Arun), những chùm pháo hoa liên tiếp bung nở suốt 7 phút, tạo nên khung cảnh giao thừa khó quên.
 
 Từ Đài Loan đến Hồng Kông hay Bangkok (Thái Lan), người dân trên khắp thế giới đã đồng loạt chào đón năm mới trong ánh sáng pháo hoa rực rỡ, mang theo kỳ vọng về một khởi đầu tươi sáng.
-
 
 ---
 ### Lễ thượng cờ và thông điệp năm mới của Tổng thống Lại Thanh Đức
@@ -668,7 +641,6 @@ Sau màn múa súng điêu luyện và phối hợp đội hình ăn ý của c�
 
 Không khí lễ thượng cờ đầu năm càng thêm đáng chú ý khi lãnh đạo các chính đảng đồng loạt gửi đi thông điệp mềm dẻo. Tín hiệu hòa giải đã xuất hiện, nhưng liệu năm mới có thực sự giúp chính trường tháo gỡ bế tắc và chấm dứt đối đầu hay không, đang trở thành tâm điểm chú ý của dư luận.
 
-
 ---
 ### Hơn 10.000 du khách đổ về Alishan đón ánh bình minh đầu năm
 
@@ -679,7 +651,6 @@ Hàng nghìn du khách đổ về Alishan để đón những tia nắng đầu 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306729%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Từ 6 giờ 30 phút sáng nay, trời đã dần hửng sáng. Đến 7 giờ 03 phút, ánh bình minh dần ló dạng từ phía sau dãy núi Ngọc Sơn. Hàng chục nghìn du khách tập trung tại đài ngắm bình minh Zhu-shan, Alishan, hân hoan đón những tia nắng đầu tiên của năm 2027. Thời tiết thuận lợi giúp du khách vừa thưởng thức âm nhạc, vừa ngắm bình minh trên vùng núi cao hơn 2.000 mét so với mực nước biển. Đáng chú ý, đây là lần đầu tiên sau 5 năm, Alishan mới lại được đón bình minh năm mới trong điều kiện thời tiết đẹp như vậy.
-
 
 ---
 ### Đài Loan đón trẻ sơ sinh đầu năm 2027 giữa nỗi lo tỷ lệ sinh chạm đáy
@@ -698,7 +669,6 @@ Trong ngày đầu năm 2027, dù nhiều bệnh viện khắp Đài Loan rộn 
 
 Trước xu hướng kết hôn và sinh con muộn, các bác sĩ cho biết tình trạng sản phụ lớn tuổi đã trở nên khá phổ biến trong thực tế lâm sàng. Số liệu từ thống kê trong năm 2025, tỷ lệ sản phụ từ 35 tuổi trở lên đã chạm mức 33,51%. Để giảm thiểu biến chứng thai kỳ và nguy cơ bất thường nhiễm sắc thể, các bác sĩ khuyến cáo phụ nữ có kế hoạch sinh con nên chủ động mang thai trước tuổi 34 để nâng cao khả năng thụ thai tự nhiên.
 
-
 ---
 ### Hàng trăm người xếp hàng xin lộc đầu năm tại miếu Zinan
 
@@ -709,7 +679,6 @@ Ngay từ sáng sớm nay, miếu Zǐ-nán ở Nam Đầu đã đón hơn 100.00
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306727%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, Nam Đầu, từ sáng sớm đã có hàng dài người xếp hàng chờ để xin lộc đầu năm. Dù nhiệt độ lúc rạng sáng khá thấp, nhiều người vẫn dậy từ tinh mơ để mong nhận được đồng tiền may mắn cầu tài lộc năm Đinh Mùi. Trước lượng người đổ về quá đông, ban quản lý miếu đã quyết định phát tiền sớm hơn dự kiến. Ước tính năm nay có hơn 100.000 người xếp hàng, với dòng người kéo dài hơn 7 km. Người đầu tiên xếp hàng là ông Trương đến từ Chương Hóa. Ông đã có mặt từ 5 giờ sáng hôm trước và chờ suốt một ngày. Đây cũng là năm thứ hai liên tiếp ông giành vị trí đầu tiên.
-
 
 ---
 ### พลุฉลองปีใหม่ตระการตาทั่วไต้หวัน ต้อนรับอรุณรุ่งปีใหม่ 2027
@@ -729,7 +698,6 @@ Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, 
 เคานต์ดาวน์ที่กรุงเทพ ยิ่งใหญ่ 2 สถานที่สำคัญ ไอคอนสยาม และวันอรุณวราราม ประสานด้วยการแสดงแสงสีจากโดรนและพลุสว่างไสวทั่วท้องฟ้านาน 7 นาที
 
 จากทุกทิศทั่วไต้หวันสู่ฮ่องกงและกรุงเทพในเอเชีย ทั่วโลกต่างฉลองปีใหม่ด้วยพลุตระการตาเต็มท้องฟ้า
-
 
 ---
 ### เชิญธงชาติขึ้นสู่ยอดเสา ปธน.ไล่ชิงเต๋ออวยพรปีใหม่
@@ -752,7 +720,6 @@ Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, 
 
 ผู้นำรัฐบาลและฝ่ายค้านที่เข้าร่วมพิธีเชิญธงชาติหน้าทำเนียบ ปธน. ต่างเรียกร้องให้ทั้งสองฝ่ายยุติความเป็นปฏิปักษ์ทางการเมืองระหว่างกัน กลายเป็นประเด็นร้อนที่ทุกฝ่ายในไต้หวันจับตาเป็นพิเศษ
 
-
 ---
 ### นทท. นับหมื่นแห่ชมแสงแรกของปีที่อาลีซาน
 
@@ -763,7 +730,6 @@ Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, 
 นักท่องเที่ยวนับหมื่นแห่ชมแสงแรกของปีที่อุทยานแห่งชาติอาลีซาน เมืองเจียอี้ ซึ่งในปีนี้สภาพอากาศเป็นใจ เวลาประมาณ 07:00 น. ฟ้าเริ่มเปิด แสงแรกโผล่พ้นเทือกเขาอวี้ซาน เปิดฉากปี 2570 อย่างงดงาม
 
 เวลา 07:03 น. แสงแรกของปีโผล่พ้นเทือกเขาอวี้ซาน นักท่องเที่ยวกว่าหมื่นคนที่ปักหลักรออยู่บนเขาอาลีซานร่วมกันต้อนรับแสงแรกของปี 2570 เช้าวันนี้ (1 ม.ค. 70) ที่อุทยานแห่งชาติอาลีซาน เมืองเจียอี้ สภาพอากาศเป็นใจ ทำให้นักท่องเที่ยวได้ดื่มด่ำกับเสียงดนตรีพร้อมชมพระอาทิตย์ขึ้น บนยอดเขาเหนือระดับน้ำทะเลกว่า 2,000 เมตร นับเป็นครั้งแรกในรอบ 5 ปี ที่นักท่องเที่ยวได้เห็นแสงแรกอย่างเต็มตา
-
 
 ---
 ### ทารกเกิดใหม่ต้อนรับปีใหม่ วิตกปีที่ผ่านมามีไม่ถึงแสน
@@ -782,7 +748,6 @@ Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, 
 
 แนวโน้มการแต่งงานและมีบุตรช้า ทำให้คุณหมอบอกตรง ๆ ว่า ตอนนี้พบผู้ตั้งครรภ์อายุค่อนข้างสูงเป็นเรื่องปกติ สถิติของกระทรวงสาธารณสุขพบว่า ในปี 2025 สตรีตั้งครรภ์วัย 35 ปีขึ้นไปมีสัดส่วนสูงถึง 33.51% และเพื่อลดโอกาสของความบกพร่องทางพันธุกรรม คุณหมอแนะนำว่าควรตั้งครรภ์ก่อนวัย 34 ปี ซึ่งมีโอกาสตั้งครรภ์ค่อข้างสูง
 
-
 ---
 ### คนนับแสนต่อแถวรอรับเหรียญนำโชคที่วัดจื่อหนานกงในวันขึ้นปีใหม่
 
@@ -795,7 +760,6 @@ Trước sân Miếu Thổ địa Zǐ-nán nổi tiếng ở huyện Zhú-shan, 
 คนนับแสนแห่รอรับเหรียญนำโชคที่วัดจื่อหนานกง แถวยาวเกิน 7 กม.
 
 หน้าวัดจื่อหนานกง ตำบลจู๋ซาน เมืองหนานโถว มีประชาชนมารอต่อแถวยาวเหยียดตั้งแต่เช้า เพื่อรอรับเหรียญนำโชคปีมะแม โดยทางวัดเห็นว่าอากาศหนาวและมีผู้มารอจำนวนมาก จึงเริ่มแจกก่อนกำหนด เบื้องต้นประเมินว่าปีนี้มีผู้มารอต่อแถวทะลุแสนคน หางแถวยาวกว่า 7 กิโลเมตร คุณจางจากเมืองจางฮั่ว ที่มาปักหลักรอตั้งแต่ตี 5 ของเมื่อวาน คว้าคิวแรกต่อเนื่องเป็นปีที่ 2
-
 
 ---
 ### Kembang api tahun baru berlangsung meriah, Taiwan hitung mundur sambut 2027
@@ -815,7 +779,6 @@ Beralih ke Asia, Dermaga Victoria di Hong Kong menggelar acara malam tahun baru 
 Acara tahun baru di Bangkok, Tailan terkonsentrasi di kawasan tepi sungai dan distrik komersial. Pusat perbelanjaan ICONSIAM di tepi Sungai Chao Phraya meluncurkan pertunjukan cahaya drone dan kembang api spektakuler, sementara atraksi kembang api berdurasi tujuh menit juga menerangi angkasa di atas bangunan bersejarah Candi Wat Arun.
 
 Dari Taiwan hingga Hong Kong dan Bangkok, seluruh dunia bersukacita menyongsong tahun baru 2027.
-
 
 ---
 ### Presiden Lai Ching-te sampaikan pidato upacara bendera di Kantor Kepresidenan
@@ -838,7 +801,6 @@ Terkait isu lintas selat, Lai menegaskan kembali bahwa ia bersedia menjalin komu
 
 Partai yang berkuasa dan oposisi yang hadir di upacara tahun baru di Kantor Kepresidenan juga saling berseru sambil memberikan sinyal rekonsiliasi. Apakah kedua kubu benar-benar dapat mengatasi perbedaan politik pada tahun yang baru? Hal ini pun menjadi sorotan publik.
 
-
 ---
 ### Puluhan ribu warga padati Alishan guna menyongsong sinar fajar pertama 2027
 
@@ -849,7 +811,6 @@ Sejumlah pengunjung memadati area wisata Alishan di Chiayi untuk menyongsong faj
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306719%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Langit perlahan terang dan cahaya fajar pertama muncul dari balik puncak Gunung Yushan pada pk. 07:03 pagi. Puluhan ribu pengunjung yang berkumpul di dek observasi Zhushan di Alishan menyambut mentari pagi 2027 dengan penuh sukacita. Berkat kondisi cuaca stabil, para pengunjung dapat menikmati alunan musik sambil menyaksikan panorama matahari terbit di ketinggian lebih dari 2.000 meter, menandai pertama kalinya acara menyaksikan mentari terbit di Alishan berlangsung lancar dan mulus dalam lima tahun terakhir.
-
 
 ---
 ### Taiwan sambut bayi tahun baru, dokter: Angka natalitas 2026 tak sampai 100 ribu
@@ -868,7 +829,6 @@ Banyak rumah sakit menyambut kelahiran bayi pada 1 Januari 2027, namun angka nat
 
 Seiring tren menikah dan melahirkan di usia lebih matang, dokter mengakui tingginya usia ibu yang melahirkan sudah cukup umum di klinik. Berdasarkan data Ditjen Peningkatan Kesehatan (HPA) Kementerian Kesehatan dan Kesejahteraan (MOHW), proporsi ibu yang melahirkan pada usia 35 tahun ke atas mencapai 33,51% pada 2025. Guna mengurangi risiko komplikasi ibu dan bayi serta kelainan kromosom, dokter mengimbau wanita yang punya anak agar merencanakan kehamilan sebelum usia 34 tahun, untuk meningkatkan peluang hamil.
 
-
 ---
 ### Kuil Zinan bagikan koin keberuntungan, 100.000 warga antre di tengah suhu dingin
 
@@ -879,7 +839,6 @@ Sebanyak 100.000 orang memadati Kuil Zinan di Nantou pada hari pertama 2027. War
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306717%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyurutkan minat ratusan ribu warga untuk memperoleh koin keberuntungan Tahun Kambing. Mempertimbangkan cuaca dingin dan pengunjung yang membludak, pihak penyelenggara memutuskan untuk membagikan koin lebih awal. Posisi terdepan ditempati oleh Bapak Chang dari Changhua yang telah tiba sejak pk 05:00 subuh pada hari sebelumnya, yang berarti ia telah menunggu selama sehari penuh. Menariknya, ini adalah tahun kedua di mana ia berhasil menempati posisi pertama dalam antrean.
-
 
 ---
 ### 總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談
@@ -904,7 +863,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
-
 ---
 ### 藍綠共同出席總統府升旗典禮 賴總統與韓院長握手致意
 
@@ -923,7 +881,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 前台中市長盧秀燕說，「堅持中華民國、堅持憲法、堅持自由民主、堅持民生優先、堅持台海和平，這5個堅持是我堅定不移的信念，未來只要台灣需要，秀燕都會準備好，跟大家一起向前走。」
 
 至於卸任後展開「聽台灣之旅」的盧秀燕也發表元旦影片，雖然未鬆口對2028大選規劃，但盧秀燕以「五個堅持」強調只要台灣需要，自己都會準備好，不論職位如何改變，守護家園的心不會變。
-
 
 ---
 ### 睽違5年元旦日出再現 阿里山遊客清晨一睹曙光
@@ -958,7 +915,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 
 紫南宮準備約10萬份錢母發放，也提醒今年農曆年大年初一將不再舉辦現場錢母發放、民眾別撲空。
 
-
 ---
 ### 連假首日國道車潮湧現 天氣偏冷下週一回溫
 
@@ -975,7 +931,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 中央氣象署預報員張承傳表示，「預計在下週四晚到下週五清晨，在整個台南以北跟東北部的低溫，大概會降到9到11°C左右，其他地區大概在13到14°C。」
 
 中央氣象署表示，週六和週日中部以北、宜花3000公尺以上高山，可望出現零星雪。下週三、下週四，北部、東北部2000公尺，以及其他3000公尺以上高山，將出現局部雪，想追雪民眾可以把握機會。
-
 
 ---
 ### 俄烏48小時新年停火 新一輪換俘700人
@@ -1004,7 +959,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 
 美國希望透過換俘與短期停火，為新一輪和平談判建立互信，克里姆林宮外交政策顧問鄂夏柯夫（Yuri Ushakov）表示，美方正推動俄烏雙方，最快於1月在阿拉伯聯合大公國首都阿布達比舉行新一輪談判。
 
-
 ---
 ### 倫敦眼煙火、凱旋門光雕秀 歐洲各地城市喜迎2027
 
@@ -1027,7 +981,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 希臘首都雅典，歷史悠久的衛城周邊多處地點施放跨年煙火，璀璨光芒映照古老建築，為新年揭開序幕。
 
 在義大利羅馬，儘管當局今（2027）年下令禁止民眾施放爆竹與煙火，但羅馬競技場周邊仍有跨年慶祝活動，夜空中煙火綻放，為古老城市增添節慶氣氛。
-
 
 ---
 ### 竹山紫南宮元旦發羊年錢母 湧逾10萬人排隊長達7公里
@@ -1052,7 +1005,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 
 這場升旗典禮是新任市長何欣純上任後，首場的元旦升旗，何欣純也強調，配合元旦起全面禁用廚餘養豬，考量業者轉型壓力，在中央補助廚餘機購置50%外再加碼10%，最高補助達60%；也感謝警消、清潔隊及1999話務人員付出，並已規劃延長約聘僱同仁契約3個月。
 
-
 ---
 ### 全國多家醫院迎接元旦寶寶 2026新生兒估計跌破10萬人
 
@@ -1075,7 +1027,6 @@ Antrean sepanjang 7 km muncul di depan Kuil Zinan, Nantou. Suhu dingin tak menyu
 彰化縣花壇鄉公所鄉長葉繼元說明，「因為現在月子中心也比較盛行，研議之後我覺得這個福利政策，可以來讓媽媽或是這個家庭，減輕一些些的負擔。」
 
 隨著晚婚晚育趨勢，醫師也坦言，臨床發現產婦高齡化已相當普遍，35歲以上高齡產婦約占三分之一，而為減少母嬰併發症與染色體異常，醫師呼籲想生育的女性，應把握34歲前儘早規劃懷孕，也可提高受孕機率。
-
 
 ---
 ### 民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板

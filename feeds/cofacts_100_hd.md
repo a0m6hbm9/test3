@@ -40,7 +40,6 @@ Gmail 仍可继续用来收新闻通讯、促销邮件和普通通知。敏感�
 
 建议设置完后过几天再回头检查一次，确认没有被系统重新开启。
 
-
 ---
 ### 《我應該回去找他們的》
 
@@ -180,15 +179,6 @@ Gmail 仍可继续用来收新闻通讯、促销邮件和普通通知。敏感�
 
 也謝謝您，讓我們看見了半顆饅頭的善意，原來可以走得這麼遠。
 
-
----
-### https://m.facebook.com/story.php?story_fbid=pfbid02ydjdg9KfwqHKLkQJj7mrBNRBijA2T…
-
-*2027-01-02 05:56｜Cofacts 真的假的（社群查核資料）*
-
-https://m.facebook.com/story.php?story_fbid=pfbid02ydjdg9KfwqHKLkQJj7mrBNRBijA2Twvg2WN1L6uEU9xk5XT1nGZY9i7E8rWUrLD3l&id=61590254344858
-
-
 ---
 ### 明年禁廚餘養豬，清運飆7倍，便當恐大漲，全台灣外食族注意了。明年元旦起全面禁止廚餘養豬，餐飲業者清運費竟然暴漲7倍，明年買便當荷包恐怕又要大失血。
 
@@ -204,7 +194,6 @@ https://m.facebook.com/story.php?story_fbid=pfbid02ydjdg9KfwqHKLkQJj7mrBNRBijA2T
 
 全台灣的外食族明年一踏進熟悉的便當舖，恐怕又要面對菜單悄悄貼上新價格的無奈現況。甚至以後去自助餐加菜，要是餐盤裡多留了一口飯，說不定都會被心痛清運費的老闆狠狠瞪上一眼。一邊是守住防疫底線的重大政策，一邊是外食族天天三餐都要面對的漲價風暴。大家支持為了防疫，全面禁止廚餘養豬，還是更擔心明年外食，又要迎來新一波大漲價？
 
-
 ---
 ### 全台灣外食族注意了，明年元旦起全面禁止廚餘養豬，餐飲業者清運費竟然暴漲7倍，明年買便當荷包恐怕又要大失血。
 
@@ -219,15 +208,6 @@ https://m.facebook.com/story.php?story_fbid=pfbid02ydjdg9KfwqHKLkQJj7mrBNRBijA2T
 對於本來就是薄利多銷的小吃店、自助餐和便當舖來說，光是一個月多出來的清運費，就足以把辛苦賺來的微薄利潤全部吃光。許多老闆直呼，真的快撐不下去了。羊毛出在羊身上，餐飲業者本來就已經在扛高漲的食材、水電和人事成本，如今又多了一筆暴漲7倍的清運支出，營運負擔瞬間大暴增，最後八成又要全部轉嫁到消費者身上。
 
 全台灣的外食族明年一踏進熟悉的便當舖，恐怕又要面對菜單悄悄貼上新價格的無奈現況。甚至以後去自助餐加菜，要是餐盤裡多留了一口飯，說不定都會被心痛清運費的老闆狠狠瞪上一眼。一邊是守住防疫底線的重大政策，一邊是外食族天天三餐都要面對的漲價風暴。大家支持為了防疫全面禁止廚餘養豬，還是更擔心明年外食又要迎來新一波大漲價？
-
-
----
-### https://healthyliving.thoidaitamlinh.top/uncategorised/26989/?fbclid=IwdGRzaAWka…
-
-*2027-01-02 04:05｜Cofacts 真的假的（社群查核資料）*
-
-https://healthyliving.thoidaitamlinh.top/uncategorised/26989/?fbclid=IwdGRzaAWkaaFjbGNrBaRpDGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfziQ14kchhprvqOIP_xMzDVMuZL4Fdt2TVvjnpjCqSyUgrcWC0
-
 
 ---
 ### 民進黨立委-審判刑辭立委,反觀國民黨
@@ -256,7 +236,6 @@ f 峰狂打臉94爽
 
 盧縣一←涉不實連署案,遭檢方起訴
 
-
 ---
 ### 早安 ~2027新年好~
 
@@ -269,7 +248,6 @@ f 峰狂打臉94爽
 自性自渡無不破
 
 萬般皆下二六中
-
 
 ---
 ### 特斯拉又火燒車了門打不開2童活活被燒死 😥
@@ -344,23 +322,6 @@ f 峰狂打臉94爽
 
 47歲德州男子Michael Sheehan在2024年8月3日駕駛Cybertruck單獨發生事故，車輛衝出道路後撞上涵洞並立即起火。由於火勢猛烈，他最終被困在車內喪生」
 
-
----
-### http://www.ntdgamers.com/article.php?id=181396;112&ps=1&fbclid=IwVERTSAWkf_9leHR…
-
-*2027-01-01 13:27｜Cofacts 真的假的（社群查核資料）*
-
-http://www.ntdgamers.com/article.php?id=181396;112&ps=1&fbclid=IwVERTSAWkf_9leHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHxw2nn6xxo1KQmmVzGKwo2_jM_rM5i3pO8TmVC3OI98vBYgrK9QCDoPOkj-8_aem_og
-
-
----
-### https://tw.news.yahoo.com/%E6%AF%8F%E5%A4%A91%E6%9D%AF%E6%81%90%E5%82%B7%E7%9C%B…
-
-*2027-01-01 11:36｜Cofacts 真的假的（社群查核資料）*
-
-https://tw.news.yahoo.com/%E6%AF%8F%E5%A4%A91%E6%9D%AF%E6%81%90%E5%82%B7%E7%9C%BC-%E8%AA%BF%E6%9F%A550%E8%90%AC%E4%BA%BA%E6%8F%AD-%E7%A8%AE%E5%92%96%E5%95%A1-%E8%AE%93%E5%A4%B1%E6%98%8E%E9%A2%A8%E9%9A
-
-
 ---
 ### 很多人以為帕金森氏症就是手抖。
 
@@ -396,7 +357,6 @@ https://tw.news.yahoo.com/%E6%AF%8F%E5%A4%A91%E6%9D%AF%E6%81%90%E5%82%B7%E7%9C%B
 
 爸媽如果有這些徵兆，第一步是陪他去看神經內科。
 
-
 ---
 ### 異常消費通知
 
@@ -419,7 +379,6 @@ https://tw.news.yahoo.com/%E6%AF%8F%E5%A4%A91%E6%9D%AF%E6%81%90%E5%82%B7%E7%9C%B
 蝦皮支援團隊LINE
 
 ID：@424aidlj
-
 
 ---
 ### 6:31
@@ -480,7 +439,6 @@ BÁ LINE STO X = 22µ9
 
 82
 
-
 ---
 ### 6:30
 
@@ -532,7 +490,6 @@ rwlankhaled5sh@gmail... >
 
 82
 
-
 ---
 ### 原來大家都只在乎五萬
 
@@ -542,15 +499,6 @@ rwlankhaled5sh@gmail... >
 
 台中市長何欣純
 
-
----
-### https://500.gov.tw/registrant/access?_cookie_check=1&fbclid=IwT01FWAWkQPlleHRuA2…
-
-*2027-01-01 08:21｜Cofacts 真的假的（社群查核資料）*
-
-https://500.gov.tw/registrant/access?_cookie_check=1&fbclid=IwT01FWAWkQPlleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH3f2TKyQKIZ-UDmFbM-PScdiPFyVWs3ymyFTmWBb8jdUwPQ349Gs04gv8XiF_aem_6-dwG
-
-
 ---
 ### 這枚就是我們這次來交涉準備買平成2年天皇即位紀念金幣，前面嬸嬸圈內的鑒定師也已經鑒定全部為真品，它是24k純金，一枚重30g，單單金價就很珍貴了，而且還是是日本…
 
@@ -558,14 +506,12 @@ https://500.gov.tw/registrant/access?_cookie_check=1&fbclid=IwT01FWAWkQPlleHRuA2
 
 這枚就是我們這次來交涉準備買平成2年天皇即位紀念金幣，前面嬸嬸圈內的鑒定師也已經鑒定全部為真品，它是24k純金，一枚重30g，單單金價就很珍貴了，而且還是是日本政府為紀念明仁天皇（現上皇）即位發行的特殊紀念幣，在金幣界的地位用我們目前台幣來說的話就是2000元最高面值的台幣(scream)也正是因為這樣的珍貴程度，以及我們預測後期炒作後漲幅的收益都是巨大的，我們圈內也才會全員出動來日本看看有沒有機會買到，錢幣會場也才會有世界各地各個國家的人來搶購競爭哦
 
-
 ---
 ### 保護大腦的前額葉皮質（Prefrontal Cortex），關鍵在於減少日常過載與發炎反應，並透過規律生活習慣維持神經可塑性。前額葉是大腦負責專注力、情緒調節、…
 
 *2027-01-01 07:22｜Cofacts 真的假的（社群查核資料）*
 
 保護大腦的前額葉皮質（Prefrontal Cortex），關鍵在於減少日常過載與發炎反應，並透過規律生活習慣維持神經可塑性。前額葉是大腦負責專注力、情緒調節、衝動控制與決策的「總指揮」，也是最容易受壓力、睡眠不足與老化影響的區域。
-
 
 ---
 ### 一年6千萬至少也是觀光景
@@ -581,7 +527,6 @@ https://500.gov.tw/registrant/access?_cookie_check=1&fbclid=IwT01FWAWkQPlleHRuA2
 慈湖陵寢一年有六
 
 千萬觀光效益?
-
 
 ---
 ### 手機卡在「系統更新」，進度跑到99%又從0開始，LINE卻照樣響？先別等，錢可能正在被人轉走。
@@ -632,7 +577,6 @@ https://500.gov.tw/registrant/access?_cookie_check=1&fbclid=IwT01FWAWkQPlleHRuA2
 
 ・Tony Webster〈Insert SIM Card - Android LG Nexus 5X - Project Fi〉，CC BY 2.0
 
-
 ---
 ### eNotice平台-新增採用電子通知之合作公司通知
 
@@ -643,7 +587,6 @@ https://500.gov.tw/registrant/access?_cookie_check=1&fbclid=IwT01FWAWkQPlleHRuA2
 集保結算所 敬上
 
 *本信件為系統直接發送
-
 
 ---
 ### 🌍🌕 NASA 從 160 萬公里外拍下驚人畫面！月球竟然從地球正面緩緩掠過，而且這是真實的太空影像！
@@ -688,7 +631,6 @@ NASA 利用 DSCOVR 衛星上的 EPIC 相機，從距離地球約 160 萬公里�
 
 資料來源：NASA／NOAA，DSCOVR EPIC Camera。
 
-
 ---
 ### 秋刀魚沒有胃。
 
@@ -714,14 +656,12 @@ NASA 利用 DSCOVR 衛星上的 EPIC 相機，從距離地球約 160 萬公里�
 
 秋刀魚的肚子，吃掉還是挑掉？
 
-
 ---
 ### 近日歐美地區報導，且巖重警告消费者，勿輕易買健康食品，尤其是對身体部份都說很有效果，如膠原蛋白、修復體內的各種不同疾病的預防....等等，故我覺得得妳常買類似產…
 
 *2026-12-31 20:21｜Cofacts 真的假的（社群查核資料）*
 
 近日歐美地區報導，且巖重警告消费者，勿輕易買健康食品，尤其是對身体部份都說很有效果，如膠原蛋白、修復體內的各種不同疾病的預防....等等，故我覺得得妳常買類似產品等，對身体有害健康的，難怪我老娑及開放医院的院長極力反對購買健康食品藥物，利用廣告賺取暴利。(通常都没有經過科學的驗証)
-
 
 ---
 ### @All 只剩幾小時了
@@ -731,7 +671,6 @@ NASA 利用 DSCOVR 衛星上的 EPIC 相機，從距離地球約 160 萬公里�
 務必確定設定完成喔～
 
 LINE用戶2大危機！2027「少1設定」帳號恐遭刪除、點開「2種檔案」當心中毒被盜，如何自保？ 👉 https://pse.is/a3t2cv
-
 
 ---
 ### (handshake) 歡迎 叡 Ray F 葦 您的加入
@@ -757,7 +696,6 @@ LINE用戶2大危機！2027「少1設定」帳號恐遭刪除、點開「2種檔
 週六～週日(含國定假日)09:00-18:00
 
 (moon heart eyes)感謝您加入全科寬頻(moon heart eyes)
-
 
 ---
 ### 0-18歲兒少
@@ -838,7 +776,6 @@ LINE用戶2大危機！2027「少1設定」帳號恐遭刪除、點開「2種檔
 
 資料來源:行政院、衛生福利部(115年12月31日公布)
 
-
 ---
 ### 116年1月起實施
 
@@ -894,7 +831,6 @@ LINE用戶2大危機！2027「少1設定」帳號恐遭刪除、點開「2種檔
 
 資料來源:行政院、衛生福利部(115年12月31日公布)
 
-
 ---
 ### 9:25
 
@@ -940,7 +876,6 @@ Remix
 
 (特生
 
-
 ---
 ### ❤️ 貼心提醒
 
@@ -961,7 +896,6 @@ LINE年底將清理部分帳號！小心刪除帳號
 珍惜每一份緣分
 
 願我們平安健康 永不失聯 ❤️
-
 
 ---
 ### 14:53
@@ -992,7 +926,6 @@ LINE帳號設定檢查
 
 連動帳號
 
-
 ---
 ### 14:57
 
@@ -1021,7 +954,6 @@ LINE帳號設定檢查
 務重複使用同樣的密碼。
 
 驗證密碼
-
 
 ---
 ### 15:40
@@ -1074,7 +1006,6 @@ Apple 與 Google 帳號
 
 綁定動作不需透過任何「網頁」進行認證
 
-
 ---
 ### LINE 12/31 會刪帳號，但不是每個人都會被刪。 兩個條件都中才算：只連結 Facebook，而且沒有設定電話號碼。時間一過，貼圖、代幣、聊天記錄都救不回…
 
@@ -1082,14 +1013,12 @@ Apple 與 Google 帳號
 
 LINE 12/31 會刪帳號，但不是每個人都會被刪。 兩個條件都中才算：只連結 Facebook，而且沒有設定電話號碼。時間一過，貼圖、代幣、聊天記錄都救不回來。 30 秒檢查：主頁 → 右上角齒輪 → 我的帳號 → 電話號碼。有號碼，這次不用擔心。空白的，點進去輸入手機號碼，收簡訊認證碼。收不到簡訊，點下面的「使用電話認證」，它會打電話念給你聽。 最容易做錯的是幫爸媽綁。一支號碼只能綁一個 LINE，拿你的去綁，你自己的帳號會失效，一定要用爸媽自己的號碼。 全程只在 LINE 裡面做，有人傳連結叫你驗證，不要點。 你爸媽的 LINE，當初是誰幫他們設定的？ 資料：LINE 台灣官方部落格 2026/09/04、LINE 支援中心 https://share.google/vcSzGDPj5EzXfpeTE
 
-
 ---
 ### 618-勞保局通知
 
 *2026-12-31 13:16｜Cofacts 真的假的（社群查核資料）*
 
 您好，國民年金特定給付調增額度於12月底前陸續自動入帳，詳情請至勞保局官網專區查詢。
-
 
 ---
 ### 曾在李登輝面前零失誤介紹400多位里長，現在卻因認知功能退化，連妻子的名字都叫不出來。前副總統吳敦義的近況曝光，真的讓人看到歲月有多無情。
@@ -1120,7 +1049,6 @@ LINE 12/31 會刪帳號，但不是每個人都會被刪。 兩個條件都中�
 
 (圖／翻攝自李秀姬臉書)
 
-
 ---
 ### 台北市政府社會局宣布，今年12月15日起率先在南港區試辦二代卡換發作業，明年1月4日起擴及全市，依身分證字號尾數分批寄送通知函。本次換卡對象為今年6月30日前持…
 
@@ -1131,7 +1059,6 @@ LINE 12/31 會刪帳號，但不是每個人都會被刪。 兩個條件都中�
 至於持卡人數已達百萬的新北市，預計明年年中主動寄發換卡通知，民眾無須自行提出申請，也不用提前跑一趟區公所。
 
 除了換卡，明年敬老卡福利也有新亮點。雙北規劃於下半年擴大社福點數使用範圍，每月600點中，最多300點可用於指定民生消費通路，讓平時較少搭乘大眾運輸工具的長輩，也有機會善用補助。
-
 
 ---
 ### 【街口支付 支援團隊】安全中心｜可疑交易確認通知
@@ -1149,7 +1076,6 @@ NT$3,000，數量 20 張，合計 NT$60,000
 如確認為本人操作，無需進行任何動作。若您未曾執行此項登入，請請立即聯絡支援中心線上客服進行異常回報與止付作業。
 
 官方客服 LINE：@011pzemi
-
 
 ---
 ### 您的蝦皮帳戶是否出現了不尋常的活動？系統發現有一筆交易的登入裝置與網路位址與您的使用習慣明顯不同，初步研判可能存在盜刷風險，我們希望能協助您確保資金安全。
@@ -1171,7 +1097,6 @@ NT$3,000，數量 20 張，合計 NT$60,000
 蝦皮支援官方客服 LINE
 
 ID：@019osebp
-
 
 ---
 ### 📢 爸媽注意！每個月5,000元的兒少成長津貼，1/4開放申請！政府多分擔一點，爸媽就能少一點壓力。
@@ -1218,15 +1143,6 @@ ID：@019osebp
 
 目前中央總預算尚未通過，將於完成法定程序後3個月內撥款，符合資格者可追溯至2027年1月起算。期待立法院儘速通過總預算，讓這份支持早日送到每一個家庭手中。
 
-
----
-### https://news.ebc.net.tw/news/living/588451?fbclid=IwdGRzaAWjFJhjbGNrBaMTsWV4dG4D…
-
-*2026-12-31 11:49｜Cofacts 真的假的（社群查核資料）*
-
-https://news.ebc.net.tw/news/living/588451?fbclid=IwdGRzaAWjFJhjbGNrBaMTsWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfAx_sM_GTbharTH46L5hZhbwabGej3MWjH8AaAJrsuo1Y0bzSisyYoLEVCRo_aem_OOB1
-
-
 ---
 ### ⚠️各位高雄人注意⚠️
 
@@ -1239,15 +1155,6 @@ https://news.ebc.net.tw/news/living/588451?fbclid=IwdGRzaAWjFJhjbGNrBaMTsWV4dG4D
 鳥松區環湖路近文前路口
 
 小心守護荷包🙂‍↕️
-
-
----
-### https://www.threads.com/@gtogtowu/post/Dhmy9z6I7Fg?xmt=AQG01o2fiRfE0NcfHt_Ws1KBa…
-
-*2026-12-31 10:58｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/@gtogtowu/post/Dhmy9z6I7Fg?xmt=AQG01o2fiRfE0NcfHt_Ws1KBafdo62KBuYSWxtbF6769zteq5zcCF-TlQgtO8QCD8q5pksI&slof=1
-
 
 ---
 ### 遠傳電信
