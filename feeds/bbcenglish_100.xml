@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T07:20:17+00:00</updated>
+  <updated>2027-01-02T08:23:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,22 +23,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck9ddqxx042do</id>
     <title>What we know about US and Israel's latest strikes on Iran</title>
-    <updated>2027-01-02T07:20:17+00:00</updated>
+    <updated>2027-01-02T08:23:17+00:00</updated>
     <content type="html"><![CDATA[<p>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do"/>
     <summary>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.</summary>
-    <published>2027-01-02T07:20:17+00:00</published>
+    <published>2027-01-02T08:23:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
     <title>Burnham urged alternative to Iran strikes in Trump call, No 10 says</title>
-    <updated>2027-01-02T07:20:06+00:00</updated>
+    <updated>2027-01-02T07:31:51+00:00</updated>
     <content type="html"><![CDATA[<p>BBC News has been told British bases were not used in the US strikes on Friday evening.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
     <summary>BBC News has been told British bases were not used in the US strikes on Friday evening.</summary>
-    <published>2027-01-02T07:20:06+00:00</published>
+    <published>2027-01-02T07:31:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo</id>
@@ -161,36 +161,6 @@
     <published>2027-01-02T01:17:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw4ggk8534dxo</id>
-    <title>The Papers: 'Nigel weds in secret' and 'Power struggle over oil'</title>
-    <updated>2027-01-02T05:49:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw4ggk8534dxo"/>
-    <summary>Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.</summary>
-    <published>2027-01-02T05:49:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o</id>
-    <title>'Every step we take is a victory': One year on from deadly Swiss ski resort fire</title>
-    <updated>2027-01-01T15:21:46+00:00</updated>
-    <content type="html"><![CDATA[<p>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"/>
-    <summary>As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.</summary>
-    <published>2027-01-01T15:21:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
-    <title>As war drags on, what are Russians' hopes and fears for 2027?</title>
-    <updated>2027-01-01T14:39:55+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwj0092nq370o"/>
-    <summary>The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.</summary>
-    <published>2027-01-01T14:39:55+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o</id>
     <title>Littler to face Humphries in titanic semi-final tie</title>
     <updated>2027-01-02T00:03:42+00:00</updated>
@@ -209,6 +179,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo"/>
     <summary>The performance has stirred controversy because Myanmar's government has been largely shunned for years.</summary>
     <published>2027-01-02T02:33:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw4ggk8534dxo</id>
+    <title>The Papers: 'Nigel weds in secret' and 'Power struggle over oil'</title>
+    <updated>2027-01-02T05:49:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw4ggk8534dxo"/>
+    <summary>Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.</summary>
+    <published>2027-01-02T05:49:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>
@@ -241,16 +221,6 @@
     <published>2027-01-01T20:38:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o</id>
-    <title>Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73</title>
-    <updated>2027-01-01T13:48:33+00:00</updated>
-    <content type="html"><![CDATA[<p>His bandmates paid tribute, saying "there are no words to express the depth of our loss."
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o"/>
-    <summary>His bandmates paid tribute, saying "there are no words to express the depth of our loss."</summary>
-    <published>2027-01-01T13:48:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo</id>
     <title>Man arrested over attempted rape of girl, 14</title>
     <updated>2027-01-01T15:33:11+00:00</updated>
@@ -259,6 +229,46 @@
     <link href="https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo"/>
     <summary>A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.</summary>
     <published>2027-01-01T15:33:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c35yn8x748e9o</id>
+    <title>Will I get the £100 energy payment and when will I receive it?</title>
+    <updated>2027-01-01T01:36:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Here is what you need to know about the payment that millions will receive from January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c35yn8x748e9o"/>
+    <summary>Here is what you need to know about the payment that millions will receive from January.</summary>
+    <published>2027-01-01T01:36:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o</id>
+    <title>Pine martens spotted in Glasgow as species recovers from near extinction</title>
+    <updated>2026-12-29T15:15:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o"/>
+    <summary>Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.</summary>
+    <published>2026-12-29T15:15:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo</id>
+    <title>From call centre to composing music for Minecraft</title>
+    <updated>2026-12-26T07:27:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Jee Choong says the experience of writing music for the world-famous game has been "overwhelming".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo"/>
+    <summary>Jee Choong says the experience of writing music for the world-famous game has been "overwhelming".</summary>
+    <published>2026-12-26T07:27:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
+    <title>Can the food we eat boost our mood?</title>
+    <updated>2026-12-31T01:18:06+00:00</updated>
+    <content type="html"><![CDATA[<p>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwddd7l337pqo"/>
+    <summary>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?</summary>
+    <published>2026-12-31T01:18:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

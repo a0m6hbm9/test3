@@ -88,6 +88,54 @@
 
 
 ---
+### 2026年越南外交：将地位转化为发展资源
+
+*2027-01-02 15:30*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-dien-dan-hop-tac-kinh-te-chau-a-thai-binh-duong-apec-lan-thu-33-9165024-3-5415.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在2027年外交行业任务部署会议上发表讲话。图自越通社</em></p>
+
+据越通社报道，如果说2026年表明越南在国际关系中保持主动格局，那么这一地位的价值，最终要用国家、企业和人民获得的切实利益来衡量。这也是越南政府总理黎明兴对外交部门提出的要求：从扩大关系转向提高合作质量与效果，从签署转向落实承诺，从拓展市场转向提升越南在价值链中的地位，从参与转向贡献并塑造规则。
+
+这一要求与到2030年越南成为拥有现代工业基础的中高收入发展中国家、到2045年成为高收入发达国家的目标相结合。外交不仅开辟机会，还必须为国家带来必要资源，支持各部委、地方和企业有效利用合作机会。
+
+据2026年外交工作总结会议报告，截至2026年11月底，越南货物进出口额达1.137万亿美元。年内，全国新签781项国际协议和承诺书。合作网络日益扩大，为拓展市场、多样化伙伴和降低高开放度经济风险增添空间。
+
+值得注意的里程碑是2026年10月18日，越南与欧洲自由贸易联盟（EFTA）四个成员国经过14年21轮谈判签署自由贸易协定。对美国，12月14日在迈阿密，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束越美互惠、公平与平衡贸易协定（ART）内容谈判的联合声明。
+
+孙生成大使表示，两国领导人直接签署结束谈判声明，体现高层政治承诺，有助于降低实施过程中出现逆转的风险。范光荣大使则认为，为更好利用机会，越南经济和企业需要提升到新的价值层级，提高竞争力并更深度参与价值链。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/viet-nam-efta-tang-toc-dam-phan-fta-8610058-7044.jpg?w=800&ssl=1&quality=75"></div>
+
+越南代表团与瑞士方面代表讨论越南与欧洲自由贸易联盟（EFTA）自由贸易协定第19轮谈判内容。图自越通社
+
+2026年7月1日，世界银行公布国家收入分类更新，将越南列入中高收入国家组。新地位要求提高吸引投资质量，优先高科技、深度融入与技术转让。
+
+科学技术外交因此更受重视。2026年8月公布的越新科技对接战略联合声明，具体化两国在科技、创新和数字经济领域的伙伴关系。
+
+越南也逐步提高在多边合作机制中的作用。作为《全面与进步跨太平洋伙伴关系协定》（CPTPP）主席，越南协调各成员决定启动与阿联酋、印度尼西亚、菲律宾的加入谈判，并通过了协定的升级计划。
+
+外交资源还体现在文化合作和公民保护方面。2026年9月4日，联合国大会通过越南提议的“文化促进可持续发展国际十年” （2027—2036年），103个国家共同提案。年内，联合国教科文组织继续认证越南多项遗产和称号。外交部门还在热点、冲突地区开展领事保护和安全撤离工作，为保护海外越南人正当权益作出贡献。
+
+2026年11月19日在中国深圳接任2027年APEC东道主角色，为越南发挥地位并为塑造地区经济合作作出贡献开辟机会。预计200多项活动将在7个省、市举行，重点是在富国举行的领导人会议周。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_02/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9165205-2-6228.jpg?w=800&ssl=1&quality=75"></div>
+
+越南党中央总书记、国家主席苏林从中共中央总书记、国家主席习近平手中接任2027年第34次APEC东道主。图自越通社
+
+澳大利亚驻越大使吉莉安·伯德表示，这是越南发挥引领作用、为塑造地区经济未来作出贡献的机会。俄罗斯驻越大使根纳季·斯捷潘诺维奇·别兹杰特科认为，越南主办APEC 2027继续表明国际社会对越南协调地区和全球经济议程能力的信任。
+
+机会和地位只有通过能力提升才能转化为结果。在2026年外交工作总结会议上，黎明兴总理指出一些限制，如倡议主张制度化仍慢，研究和预测有时不够贴近形势，经济外交和支持企业配合尚未与潜力相称。
+
+黎明兴总理要求以具体行动计划克服这些瓶颈，明确牵头单位、资源、期限和成果，同时加强纪律和各机构配合。外交部门需推进数字化转型、完善数据库、应用人工智能和发展高质量人力资源，以提高预测、参谋和服务能力。
+
+国际承诺落实情况也必须跟踪到底，明确进度、障碍和各机构责任。因为打开的市场需要竞争力商品，转让的技术需要有能力接收的企业，吸引的投资者需要透明体制环境、同步基础设施和适当人力资源。
+
+正如黎明兴总理所强调：“战略自主不意味着封闭。”深度融入必须为巩固内力、提高经济自主能力和抗风险能力作出贡献。这也是将2026年外交成果转化为今后发展资源的条件。
+
+標籤：越南外交、2026年外交成果、越南政府总理、黎明兴、国际关系、外交合作、国际协议、越南—欧洲自由贸易联盟自贸协定、越美互惠公平与平衡贸易协定、科技外交
+
+
+---
 ### 越南与中国香港、澳门拓展文化产业、旅游及演艺合作
 
 *2027-01-02 12:00*
@@ -148,17 +196,17 @@
 ---
 ### 增值税恢复至10%：努力稳定春节前物价
 
-*2027-01-02 09:30｜诗红、光武、坚强*
+*2027-01-02 09:30｜更新：2027-01-02 14:56｜诗红、光武、坚强*
 
 自2027年1月1日起，增值税（VAT）减征2个百分点的政策结束，多类商品和服务的税率恢复至10%。随着市场进入2027年丁未年春节前的购物旺季，企业及相关部门正努力稳定物价，减轻消费者负担。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0119-2009.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
 
 最直接的影响体现在日常购物开支上。居住在胡志明市和兴坊的吴翠红女士表示，家中有7名成员，每月饮食开支约1500万元，其中在超市购物约1000万元，在市场购买生鲜食品约500万元。以每月在超市消费1000万元计算，过去按8%税率缴纳的增值税为80万元；如今税率升至10%，每月需多支付20万元，一年增加240万元。
 
 增税带来的压力不只体现在零售环节，还涉及燃油和运输成本。由于企业仍有库存及旧合同，运输费用暂未大幅上涨，但随着燃油税负提高，运输单位逐渐需要调整运费，增加的成本也将转嫁至零售价格。在餐饮及小型零售领域，部分商家已从年初开始涨价。
 
 据观察，在春和坊、盘棋坊、头顿坊、三胜坊等地，多家餐馆和面包店每份餐食涨价3000至5000元；部分化妆品店也宣布根据新的进货价格调整售价。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0119-2009.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
 
 对于建房或装修的居民来说，税费差额更加明显。西宁省环草乡建筑承包商吴军云分析，一栋临街房屋的主体工程及材料总费用约10亿元，过去按8%税率缴税为8000万元，如今税率升至10%，税款增至1亿元，额外增加2000万元。此外，沙石、水泥的运输费用也随车次上涨，迫使不少家庭削减工程项目或推迟施工计划。
 
@@ -186,7 +234,7 @@
 
 越南体育满怀期待步入2027年。从年轻人才的成长、经验丰富运动员展现的本领，到社群体育运动日益旺盛的生命力，多年培育的基础正在开启新的发展前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/daihoithethaotphcm-9795jpg-2815.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年全国体育大会开幕式在胡志明市西贡河畔公园举行。图：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fdaihoithethaotphcm-9795jpg-2815.jpg&q=75"></div><p align="center"><em>2026年全国体育大会开幕式在胡志明市西贡河畔公园举行。图：黄朝</em></p>
 
 2026年末，射击运动员郑秋荣连续第三次当选全国最佳运动员，在这一荣誉的角逐中胜过前锋阮廷北。教练员陈氏巫和女子四人藤球队也在经历一年成功比赛后获得表彰。
 
@@ -216,44 +264,6 @@
 
 
 ---
-### 借助国际奖项为越南旅游业塑造新动能
-
-*2027-01-02 07:00*
-
-据越通社报道，在全球旅游业增长放缓的背景下，越南继续跻身全球国际游客增长最快的目的地行列。加之在多项国际奖项中斩获权威荣誉，这些成果正为越南旅游业扩大合作、吸引投资及开拓潜在客源市场创造更多优势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0100-944.jpeg&q=65"></div><p align="center"><em>游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社</em></p>
-
-据越南国家旅游局统计，2026年，全国预计接待国际游客2400万人次，同比增长13.2%；国内游客1.52亿人次，同比增长9.4%；旅游总收入预计达1125万亿元，同比增长12.5%。越南被联合国旅游组织评为全球国际游客增速最高的国家之一。
-
-2026年，越南旅游品牌获得多家国际机构的高度认可。在2026年世界旅游大奖（WTA）颁奖典礼上，越南共荣获15个奖项。其中，越南第7次获得“世界领先遗产目的地”称号，并在2022年至2026年期间连续5年蝉联该荣誉。
-
-值得关注的是，今年的奖项也反映出越南旅游生态系统的多元化发展。胡志明市首次荣获“世界领先城市目的地”称号；木州荣获区域自然目的地奖项；富国多项产品斩获标志性景点及旅游工程类奖项。此外，航空、旅行社、度假及文化旅游等领域的众多代表上榜。
-
-与此同时，越南旅游业竞争力持续提升。根据世界经济论坛（WEF）发布的2026年《旅游业发展指数》（TTDI），越南在110个经济体中排名第52位，较2024年评估期上升7位，得分为4.15分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0101-7157.jpeg&q=75"></div><p align="center"><em>Du_lich</em></p>
-
-夕阳西下映照在接吻桥上的壮丽景象，已成为富国岛的“宣传大使”，为富国岛增光添彩。图自越通社
-
-山罗省投资贸易与旅游促进中心主任陈春越认为，国际荣誉必须转化为提升品牌价值、为民众和企业创造更多经济效益的动力。今后，该中心将把山罗定位为西北地区独具特色的自然—文化—体验型目的地，集中宣传2026年世界旅游大奖所获荣誉，结合绿色高原、花果季节、茶山风光、特色农业、各民族文化及山罗风土人情等故事；同时通过数字平台、国际媒体及旅游合作伙伴渠道，加强图片、短视频和实地体验内容制作，并开展多语种传播。
-
-越南Travelogy旅游公司经理武文宣认为，越南旅游业接连在权威大奖中获奖是令人鼓舞的信号，体现了国际市场对越南旅游业近年来发展的认可，有助于提升国家地位和形象，并增强游客、投资者及外国合作伙伴的信心。
-
-然而，每一项国际荣誉都必须与服务质量、环境卫生、旅游安全、信息获取便利度、人力资源专业水平及游客满意度等标准系统相挂钩。
-
-越南Travelogy旅游公司经理武文宣表示，凭借丰富的文化和自然资源，必须将资源优势转化为高价值的旅游产品和体验项目。文化旅游、文化产业、创意旅游、农业旅游、社区旅游及绿色旅游等类型均应得到重视和发展，以塑造独特印记。
-
-此外，提升旅游质量需要管理机构、地方政府、企业、民众及服务供应商之间紧密配合。
-
-同时，应加强技术在目的地管理、市场研究、游客行为分析、满意度测评、数字地图建设、多语种信息提供以及数字平台旅游服务对接等方面的应用。数字化转型应着眼于提高治理效能、服务质量与竞争力，而非仅局限于宣传推广活动；注重保护自然资源、弘扬文化特色、保障当地社区利益，并倡导游客践行环保责任。
-
-越南Travelogy旅游公司经理武文宣指出，2027年对越南具有特殊意义，越南将担任亚太经合组织（APEC）东道主。这是向世界推介越南风土人情、文化及旅游品牌的宝贵机遇，也是提升基础设施、服务质量、人力资源水平及大型国际活动组织能力的重要动力。凭借既有的良好基础、国际一体化带来的机遇、党和国家的关怀、各地方的主动作为以及企业界的创新精神，2027年必将成为突破之年，为实现将越南打造成为全球最具吸引力的旅游目的地之一的愿景奠定坚实基础。
-
-標籤：越南旅游、国际大奖、世界旅游奖、国际游客、旅游品牌、旅游发展、胡志明市、木州、富国岛、山罗省
-
-
----
 ### 长青文艺俱乐部2027年迎春晚会
 
 *2027-01-02 09:05｜更新：2027-01-02 12:30｜心雨*
@@ -271,6 +281,36 @@
 长青文艺俱乐部诚邀各界人士踊跃莅临欣赏，共襄盛举，一同欢唱迎新春。晚会自由入座，欢迎大家前来支持，共度一个欢乐、温馨的新年之夜。
 
 標籤：长青文艺俱乐部、长青文艺迎春晚会、新年、春节气氛、文艺交流、文艺推广、经典歌曲、华人文艺活动、迎春演唱会、免费入场
+
+
+---
+### 北部今晚起严寒 南部周末炎热
+
+*2027-01-02 15:25｜福厚*
+
+1月2日中午和下午，冷空气已影响中部中心区域。从1月2日傍晚和夜间起，北部丘陵及山区趋于转为严寒天气，部分地方出现寒冷。南部天气炎热、干燥，1月份海水入侵风险可能增加。
+
+据国家气象水文预报中心消息，今晚，冷空气将继续增强，影响北部、中部北面以及中部中心其余地区。
+
+具体而言，北部和中部北面地区天气寒冷。预计从1月2日夜间起，北部丘陵及山区将出现严寒，部分地方出现寒冷。广治省至顺化市区域夜间和清晨天气寒冷。
+
+在这股冷空气中，北部地区最低气温普遍为11至14摄氏度，山区有地方低于8摄氏度；中部北面地区普遍为13至16摄氏度；广治省至顺化市区域普遍为17至20摄氏度。河内市无雨，但天气寒冷。
+
+气象机关警报，从今天下午至1月3日上午，广治省至岘港市区域，以及广义省至嘉莱省东面地区将出现降雨，局部地区有大雨。
+
+南部气象水文台也表示，周末南部地区以晴天为主。中午和下午阳光强度有所增强。南部东区部分地方，如西宁省、同奈市以及胡志明市北面地区，可能出现高温天气。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/yqdxlbjwq/2027_01_02/img-5425-8463jpeg-8376-639.jpg?w=800&ssl=1&quality=75"></div>
+
+河内市无雨，有轻雾和云雾。预报今晚和明天天气寒冷，气温为15至16摄氏度。图：福厚
+
+傍晚，南部东区北面和西区边境沿线部分地方可能出现局部小雨，日最高气温为32至35摄氏度。然而，由于受冷空气扩散影响，夜间天气较为凉爽，南部东区北面清晨可能略感寒冷。
+
+南部东区夜间和清晨最低气温普遍为22至25摄氏度（北部部分地区低于21摄氏度），南部西区普遍为23至26摄氏度。
+
+1月份，南部地区气温预计高于多年同期平均水平。其中，南部东区气温高出约2至2.5摄氏度，最高气温可能达到35至37摄氏度；九龙江平原地区气温高出约2.5至3摄氏度，最高气温可能达到35至36摄氏度。炎热天气将增多，且更为酷热。
+
+標籤：冷空气、严寒天气、气温、国家气象水文预报中心、丘陵、山区、降雨、高温天气、南部气象水文台、海水入侵
 
 
 ---
@@ -476,7 +516,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 首批游客在古迹空间内欣赏了舞狮及传统从剧等特色艺术表演。此外，游客们还亲身体验了构皮纸版画拓印、绘制从剧脸谱等传统手工艺，并与导游及民间艺人团队一同开启文化遗产探索之旅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg&q=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/2-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-1-7233-7288.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>与会代表与新年首批到访会安的游客团合影留念。图：阮强</em></p>
 
 意大利游客Hiorgia Giorgia女士表示，她久闻会安古埠盛名，此次特地与家人结伴前来观光。全团成员对能够成为新年伊始首批到访古埠的游客感到十分惊喜，并对当地的热情接待以及丰富多彩的越南传统文化体验赞不绝口。
 
@@ -486,35 +526,35 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 新年伊始会安迎接首批游客活动现场部分画面：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-4-1909-8865.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿国际游客团受到传统从剧艺术的热烈欢迎。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-20270101-093020-9333-9219.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-20270101-093020-9333-9219.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿传统从剧艺术是仪式现场展演的3项全新旅游产品之一。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-2-2772-8174.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿会安坊领导与新年首批“开年”到访古街的游客亲切交谈。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/5-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-7-9286-8326.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客们在会安亭遗迹古色古香的空间内受到隆重接待。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/6-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-6-978-2231.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿民间艺人指导游客亲身体验构皮纸拓印技艺。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F7-20270101-084056-3004-7500.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/7-20270101-084056-3004-7500.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿“会安旅游数字地图”在仪式现场进行展示推介。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/8-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-8-9059-6126.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客体验绘制传统从剧脸谱。图：阮强
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/9-du-khach-y-thich-thu-ve-mat-na-dap-tranh-trong-ngay-dau-nam-moi-o-hoi-an-3-398-7440.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿一名游客兴奋地展示刚在艺人指导下完成的拓印画作。图：阮强
 
@@ -530,9 +570,9 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 一大早，在胡志明市西区门户，通往1号国道及胡志明市—中良高速公路的道路，车流量较平日大幅增加。摩托车和汽车接连驶向南部西区，部分时段通行困难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0090-2166.jpeg&q=75"></div><p align="center"><em>胡志明市—中良—美顺高速公路途经西宁省平德乡路段，车流量明显增加。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0090-2166.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市—中良—美顺高速公路途经西宁省平德乡路段，车流量明显增加。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0091-3302.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0091-3302.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 车辆在西宁省滨沥桥路段的国道1号公路上缓慢通行。
 
@@ -540,19 +580,19 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 中午时分，该路段交通逐渐恢复平稳。高速公路其他路段虽然车流量较大，车辆排队缓慢行驶，但未发生拥堵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0092-1462.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0092-1462.jpeg?w=800&ssl=1&quality=75"></div>
 
 部分地区因车流量骤增出现局部拥堵，但很快得到疏导。
 
 西宁省境内的1号、22号、62号及N2国道车流量均大幅增加。尤其是滨沥桥及1号国道龙金交汇处一带，多条主要道路在此交会，部分时段汽车拥堵长达2至3公里，摩托车也只能缓慢通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0093-3232.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0093-3232.jpeg?w=800&ssl=1&quality=75"></div>
 
 同塔省同心交汇处。
 
 另一方面，途经同塔省的1A国道，新香、同心和良富交汇处，车流量也明显增加。1号国道各交汇处仅出现局部、短暂拥堵，整体交通基本保持畅通。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0094-6205.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0094-6205.jpeg?w=800&ssl=1&quality=75"></div>
 
 交通警察力量在各个“交通热点”路段值勤，确保交通安全。
 
@@ -568,7 +608,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 2027年丁未春节胡志明市花街（阮惠花街）迎来第24届，在艺术创作理念上呈现诸多新意，通过彰显传统手工艺村文化遗产，展现一座充满活力、现代化且富有人情味的城市发展愿景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0082-5275.jpeg&q=70"></div><p align="center"><em>Van_hoa</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0082-5275.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Van_hoa</em></p>
 
 2027年胡志明市花街夜景设计配景图。组委会供图
 
@@ -576,7 +616,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 今年，花街在吉祥物造型设计理念上有所创新。设计师不再单纯着眼于东方文化中动物的外在美，而是选取山羊的两大特性——群体性与适应能力，传达城市的发展历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0083-7619.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0083-7619.jpeg?w=800&ssl=1&quality=75"></div>
 
 胡志明市花街2027年丁未春节迎春山羊吉祥物设计配景图。组委会供图
 
@@ -584,7 +624,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 富平灯笼村的特色，通过红、黄、橙等鲜艳色彩的吉祥物造型呈现。𦰡蓧陶瓷工艺则以泥土之美、陶瓷纹饰及冰裂纹釉面展现。富和东米纸村的文化特色，则通过纸浆塑形材料及模拟传统米纸晾晒竹帘的图案融入艺术空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0084-4692.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0084-4692.jpeg?w=800&ssl=1&quality=75"></div>
 
 2027年胡志明市花街夜景设计配景图。组委会供图
 
@@ -593,46 +633,6 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 “情义胡志明市”小景观及“情义燕子——汇聚爱心，点亮城市”活动，也是本届花街的一大人文亮点。游客可通过扫描二维码参与慈善捐助，以实际行动传递爱心，弘扬互助互爱的精神。
 
 標籤：阮惠花街、丁未春节、胡志明市、春节花街、富平灯笼、𦰡蓧陶瓷、富和东米纸、福海渔村、传统手工艺、城市景观
-
-
----
-### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
-
-*2027-01-01 10:06｜更新：2027-01-01 16:00*
-
-据越通社报道，政府副总理阮文胜刚签署2026年12月31日第54号《决议》，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环保税的适用期限。
-
-*延长成品油及成品油生产原料优惠进口税适用期限
-
-第54号《决议》明确指出，将政府2026年4月30日第25号《决议》及2026年3月9日第72号《议定》的适用期限延长至2027年3月31日止。
-
-根据第72号《议定》，无铅车用汽油（HS编码：2710.12.21—未调合；2710.12.22—与乙醇调合；2710.12.24—未调合；2710.12.25—与乙醇调合）以及石脑油、重整油等汽油调合原料（HS编码：2710.12.80）的优惠进口税率由10%下调至0%。
-
-柴油、燃料油、航空涡轮燃料和煤油等产品的优惠进口税率也由7%下调至0%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fluong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370-7750.jpeg&q=75"></div><p align="center"><em>附图。</em></p>
-
-此外，二甲苯、凝析油、对二甲苯等部分石化原料的税率由3%下调至0%，其他环烃类产品由2%下调至0%。
-
-第72号《议定》原定自2026年3月9日起生效至2026年4月30日止。
-
-此后，越南政府陆续颁布了第25号、第34号和第43号《决议》，将上述优惠进口税率的适用期限延长至2026年12月31日止。
-
-*延长成品油、成品油生产原料及航空燃油环保税适用期限
-
-越南政府将国会2026年4月12日第19号《决议》第一条规定的环保税适用期限延长至2027年3月31日止。
-
-根据第19号《决议》，汽油（乙醇除外）、柴油、煤油、重油和航空燃油的环保税税率为0元/升。
-
-决议明确指出，汽油、柴油、煤油、重油和航空燃油的增值税，按照经2025年第90号、第149号和第09号法律修订补充的2024年第48号《增值税法》及相关实施指导文件执行。
-
-汽油特别消费税在2027年3月31日之前按照政府2026年10月31日颁布的关于汽油特别消费税规定的第45号《决议》执行；自2027年4月1日起，按照第66号《特别消费税法》及相关实施指导文件执行。
-
-如为满足经济社会发展、确保能源安全及稳定成品油市场的要求而需调整该决议的有效期限，工商部将提出建议并送交财政部，由财政部报请政府审议决定。
-
-第54号《决议》自2027年1月1日起生效。
-
-標籤：成品油、环境保护税、优惠进口税、无铅汽油、柴油、航空燃油、石脑油、石化原料、增值税、特别消费税
 
 
 ---
@@ -678,6 +678,46 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
+### 越南自2027年1月1日起继续免征成品油环保税及部分进口税
+
+*2027-01-01 10:06｜更新：2027-01-01 16:00*
+
+据越通社报道，政府副总理阮文胜刚签署2026年12月31日第54号《决议》，关于延长成品油、成品油生产原料及航空燃油优惠进口税和环保税的适用期限。
+
+*延长成品油及成品油生产原料优惠进口税适用期限
+
+第54号《决议》明确指出，将政府2026年4月30日第25号《决议》及2026年3月9日第72号《议定》的适用期限延长至2027年3月31日止。
+
+根据第72号《议定》，无铅车用汽油（HS编码：2710.12.21—未调合；2710.12.22—与乙醇调合；2710.12.24—未调合；2710.12.25—与乙醇调合）以及石脑油、重整油等汽油调合原料（HS编码：2710.12.80）的优惠进口税率由10%下调至0%。
+
+柴油、燃料油、航空涡轮燃料和煤油等产品的优惠进口税率也由7%下调至0%。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/luong-tieu-thu-xang-e10-tai-cua-hang-dau-tien-cua-hai-phong-tang-8787370-7750.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。</em></p>
+
+此外，二甲苯、凝析油、对二甲苯等部分石化原料的税率由3%下调至0%，其他环烃类产品由2%下调至0%。
+
+第72号《议定》原定自2026年3月9日起生效至2026年4月30日止。
+
+此后，越南政府陆续颁布了第25号、第34号和第43号《决议》，将上述优惠进口税率的适用期限延长至2026年12月31日止。
+
+*延长成品油、成品油生产原料及航空燃油环保税适用期限
+
+越南政府将国会2026年4月12日第19号《决议》第一条规定的环保税适用期限延长至2027年3月31日止。
+
+根据第19号《决议》，汽油（乙醇除外）、柴油、煤油、重油和航空燃油的环保税税率为0元/升。
+
+决议明确指出，汽油、柴油、煤油、重油和航空燃油的增值税，按照经2025年第90号、第149号和第09号法律修订补充的2024年第48号《增值税法》及相关实施指导文件执行。
+
+汽油特别消费税在2027年3月31日之前按照政府2026年10月31日颁布的关于汽油特别消费税规定的第45号《决议》执行；自2027年4月1日起，按照第66号《特别消费税法》及相关实施指导文件执行。
+
+如为满足经济社会发展、确保能源安全及稳定成品油市场的要求而需调整该决议的有效期限，工商部将提出建议并送交财政部，由财政部报请政府审议决定。
+
+第54号《决议》自2027年1月1日起生效。
+
+標籤：成品油、环境保护税、优惠进口税、无铅汽油、柴油、航空燃油、石脑油、石化原料、增值税、特别消费税
+
+
+---
 ### 喜迎2027新年
 
 *2027-01-01 09:49｜更新：2027-01-01 20:57｜小新－黄朝－阮享－顺安*
@@ -686,79 +726,53 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 "Tiger Remix 2027—City of Dreams"大型音乐会免费开放，迎来数万名市民和国内外游客。活动是全国规模较大的迎新年直播点之一，由越南电视台（VTV）现场直播。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1-2143.jpg&q=75"></div><p align="center"><em>"Tiger Remix 2027—City of Dreams"大型音乐会开幕。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1-2143.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>"Tiger Remix 2027—City of Dreams"大型音乐会开幕。图：黄朝</em></p>
 
 音乐会结束后，2027年1月1日零时至零时15分，胡志明市在8个地点举行艺术烟花表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F2-1634.jpg&q=75"></div><p align="center"><em>ron-rang-chao-nam-moi-2027</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/2-1634.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ron-rang-chao-nam-moi-2027</em></p>
 
 ﻿The Flob乐队演出。图：黄朝
 
 2026年12月31日和2027年1月1日两晚，胡志明市人委会办事处、Rex酒店和市立大戏院临街门面举行艺术灯光和3D图像投影表演。市中心区多条街道也装饰了艺术灯饰，喜迎新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F3-3724.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/3-3724.jpg?w=800&ssl=1&quality=75"></div>
 
 众多观众兴致勃勃地欣赏“Tiger Remix 2027 - City of Dreams” 大型音乐会。图：黄朝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F4-1410.jpg&q=75"></div><p align="center"><em>4.ron-rang-chao-nam-moi-2027</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/4-1410.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>4.ron-rang-chao-nam-moi-2027</em></p>
 
 ﻿民众聚集在胡志明市人委会办事处前游玩。图：黄朝
 
 同在12月31日晚上，在辞别2026年、迎接2027年之际，胡志明市美术协会举行第22届"仁爱"展览，展出223位作者的278幅绘画及陶瓷作品。售画所得将用于帮助年长、患病和贫困的会员，作为新春时节一份有意义的礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F5-2795.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/5-2795.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿第22届“仁爱”展览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F6-6523.jpg&q=75"></div><p align="center"><em>6.weron-rang-chao-nam-moi-2027bp</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/6-6523.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6.weron-rang-chao-nam-moi-2027bp</em></p>
 
 ﻿"Ha Noi Countdown 2027"迎新年庆典于2026年12月31日20时开始。
 
 * 2027年1月1日零时整，河内还剑湖上空绽放五彩缤纷的烟花，标志着新旧年交替进入2027年的时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F7-1550.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/7-1550.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿2027年1月1日零时整，还剑湖上空烟花璀璨绽放。图：顺安
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F8-2800.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/8-2800.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿还剑湖燃放1148枚高空烟花弹和60组低空烟花，持续15分钟。图：顺安
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F9-8400.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/9-8400.jpg?w=800&ssl=1&quality=75"></div>
 
 此外，河内还设有4个烟花燃放点，包括西湖、美亭F1赛车场、文馆湖及Mailand Hanoi City都市区，供民众观赏。图：顺安
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F10-4741.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/10-4741.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿西湖上空高空与低空烟花交相辉映。
 
 標籤：迎接新年、大型音乐会、Tiger Remix、艺术烟花、灯光艺术、3D图像投影、美术协会、仁爱展览、绘画作品
-
-
----
-### 1月1日天气预报：南部夜间凉爽 白天晴朗
-
-*2027-01-01 08:56｜更新：2027-01-01 12:45｜福文*
-
-据南部气象水文台消息，1月1日上午，新年首日，南部地区及胡志明市普遍少雨、天气晴朗，有地方出现高温天气。
-
-最高气温约为32至35摄氏度，局部地区超过35摄氏度。傍晚和夜间无雨。
-
-气象水文台认为，在2027年元旦3天假期期间，南部地区天气有利于开展户外活动，尤其是晚上和夜间活动。
-
-1月2日和3日夜间气温可能比元旦前几天晚上和夜间下降1至2摄氏度。然而，白天阳光较为干燥，民众尽量减少中午11时至下午2时期间的户外活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fimg-5408-8837jpeg-3072.jpg&q=75"></div><p align="center"><em>12月31日晚上，市民在胡志明市中心区游玩，等待迎接2027年新年。图：黄朝</em></p>
-
-今天清晨，国家气象水文预报中心发布预警，2027年初出现的冷空气已影响北部东区部分地方。北部山区若干地方出现严寒、寒冷天气。
-
-北部陆地转为2至3级东北风，沿海地区风力3至4级。今日凌晨，北部气温普遍为16至19摄氏度。
-
-气象水文机关预报，1月1日白天，冷空气将继续影响北部东面其他地区，随后扩展至北部西面、中部北面和中部中心部分地方。
-
-由于受冷空气影响，北部部分地区有雨，天气寒冷；山区有地方出现严寒、寒冷天气。自今晚起，河内和北部气温将进一步大幅下降。本轮冷空气期间，最低气温可能低于8摄氏度（北部高山区）。
-
-標籤：天气预报、南部气象水文台、高温天气、最高气温、元旦假期、户外活动、夜间气温、冷空气、国家气象水文预报中心、北部山区
 
 
 ---
@@ -918,11 +932,49 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
+### 借助国际奖项为越南旅游业塑造新动能
+
+*2027-01-02 07:00*
+
+据越通社报道，在全球旅游业增长放缓的背景下，越南继续跻身全球国际游客增长最快的目的地行列。加之在多项国际奖项中斩获权威荣誉，这些成果正为越南旅游业扩大合作、吸引投资及开拓潜在客源市场创造更多优势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0100-944.jpeg&q=65"></div><p align="center"><em>游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社</em></p>
+
+据越南国家旅游局统计，2026年，全国预计接待国际游客2400万人次，同比增长13.2%；国内游客1.52亿人次，同比增长9.4%；旅游总收入预计达1125万亿元，同比增长12.5%。越南被联合国旅游组织评为全球国际游客增速最高的国家之一。
+
+2026年，越南旅游品牌获得多家国际机构的高度认可。在2026年世界旅游大奖（WTA）颁奖典礼上，越南共荣获15个奖项。其中，越南第7次获得“世界领先遗产目的地”称号，并在2022年至2026年期间连续5年蝉联该荣誉。
+
+值得关注的是，今年的奖项也反映出越南旅游生态系统的多元化发展。胡志明市首次荣获“世界领先城市目的地”称号；木州荣获区域自然目的地奖项；富国多项产品斩获标志性景点及旅游工程类奖项。此外，航空、旅行社、度假及文化旅游等领域的众多代表上榜。
+
+与此同时，越南旅游业竞争力持续提升。根据世界经济论坛（WEF）发布的2026年《旅游业发展指数》（TTDI），越南在110个经济体中排名第52位，较2024年评估期上升7位，得分为4.15分。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0101-7157.jpeg&q=75"></div><p align="center"><em>Du_lich</em></p>
+
+夕阳西下映照在接吻桥上的壮丽景象，已成为富国岛的“宣传大使”，为富国岛增光添彩。图自越通社
+
+山罗省投资贸易与旅游促进中心主任陈春越认为，国际荣誉必须转化为提升品牌价值、为民众和企业创造更多经济效益的动力。今后，该中心将把山罗定位为西北地区独具特色的自然—文化—体验型目的地，集中宣传2026年世界旅游大奖所获荣誉，结合绿色高原、花果季节、茶山风光、特色农业、各民族文化及山罗风土人情等故事；同时通过数字平台、国际媒体及旅游合作伙伴渠道，加强图片、短视频和实地体验内容制作，并开展多语种传播。
+
+越南Travelogy旅游公司经理武文宣认为，越南旅游业接连在权威大奖中获奖是令人鼓舞的信号，体现了国际市场对越南旅游业近年来发展的认可，有助于提升国家地位和形象，并增强游客、投资者及外国合作伙伴的信心。
+
+然而，每一项国际荣誉都必须与服务质量、环境卫生、旅游安全、信息获取便利度、人力资源专业水平及游客满意度等标准系统相挂钩。
+
+越南Travelogy旅游公司经理武文宣表示，凭借丰富的文化和自然资源，必须将资源优势转化为高价值的旅游产品和体验项目。文化旅游、文化产业、创意旅游、农业旅游、社区旅游及绿色旅游等类型均应得到重视和发展，以塑造独特印记。
+
+此外，提升旅游质量需要管理机构、地方政府、企业、民众及服务供应商之间紧密配合。
+
+同时，应加强技术在目的地管理、市场研究、游客行为分析、满意度测评、数字地图建设、多语种信息提供以及数字平台旅游服务对接等方面的应用。数字化转型应着眼于提高治理效能、服务质量与竞争力，而非仅局限于宣传推广活动；注重保护自然资源、弘扬文化特色、保障当地社区利益，并倡导游客践行环保责任。
+
+越南Travelogy旅游公司经理武文宣指出，2027年对越南具有特殊意义，越南将担任亚太经合组织（APEC）东道主。这是向世界推介越南风土人情、文化及旅游品牌的宝贵机遇，也是提升基础设施、服务质量、人力资源水平及大型国际活动组织能力的重要动力。凭借既有的良好基础、国际一体化带来的机遇、党和国家的关怀、各地方的主动作为以及企业界的创新精神，2027年必将成为突破之年，为实现将越南打造成为全球最具吸引力的旅游目的地之一的愿景奠定坚实基础。
+
+標籤：越南旅游、国际大奖、世界旅游奖、国际游客、旅游品牌、旅游发展、胡志明市、木州、富国岛、山罗省
+
+
+---
 ### 推动越老特殊关系迈入数字时代
 
 *2027-01-02 06:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fdai-su-lao-tai-viet-nam-3634.jpg&q=75"></div><p align="center"><em>老挝驻越南大使坎葆·恩塔万。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/dai-su-lao-tai-viet-nam-3634.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>老挝驻越南大使坎葆·恩塔万。</em></p>
 
 据越通社报道，老挝驻越南大使坎葆·恩塔万表示，老挝与越南特殊关系正迈入新的发展阶段，其中，科技、数字化转型和网络安全正成为日益重要的合作领域。
 
@@ -934,7 +986,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 这一领域的一项重要成果是越南协助老挝建设国家人口管理和公民身份识别系统。该项目根据两党、两国高层领导人达成的协议，于2024年7月启动。2025年7月30日，老挝公安部为公民身份证生产系统举行了竣工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWnojHcENOrb7j_eEPQrJ2E51fNhOmrhF42d5okK11SAMXFEdp8XW_vBJI_JMIA-uN9d4ARdERghEarG2IvtcTR4DpKorPH-hWlUIk5dxbK7b2Y_X52wqZ_B4BCaGjSNUH1dGqwM7bUZzWSaqcKQbFd595RKK2E6VtD3XBgl1TrImQuQgeIwS-DZTjkoSNEzWzeXb1nz9La5s844EVjbnN8%2Fvnanet-thu-tuong-le-minh-hung-va-thu-tuong-lao-saleumxay-kommasith-thuc-hien-nghi-thuc-ban-giao-he-thong-quan-ly-dan-cu-va-can-cuoc-cong-dan-tai-lao-anh-ttxvn.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWnojHcENOrb7j_eEPQrJ2E51fNhOmrhF42d5okK11SAMXFEdp8XW_vBJI_JMIA-uN9d4ARdERghEarG2IvtcTR4DpKorPH-hWlUIk5dxbK7b2Y_X52wqZ_B4BCaGjSNUH1dGqwM7bUZzWSaqcKQbFd595RKK2E6VtD3XBgl1TrImQuQgeIwS-DZTjkoSNEzWzeXb1nz9La5s844EVjbnN8/vnanet-thu-tuong-le-minh-hung-va-thu-tuong-lao-saleumxay-kommasith-thuc-hien-nghi-thuc-ban-giao-he-thong-quan-ly-dan-cu-va-can-cuoc-cong-dan-tai-lao-anh-ttxvn.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴（左五）与老挝总理沙伦塞·贡马西（左六）同两国代按下按钮，共同启动老挝建设国家人口管理和公民身份识别系统（LAeID）。图自越通社
 
@@ -948,7 +1000,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 这些倡议表明，老挝与越南的合作正从国防、安全和经济发展等传统领域，拓展至科学、技术、创新和数字治理领域。这种合作不仅有助于提升老挝的体制和技术能力，也为区域数字互联互通、网络安全和可持续发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWVGYLpzhJgQvF_egioGNn25T_qZG7ltQ4ZxIN6hhJRotCROGJXQ_hqMVIUeJM4QDF7daS21iRoYWasQCz1V_E2PmB9hcdc8ywGxZ6xdBbVI-x_HmagFN320BTv1rWmP1vE1coPMsZ82Y_QK-Y7SggzQGP-2I32_iN-TgY55-hZKyU1JNTYA2GUkZPEwIB6g_AYlJwuFamv8HIW3O5Fnk_L3lN75Zb-PTAAS8l64KGi1W5utLcJENL2Iupg1nqHOEzP8ZTLl6LD-ZclZq1KK3N2%2Fvnanet-toi-2612026-tai-ha-noi-tong-bi-thu-to-lam-va-phu-nhan-chu-tri-tiec-chieu-dai-trong-the-chao-mung-tong-bi-thu-chu-tich-nuoc-lao-thongloun-sisoulith-va-phu-nhan-tham-cap-nha-nuoc-toi-viet-nam-anh-vna.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbap01zKvq8u78ghJEVeP9FCWVGYLpzhJgQvF_egioGNn25T_qZG7ltQ4ZxIN6hhJRotCROGJXQ_hqMVIUeJM4QDF7daS21iRoYWasQCz1V_E2PmB9hcdc8ywGxZ6xdBbVI-x_HmagFN320BTv1rWmP1vE1coPMsZ82Y_QK-Y7SggzQGP-2I32_iN-TgY55-hZKyU1JNTYA2GUkZPEwIB6g_AYlJwuFamv8HIW3O5Fnk_L3lN75Zb-PTAAS8l64KGi1W5utLcJENL2Iupg1nqHOEzP8ZTLl6LD-ZclZq1KK3N2/vnanet-toi-2612026-tai-ha-noi-tong-bi-thu-to-lam-va-phu-nhan-chu-tri-tiec-chieu-dai-trong-the-chao-mung-tong-bi-thu-chu-tich-nuoc-lao-thongloun-sisoulith-va-phu-nhan-tham-cap-nha-nuoc-toi-viet-nam-anh-vna.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年1月26日晚，越南党中央总书记苏林及夫人在河内主持宴会，欢迎老挝人民革命党中央总书记、国家主席通伦·西苏里及夫人对越南进行国事访问。图自越通社
 
@@ -964,125 +1016,13 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
-### 期待胡志明市实现突破 提升民众生活质量
-
-*2027-01-01 22:00*
-
-据越通社报道，新年曙光初现，预示着2027年将为胡志明市带来诸多新变化、成就与欢乐。在2026年努力推动经济增长和发展实现突破，同时关心民众生活、落实社会保障计划之后，迈入新的一年，胡志明市将继续朝着可持续增长的目标迈进，把经济发展与文化、社会保障和环境保护相结合；保障国防安全；加强对外工作和国际融入。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0088-2142.jpeg&q=75"></div><p align="center"><em>西贡—协福港口系统连接跨区域物流，发挥深水港优势，形成海洋经济—工业—都市发展空间，为城市走向大海注入动力。图自越通社</em></p>
-
-2027年，胡志明市将继续坚定推进两大重点支柱：保持社会安全稳定；同时推动经济实现突破性、可持续发展，提升竞争力，并有效发挥新模式的作用。党中央政治局委员、胡志明市市委书记陈留光强调了本市新一年的工作任务，同时指出，各厅、部门和单位必须从年初开始立即果断开展工作，更新思维和工作方式，以实现新的目标。
-
-在2027年将实施多项新机制和政策、充分发挥体制优势的背景下，市委书记陈留光希望，整个行政管理体系以实现超过11%的增长率为目标开展工作（既定指标为10.4%）。为实现上述目标，各单位需要制定详细计划，明确分工，并具体确定各部门、机构和目标组的完成时间节点；同时利用数字化转型工具监控进度，以便准确评估实际成效并及时作出调整。
-
-市委书记陈留光特别强调，本市不会不惜一切代价追求增长：不依赖高风险信贷，不进行分散投资，不浪费资源，尤其不美化统计数据。最重要的是，增长必须以可持续发展为导向，让每个人、每个家庭的生活更加美好。
-
-2026年，胡志明市对1338个积压项目、工程和地块进行了审查、分类，并确定了处理方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0089-7536.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
-
-在迎接2027年新年的除夕夜，胡志明市地铁2号线项目工地依然有许多工人和工程师忙碌作业。图自越通社
-
-截至目前，100%的项目均已完成审查和分类，明确了牵头机构、处理方向，并更新至跟踪系统。其中，1015个项目（占75.9%）已完成问题化解，从而推动逾515万亿元的注册投资资金得以盘活，约1万6941公顷土地投入开发利用，服务经济社会发展。2027年，本市将继续按照职权处理其余323个项目。
-
-胡志明市房地产协会主席黎黄珠评价称，本市在解决积压项目问题方面取得了非常积极的成果，有助于打通企业、房地产市场和民众面临的诸多瓶颈。然而，胡志明市房地产协会主席黎黄珠表示，一些项目目前仅确定了“解决问题的主张”，但尚未实现“实质性问题解决”。因此，企业希望本市及各部委、部门加快落实国会颁布的新法律所规定的机制和政策，继续为数百个商品住房项目排忧解难，进一步增加市场商品住房供应，满足有购房需求民众的需要。
-
-社会保障被确定为本市可持续发展的支柱之一。本市领导强调一贯主张：将经济发展与文化、社会保障和环境保护相结合；保障国防安全；加强对外工作和国际融入；预防和打击腐败及消极现象，厉行节约，反对浪费。
-
-2026年，本市开展了全民免费定期健康检查计划，获得了绝大多数市民的支持和积极评价。根据计划，该项目力争实现168个坊、乡和特区的居民每年至少接受一次健康检查；2岁以下儿童每年接受两次检查；从事繁重、有毒有害及危险工作的人员按照规定至少每6个月接受一次定期检查。
-
-截至2026年12月底，本市已有1120多万名居民接受健康检查或筛查，覆盖率达91.76%，并扩大了不受行政区划限制的检查服务范围。这生动体现了政策落地见效，也表明本市将党中央政治局关于采取若干突破性措施、加强保护、照顾和提高人民健康水平的第72号《决议》转化为具体行动。
-
-对于希望本市继续加大民众健康保障政策力度的愿望，巴点乡越南祖国阵线委员会副主席、巴点乡共青团书记黎爱仁认为，本市需要重视建设和发展青年心理健康支持网络，确保青年在有需要时能够获得心理咨询、心理辅导和专业深入护理服务。
-
-与医疗、教育一样，交通出行也是与民众日常生活息息相关的问题，市民期待在2026年取得良好进展的基础上继续实现显著改善。据许多市民介绍，本市已启动数十项交通基础设施工程，包括地铁、环市路、桥梁和道路、立交枢纽以及河道整治工程。尤其是自2026年7月1日起实施的市民免费乘坐公交车政策，成为本市基础设施发展和社会保障计划中的一大亮点，获得广泛好评。
-
-在迎接新年之际，本市宣布2027年继续实施免费公交车政策，这让民众倍感欣喜。家住平征坊、在市中心区域工作的办公室职员胡氏秀莺表示，这是一件令人非常高兴的事，也是新年伊始的积极信号。胡氏秀莺分享说，多年来她一直乘坐公交车上下班，自从免费乘车政策实施以来，交通出行费用有所减少，对于她这样收入较低的劳动者而言，这项政策意义重大。
-
-各项政策落地实施并得到民众积极认可，为本市迈入2027年增添了动力和信心。本市期待经济实现突破、保持可持续增长，继续维护社会稳定，保障有利于发展的环境，改善民众生活质量，并增强对企业界和国际友人的吸引力。
-
-標籤：胡志明市、陈留光、经济增长、可持续发展、社会保障、积压项目、投资资金、房地产、住房供应、健康检查
-
-
----
-### APEC 2027：为海外越南人力量得到发挥拓展更多空间
-
-*2027-01-01 21:15*
-
-据越通社报道，越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0111-6371.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄在2026年12月于首尔举办的2026年在韩越南人社群咨询员研讨会上发表讲话。图自越通社</em></p>
-
-在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。
-
-陶俊雄主席认为，为有效把握2027 APEC“越南年”带来的机遇，宣传越南的发展潜力和投资环境，提升国家地位，越南可以重点推进三个方向。首先是将国家品牌定位与创新发展相结合。
-
-其次是将多边外交与地方经济促进活动相结合。在多个省市举办系列APEC活动，将为各地方直接向国际企业界介绍投资环境、基础设施、旅游潜力和特色产品创造机会。
-
-谈及海外越南人社群对2027 APEC“越南年”成功举办所发挥的作用，陶俊雄主席认为，生活和工作在APEC成员经济体的越南知识分子、科技专家和企业家队伍，正是“民间大使”，同时也是能够直接参与东道国各项活动的战略资源。
-
-在经济领域，海外越南企业家协会可以与国内有关机构密切配合，联系并邀请所在国大型集团、行业协会和投资基金参加APEC工商领导人峰会（APEC CEO Summit）以及相关配套贸易和投资促进活动。
-
-另一个重要的贡献领域是知识支持和专业咨询。在科研院所、高校和科技集团工作的海外越南专家、科学家可以参与建言献策，分享国际经验，为越南在数字化转型、高素质人力资源发展和可持续供应链建设等方面的倡议作出贡献。
-
-除经济和知识资源外，陶俊雄主席特别强调，海外越南人社群在2027 APEC“越南年”筹备阶段就发挥传播信息、宣传国家形象的重要作用。
-
-陶俊雄主席表示，韩国越南人社群希望继续发挥桥梁作用，不仅致力于保护文化特色、心系祖国，还积极为国家发展以及越韩全面战略伙伴关系作出直接贡献。
-
-2027 APEC“越南年”为海外越南人社团、企业家、知识分子和专家发挥自身优势提供了机遇，有助于加强两国机构、组织和企业之间的联系，推动多边外交活动带来的机遇转化为双边合作的实际成果。
-
-標籤：APEC 2027、海外越南人、越南年、陶俊雄、韩国越南人总会、越南企业协会、韩国、越韩关系、经济合作、科技合作
-
-
----
-### 多条新高速公路互联互通 往头顿道路畅通无阻
-
-*2027-01-01 18:56｜富银*
-
-据2027年元旦假期首日实地记录显示，驶往胡志明市头顿海滨的车流量显着攀升，但整体交通状况依然较为顺畅无阻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1-dsc00821-887-8687.jpg&q=75"></div>
-
-﻿胡志明市—隆城—油曳高速公路与边和—头顿高速公路交汇枢纽通行顺畅。图：富银
-
-1月1日，自清晨起前往胡志明市头顿方向的车流量便明显增多，但并未出现往年节假日期间常见的长时间严重拥堵现象。
-
-在边和—头顿高速公路与胡志明市—隆城—油曳高速公路交汇枢纽处，车流量虽高于此前路段，但通行有序，未发生长时间滞留拥堵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F2-dsc00825-8678-8217.jpg&q=75"></div>
-
-﻿车流在边和—头顿高速公路上有序前行。图：富银
-
-新增互联互通高速公路线路，为来自同奈市的民众前往头顿提供了更加便捷顺畅的出行路线选择。
-
-在51号国道上，双向交通状况同样十分顺畅。与往年相比，这是一个可喜的变化——过去每逢周末及节假日，由于大量来自胡志明市和同奈市的车辆集中涌向滨海旅游区，51号国道经常承受巨大的交通压力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-dji-0756-9613-2118.jpg&q=75"></div>
-
-﻿车辆平稳驶过边和—头顿高速公路末端路段。图：富银
-
-在连接胡志明市环市三路与51号国道的新协互通立交处，部分时段车辆虽较为集中，但并未发生交通堵塞。过往车流通过枢纽时基本保持平稳通行，未出现长龙排队等候现象。
-
-寓居在同奈市边和坊的阮文发表示，今年元旦假期前往头顿比以往顺畅得多。以前大家主要经由51号国道出行，经常遭遇堵车，如今有了边和—头顿高速公路以及胡志明市环市三路分流，出行体验大幅改善。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-dji-0765-8947-1871.jpg&q=75"></div>
-
-连接胡志明市环市三路与51号国道的新协互通立交（同奈市福泰乡）同样十分畅通。
-
-边和—头顿高速公路与胡志明市环市三路已初步发挥区域路网互联互通效能，有效分担了51号国道的车流压力，显着缓解了通往头顿方向各主干道在出行高峰期的交通负荷。
-
-標籤：胡志明市、环市三路、51号国道、同奈市、福泰乡、边和—头顿高速公路、胡志明市—隆城—油曳高速公路、头顿海滨
-
-
----
 ### 青年造谣21人持凶器传播艾滋病遭羁押
 
 *2027-01-01 18:20｜阮新*
 
 胡志明市一名青年因发布虚假信息，捏造有人持凶器袭击民众、企图传播艾滋病，遭警方起诉并羁押。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0103-7901.jpeg&q=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0103-7901.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
 
 1月1日，胡志明市公安厅调查警察机关表示，已对案件作出起诉，并对陈黄武（1998年出生，居住于东兴顺坊）就触犯《刑法》第288条第2款规定的“非法提供计算机网络、电信网络信息”罪作出疑犯起诉并签发暂拘令。
 
@@ -1092,7 +1032,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 陈黄武还散布虚假消息，称公安正在追查并拘捕该团伙部分成员，借此“博取点赞”“吸引浏览量”，增加账号互动量和追踪者人数。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0104-1554.jpeg&q=50"></div><p align="center"><em>Phap_luat</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0104-1554.jpeg?w=800&ssl=1&quality=30"></div><p align="center"><em>Phap_luat</em></p>
 
 陈黄武发布的信息引发大量评论和转发。图片：市公安厅供图
 
@@ -1262,47 +1202,67 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
+### 越南各航空公司未开通经以色列和伊朗的航线
+
+*2027-01-02 14:57｜叶英／越通社*
+
+针对有关美国和以色列据称于1月2日对伊朗发动军事行动的消息，德黑兰、卡拉季、库姆和马什哈德等地接连传出爆炸声。1月2日中午，越南国家航空公司（Vietnam Airlines）代表在接受越通社记者采访时表示，目前该公司飞往欧洲的航班正常运营，未受冲突地区影响。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/potal-san-bay-noi-bai-dong-nghet-nguoi-chieu-mung-5-tet-8600715-2-8888.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>内牌机场的飞机。图：国庆／越通社</em></p>
+
+除了越南国家航空公司之外，越捷航空（Vietjet）、太阳富国航空（Sun PhuQuoc Airways）、VietPhoenixAir、越竹航空（Bamboo Airways）等其他越南航空公司，目前均未运营途经以色列和伊朗领空的航线。
+
+此前，2026年3月，美国、以色列与伊朗之间的紧张局势持续，卡塔尔航空、阿联酋航空、阿提哈德航空等中东航空公司在越南的运营受到影响，不得不取消或暂停在越南的航班。
+
+在此背景下，越南航空局已要求运营航线往返或途经受影响空域的越南及外国航空公司，经常关注并及时更新中东地区军事冲突局势。同时，主动开展风险评估，及时调整运营计划、飞行方案及备用航线（如有必要），以确保绝对安全与航空安全。
+
+各航空公司须充分更新各项安全警报、航空航行通告（NOTAM），以及各国航空职能机关、国际航空运输协会（IATA）、国际民用航空组织（ICAO）、欧洲航空安全局（EASA）和其他官方渠道发布的信息，以便作出适当的运营决定。
+
+標籤：越南航空公司、以色列、伊朗、航线、越南国家航空公司、越捷航空、太阳富国航空、越竹航空、内牌机场、中东航空公司
+
+
+---
 ### 华人画家积极参加“仁爱”慈善画展
 
 *2026-12-31 19:54｜更新：2027-01-02 11:11｜心雨*
 
 值2027年元旦及农历新年即将来临之际，为弘扬仁爱精神，关怀生活困难的年长画家，胡志明市美术协会于2026年12月31日晚在该会会址（春和坊巴斯德街218A号）举行第22届“仁爱”慈善画展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075647-7742.jpg&q=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075647-7742.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>仁爱慈善画展开幕。图：心雨</em></p>
 
 这是市美术协会每年迎春期间定期举办的慈善活动，旨在动员会员发挥仁爱之心及团结互助精神，通过义卖画作筹集善款，作为关怀家境贫困及患病年长画家的基金，让他们感受到社会的关爱与温暖，共度一个欢乐、温馨的春节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075648-1484.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075648-1484.jpg?w=800&ssl=1&quality=75"></div>
 
 仁爱慈善画展开幕。图心雨
 
 本届画展共有139名画家参与，展出210幅作品。其中，华人画家踊跃参展，包括人民艺人张路、90多岁高龄的华人画家金陆，以及华人女画家何丽华、冯锦萍，陈嘉惠，还有年轻华人画家罗汉荣、张家俊等，充分体现华人画家积极参与社区公益活动、发挥仁爱精神的热忱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075641-551.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075641-551.jpg?w=800&ssl=1&quality=75"></div>
 
 人民艺人张路《北部乡情》画作。图：心雨
 
 市华人美术俱乐部副主任冯锦萍表示，“仁爱”慈善画展是一项非常有意义的活动，每年华人画家都积极响应，踊跃捐画参展。通过义卖画作筹得的款项，将用于帮助家境困难及患病的年长画家，让他们感受到社会的关怀，充分发挥团结互助、守望相助的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075640-7549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075640-7549.jpg?w=800&ssl=1&quality=75"></div>
 
 年轻华人画家张家俊《金欧水乡》画作。图：心雨
 
 画展将持续开放至2027年1月6日，欢迎广大市民及艺术爱好者前往参观，支持慈善活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075649-9312.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075649-9312.jpg?w=800&ssl=1&quality=65"></div>
 
 陆金的《静听泉声》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075642-8469.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075642-8469.jpg?w=800&ssl=1&quality=35"></div>
 
 冯锦萍《知秋》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075643-9736.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075643-9736.jpg?w=800&ssl=1&quality=75"></div>
 
 何丽华《高原早春》画作。图：心雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_31%2F1000075644-729.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_31/1000075644-729.jpg?w=800&ssl=1&quality=75"></div>
 
 罗汉荣《富旺春》画作。图：心雨
 
@@ -1318,21 +1278,21 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 12月30日，市慈善妇女会联合温陵会馆、庆云南院前往林同省大勒市视障人学校，向当地视障人士赠送150份春节礼物，为他们送上新春关怀与温暖。这也是该会今年丁未春节慈善活动的首站。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075571-6028.jpg&q=75"></div><p align="center"><em>温陵会馆理事长洪世真向当地视障人士赠送礼物。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075571-6028.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>温陵会馆理事长洪世真向当地视障人士赠送礼物。</em></p>
 
 市慈善妇女会主席阮氏惠表示，衷心感谢各华人会馆及单位积极响应和热心支持今年的丁未春节慈善活动。其中，穗城会馆捐助5000万元，二府会馆捐助2000万元，温陵会馆捐助5000万元，庆云南院捐助5000万元，永安寺捐助1000万元，可妙坛捐助600万元，观音精舍捐助6000万元。此外，温陵会馆还额外捐赠50份春节礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075572-5311.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075572-5311.jpg?w=800&ssl=1&quality=70"></div>
 
 市慈善妇女会与庆云南院、温陵会馆到大勒关爱当地视障人士。
 
 各华人单位的热心支持，充分体现了华人社群同舟共济、关怀弱势群体的精神，让偏远地区的贫困人士也能感受到浓浓的新春暖意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075576-429.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075576-429.jpg?w=800&ssl=1&quality=75"></div>
 
 市慈善妇女会在慈善活动中合唱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Frgshuo%2F2026_12_30%2F1000075574-1132.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/rgshuo/2026_12_30/1000075574-1132.jpg?w=800&ssl=1&quality=75"></div>
 
 温陵会馆与庆云南院参加市慈善妇女会喜迎新春慈善活动。
 
@@ -1662,7 +1622,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 2027年1月1日零时整，胡志明市居民、30岁的阮琼英通过自然分娩迎来首个孩子——一名体重3.8公斤的男婴，成为慈裕医院2027年首位新生儿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-4679.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-4679.jpg?w=800&ssl=1&quality=75"></div>
 
 2027年伊始在慈裕医院通过剖腹产出生的婴儿。（图：成安）
 
@@ -1674,8 +1634,32 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 在雄王医院，值班组组长黄氏清草医生表示，新年伊始的第一时间，医院迎来了4名新生儿。其中最早出生的是孕妇H.T.C.T.的孩子，于2027年1月1日零时整通过自然分娩出生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fcong-dan-nhi-2027-1-5896.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/cong-dan-nhi-2027-1-5896.jpg?w=800&ssl=1&quality=75"></div>
 
 慈裕医院副院长、二级专科医生范清海与医疗团队向陈氏美玲一家赠送礼物。（图：成安）
 
 標籤：胡志明市、新生儿、慈裕医院、2027年新生儿、男婴、女婴、自然分娩、雄王医院
+
+
+---
+### 胡志明市4家大型医院第二、第三分院即将投入运行
+
+*2026-12-30 20:55｜成山*
+
+胡志明市卫生厅12月30日表示，从2027年初起，胡志明市将在远离市中心的地区投入运行各家大型医院的4个新分院，逐步缩小合并后各区域之间的诊疗质量差距。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_30/2aoborn8rfmij59piutrbjbdakmo6qqke7ajxaba-1595.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>嘉定人民医院-富美分院将于2027年1月1日起投入运营。（图：医院提供）</em></p>
+
+继慈裕医院在芹耶设立第二分院、嘉定人民医院在西贡全科医院设立第二分院之后，从2027年初起，胡志明市医疗部门将继续启用以下4个新分院，具体包括：
+
+范玉石医院—范友志分院：通过将范友志肺科医院合并入范玉石医院而设立，发展呼吸系统疾病和结核病的专深诊疗能力。
+
+嘉定人民医院—富美分院：通过将富美区域医疗中心合并入嘉定人民医院而设立，提升急诊、重症监护及多专科诊疗能力，满足居民以及工业区、海港劳动者的健康照料需求。
+
+115人民医院——昆岛分院：通过将昆岛军民医疗中心合并入115人民医院而设立，提高岛上的急诊、重症监护及治疗能力，逐步减少将患者转送至大陆治疗的情况。
+
+守德区域全科医院—濠庄分院： 通过将濠庄区域医疗中心合并入守德区域全科医院而设立，提高当地居民和游客的诊疗质量。
+
+曾志尚副教授、博士、医生表示，胡志明市卫生厅确定，将现有医疗单位合并入大型医院事宜，不仅是重组和健全组织架构，而是旨在提升专业和管理能力，共享高素质人力资源，并发挥地方投资资源的效果。
+
+標籤：医疗部门、医疗中心、肺科医院、呼吸系统疾病、结核病、急诊、重症监护、多专科诊疗、医疗资源、人力资源

@@ -4,8 +4,6 @@
 
 美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 圖像加註文字， 以色列「鐵穹」防空系統在以色列北部上空攔截伊朗發射的彈道導彈。
 
 圖像來源， EPA/Shutterstock
@@ -27,6 +25,8 @@
 由於當地情況難以核實，目前尚不清楚破壞程度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影片。畫面顯示，馬什哈德升起大量濃煙，德黑蘭一幢建築物受損，另有住宅區發生火警。
 
@@ -186,7 +186,7 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 特朗普指責伊朗近月的行為愈來愈肆無忌憚。他聲稱，伊朗策劃暗殺美國政要及軍事人員、發展化學武器、加強對國際航運的攻擊，以及重啟研發核武器的計劃。不過，他未有提供相關證據。
 
@@ -466,7 +466,9 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -568,6 +570,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 但由於直升機無法降落，警方隊伍正嘗試徒步前往該村莊。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
 地方當局最早於星期四接獲雪崩通報，但尚未確定雪崩發生的確切時間。雪崩亦導致通訊中斷。
 
 這場災難發生前，喜馬拉雅山區近日接連出現多宗雪崩，起因是連續多輪強降雪。
@@ -609,6 +613,8 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 羅斯（Ross）問道：「這是一個自由的國家，憑什麼喬治可以買香煙，我卻不可以？」
 
 喬治（George）表示同意：「制定這樣的法律實在有點奇怪。當我44歲、他43歲的時候，他理應已經足夠成熟，可以自己作決定了吧？」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
 
@@ -760,7 +766,7 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -858,7 +864,9 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 理查森表示，他參與了「與身體表演相關的程序、動作捕捉準備工作」以及其他掃描和錄製工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2f4c%2Flive%2F5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>蘇格蘭格拉斯哥 The Collector's Hall 會堂，一位留著及肩金髮與瀏海的人——蘇珊·波伊爾——正對著鏡頭微笑，嘴唇塗著紅色口紅。她身穿深色、帶有閃亮亮片的上衣；身後的牆上掛著一幅裝框的畫作（14/12/2026）</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
 
@@ -909,6 +917,8 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6d34/live/577f2220-0449-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一位金髮女子看著冰箱，裡面裝滿了色彩鮮豔的蔬菜，包括胡蘿蔔和綠花椰菜。</em></p>
 
 圖像加註文字， 富含膳食纖維的食物有助於緩解壓力嗎？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
 
 如果你曾懷疑「好細菌」的重要性，人類母乳含有嬰兒無法消化但可滋養某些細菌物種的物質。
 

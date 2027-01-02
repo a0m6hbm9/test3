@@ -184,6 +184,40 @@
 
 
 ---
+### 日本北部東北大雪 當局料明續強降雪
+
+*2027-01-02 16:09｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/1940f7d8964e96619f2a3369a7aea250.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 日本持續受嚴寒天氣及大雪影響，北部、東北等多個日本海沿岸地區出現強降雪，北海道北部更有暴風雪，交通受阻，往返東北等地的數十個內陸航班取消。
+
+北海道新千歲機場大批返程旅客受影響，有人擔心航班延誤阻礙行程。另外，連接神奈川縣及千葉縣的東京灣渡輪亦受強風影響停航。
+
+日本氣象廳表示，福島縣金山町 24小時內錄得 86厘米降雪，北海道稚內市更達 107厘米。當局已對福島縣發布短時強降雪預警，並預料強降雪高峰會持續至明日 (3日)，東北及新潟縣等地未來 24小時降雪量可能達 90至 100厘米，北陸及北海道亦可能有 60至 80厘米。當局警告短時間內積雪可能急增，呼籲居民非必要避免外出。 (李惠珊 林智文)
+
+
+---
+### 意見倡制定載貨安全指引增安全意識
+
+*2027-01-02 15:33｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c9ff40f64293777ac8f06001da027299.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/a59427016e5b1acc2a8738823c617f54.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e3b02f38ada643b79de1c41446704dfc.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/926440ae5148e9fb469d59b1b3211bc8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 治安警數據顯示，去年 (2026年) 1至11月共錄得65.7萬宗違反道路交通法或規章的個案，其中涉及超戴貨物或不安全載貨共有 1,739宗，按年上升17.2%。
+
+市民鄺先生認為，貨車司機有責任妥善綁好貨物，建議加強相關培訓，當局亦應加強路面巡查和執法，共同維護道路使用者安全；做裝修幾十年的市民鄭先生反映，業界載貨時普遍以繩索將建築材料綁實並加尾板防止掉落，形容貨車司機和工人的安全意識不錯。
+
+交諮委許浩智稱，現時本澳未有就貨車裝載貨物安全制定特定指引規範，建議當局未來出台相關指引，包括在職安健課程加入相關培訓，加強業界安全意識。業界在裝卸貨物時亦應加強把關，檢查索帶等有否老化，及時更換，並可參考外地經驗，引入車載式負載電子系統監測貨物偏斜。他又提到，未來當局修訂《道路交通法》時可一併檢討相關罰則，加強阻嚇。 (譚偉浩 李惠珊 黃翠婷)
+
+
+---
 ### 冬季風暴來襲 法國55萬戶停電
 
 *2027-01-02 15:30｜澳廣視 TDM（澳門廣播電視）*
@@ -220,7 +254,7 @@
 
 *2027-01-02 14:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/2a72642db448311ad0ce47a0bd00ae3b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/e78eaf6c3266765f4134e3d0978c16bf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警交通資料數據顯示， 2026年 1-11月錄得 12,687宗交通意外，按年減少 6.56%，22名傷者留院，13人死亡。
 
@@ -414,7 +448,7 @@
 
 *2027-01-02 11:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F62bd1f9bb1edfe5d5ff11053f57245e1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/62bd1f9bb1edfe5d5ff11053f57245e1.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 元旦連週末假期 (1至 3日) 第 2天，治安警公布，截至早上 11時，本澳各口岸錄得出入境總人次 19.8萬，其中入境 13.4萬人次，出境 6.4萬人次。
 
@@ -426,9 +460,9 @@
 
 *2027-01-02 11:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9dc626161eafe0dec3914370f718641a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9dc626161eafe0dec3914370f718641a.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F57ae2278fd5fb15182a6b0295b3d6850.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/57ae2278fd5fb15182a6b0295b3d6850.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴首都哈瓦那遭美國空襲的軍事設施開放海外傳媒採訪，官員帶領記者入內參觀，強調所生產軍備僅用於防禦。
 
@@ -440,11 +474,11 @@
 
 *2027-01-02 11:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F8e0db1fe883ddf7e2f0aca4a9be347ce.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/8e0db1fe883ddf7e2f0aca4a9be347ce.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F0933f092027ecd2a2422c9dc94948adb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/0933f092027ecd2a2422c9dc94948adb.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F17aeb06bfb983229bb4cdfaa6c523c51.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/17aeb06bfb983229bb4cdfaa6c523c51.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 市政署市政諮詢委員會召開全體會議，投票選出 2027至 2028年度市諮會主席及副主席，許樂敏續任主席，高岸峰續任為副主席。
 
@@ -500,7 +534,7 @@
 
 *2027-01-02 09:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F4f06b56c6f245a57f261622b60d9b3a6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/4f06b56c6f245a57f261622b60d9b3a6.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 海關消息，國家主席習近平在2027年新年賀詞中，回顧了國家在“十五五”開局之年錨定目標、砥礪前行的奮鬥歷程，並強調“祖國是港澳長期繁榮穩定的堅實依託”，深刻闡明祖國與港澳血脈相連的緊密關係，為港澳同胞攜手同心、共促發展注入強大信心與動力。
 
@@ -516,7 +550,7 @@
 
 *2027-01-02 09:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F46fdf10151292ee88951fe37e1bc42ab.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/46fdf10151292ee88951fe37e1bc42ab.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 警察總局消息，國家主席習近平發表二零二七年新年賀詞，回顧國家社會經濟發展取得的重要成就，並強調“祖國是港澳長期繁榮穩定的堅實依託”，充分體現了中央的殷切關懷。中央港澳辦1日上午發表題為《“三十而立” 更加堅定自信》的文章，深刻闡述及回顧香港回歸祖國以來，“一國兩制”成功實踐的寶貴經驗和制度優勢，亦對澳門特區具有重要啟示和指導意義 。
 
@@ -532,7 +566,7 @@
 
 *2027-01-02 09:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fb031338a777a4658f449e28bf41e7d24.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/b031338a777a4658f449e28bf41e7d24.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 審計長辦公室消息，日前，國家主席習近平發表2027年新年賀詞，回顧了“十五五”開局之年的經濟與科技成就，並展望2027年國家大政方向與對港澳發展的期許，特別指出“祖國是港澳長期繁榮穩定的堅實依託”。審計長歐陽瑜表示，習主席的講話表達了對澳門發展的深切關懷和堅實支持，溫暖的話語讓人深受鼓舞，審計署必定恪守職責，緊扣特區對接國家發展規劃的部署，帶領團隊識變應變求變，以審計力量助力特區統籌發展與安全、提升特區依法治理效能、保障民生資源精準惠民，護航＂一國兩制＂成功實踐。
 
@@ -546,7 +580,7 @@
 
 *2027-01-02 09:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc3b27ead17de6f194f9727642cc8db8d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c3b27ead17de6f194f9727642cc8db8d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 廉政專員辦公室消息，國家主席習近平在2027年新年賀詞中，回顧2026年國家發展情況，提及“十五五”開局良好，人民生活水平有新的提高。又惦念各地中華兒女，特別提到祖國是港澳長期繁榮穩定的堅實依託。廉政專員歐陽湘認為，習主席十分重視人民過上好生活，又關心港澳長遠發展，感受到習主席和中央對澳門特別行政區的關懷和支持。
 
@@ -562,7 +596,7 @@
 
 *2027-01-02 09:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fc2f5eab460df17ef5143802b2bb862e2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/c2f5eab460df17ef5143802b2bb862e2.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 檢察長辦公室消息，國家主席習近平發表2027年新年賀詞，回顧國家去年發展成就，部署新一年重點工作並提出總體要求，當中強調中華兒女無論身在何方，血脉始終相連，祖國是港澳長期繁榮穩定的堅實依託。中央港澳辦昨日亦發表題為《“三十而立” 更加堅定自信》的文章，總結香港回歸祖國三十年的重大成就與寶貴經驗。
 
@@ -578,7 +612,7 @@
 
 *2027-01-02 08:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fbd0dd52d1974ec9cfa151ca01e9b7a9f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/bd0dd52d1974ec9cfa151ca01e9b7a9f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩攜同夫人李雪主、女兒金主愛參謁錦繡山太陽宮。
 
@@ -590,7 +624,7 @@
 
 *2027-01-02 08:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F660d5845b63331413195e605b401a08a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/660d5845b63331413195e605b401a08a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美伊戰火重燃，伊朗多地傳出爆炸聲，當局宣布暫時關閉領空。美國與以色列證實聯手襲擊伊朗目標，美國總統特朗普表示，已發動新一輪導彈和無人機打擊，規模是現代軍事史上罕見，警告伊朗若攻擊區內能源設施報復，伊方基建將被摧毀。
 
@@ -616,9 +650,9 @@
 
 *2027-01-02 07:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F20b7549b71f9325a8e7a39e4a09f7e09.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/20b7549b71f9325a8e7a39e4a09f7e09.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F9b63a67597c640ff019ffa572d2c99e6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/9b63a67597c640ff019ffa572d2c99e6.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國紐約市有小型貨車爆炸，至今 8人受傷，其中 2人重傷。警方初步相信屬意外，是車內接駁簡易爐具的丙烷罐爆炸引致。
 
@@ -664,7 +698,7 @@
 
 *2027-01-02 00:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F6f0cfa0d6b9d981fcb13b0837c7c2c8a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2027-01/6f0cfa0d6b9d981fcb13b0837c7c2c8a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，元旦 (1日)全日共 18.5萬人次旅客訪澳，主要行經關閘口岸及橫琴口岸；出境旅客有 21.2萬人次。
 
@@ -733,31 +767,3 @@
 烏克蘭軍方星期五指責俄方，停火期間發動攻擊，造成六名平民死亡，十五人受傷
 
 俄羅斯國防部就通報，烏軍違反停火協議超過四千次，強調俄方一直遵守停火安排。
-
-
----
-### 東京金行遇劫據報約千萬日元商品被搶
-
-*2027-01-01 23:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2F571a4e30f881c4136ed19ec93c3532d3.jpg&q=75"></div>
-
-(澳門電台消息) 日本東京澀谷區有金行被搶劫。當地有電視台報道，總值約 1,000萬日元(折合約49.7萬澳門元)的商品被搶走。2名劫匪在逃，警方展開追捕。
-
-日本放送協會報道，事發於當地傍晚 6時半左右，2名男子闖入店內砸碎展示櫃，搶走商品後逃去，全程約 30秒，金行 2名職員未有受傷。經初步點算，發現包括金頸鏈和手鐲在內至少 16件商品被搶走。警方稱，2人疑似用鐵鎚砸碎展示櫃。
-
-報道稱，案發現場位於澀谷中心街的一個轉角位，距離JR澀谷站約400米。(鄭婉英 林智文)
-
-
----
-### 伊朗將舉行地區國家外長會議
-
-*2027-01-01 22:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2027-01%2Fa28cb5102fdad149cda580b5b5fed587.jpg&q=75"></div>
-
-(澳門電台消息) 伊朗外交部發言人巴加埃說，伊朗近日將於首都德黑蘭舉行地區國家外長會議，推動地區內部對話、增進互信，共同應對威脅和挑戰。
-
-巴加埃說，巴基斯坦、土耳其、埃及、沙特阿拉伯和卡塔爾五國外長預計將出席會議，將重點討論地區安全問題以及如何加強地區國家間的互信與合作，以推動建立由地區國家自主構建的安全機制。
-
-另一方面，巴加埃周四 (2026年12月31日) 接受伊朗國營電視台訪問，否認有關伊朗向古巴提供無人機和進攻性武器的說法，稱相關指控“完全是謊言”。他並批評部分歐洲國家對美國襲擊古巴的行為袖手旁觀。(鄭婉英 林智文)

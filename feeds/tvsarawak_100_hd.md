@@ -116,26 +116,6 @@
 
 
 ---
-### Wanita cedera kereta terbabas, terbalik di Sibu
-
-*2027-01-01 08:07｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T155453.174.jpg&q=75"></div>
-
-SIBU, 1 Jan: Seorang wanita berusia 59 tahun cedera selepas kereta dipandunya terbabas ke kawasan semak sebelum terbalik di bahu Jalan Kuari, di sini, petang tadi.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Sungai Merah digerakkan ke lokasi selepas menerima panggilan kecemasan pada jam 2.47 petang.
-
-“Pasukan bomba tiba di lokasi lapan minit kemudian dan mendapati sebuah kereta terbabas ke kawasan semak di bahu jalan dalam keadaan terbalik.
-
-“Pasukan operasi menjalankan penilaian awal sebelum mengeluarkan mangsa dari kenderaan,” menurut kenyataan itu.
-
-Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
-
-Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
-
-
----
 ### Wanita, kanak-kanak lelaki maut dalam kemalangan di Sri Aman
 
 *2027-01-01 12:53｜TVS*
@@ -182,7 +162,7 @@ Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
 
 *2027-01-01 10:40｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-AFP-FACEBOOK-INSTAGRAM-YOUTUBE-TIKTOK.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）脸书（Facebook）、Instagram、TikTok及YouTube今日起分阶段落实多层年龄验证措施（MLAV），确保只有年满16岁者，才能在大马注册或拥有个人社交媒体账号。
 
@@ -217,6 +197,40 @@ MCMC指出，未满16岁的儿童仍可在平台允许的情况下，无需登�
 为确保措施落实，MCMC将每月检查执行进度，并审阅平台提交的合规报告。未遵守规定的持牌社交媒体服务平台，可能面对相应的监管行动。
 
 MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的整体工作之一，要求持牌平台加强儿童网络安全，包括提供更安全的隐私设置、家长控制功能、防范不必要的互动，以及减少儿童接触有害内容。
+
+
+---
+### 古晋节邀中国四城参与 促进美食经贸交流
+
+*2027-01-01 10:28｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-92.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋1日讯）2027年的古晋节将融入更多国际美食元素，除了鼓励本地业者以砂拉越食材研发创新料理，也将邀请中国郑州、泉州、镇江及昆明，四个城市参与。古晋南市市政局希望通过城市间的合作，促进饮食文和与经贸交流，为本地企业创造更多发展商机。
+
+古晋南市市长拿督黄鸿圣指出，今年古晋美食节将鼓励业者发挥创意，尤其是善用砂拉越本地食材，推出具有特色及新颖的料理。凡是具备创新元素的美食概念，业者将有机会直接获得参与资格，无需通过抽签程序。
+
+“如果业者能够推出具有创意及新颖的美食，尤其是运用砂本地食材，就无需经过筛选程序，将有机会直接获得入选资格，因此希望大家充分发挥创意。”
+
+黄鸿圣是今日出席古晋南市市政局举行的2027元旦新年社区关怀活动后，受访时，这么说。
+
+他说，除了本地美食，今年古晋美食节-创意城市美食展馆也将邀请中国郑州、泉州、镇江及昆明参与。受邀城市除了派遣厨师展示当地特色料理，也会带来相关产品。
+
+“市政局希望通过美食文化，进一步拉近不同城市之间的联系，让古晋节不仅是美食盛会，也是文化交流的平台。”
+
+古晋深化对华城市合作 拓展经贸与发展商机
+
+另一方面，黄鸿圣近期访问中国镇江及昆明，除了交流儿童友善城市的发展经验，也希望进一步探索食品、商业及投资合作。
+
+其中，镇江以香醋闻名，当地也开发不同口味的醋饮品。市政局希望引进相关产品，并通过本地超级市场及企业推广，让古晋民众有更多选择。
+
+随着古晋预计于2028年迈入老龄化社会，黄鸿圣也希望借鉴当地在健康食品方面的研发经验。
+
+”我们的城市将在2028念迈入人口老龄化社会，我们最基本的考量就是确保所有年长者都能保持健康。“
+
+至于昆明方面，他指出，古晋与昆明早在14年前便签署谅解备忘录，虽然尚未正式签署友好城市协议，但双方多年来一直保持密切交流。
+
+黄鸿圣强调，城市合作不能只停留在旅游及互访，更重要的是建立商业联系，创造实际经济效益。
 
 
 ---
@@ -284,45 +298,11 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 
 ---
-### 古晋节邀中国四城参与 促进美食经贸交流
-
-*2027-01-01 10:28｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-92.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋1日讯）2027年的古晋节将融入更多国际美食元素，除了鼓励本地业者以砂拉越食材研发创新料理，也将邀请中国郑州、泉州、镇江及昆明，四个城市参与。古晋南市市政局希望通过城市间的合作，促进饮食文和与经贸交流，为本地企业创造更多发展商机。
-
-古晋南市市长拿督黄鸿圣指出，今年古晋美食节将鼓励业者发挥创意，尤其是善用砂拉越本地食材，推出具有特色及新颖的料理。凡是具备创新元素的美食概念，业者将有机会直接获得参与资格，无需通过抽签程序。
-
-“如果业者能够推出具有创意及新颖的美食，尤其是运用砂本地食材，就无需经过筛选程序，将有机会直接获得入选资格，因此希望大家充分发挥创意。”
-
-黄鸿圣是今日出席古晋南市市政局举行的2027元旦新年社区关怀活动后，受访时，这么说。
-
-他说，除了本地美食，今年古晋美食节-创意城市美食展馆也将邀请中国郑州、泉州、镇江及昆明参与。受邀城市除了派遣厨师展示当地特色料理，也会带来相关产品。
-
-“市政局希望通过美食文化，进一步拉近不同城市之间的联系，让古晋节不仅是美食盛会，也是文化交流的平台。”
-
-古晋深化对华城市合作 拓展经贸与发展商机
-
-另一方面，黄鸿圣近期访问中国镇江及昆明，除了交流儿童友善城市的发展经验，也希望进一步探索食品、商业及投资合作。
-
-其中，镇江以香醋闻名，当地也开发不同口味的醋饮品。市政局希望引进相关产品，并通过本地超级市场及企业推广，让古晋民众有更多选择。
-
-随着古晋预计于2028年迈入老龄化社会，黄鸿圣也希望借鉴当地在健康食品方面的研发经验。
-
-”我们的城市将在2028念迈入人口老龄化社会，我们最基本的考量就是确保所有年长者都能保持健康。“
-
-至于昆明方面，他指出，古晋与昆明早在14年前便签署谅解备忘录，虽然尚未正式签署友好城市协议，但双方多年来一直保持密切交流。
-
-黄鸿圣强调，城市合作不能只停留在旅游及互访，更重要的是建立商业联系，创造实际经济效益。
-
-
----
 ### 古晋南市加强社区关怀 守护长者与教师健康
 
 *2027-01-01 09:33｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-93.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-93.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋1日讯）古晋南市市政局将持续推动社区关怀计划，为贫困及年长群体提供健康检查，让有需要的民众获得适当的医疗照护。此外，市政局也将关注教师的健康状况，以肯定他们长期以来对教育事业的付出与贡献。
 
@@ -346,7 +326,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 08:17｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F07%2FPIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/07/PIXX-20250709-KUCHING-FAITULLAHMORNI-BANKNEGARAMALAYSIA-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）国家银行宣布，从今年7月1日起，个人实报实销型医疗保险及伊斯兰医疗保险的年度保费调整涨幅，将以过去3年的医疗索赔平均通胀率为上限。
 
@@ -376,7 +356,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 06:58｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270101-BERNAMA-KETUAPOLISNEGARA-MOHDKHALIDISMAIL-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡1日讯）2026年网络罪案法令（889法令）今日正式生效，进一步完善我国法律框架，强化执法机构打击网络犯罪的能力。
 
@@ -430,7 +410,7 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 *2027-01-01 04:06｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20250123-BERNAMA-PASAR-ORANGAWAM.jpg&q=75"></div>
 
 （吉隆坡1日讯）约800万名符合资格的大马人民，将从2027年1月8日起陆续获得每月慈悯基本援助金（SARA），根据不同资格类别，每月可领取50至250令吉。
 

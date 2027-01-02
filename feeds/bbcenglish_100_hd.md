@@ -8,7 +8,7 @@ The president has launched major military actions in Cuba and Iran just days bef
 ---
 ### What we know about US and Israel's latest strikes on Iran
 
-*2027-01-02 07:20*
+*2027-01-02 08:23*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 
@@ -16,7 +16,7 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 ---
 ### Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
-*2027-01-02 07:20*
+*2027-01-02 07:31*
 
 BBC News has been told British bases were not used in the US strikes on Friday evening.
 
@@ -118,30 +118,6 @@ A remarkable solar eclipse, summer shooting stars and an unusually low full Moon
 
 
 ---
-### The Papers: 'Nigel weds in secret' and 'Power struggle over oil'
-
-*2027-01-02 05:49*
-
-Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
-
-
----
-### 'Every step we take is a victory': One year on from deadly Swiss ski resort fire
-
-*2027-01-01 15:21*
-
-As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.
-
-
----
-### As war drags on, what are Russians' hopes and fears for 2027?
-
-*2027-01-01 14:39*
-
-The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.
-
-
----
 ### Littler to face Humphries in titanic semi-final tie
 
 *2027-01-02 00:03*
@@ -155,6 +131,14 @@ Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at 
 *2027-01-02 02:33*
 
 The performance has stirred controversy because Myanmar's government has been largely shunned for years.
+
+
+---
+### The Papers: 'Nigel weds in secret' and 'Power struggle over oil'
+
+*2027-01-02 05:49*
+
+Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.
 
 
 ---
@@ -182,19 +166,43 @@ The blast, which appears to be accidental according to authorities, happened in 
 
 
 ---
-### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
-
-*2027-01-01 13:48*
-
-His bandmates paid tribute, saying "there are no words to express the depth of our loss."
-
-
----
 ### Man arrested over attempted rape of girl, 14
 
 *2027-01-01 15:33*
 
 A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.
+
+
+---
+### Will I get the £100 energy payment and when will I receive it?
+
+*2027-01-01 01:36*
+
+Here is what you need to know about the payment that millions will receive from January.
+
+
+---
+### Pine martens spotted in Glasgow as species recovers from near extinction
+
+*2026-12-29 15:15*
+
+Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.
+
+
+---
+### From call centre to composing music for Minecraft
+
+*2026-12-26 07:27*
+
+Jee Choong says the experience of writing music for the world-famous game has been "overwhelming".
+
+
+---
+### Can the food we eat boost our mood?
+
+*2026-12-31 01:18*
+
+There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
 
 
 ---

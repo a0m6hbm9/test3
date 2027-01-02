@@ -1,3 +1,15 @@
+### China's fit-again Zheng 'big expectations' for 2027
+
+*2027-01-02 16:09*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883773_1_20270102160953.jpg&q=75"></div>
+
+Zheng Qinwen gestures to the crowd after winning the China Open in Beijing, on October 11, 2026. File photo: AFP
+
+Zheng Qinwen said on Saturday she is playing better now than when she won Olympic gold and reached a career-high four in the world, with the Chinese star having "big expectations" for the new season. After her Olympic breakthrough at Paris in 2024, Zheng underwent elbow surgery a year later and missed nearly eight months of action, dropping as low as 160 in the rankings. The 24-year-old enjoyed a resurgence late last year, winning the China Open in October on the back of reaching the US Open quarter-finals. It propelled her back to 22nd in the world rankings and she is confident of going higher. "I would say right now my tennis is more sharp than when I was 21 years old, when I made my Olympic gold medal and when I became number four in the world," she said ahead of her season-opening event in Brisbane. "And of course, I'm more experienced than before. Okay, right now I start my season with a ranking of 22, but I always believe I can go further than that. "As a Chinese, I'm not going to mention my real target because we like to keep these things inside, and we don't say it until we made it. "But it is true, I have big expectations for myself." After winning the China Open, beating world number two Mirra Andreeva in the final, Zheng pulled out of her home tournament in Wuhan, citing fatigue and a right shoulder injury. She has not played since, but is raring to go with the Australian Open on her mind. It is a tournament close to her heart, reaching the final in 2024 only to lose in straight sets to Aryna Sabalenka. "In 2024, I left the Australian Open with huge pity, so I always want to repair this feeling," she said. "I don't know when I'm going to do it, but I'm sure every year I will try my best. "And also (China's) Li Na, she won the Australian Open and that was also a historic moment. And I remember before she won that, she also made a final. "So I watched those matches more than 10 times when I was a kid, and I always loved the atmosphere in the Australian Open and how people here love tennis and how they respect tennis rules. "I feel here has a special energy."
+
+
+---
 ### Second attack wave starts after targeting of Khamenei
 
 *2027-01-02 15:11*
@@ -593,15 +605,3 @@ Four tourists from Hong Kong were involved in a traffic accident in the city of 
 Xi Jinping meets Mark Carney in January during their summit at the Great Hall of the People in Beijing. Photo courtesy of Xinhua
 
 China will continue to suspend tariffs on certain Canadian agricultural and seafood imports, including 100 percent duties on rapeseed meal and peas, from January 1, 2027, through December 31, 2028, the Finance Ministry said on Thursday. China will also retain suspensions of a further 25 percent tariff on Canadian lobster and crab, while keeping items such as sea cucumber, mollusks such as geoduck, as well as certain shrimp, prawns, pork and fish free of additional 25 percent duties, the ministry said. The Commerce Ministry said it would continue exempting certain Canadian imports from tariffs imposed under anti-discrimination measures over the same two-year period. The ministry said Beijing was willing to work with Canada to adopt the consensus reached by their leaders and promote healthy, stable economic and trade ties. The news comes after President Xi Jinping and Canadian Prime Minister Mark Carney met in Shenzhen ahead of November's Asia-Pacific Economic Cooperation summit. (Reuters)
-
-
----
-### Hang Seng Index closes out year on positive note
-
-*2026-12-31 12:46*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883513_2_20261231124624.jpg&q=75"></div>
-
-The Hang Seng Index edged up 49 points, or 0.2 percent, to end at 22,773 on the last day of 2026. File photo: RTHK
-
-Hong Kong stocks ended on Thursday with a small gain but closed out the year more than 11 percent lower as it was weighed by Sino-US tensions and geopolitical concerns. The Hang Seng Index edged up 49 points, or 0.2 percent, to end at 22,773 but was down 11.15 percent from its close at the end of 2025. The tech index also ended up, inching three points, or 0.09 percent, higher to 3,528, while the China Enterprises Index rose 21 points, or 0.28 percent, to 7,753. The Hang Seng Index's loss for the year mirrored those of mainland markets but was in stark contrast to others elsewhere in the region. China's blue-chip CSI300 index is set for a 15 percent drop for the year while Japan's Nikkei ended the year with a 21 percent gain and South Korea's Kospi clocked a 23 percent increase. The Nikkei and Kospi were lifted by the AI rally but have lately faltered as optimism has given way to increasing concerns over massive debt-fuelled spending, rising funding costs and tighter chip export curbs, with recent troubles at chipmaker Nvidia also weighing. Investors are also anxious about a slew of cyberattacks across the globe as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks and target a broader range of companies. (AFP & Reuters)

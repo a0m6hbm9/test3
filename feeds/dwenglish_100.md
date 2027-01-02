@@ -1,8 +1,8 @@
-### India news: US-Israel strikes on Iran raise concerns for India
+### India news: Modi calls for de-escalation amid renewed Iran war
 
-*2027-01-02 05:35*
+*2027-01-02 08:00*
 
-A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.
+PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.
 
 標籤：News
 

@@ -20,11 +20,11 @@ MAHB今天发布通告，敦促乘客在前往机场之前，先向航空公司�
 
 “随着掌握更多资讯，我们将进一步公布最新消息。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07e614d0d310ed4a49f42bb736d62c216288c146ab0eb-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华谴责美以再次袭击伊朗·促重返谈判桌避免局势升级、news malaysia
 
@@ -58,11 +58,11 @@ MAHB今天发布通告，敦促乘客在前往机场之前，先向航空公司�
 
 首相拿督斯里安华于1月20日推介2026年至2035年国家教育蓝图时，宣布允许6岁儿童入读小学一年级的政策自2027年起生效，并从以自愿选择方式落实。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：法丽娜：全国逾9成学校基础设施已竣工、news malaysia
 
@@ -116,11 +116,11 @@ MCMC也提到，年龄验证措施是通过儿童保护守则（CPC）全面提�
 
 这项守则规定，持牌服务提供商必须落实保护措施，包括更安全的隐私设置、家长监护功能、防范不受欢迎的互动，以及减少儿童接触有害内容。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：未满16岁禁注册社媒新账号 · 四大平台启动年龄验证机制、news malaysia
 
@@ -164,11 +164,11 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 在509个注册特许人中，315个或61.89%为本地特许人，其中32个品牌已成功打入国际市场，并在海外设有营业场所。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：32本地品牌海外设营业据点·内贸部助特许经营走向国际、news malaysia
 
@@ -198,11 +198,11 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 卫生部也恭贺所有喜迎新生儿的家长，并向在2027年伊始坚守岗位、尽心尽责，确保分娩工作顺利进行的全体卫生部人员致以谢意。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07e614d0d310ed4a49f42bb736d62c216288c146ab0eb-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：卫生部：全国724元旦宝宝迎2027、news malaysia
 
@@ -234,11 +234,11 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 “我相信通过这种方式，部门将能继续按照符合其核心职责的方向运作。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07e614d0d310ed4a49f42bb736d62c216288c146ab0eb-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：乡区部重新检视政策与计划·赛夫丁：PuTERA35续推待定、news malaysia
 
@@ -300,11 +300,11 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 非办公时间紧急热线：+603-8887 4570，或电邮至dutyofficer@kln.gov.my。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：西亚局势紧张暂无大马人受影响·外交部促国人远离军事活动区域、news malaysia
 
@@ -342,11 +342,11 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 “因此，xEV车款目前占宝腾整体销量近20%，使公司提前达到政府为大马原始设备制造商（OEM）设定的2030年目标。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：去年售21万5642车·宝腾销量史上第四高、news malaysia
 
@@ -384,11 +384,11 @@ Little Caliphs于2003年投入营运，目前在全马拥有537家分行，并�
 
 她强调，教育部优先确保学生获得最佳的学习设施，善用现有学习材料，同时避免不必要的开销加重家庭负担。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：教育部加强监督上课时间表·不应迟至傍晚6时50分放学、news malaysia
 
@@ -428,11 +428,11 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “这些校服由通过国家资讯传播中心（NADI）倡议接受培训的裁缝师制作，再通过采购方式购买。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击、news malaysia
 
@@ -462,11 +462,11 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 据报道，法克鲁慕尼尔的40岁妻子哈妮奥斯曼证实丈夫已罹难，其遗体运返我国预计需时7至14天。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：尼泊尔山洪：沙老师及消拯员Loe确认罹难、news malaysia
 
@@ -496,11 +496,11 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 教育部财务组秘书雅耶阿都干尼周二说，A组州属的学校须从1月10日起向家长发放开学援金，B组州属的学校则从1月11日起发放，发放期限直至2月28日。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：开学倒数两天：首相提醒家长检查书包健康卫生【视频】、news malaysia
 
@@ -536,11 +536,11 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 较早前，有3名人士，包括2名皇家空军人员，因涉及同一宗案件而被延扣。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：再有2军官涉嫌收贿延扣5天、news malaysia
 
@@ -598,11 +598,11 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 声明强调，敌人自行决定了这场战争的开始，但战争何时结束、以何种方式结束，将由伊朗决定。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：美以袭击伊朗多名高官住宅·伊朗发射导弹猛烈反击美以、news malaysia
 
@@ -638,13 +638,53 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 “MASFIH认为，这项进展是为受影响家属带来明确消息的重要一步。只要仍有家属在等待，MASFIH就会继续努力寻求真相、捍卫家属权益，并协助将他们挚爱的人带回家。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：尼泊尔山洪： 2失踪大马人身份经DNA比对确认、news malaysia
+
+
+---
+### 巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关
+
+*2027-01-02 15:42｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e?w=1200&ssl=1&quality=75"></div>
+
+（布城2日马新社讯）交通部长陆兆福指出，巴生港口2026年集装箱吞吐量创下历史新高，达到1608万标准箱（TEU），首次突破1600万标准箱。
+
+他在文告中说，这项成绩比2025年的1514万标准箱增长6.2%。
+
+“考虑到当前地缘政治的不确定性、全球贸易格局的变迁，以及国际供应链的持续调整，这项成绩尤为令人鼓舞。
+
+“这凸显马来西亚海事与物流领域的韧性，也反映国际航运公司及港口用户持续对巴生港口保持信心。”
+
+他说，西港的集装箱吞吐量为1165万标准箱，比2025年的1133万标准箱增长2.8%；北港则从前一年的380万标准箱，增加16.3%至443万标准箱。
+
+在货物组成方面，他说，转运业务占巴生港口集装箱总吞吐量的55.6%，进口及出口业务分别占22.4%及22%。
+
+他说，集装箱吞吐量持续增长，凸显扩大港口处理能力的必要性，以确保基础设施限制不会阻碍马来西亚经济增长。
+
+“西港第二期扩建计划将在满足巴生港口中期处理能力需求及加强区域竞争力方面发挥关键作用。”
+
+陆兆福也祝贺巴生港务局、西港及北港，并赞扬海事及物流业界，尤其是数以千计的港口作业人员，为确保贸易活动顺利进行作出贡献。
+
+谈及长期扩建计划时，他说，政府在凯利岛兴建第三座港口码头的筹备工作已进入最后阶段，目前正敲定港口私营化模式。
+
+“交通部也将优先提升营运效率、推动数码化及自动化，并加强铁路连接，同时采用节能设备及推动更环保的港口作业。”
+
+他强调，这些措施旨在巩固马来西亚作为全球航运公司及物流投资首选目的地的地位，同时让本地企业及出口商能够高效且具竞争力地将货物运往国际市场。
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：尼泊尔山洪： 2失踪大马人身份经DNA比对确认、news malaysia
+標籤：巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关、news malaysia
 
 
 ---
@@ -652,7 +692,7 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 *2027-01-01 09:45｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡31日马新社讯）国家银行吁请国人加强防范网络安全威胁，并建议采取数项措施，以便在上网时保障自身及资金安全。
 
@@ -676,77 +716,13 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 若怀疑受骗，公众也受促立即通过官方客服热线联系各自的银行，并拨打997热线联系国家诈骗应对中心（NSRC）。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国行促加强防范网络威胁·勿让AI代理操控银行户头、news malaysia
-
-
----
-### 满18岁自动登记公积金·每年增约50万年轻会员
-
-*2027-01-01 09:42｜BERNAMA*
-
-满18岁自动登记公积金·每年增约50万
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa2eb589bbcb308fa82d9fb0b960714db691aa00b07e4b&q=75"></div>
-
-（吉隆坡31日马新社讯）年满18岁自动登记成为雇员公积金局会员的措施一旦生效，预计每年将有约50万名大马年轻人纳入国家退休储蓄体系。
-
-根据大马统计局的数据，公积金局目前拥有逾1860万名会员，随着这项措施的落实，会员人数将进一步增加。
-
-首相拿督斯里安华于10月9日提呈2027年财政预算案时宣布这项措施，旨在鼓励国人提早储蓄退休金。
-
-他当时在下议院说：“为加强社会保障，每名公民年满18岁时将自动登记成为公积金会员，以便及早开始储蓄退休金。”
-
-尽管公积金局尚未公布落实日期及运作详情，但其“退休收入充足”框架下的两项改进措施将于2027年1月1日生效。
-
-这包括将60岁会员的基本储蓄标准从27万令吉提高至30万令吉，以及将55岁以下会员提领超额储蓄的门槛，从110万令吉提高至120万令吉。
-
-这项措施推出之际，会员人数正呈现强劲增长态势，2026年首9个月公积金局新增近65万9000名会员，截至9月30日的会员总数增至逾1860万人，包括外籍雇员。
-
-活跃会员增至1120万人，活跃与非活跃会员的比例提升至60比40，另有5万4336名新雇主登记，使活跃雇主增至64万6686名。
-
-2026年第3季的缴纳总额从去年同期的278亿4000万令吉增长9.34%至304亿4000万令吉，首9个月的自愿缴纳额则达182亿7000万令吉。
-
-公积金局在2027年财案公布后发文告说，自动登记能让更多人参与退休储蓄计划，而现行制度则要求雇主缴纳首笔公积金、雇主直接登记或由个人自行登记。
-
-鉴于政府没有提供启动资金，也没有强制未就业的年轻人缴纳公积金，因此公积金局的数码自愿储蓄渠道将发挥关键作用，鼓励大专生、零工工作者及非正规领域从业者提早储蓄。
-
-统计局的数据显示，2026年中期，在我国的3439万人口中，大马公民占3102万人，其中252万人的年龄介于15至19岁。
-
-统计局向马新社提供的进一步数据显示，2026年共有51万4200名年满18岁的大马公民，17岁公民则有48万9000人。
-
-该局说，预计18岁公民人数将在2027年达到49万7100人，2028年增至54万1500人，随后于2029年降至50万1100人。
-
-预计这一人数将在2030年回升至52万6700人，2031年则为52万5500人。
-
-上述数据显示，2027年至2031年期间，平均每年约有51万8000名大马公民年满18岁，进一步印证公积金局自动登记措施的预期规模。
-
-在每年预计新增上述会员之际，我国人口增长也趋缓，人口自然增长人数从2008年的36万6105人，降至2025年的19万6368人，几乎减半。
-
-2025年的活产婴儿人数降至39万6175人，死亡人数则为19万9807人。
-
-人口自然增长粗率也从2008年的每千人13.3人，降至2025年的每千人5.7人。
-
-人口增长放缓的趋势延续至2026年，首9个月的人口自然增长人数从2025年同期的14万6882人，减少13.9%至12万6422人，第3季的人口增长率则为0.5%。
-
-在此背景下，随着我国人口结构不断变化，自动登记措施预计将让更多大马年轻人参与正规退休储蓄计划，同时鼓励他们更早开始累积储蓄。
-
-另一方面，截至9月30日的首9个月，公积金局的投资总收入从去年同期的639亿9000万令吉增长30%至833亿2000万令吉，2026年第3季的投资收入则增长3%至258亿2000万令吉。
-
-截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：满18岁自动登记公积金·每年增约50万年轻会员、news malaysia
 
 
 ---
@@ -772,11 +748,11 @@ AI发展加剧网络诈骗威胁 · 张念群：
 
 SOURCE: Slovenian Tourist Board
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：盘点斯洛文尼亚 2026 年重大新闻、news malaysia
 
@@ -848,11 +824,11 @@ GM Klang总经理陈向慧指出，残障人士不仅是需要社会援助的群
 
 其中，“才艺表演舞台”（Pentas Ekspresi Bakat）成为当天的一大亮点，该环节一共有16名参与者登台，通过歌唱、舞蹈及其他创意表演展现才华。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MyOKU Fest登场：巴生巨盟为残障群体搭建展才创业舞台、news malaysia
 
@@ -896,11 +872,11 @@ J&T Express 马来西亚首席执行员刘伟盛在开幕仪式上表示，该�
 
 J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持续加强全国物流基础设施的一部分，未来将继续配合国内电子商务市场的发展，提升物流服务能力。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：J&T Express 吉兰丹转运中心启用 包裹处理能力提升140%、news malaysia
 
@@ -940,11 +916,11 @@ J&T Express 马来西亚表示，吉兰丹转运中心的启用，是公司持�
 
 本次活动也见证由ChildESG™创办人叶秀菡发起、VIP Media Group开发的大马数码平台ChildESG™首次试点应用，旨在通过人工智能及数码科技连接家庭、学校、企业、政府机构及民间组织，让社会贡献能够被记录、追踪及衡量。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：青少年染毒人数微降仍不能松懈 · 禁毒组织：防毒教育应从小扎根、news malaysia
 
@@ -986,11 +962,11 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
@@ -1026,11 +1002,11 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 “因此，各位同胞和大马之子，奋起吧！团结一致、巩固共识、齐心协力。我们只有一个祖国，那就是马来西亚。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：大马迎来独立70周年 · 安华吁各族团结一心、news malaysia
 
@@ -1082,13 +1058,77 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 他补充，连续两年举办大马旅游年，让我国有机会进一步向国际社会展示丰富的文化遗产、独特的美食及多元化的旅游产品。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：大马拟推动教育与医疗旅游·增强业界韧性应对全球变局、news malaysia
+
+
+---
+### 满18岁自动登记公积金·每年增约50万年轻会员
+
+*2027-01-01 09:42｜BERNAMA*
+
+满18岁自动登记公积金·每年增约50万
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a2eb589bbcb308fa82d9fb0b960714db691aa00b07e4b?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡31日马新社讯）年满18岁自动登记成为雇员公积金局会员的措施一旦生效，预计每年将有约50万名大马年轻人纳入国家退休储蓄体系。
+
+根据大马统计局的数据，公积金局目前拥有逾1860万名会员，随着这项措施的落实，会员人数将进一步增加。
+
+首相拿督斯里安华于10月9日提呈2027年财政预算案时宣布这项措施，旨在鼓励国人提早储蓄退休金。
+
+他当时在下议院说：“为加强社会保障，每名公民年满18岁时将自动登记成为公积金会员，以便及早开始储蓄退休金。”
+
+尽管公积金局尚未公布落实日期及运作详情，但其“退休收入充足”框架下的两项改进措施将于2027年1月1日生效。
+
+这包括将60岁会员的基本储蓄标准从27万令吉提高至30万令吉，以及将55岁以下会员提领超额储蓄的门槛，从110万令吉提高至120万令吉。
+
+这项措施推出之际，会员人数正呈现强劲增长态势，2026年首9个月公积金局新增近65万9000名会员，截至9月30日的会员总数增至逾1860万人，包括外籍雇员。
+
+活跃会员增至1120万人，活跃与非活跃会员的比例提升至60比40，另有5万4336名新雇主登记，使活跃雇主增至64万6686名。
+
+2026年第3季的缴纳总额从去年同期的278亿4000万令吉增长9.34%至304亿4000万令吉，首9个月的自愿缴纳额则达182亿7000万令吉。
+
+公积金局在2027年财案公布后发文告说，自动登记能让更多人参与退休储蓄计划，而现行制度则要求雇主缴纳首笔公积金、雇主直接登记或由个人自行登记。
+
+鉴于政府没有提供启动资金，也没有强制未就业的年轻人缴纳公积金，因此公积金局的数码自愿储蓄渠道将发挥关键作用，鼓励大专生、零工工作者及非正规领域从业者提早储蓄。
+
+统计局的数据显示，2026年中期，在我国的3439万人口中，大马公民占3102万人，其中252万人的年龄介于15至19岁。
+
+统计局向马新社提供的进一步数据显示，2026年共有51万4200名年满18岁的大马公民，17岁公民则有48万9000人。
+
+该局说，预计18岁公民人数将在2027年达到49万7100人，2028年增至54万1500人，随后于2029年降至50万1100人。
+
+预计这一人数将在2030年回升至52万6700人，2031年则为52万5500人。
+
+上述数据显示，2027年至2031年期间，平均每年约有51万8000名大马公民年满18岁，进一步印证公积金局自动登记措施的预期规模。
+
+在每年预计新增上述会员之际，我国人口增长也趋缓，人口自然增长人数从2008年的36万6105人，降至2025年的19万6368人，几乎减半。
+
+2025年的活产婴儿人数降至39万6175人，死亡人数则为19万9807人。
+
+人口自然增长粗率也从2008年的每千人13.3人，降至2025年的每千人5.7人。
+
+人口增长放缓的趋势延续至2026年，首9个月的人口自然增长人数从2025年同期的14万6882人，减少13.9%至12万6422人，第3季的人口增长率则为0.5%。
+
+在此背景下，随着我国人口结构不断变化，自动登记措施预计将让更多大马年轻人参与正规退休储蓄计划，同时鼓励他们更早开始累积储蓄。
+
+另一方面，截至9月30日的首9个月，公积金局的投资总收入从去年同期的639亿9000万令吉增长30%至833亿2000万令吉，2026年第3季的投资收入则增长3%至258亿2000万令吉。
+
+截至9月30日，公积金局的投资资产达1兆5500亿令吉，其中38%投资于海外，而海外投资贡献136亿8000万令吉，占第3季投资收入的53%。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：满18岁自动登记公积金·每年增约50万年轻会员、news malaysia
 
 
 ---
@@ -1096,7 +1136,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-28 11:03｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F596a02fe240da31fd9fa2fe9a27ad1ab695b79f2995f2&q=75"></div>
 
 （吉隆坡28日马新社讯）大马房地产发展商会（REHDA）研究院主席拿督黄中立指出，未售出的房产库存，并不一定意味着特定地区各类住宅市场皆出现供应过剩，成熟的城市地区对发展商仍具有吸引力，继续开发新的住宅项目。
 
@@ -1128,11 +1168,11 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 “完善数据整合的目的是让发展商能够根据实际市场需求作出更明智的决定，而非主要依赖假设或个别市场评估。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：未售房产库存非等同供应过剩·成熟区仍吸引发展商开发住宅、news malaysia
 
@@ -1142,7 +1182,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-26 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"></div>
 
 （吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 
@@ -1166,11 +1206,11 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
@@ -1180,7 +1220,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-24 18:22｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
 （赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
 
@@ -1200,7 +1240,7 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -1222,13 +1262,13 @@ NAPIC也强调利用有关数据对比特定地区现有房产库存、新供应
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/06c686945db3af782cae7d5a28705c176b34b1497084a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F06c686945db3af782cae7d5a28705c176b34b1497084a&q=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -1268,63 +1308,13 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
-
-
----
-### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
-
-*2026-12-21 20:38｜BERNAMA*
-
-逾213亿令吉多缴税款已退还 · 允商家
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
-
-财政部副部长刘镇东指出，该法案旨在解决针对境外电商平台供应商执法的限制，尤其是在获取交易资料、没有在马来西亚注册的实体或代表，以及跨境执法方面所面临的挑战。
-
-他也强调，开具电子发票的责任由平台供应商承担，而非商家，不过，商家仍要为交易资料是否准确、记账和申报收入负责。
-
-“此举可确保符合豁免资格的商家，尤其是中小微型企业，不会面对责任重叠或额外的合规负担，也能提高数码经济交易的透明度。”
-
-他今日在国会上议院会议，就该法案总结辩论时指出，年销售额或年收入低于300万令吉的商家，仍可享有电子发票豁免，但须符合条件规定。
-
-刘镇东说，政府也推出电子发票特别自愿申报计划（PKPS），发放至2027年12月31日，以允许平台供应商和商家更新交易资料，以及纠正电子发票开具方面的错误，而无需受到处罚。
-
-对于中小微企业对营运成本增加和合规负担的担忧，刘镇东说，政府愿意重新检讨向非居民服务供应商支付数码广告费用所涉及的预扣税政策，包括预扣税的征收范围、税率，以及更简化的合规机制。
-
-他说，为减轻中小微企业的合规负担，政府允许每笔交易不超过500令吉的小额预扣税，每6个月的预扣税集中一次缴。
-
-刘镇东说，截至2026年11月30日，政府已退还总额213亿4000万令吉的多缴税款，涉及371万宗纳税人退税个案。
-
-其中，69亿2000万令吉退还予350万名个人纳税人，另有140亿令吉退还予21万776家企业纳税人，包括中小微企业。
-
-截至今年9月30日，政府也针对延迟退税的情况，支付1亿900万令吉的赔偿金，涉及超过27万宗纳税人个案。
-
-他说，内陆税收局目前也正扩大低风险个案的自动化快速处理机制，无需经过冗长的人工文件审核程序，以加快将多缴税款退还至纳税人账户。
-
-刘镇东说，政府也致力于确保定期向退税基金注入充足拨款，并优先处理中小微企业的退税申请。
-
-此外，他说，政府也理解中小微企业对缴付CP204预估税款可能影响企业现金流的担忧，因此，从2024课税年起，企业获准在计税基期内的第6、第9及第11个月，按当前财务能力和表现修订年度预估税额。
-
-谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
-
-他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
 ---
@@ -1380,11 +1370,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “我们理解此次服务中断为客户带来的不便与担忧，并向客户致歉。保障客户资金及资料安全，始终是银行的首要任务。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马银行新加坡网络安全事故·138客户22.7万新元被转走、news malaysia
 
@@ -1416,11 +1406,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -1462,11 +1452,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -1516,11 +1506,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -1570,11 +1560,11 @@ Holafly B2B 直销销售负责人 Davide Ilardi 表示：“员工因公出国�
 
 本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/d354770a-73be-4e46-9f41-59f9e4390a38
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1624,11 +1614,11 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐、news malaysia
 
@@ -1646,11 +1636,11 @@ YYForce (NASDAQ：YFOR) 完成高管团队组建
 
 过去一年，YYForce 系统性地加强了运营、战略、技术、财务和人力资本等领域的管理人才储备，以支持公司从区域领先企业向跨国企业 (MNC) 转型。新组建的高管团队汇聚了企业规模化发展、战略扩张、物理 AI 和云原生架构等领域的专业人才：
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce (NASDAQ：YFOR) 完成高管团队组建、为 2027 年全球扩张蓄势、news malaysia
 
@@ -1686,11 +1676,11 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 SOURCE: HKC Corporation Limited
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：HKC、news malaysia
 
@@ -1726,11 +1716,11 @@ SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1770,11 +1760,11 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 
 SOURCE: YYForce Inc.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1830,10 +1820,10 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d8619462eec2428d3a68be7a3acbe46b5f321c6954d9e-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/281ebf08a73b091cd6ecc1a9604e49d86b389e06a627e-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ef524d76c0813dd55b39b7c1cf79a0c86b389d547f604-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e120bfe2c4f5f04c1a224309ef7638b76b38861faf241-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia

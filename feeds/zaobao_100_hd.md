@@ -1,3 +1,93 @@
+### 马林百列路 两男驾驶路中央爆激烈争执
+
+*2027-01-02 15:58｜曾薪机*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4483b0f82c7521e1e93789398ccc351ba9e0379d85b1679d70e5edffa1849f5b?w=1200&ssl=1&quality=75"></div>
+
+两名驾驶者在路上爆发激烈争执，被民众拍下。 （取自Stomp）
+
+这起事件发生于星期三（12月30日）下午约3时58分，地点在马林百列路的iMall附近。
+
+51岁的艾玛拍下这一幕，并发送给Stomp。，当时她正准备过马路，看到两名男子在路中央激烈争吵，但不清楚争执起因。
+
+根据艾玛拍下的视频，年长驾驶者不断质问对方为何辱骂他，甚至称他的母亲在多年前就已经去世，还说道“你算什么男人？真可耻。”
+
+此外，年长驾驶者似乎也不满对方在孩童面前爆粗，并质问对方怎么可以在孩子面前这样做。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a?w=1200&ssl=1&quality=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/aad7ead4eeb43b3eedfa206d9a55a4c6e7e1b7aff48f9a7024e7620b6cdee7cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>三男抄椅街头开打 好心公众停车劝架</em></p>
+
+画面背景不时传出其他车辆的鸣笛声。疑穿着机师制服的男子最后坐上一辆蓝色马赛地轿车离开现场，年长驾驶者则走回一辆停在行人过道上的棕色宝马轿车。
+
+標籤：民生民声、马林百列、纠纷
+
+
+---
+### 女子申诉订购咖喱饭“附送”钥匙
+
+*2027-01-02 15:51｜李高乐*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ff1136b279e6fe4d794ecccb57f7ffc891af6158fbef55f443ace020966433c?w=1200&ssl=1&quality=75"></div><p align="center"><em>女事主说 ，所订购的剪刀剪咖喱饭里，多“送”一把钥匙。 （读者提供）</em></p>
+
+女子通过外卖平台向“剪刀剪咖喱饭”订购两份餐点，不料却在其中一份咖喱饭中发现一把钥匙，最终无奈扔掉餐点。
+
+这名女事主告诉《新明日报》，上个月30日晚上9时许从Grab平台向美芝律剪刀剪咖喱饭位于惹兰勿刹的总店下单，订购两份价值21元4角的卤肉猪扒咖喱饭。
+
+岂料，外卖在晚上10时许送达后，在吃到一半时，竟然发现其中一盒的咖喱饭里藏有一把钥匙。
+
+“我点的食物里多‘送’一把钥匙。我已经向商家和平台反馈。”
+
+不愿具名的女事主说，发现食物“加料”后，她最终并未继续食用。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75567a61ef0e18ab98ff17d39dbf37a52acdcab1ccc31f8b5940e00fc4f25312?w=1200&ssl=1&quality=75"></div><p align="center"><em>金文泰烧腊档被指蚂蚁爬烧鸭 记者走访现场干净 食客照排队</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/554b54a154200426a2e58df3343a1734d3805bbce544ef4cca22f17f73d5fdd5?w=1200&ssl=1&quality=75"></div><p align="center"><em>吃粥险吞螺丝 食客指店家仅赔偿了事</em></p>
+
+她也说，原先把食物留到隔天早上当作证据，但因食物已经发臭，最终连同“加料”钥匙也一并丢弃。
+
+根据女事主提供的照片，咖喱饭里的是一把黑色柄的小钥匙。
+
+记者日前趁着午餐时间走访惹兰勿刹的店面，一名员工说，自己是值午班，并不清楚晚班的情况，因为是两批不同的员工值班。
+
+《新明日报》过后也致电负责人了解详情。负责人李先生却说，目前并未接到平台反馈，但会跟进此事，并交代员工多加注意。
+
+標籤：民生民声、食物、卫生
+
+
+---
+### 兰博基尼涉连环车祸 网民：最贵交通事故
+
+*2027-01-02 15:48｜黄慧君*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4618e100f9f4401d6f4727320b141230ef024739ec241c01df8202818a96b455?w=1200&ssl=1&quality=75"></div>
+
+三辆车连撞，其中第二和第三辆白色汽车情况较为严重。 （受访者提供）
+
+三辆车连撞，其中一辆是兰博基尼，网民感叹“这是一场昂贵的交通事故”。
+
+车祸发生在去年12月29日晚上约11时，地点是朝友诺士连路方向的后港3道。
+
+廖先生（34岁）在小红书上发布一则视频，并配文称这是一起“昂贵的车祸”。根据视频画面，三辆车连撞，其中第二和第三辆白色汽车损坏情况较为严重，第三辆车的车头与第二辆车的车尾紧贴，地面也可见被撞毁的汽车零件。
+
+这起事故中引起网民热议的，是首辆被撞的银黑色兰博基尼跑车。跑车车身被撞得越过白色车道线，不少网民惊叹应赔偿多少钱给兰博基尼。
+
+廖先生接受《新明日报》问询时指出，当时他恰好下班路过，现场已经有警车和救护车。
+
+保时捷撞上垃圾车 66岁女子协助警方调查
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cc7637cd433bc3c0baf6b42ffde91f023c52561fe8384ab30ee7cc0e6f13b0d?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41c356a4b0412e79062ec0aea0d69aab12e4bbaa8a65bfdd29d31fdd38b9bbbf?w=1200&ssl=1&quality=75"></div><p align="center"><em>劳斯莱斯与比亚迪相撞 72岁女乘客送院</em></p>
+
+新加坡警察部队受询时证实接获报案，一名39岁男乘客在意识清醒下被送院，一名53岁男驾驶正协助调查，案件仍在调查中。
+
+新加坡民防部队则指出，一人被送往盛港综合医院，另一人经评估后属轻伤，拒绝送院。
+
+標籤：民生民声、兰博基尼、连环车祸、车祸
+
+
+---
 ### 樟宜机场地毯大有讲究 降噪舒缓疲劳兼具美感
 
 *2027-01-02 15:24｜王辉雯*
@@ -122,11 +212,11 @@
 
 《新明日报》记者接获通报赶抵现场时，警方已围起警戒线正在进行调查，地面可见多处滴状式血迹，以及染血的纸巾，伤者也已被送进医院。
 
-咖啡店不愿具名的员工受访时透露，事发时那名男子在咖啡店喝茶和看手机，忽然一名身穿浅蓝色衣服的阿叔出现，并亮刀挥向对方。她指两人当时推搡了一阵后，一起往外逃窜，事发太突然，大家根本来不及反应。“后来我看到那名阿叔把刀收进口袋后逃走。”
+咖啡店不愿具名的员工受访时透露，事发时那名男子在咖啡店喝茶和看手机，忽然一名身穿浅蓝色衣服的阿叔出现，并亮刀挥向对方。她指两人当时推搡了一阵后，一起往外逃窜，事发太突然，大家根本来不及反应。“后来我看到那名阿叔把刀收进口袋逃走。”
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/e59dd5e8cf67ecb373d9c22a8a09a650ef119c0b5ba6e1527e9013e1caa189e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿叔猛然扑向黑衣男子并猛烈挥刀数次，男子反应过来后起身抵抗。（受访者提供）</em></p>
 
-伊先生（41岁，摊主）指出，事发时他正在厨房忙碌，只听见档口外有一阵骚动，待他出来查看时只知道两名男子打架，甚至有人持刀，非常吓人。
+伊先生（41岁，摊主）指出，事发时他正在厨房忙碌，只听见档口外一阵骚动，待他出来查看时只知道两名男子打架，甚至有人持刀，非常吓人。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
 
@@ -136,7 +226,7 @@
 
 警方受询时证实接获报案，两名相信彼此认识的男子发生肢体冲突。其中一名65岁男子受伤，在意识清醒的情况下被送往医院，随后他因涉嫌参与殴斗被捕。警方也在现场起获一把美工刀。
 
-目前，警方正努力追查另一名涉事男子，案件仍在调查中。民防指出，在接获求助电话后抵达现场，一人送往陈笃生医院。
+目前，警方正努力追查另一名涉事男子，案件仍在调查中。民防部队指出，在接获求助电话后抵达现场，将一人送往陈笃生医院。
 
 完整报道，请翻阅2027年1月2日的《新明日报》。
 
@@ -240,103 +330,41 @@
 
 
 ---
-### 三巴旺河惊现男浮尸 29岁死者当场被证实身亡
+### 中国国产宽体客机C929迎来国家评审转段
 
-*2027-01-02 13:25｜姚进顺*
+*2027-01-02 16:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23197fae7a1d1a5f95e9eb9defac7d32c3288e8ab74c111bbc01a925358a92f9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57c2aeb75eb4b63a37f414354d1427cbdb69e412967c74d4757d5acaf0fcea49?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商飞星期五（1月1日）发布消息称，C929稳步推进详细设计，迎来国家评审转段。图为珠海航展上中国商飞展台展出的C929客机模型，摄于2026年12月7日。 （路透社）</em></p>
 
-小红书用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。 （取自小红书用户“BoxBox66C34CA6”）
+中国国产宽体客机C929迎来国家评审转段，中共中央机关报《人民日报》指出，这标志着C929详细设计工作取得阶段性进展，为后续制造和试验奠定坚实基础。
 
-通往三巴旺河的一条沟渠惊现一具浮尸，民防人员抵达后将浮尸捞起。死者已被证实是一名29岁男子，警方在完成初步调查后已经排除他杀的可能性。
+综合澎湃新闻和央视财经等报道，中国商飞星期五（1月1日）发布消息称，C929稳步推进详细设计，迎来国家评审转段。
 
-这起事件发生在星期六（1月2日）早上约7时，地点是兀兰10道旁一条通往三巴旺河（Sembawang River）、在财神庙旁的大沟渠。
+中国商飞同期公布的2026年国产商用飞机运营数据显示，全年国产民机累计完成25万次起降，飞行时间达44万小时。其中，C919客机累计安全承运旅客突破1000万人次，C909客机累计载客达4300万人次。
 
-根据小红书用户“BoxBox66C34CA6”星期六发文称，自己当时目睹警方封锁事发河道，展开调查的情形。
+C929是中国自主研制的首款双通道远程宽体客机，与主要用于短途航线的C909和C919不同。C929设计载客量约290座，航程达1万2000公里，据称可广泛满足全球国际间、区域间航空客运市场需求。
 
-这名用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。
+《人民日报》指出，国产商用飞机是国家综合实力和工业水平的集中体现。宽体客机技术壁垒高、研发周期漫长。国家评审转段只是研制路上的一个节点，后续还有零部件试制、地面试验、总装下线、试飞取证等一系列关键环节，需要持续攻坚克难。
 
-和答复《联合早报》询问时证实，警方于早上约7时接获求助通报，指三巴旺河沿线的沟渠有一具浮尸。这名29岁男子的遗体随后被打捞上岸，由民防部队救护人员当场宣告死亡。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d21eec25990e64595ed27fd6babe4926581eb5a5bc048c799579fd8431d85cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆港澳首次联合召开C929客机适航审定会议</em></p>
 
-殡葬业者伸援手 为坠海马国男子办理身后事
+文章称，C929宽体客机将应用先进气动力、大比例复合材料、先进发动机、飞控、综合航电等新技术，使客机更加经济舒适、绿色环保。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7e4b7e785ea7d90f467ec8be448402c859ac5ed4f13974ef034308c51fde2aa?w=1200&ssl=1&quality=75"></div>
+文章指出，C929的研制将进一步完善国产商用飞机产品谱系，带动中国民机产业体系、适航能力和供应链水平整体提升，也为国产商用飞机参与全球民航市场竞争提供更有力的支撑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db?w=1200&ssl=1&quality=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
+文章认为，随着C919、C909规模化和系列化发展持续推进，以及C929后续研制工作有序展开，中国国产商用飞机“必将在更加广阔的蓝天上书写新的篇章”。
 
-根据初步调查，警方排除这起案件涉及他杀的可能。
-
-標籤：民生民声、新加坡警察部队、新加坡民防部队、三巴旺
+標籤：中国、飞机
 
 
 ---
-### 联邦通道印度庙跨年夜失火 点灯仪式活动提早结束无人伤
-
-*2027-01-02 11:37｜姚进顺*
-
-位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生火患，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6418d84a682696d4d776979a0c8b74964435a16f6df956666346358cc3c9c84%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-位于联邦通道3号的曼尼哇拉印度庙在跨年夜发生火患，起火原因仍在调查中。 （取自Muneeswaran Temple Society, Commonwealth脸书）
-
-位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
-
-这起火患发生在2026年12月31日晚上约8时，地点是联邦通道3号的曼尼哇拉（Sri Muneeswaran）印度庙。
-
-答复《联合早报》询问时证实，火患涉及受影响场所大厅内的货架以及周边范围。民防人员抵达现场后，使用干粉灭火器将火扑灭。这起事故没有造成人员伤亡，失火原因仍在调查中。
-
-根据网上资料，曼尼哇拉庙事发时正在举行“十万盏明灯节”（Letcha Deepam）活动，原定以点燃10万零8盏灯的方式迎接2027年。
-
-事故发生后，主办方发文通知信众，指为了大家的安全与福祉着想，活动不得不比原定时间提前结束。“对此造成的不便，我们深表歉意。”
-
-標籤：民生民声、火患、庙宇、新加坡民防部队
-
-
----
-### 宏茂桥静山巴刹与熟食中心失火 约50人疏散10摊受影响
-
-*2027-01-02 11:28｜姚进顺*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa16f4cc6dd383952e29e259218392220b47cbb6e876602b3f3d5cfd683b1fd7e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>宏茂桥静山巴刹与熟食中心星期六（1月2日）早上发生火患，消防员事后在涉事摊位内进行检查与调查。 （陈斌勤摄）</em></p>
-
-宏茂桥静山巴刹与熟食中心发生 火患 ，一个鱼汤摊上方的排油烟管不知何故着火，约50人紧急疏散。民防到场喷水灭火，同一用餐区域共10个摊位在迈入2027年的第二天便无法营业，蒙受损失。
-
-这起火患发生在星期六（1月2日）早上8时10分，地点在位于宏茂桥10道第527座的静山巴刹与熟食中心。
-
-《联合早报》摄影记者早上9时40分抵达现场时，火已被扑灭，但封锁线还未拆除，空气中仍弥漫着一股浓浓的烧焦味，不少公众则聚集在熟食中心外看热闹。
-
-据观察，火势相信始于一个潮州鱼汤摊，其排油烟管有被烧的痕迹。一名民防人员正在摊位展开调查。
-
-为了安全起见，与潮州鱼汤摊列同一排的另外四个摊位，以及后排另外五个摊位都暂时停业，这10个摊位使用的相信是同一排的排油烟管。为了避免公众走近，警方也在受影响的10个摊位周围拉起封锁线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8d6d081df459bc979e72a87d69398dbcd037c1450659a97a31fa0fce5783a38&q=75"></div><p align="center"><em>跑马埔路组屋走廊火患烧毁20衣物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea71f0f7631de5531e07a9b8ec58988e050d9ad1b2de8680c2fe1565173eaa50&q=75"></div><p align="center"><em>“没安娣帮忙恐葬身火海” 邻居果断捧走起火油灯避免火灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80df4c09fcbdaee1281b84c5c6798d9352b6271762cdec3e2f2ac2f49588dfd3&q=75"></div><p align="center"><em>火被扑灭后，熟食中心地面留有大片灭火后的积水，受影响的摊位周围已拉起封锁线。（陈斌勤摄）</em></p>
-
-与失火摊位位于同一排、售卖印度食物的摊贩受访时说，据他了解，潮州鱼汤摊摊贩事发时正在煎炸食物，过程中排油烟管突然起火烧了起来。潮州鱼汤摊的摊贩事后拒绝受访。
-
-新加坡民防部队 答复《联合早报》询问时指出，火患涉及熟食中心的厨房排油烟管。民防人员随后使用一支水柱将火扑灭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f33a52d34971ec1076c70e4737834b23993d5f198f6ab953164d9ad96f39e7&q=75"></div><p align="center"><em>警方在受影响的10个摊位周围拉起封锁线。（陈斌勤摄）</em></p>
-
-作为预防措施，警方和民防部队从受影响场所疏散约50人。这起事故没有造成人员伤亡，失火原因仍在调查中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2cf44408137b1d725597c207176c783ac1dec89eb54e0038726359e968cab04&q=75"></div><p align="center"><em>民防部队促请公众遵守图中贴士，预防厨房排油烟管导致的火患。（新加坡民防部队提供）</em></p>
-
-民防部队也促请公众，尤其是摊主，注意预防排油烟管可能导致的火患，要保持炉灶、其周围区域以及排气管开口处无油脂和油渍，并且每年至少清洗一次排油烟管。
-
-標籤：火患、熟食中心、宏茂桥、民生民声、新加坡民防部队
-
-
----
-### 特朗普未签署或否决 涉华晶片出口管制法案生效
+### 特朗普未签署或否决 涉华晶片出口法案生效
 
 *2027-01-02 15:29｜联合早报*
 
-美国收紧对华先进晶片出口管制法案星期六（1月2日）在总统特朗普未签署的情况下生效，此举恐将导致全球两大经济体之间的贸易紧张局势再度升温。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效。 （路透社档案照片）</em></p>
+
+美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效，此举恐将导致全球两大经济体之间的贸易紧张局势再度升温。
 
 据路透社报道，特朗普在1月1日截止日期前，既未签署也未否决这项法案。在涉及英伟达的事件曝光后，美国国会上月通过了这项法案。
 
@@ -350,9 +378,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
 
-路透社早前曾报道，一旦法案生效，中国考虑出台新措施，对稀土出口实施进行广泛限制，其中包括可能彻底禁止出口。
-
-另一方面，特朗普已签署法案，将中国汽车拒于美国市场之外至少15年。中国商务部批评美国此举“性质极其恶劣”，表明将坚决采取反制措施。
+中国商务部曾批评美国此举“性质恶劣”，并警告必将采取反制措施。路透社也曾报道，一旦法案生效，中国考虑出台新措施，对稀土出口实施进行广泛限制，其中包括可能彻底禁止出口。
 
 標籤：晶片、中美关系、美国、特朗普
 
@@ -576,37 +602,65 @@
 
 
 ---
-### 中国驻伊朗、以色列及沙特使馆提醒公民加强安全防范
+### 报复美以新一轮袭击 伊朗向至少七国发动打击
 
-*2027-01-02 12:29｜联合早报*
+*2027-01-02 16:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
+为报复美国和以色列对其领土发动的新一轮袭击，伊朗官方声明和媒体报道显示，伊朗星期六（1月2日）向至少七个国家发动打击，使西亚地区的军事升级进一步扩大。
 
-美国和以色列重启打击伊朗，中国驻伊朗、以色列及沙特使馆分别发文，提醒在当地的中国公民提高警惕，加强安全防范。
+遭到袭击的包括以色列以及六个阿拉伯国家，即沙特阿拉伯、阿联酋、卡塔尔、巴林、科威特和约旦。
 
-中国驻伊朗大使馆星期六（1月2日）发布通知称，伊朗再次遭受军事打击，当地安全形势极为严峻复杂。
+伊朗伊斯兰革命卫队宣布， 已对美国和以色列目标发动导弹和无人机袭击 ，随后证实对以色列、科威特、沙特、卡塔尔和阿联酋境内的目标展开了行动，称这是其名为“法特赫·穆宾”（Fath al-Mobin）行动的一部分。
 
-使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。
+沙特阿拉伯国防部说，防空系统拦截并摧毁了七枚从伊朗发射、飞向沙特中部赫尔季省的导弹。
 
-中国驻以色列大使馆星期六也发文称，以色列当地安全形势极为严峻。使馆特别提醒在以中国公民密切关注形势发展变化，务必提高警惕，全面加强安全防范措施，做好防范导弹、火箭弹、无人机等各类袭击的准备，听到防空警报后立即进入避弹设施，切勿观望、逗留甚至拍摄照片或视频，以免因弹片坠落危及生命或因泄露敏感信息招致法律责任。
+在阿联酋，当局宣布侦测到连续的导弹威胁，并敦促居民留在安全地点。
 
-使馆同时也提醒中国公民，坚决避免前往军事单位、敏感机构等周边区域，远离政府机构和电厂电站、炼厂、通讯中心等基础设施，切勿麻痹大意。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3227cd44a29df6154eee56d9aa20b5701e0df40d828f2565ef25c8b936d0d4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>以总理：与伊朗外交走到尽头 以色列寻求长期战略收益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
+迪拜媒体办公室说，防空拦截坠落的碎片击中纳德阿尔舍巴区的一栋建筑物，造成一名印度籍人士死亡，另有两人受伤。
 
-美国和以色列当地时间星期六凌晨重启对伊朗军事行动，打击伊朗境内多个目标。美国总统特朗普过后在社交平台发文，证实发动袭击。以色列总理艾森科特在社媒平台X上发布视频声明说，以色列与美国联合发起的对伊朗打击行动，目标是伊朗核能力和其他军事能力。
+卡塔尔国防部也宣布，武装部队正在拦截敌对的空中袭击；内政部则说，初步评估显示住宅区没有人员伤亡或财产损失。
 
-伊朗军方随后宣布启动“明确胜利”行动，对美以目标发起反击。战火重燃后，中东多个国家报告遭袭或拦截来自伊朗的导弹。
+巴林国防军说，防空系统拦截并摧毁了多次伊朗空中袭击。
 
-中国驻沙特大使馆星期六发布安全提醒称，美、英等国已对沙特、阿联酋等国发布最高级别旅行警示(请勿前往)，战事还有可能进一步扩大。
+科威特军方也宣布，防空部队正在应对敌对导弹袭击。
 
-使馆再次提醒在沙中资机构和中国公民密切关注地区局势发展，务必留意沙特有关部门公告、警报及中国驻沙使领馆安全提醒，远离军事、能源交通等重要基础设施以及地标建筑。保管好重要证件，保持手机电量充足，适量储备应急物资。
+据约旦官方的佩特拉通讯社报道，一名军方发言人说，武装部队拦截并摧毁了七枚从伊朗领土射来的导弹。
 
-使馆也提醒公民勿拍摄、发布或传播任何与沙特政府机关、军事单位、外国使领馆、军事活动或遭受袭击相关的照片和视频。
+標籤：伊朗、中东局势、美伊冲突、以色列
 
-標籤：伊朗、以色列、美国、美伊冲突
+
+---
+### 黎巴嫩总统吁国民勿让国家卷入冲突
+
+*2027-01-02 15:58｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f627573a7d83da2b6cce295900e1844eaccb386740cd14a73011595d39f66426?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为去年12月30日，黎巴嫩士兵在贝鲁特，清理一条此前遭真主党支持者封锁抗议的街道上燃烧的杂物。 （路透社）</em></p>
+
+在美国和以色列对伊朗发动新一轮袭击后 ，黎巴嫩总统奥恩发表声明，敦促所有黎巴嫩人不要让国家受到当前对抗的波及。此前，以色列曾警告，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
+
+法新社报道，一名以色列军方官员星期六（1月2日）说，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
+
+这名军方官员也强调，以色列“已为多线作战的情况做好准备”。
+
+在美国和以色列此前袭击伊朗期间，获德黑兰支持的黎巴嫩真主党曾向以色列开火，以示声援。以色列近日加大了对黎巴嫩的打击力度，并击毙了真主党的一名高级指挥官。
+
+黎巴嫩总统奥恩随后发表声明，敦促所有黎巴嫩人不要让国家卷入当前对抗的余波，也不要让黎巴嫩被拖入不符合自身利益的冲突之中。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f49b8da54690e74f7cc78f123d76bc2b373d8fa67ddfe170939752adae68b96?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军发布疏散警告后空袭黎巴嫩东部</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+
+黎巴嫩总理萨拉姆（Nawaf Salam）当天也在不点名真主党的情况下，呼吁“让理性占上风”，并“把黎巴嫩和黎巴嫩人民的利益置于一切其他考量之上”。
+
+他在社媒平台X发文说：“我们的国家被拖入并非我们选择的战争，我们已经为此付出了沉重代价。让我们团结一致，保护黎巴嫩免受这些冲突的危害，以守护我们的人民并巩固我们的国家。”
+
+据黎巴嫩政府统计，自去年3月以来，以色列在黎巴嫩的军事行动已造成超过4300人死亡。
+
+標籤：黎巴嫩、以色列、美伊冲突
 
 
 ---
@@ -795,56 +849,6 @@
 The powerful hand of IRAN's Armed Forces will strike hard at the interests of the U.S., the Zionist regime & all those engaged in the war, even beyond the region. We’ll deliver a historic and unforgettable lesson to a desperate enemy. You'll be left utterly miserable.
 
 標籤：美伊冲突、伊朗、伊朗核问题
-
-
----
-### 万斯为美军祈祷 尚未就对伊战事作明确评论
-
-*2027-01-02 11:26｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caea6136b007850d15c0652512949ad07acb448e9f6ecb8e74be8a939ed8c4bf?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国副总统万斯曾表示反对与伊朗开战。图为万斯12月19日在凤凰城一场保守派活动上发表讲话。 （路透社档案照片）</em></p>
-
-美国副总统万斯在美以重启对伊朗战事后首度发声，但仅提及参与此次行动的美国军队。
-
-万斯曾表示反对与伊朗开战。美以联军新加坡时间星期六（1月2日）凌晨对伊朗发动新一轮军事打击后，万斯在社媒平台X上发文，为美军祈祷。
-
-他写道：“愿上帝保佑我们的军队。他们在各自的岗位上是世界上最优秀的，他们的服役经历激励着我们所有人。愿上帝护佑并指引他们。”
-
-God bless our troops. They're the best in the world at what they do and their service is an inspiration to us all. May God protect and guide them.
-
-尽管曾声称暂无迫在眉睫的打伊计划，特朗普仍于星期四（12月31日）晚间做出发动新打击的决定。
-
-战事重燃在美国国内引发政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划星期天（1月3日）提交针对特朗普的弹劾议案。
-
-標籤：美伊冲突、万斯
-
-
----
-### 特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡
-
-*2027-01-02 10:46｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
-
-美国总统特朗普告诉美媒，伊朗最高领袖穆杰塔巴和伊斯兰革命卫队领袖，有约五成概率都在美以袭击中死亡。
-
-特朗普美东时间星期五（1月1日）晚间与《纽约时报》进行一场15分钟谈话，其间发表上述言论。
-
-他说，美国发动一次打击，目标据信是一场有穆杰塔巴和革命卫队领导人参加的会议；这两人都在袭击中丧生的可能性为“五五开，甚至可能七三开”。
-
-《纽时》早前引述两名伊朗高官报道称，美以袭击中，针对伊朗圣城马什哈德的打击目标包括穆杰塔巴藏身的地堡；地堡遭袭时，革命卫队总司令瓦希迪（Ahmad Vahidi）也跟穆杰塔巴在一起。
-
-特朗普告诉《纽时》，穆杰塔巴是死是活，应该很快就有结果，“等遗体抬出来时”就能确认。“或许在24到48小时内，我们就有结果了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
-
-另据伊朗国家广播机构“新闻电视台”（Press TV）星期六（1月2日）报道，伊朗最高领袖高级顾问、前核谈判代表贾利利（Saeed Jalili）和家人在一次美以袭击中死亡。
-
-贾利利是伊朗极端保守派代表人物，曾参加2024年伊朗总统选举。他在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。
-
-標籤：美伊冲突、穆杰塔巴、特朗普
 
 
 ---
@@ -1244,6 +1248,40 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 
 ---
+### 马国巴生港去年吞吐量破1600万大关创新高
+
+*2027-01-02 16:13｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d03c494c3e9113aae46d60b26e7714c1fbf80376adee55484281932f842fa3f?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚巴生港2026年集装箱吞吐量达到1608万个标准箱，创下年度吞吐量新高。 （档案照片）</em></p>
+
+马来西亚 最大港口巴生港2026年集装箱吞吐量首次突破1600万大关，达到1608万个标准箱，创下年度吞吐量新高。
+
+马国交通部长 陆兆福 星期六（1月2日）发声明说，巴生港去年吞吐量比2025年的1514万个标准箱（TEU）增长6.2%。
+
+他说，在面对地缘政治局势不明朗、全球贸易格局演变及国际供应链持续重组之际，巴生港取得的这项成绩令人鼓舞。这不仅反映马国海事与物流业的韧性，也体现国际航运公司和港口用户对巴生港的信心。
+
+他补充说，巴生港旗下两大港口运营商去年表现均录得增长。其中，西港处理了1165万个标准箱，比2025年的1133万个标准箱增长2.8%；北港取得16.3%的双位数增长，从2025年的380万个标准箱，增至去年的443万个标准箱。
+
+货运结构方面，转运业务占巴生港总吞吐量的55.6%，其余44.4%为马国进出口贸易集装箱，其中进口占22.4%，出口占22%。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d4df79d23be4d98e650b7fa20509a7959eb0adb6fb1368ddfa5c34e7a3eab71?w=1200&ssl=1&quality=75"></div><p align="center"><em>开始限制临时卸货 马国巴生港集装箱爆满</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccdce43897dbd54db00cdd7f2ceff03b7e4053618029617712b49f362f03883a?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国政府正式批准巴生港第三码头发展计划</em></p>
+
+陆兆福指出，这种相对均衡的货运比例，凸显巴生港作为主要国际转运枢纽及马国对外贸易门户的战略地位。
+
+为应对持续增长的货运需求，陆兆福强调，当局须超前规划与投资扩充港口容量，避免基础设施瓶颈制约马国经济增长。
+
+他说，西港第二期扩建计划将在满足巴生港中期容量需求及提升区域竞争力方面发挥关键作用。
+
+至于长远规划，位于凯利岛的第三港口筹备工作已进入最后阶段，马国政府正敲定港口私营化模式。
+
+陆兆福补充说，交通部下来将继续提升港口运营效率、推动数码化与自动化转型、加强港口与工业腹地之间的铁路衔接，并推广节能设备与绿色港口运作，以巩固马国作为全球航运与物流投资首选地的地位。
+
+標籤：马来西亚、集装箱、雪兰莪、交通部、陆兆福、物流业
+
+
+---
 ### 马国旅游局拟办柔佛午夜购物促销活动留新加坡客过夜
 
 *2027-01-02 15:10｜联合早报*
@@ -1260,7 +1298,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 他举例，过去曾有约60名新加坡脚车爱好者经柔佛长堤入境，骑行前往居銮县，形成具发展潜力的特色旅游市场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=1200&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
 
 此外，柔佛还有丰富的海岛旅游资源，因此，旅游促进局也将配合迪沙鲁海岸及当地业者开发更多旅游配套，同时透过渡轮及巴士服务推广补助，协助业者加强海外宣传。
 
@@ -1326,7 +1364,7 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=1200&ssl=1&quality=75"></div>
 
 特朗普的新一轮打击行动在美国国内引起政治反弹，
 
@@ -1344,7 +1382,7 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 *2027-01-01 21:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdb9fdda964d747ab6acabdc22aabea9372fa72cf1557aea9dd5dc006bde8e41?w=1200&ssl=1&quality=75"></div><p align="center"><em>1月1日，菲律宾民众在马尼拉卢内塔公园观看跨年庆祝烟花。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdb9fdda964d747ab6acabdc22aabea9372fa72cf1557aea9dd5dc006bde8e41%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1月1日，菲律宾民众在马尼拉卢内塔公园观看跨年庆祝烟花。 （法新社）</em></p>
 
 菲律宾 多个地区在燃放烟花爆竹迎接新年后出现严重 空气污染 ，全国共有九个空气质量监测站录得紧急级别的空污水平，大部分在马尼拉大都会地区。
 
@@ -1356,9 +1394,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 另有八个监测站的空气质量达到极度不健康水平。菲律宾全国18个监测站中，没有一个的PM2.5读数达到良好或普通水平。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b3efed38d1ed9603f7df89d7df27ed251d14bf40165148dd0a075ea16995a2f?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国跨年营火爆炸23人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b3efed38d1ed9603f7df89d7df27ed251d14bf40165148dd0a075ea16995a2f&q=75"></div><p align="center"><em>法国跨年营火爆炸23人受伤</em></p>
 
 根据菲环境管理局的标准，空气污染指数（AQI）介于301点至500点为最高的紧急级别。当局建议所有人留在室内，除医疗和紧急用途外，应禁止车辆通行，并限制可能危及公共卫生和安全的工业活动。
 
@@ -1372,7 +1410,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 21:34｜萧郡瑜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b813fdaeb55b3ceccf303c5cdeac4f8db65616163fb11b76f83fc0f3c1c93f7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统对部长去留问题出现分歧。随着三名柔佛州部长被指将出席内阁会议，部分网民猜测“柔佛帮”或与党中央切割。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb813fdaeb55b3ceccf303c5cdeac4f8db65616163fb11b76f83fc0f3c1c93f7c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统对部长去留问题出现分歧。随着三名柔佛州部长被指将出席内阁会议，部分网民猜测“柔佛帮”或与党中央切割。 （档案照片）</em></p>
 
 马来西亚 国民阵线未在期限前就部长去留作出最终决定，但政府首席秘书山苏阿兹里确认，有四名巫统部长将出席来临的内阁会议。由于其中三人来自柔佛州，引发部分网民猜测巫统“柔佛帮”或与党中央切割。
 
@@ -1384,9 +1422,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 《星洲日报》报道，也有网民将此事与柔佛州务大臣翁哈菲兹的立场联系起来。翁哈菲兹星期一（12月28日）召开柔佛巫统特别会议后发文告说，柔佛巫统遵从国家元首苏丹依布拉欣有关维持中央政府现状及让国阵正副部长复职的谕令。依布拉欣也是柔佛苏丹。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70&q=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edc64f50ecf5f5ecb6e6d2ef1db8945e0d9340ff6b2766cc5772222bd082cd7e?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国2027年1月6日首次内阁会议 四巫统部长确认出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedc64f50ecf5f5ecb6e6d2ef1db8945e0d9340ff6b2766cc5772222bd082cd7e&q=75"></div><p align="center"><em>马国2027年1月6日首次内阁会议 四巫统部长确认出席</em></p>
 
 登嘉楼苏丹再纳阿比丁大学法律与国际关系学院讲师旺罗希拉（Wan Rohila Ganti）向《联合早报》分析，若柔佛的巫统部长证实重返内阁，将加深巫统领导层的裂痕，也印证柔佛巫统早前的声明与党主席阿末扎希的立场有别。
 
@@ -1414,7 +1452,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 21:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/457133f68a35189f714700249b2fd2cd87ffcbe8b1c0308d9dd21c5f2aad2c5b?w=1200&ssl=1&quality=75"></div><p align="center"><em>随着马来西亚禁止未满16岁的人士拥有社交媒体账号，脸书、Instagram、TikTok及YouTube将分阶段实施多层年龄验证措施，违规账号将被停用。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F457133f68a35189f714700249b2fd2cd87ffcbe8b1c0308d9dd21c5f2aad2c5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着马来西亚禁止未满16岁的人士拥有社交媒体账号，脸书、Instagram、TikTok及YouTube将分阶段实施多层年龄验证措施，违规账号将被停用。 （档案照片）</em></p>
 
 马来西亚 四家社交媒体平台将分阶段实施多层年龄验证措施，未满16岁者将被禁止注册新账号。
 
@@ -1426,9 +1464,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 通讯及多媒体委员会提醒，家长和监护人不应让孩子使用成人账号。若平台发现有人借用亲友证件验龄，相关账号将被限制或停用。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=1200&ssl=1&quality=75"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/662f23c7da3bcf3ee8b9cf7e080bad6bbf7f7a5e3cdea71da0f16240274afa8a?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟拟禁未满13岁儿童使用社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F662f23c7da3bcf3ee8b9cf7e080bad6bbf7f7a5e3cdea71da0f16240274afa8a&q=75"></div><p align="center"><em>欧盟拟禁未满13岁儿童使用社交媒体</em></p>
 
 这项禁令适用于在马国拥有至少800万名用户的持牌社交平台服务商。通讯及多媒体委员会将通过每月审查，以及业者提交的合规报告监督落实情况，并可对不合规的业者采取监管行动。
 
@@ -1442,7 +1480,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 21:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f8afa913be0aae87613270542ed7c5afbfa96c69ccaac704f40583498115ef8?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围。不过，曼谷市区及周边大部分地区仍须按计程表收费。图为2025年曼谷市中心。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f8afa913be0aae87613270542ed7c5afbfa96c69ccaac704f40583498115ef8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围。不过，曼谷市区及周边大部分地区仍须按计程表收费。图为2025年曼谷市中心。 （档案照片）</em></p>
 
 泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围，为双方提供更大的灵活性。不过，曼谷市区及周边大部分地区仍须按计程表收费。
 
@@ -1454,9 +1492,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 新条例拟将议价范围扩大至北柳府（Chachoengsao）全境、巴吞他尼府（Pathum Thani）的农瑟县（Nong Suea），以及佛统府（Nakhon Pathom）的甘烹盛县（Kamphaeng Saen）、敦敦县（Don Tum）、班伦县（Bang Len）和佛统直辖县（Mueang Nakhon Pathom）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d5fcdf6ecbfa9dc80d305295788904f0f1832020c59f0e5655357269848657e?w=1200&ssl=1&quality=75"></div><p align="center"><em>油价飙升：浮罗交怡渡轮减班次 曼谷机场德士减少</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d5fcdf6ecbfa9dc80d305295788904f0f1832020c59f0e5655357269848657e&q=75"></div><p align="center"><em>油价飙升：浮罗交怡渡轮减班次 曼谷机场德士减少</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6a8ee6ade0d08bffbf9ecab4b3be5ccae13fccdca345c78ada24d8c42fc86a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东战火推高油价 泰国普吉岛德士司机宣布罢工</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6a8ee6ade0d08bffbf9ecab4b3be5ccae13fccdca345c78ada24d8c42fc86a1&q=75"></div><p align="center"><em>中东战火推高油价 泰国普吉岛德士司机宣布罢工</em></p>
 
 曼谷全境、暖武里府、北榄府、龙仔厝府，以及巴吞他尼府和佛统府未获豁免的地区，仍须按计程表收费。这意味着乘客从曼谷市中心前往位于北榄府的素万那普国际机场，仍须支付按计程表计算的车资。
 
@@ -1472,7 +1510,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 20:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4aa3990aab3795ca54bb385ce02f95d17bc68f37b62e0492dfd183abcdea217?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。 （示意图/路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4aa3990aab3795ca54bb385ce02f95d17bc68f37b62e0492dfd183abcdea217%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。 （示意图/路透社）</em></p>
 
 （曼谷讯） 泰国 当局提醒，受到人工智能技术发展的推动，2027年预计会出现更多更尖锐、更复杂的虚假信息浪潮。同时，贸易摩擦、人工智能投资放缓及不断上升的网络安全威胁，可能在新一年里拖累泰国的经济表现。
 
@@ -1484,9 +1522,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 当局预计，2027年有四种虚假信息传播手法将日益普遍，包括利用 人工智能 （AI） 深伪技术冒充公众人物或亲友诈骗、针对不同群体的喜好和观念批量生成假新闻、利用虚假账号跨平台传播误导性短视频，以及对真实照片、报道或数据断章取义，误导公众。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f1adbbc6dc2f9d182d3827ea6eaac9a9b50ad85330e149f0f7289ef7318eec5?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国政府揭示新年施政重点 加速经济转型布局未来产业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f1adbbc6dc2f9d182d3827ea6eaac9a9b50ad85330e149f0f7289ef7318eec5&q=75"></div><p align="center"><em>泰国政府揭示新年施政重点 加速经济转型布局未来产业</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e23c5573567996a6d3a9938321f93e838eaba81fe8e7673f89dedb5b1a2f091?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI与电动车投资带动外贸激增 泰国拟扩建林查班港</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e23c5573567996a6d3a9938321f93e838eaba81fe8e7673f89dedb5b1a2f091&q=75"></div><p align="center"><em>AI与电动车投资带动外贸激增 泰国拟扩建林查班港</em></p>
 
 对此，泰国国家经济与社会发展委员会秘书长达努差提醒，虚假信息的影响力日益扩大，加上民众容易轻信未经核实的消息，是容易被忽视的风险。
 
@@ -1512,7 +1550,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 19:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
 
 因部分入境 马来西亚 的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
 
@@ -1524,9 +1562,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 文告指出，过渡期间，旅客除了通过NIISe官网，也可通过现有的移民局门户网站提交电子入境卡；仍在使用旧版应用的用户，亦可继续通过该应用提交马国电子入境卡（Malaysia Digital Arrival Card，简称MDAC）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604&q=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=1200&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
 
 文告也感谢旅客在当局持续改善服务、致力提供更顺畅出行体验期间，保持耐心，并给予理解与配合。
 
@@ -1534,37 +1572,191 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 
 ---
-### 马国网络犯罪法令生效 严打AI诈骗与数码威胁
+### 戴维斯亮相勇士 称完美契合柯里和球队愿打小球中锋
 
-*2027-01-01 17:55｜联合早报*
+*2027-01-02 16:35｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed6aa55b1d844920cb2e1f6eef8a9cb6eb6e1539a1963a8da4dfb7a96916bce4?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚《2026年网络犯罪法令》星期五（1月1日）正式生效，以应对网络诈骗、身份盗窃及滥用AI技术等网络犯罪。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c031ca58763e4e468988230639e24245a5060742f7a9a9062378c06a38e9202?w=1200&ssl=1&quality=75"></div><p align="center"><em>戴维斯（左）和神射手柯里（右）已经展开训练进行磨合。 （取自金州勇士官方X账号）</em></p>
 
-（吉隆坡综合讯） 马来西亚 《2026年网络犯罪法令》正式生效，将人工智能诈骗等数码威胁明确纳为刑事罪，以应对日益复杂的网络犯罪。
+（旧金山综合电） 美国职业篮球赛 （NBA）球队 金州勇士 （Golden State Warriors）当地时间星期五（1月1日）举行记者会，正式欢迎新加盟的明星前锋安东尼·戴维斯（Anthony Davis）。这名33岁内线直言自己“完美”契合勇士的球风，期待与神射手 柯里 （Curry）及主帅科尔（Kerr）并肩作战。
 
-马国警察总长莫哈末卡立星期五（1月1日）发文告说，新法令是强化国家网络安全及保障人民权益的重要举措，让执法机构将能更全面有效地打击网络犯罪，增强民众对国家数码环境安全的信心。
+勇士日前敲定重磅交易，送出功勋老将格林（Green）、波尔津吉斯（Porzingis）、穆迪（Moody）及一个2032年不受保护首轮选秀权，从华盛顿巫师（Washington Wizards）换来10届全明星兼五届NBA最佳阵容成员戴维斯。此举也结束了格林在勇士的15年效力岁月，他曾助队四夺总冠军。
 
-他指出，新法令扩大刑事罪行范围，并加强预防、调查及执法机制，以应对网络诈骗、身份盗窃、滥用人工智能（AI）技术，以及针对国家关键资讯基础设施的网络攻击等威胁。
+即将披上勇士战袍，戴维斯说：“这种打法，我觉得自己再适合不过。以前常和勇士交手，现在终于站到同一边，能看着柯里投进那些不可思议的球并为他喝彩，真的很兴奋。”
 
-莫哈末卡立强调，警方将以专业及廉正态度执法，加强与相关政府机构的战略合作，确保预防及打击网络犯罪取得成效。
+他认为，38岁的柯里极具牵制力，两人的配合将制造更多进攻机会：“我去为他挡拆时，对手肯定不敢从后绕防，这对我和他都有好处。”
 
-新法令2027年1月1日生效 ，取代此前的《1997年电脑犯罪法令》，进一步扩大网络犯罪涵盖范围。其中，任何人通过电脑系统传送、散播、发布、出售或以其他方式提供他人的私密影像，一旦罪成，可被判处最高五年监禁、罚款30万令吉（约9万3000新元），或两者兼施。
+戴维斯也曾随科尔和柯里在2024年巴黎奥运会摘金：“我在巴黎亲眼见识过柯里在金牌战末段连取关键分的威力，如今能与他并肩作战，一定会很有趣。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=1200&ssl=1&quality=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcd049b13056f0dfc9acfa9831a5e030f628dd5a86a660fb5c88b6e8c6de844b?w=1200&ssl=1&quality=75"></div><p align="center"><em>柯里首次发声回应格林被交易：未参与决策 仍感“麻木”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/98d509108eb68f9aa41b96ec61854b7536404021effbcf8e5dafb687af00db8a?w=1200&ssl=1&quality=75"></div><p align="center"><em>勇士重磅交易引进戴维斯 四冠功臣格林转投巫师</em></p>
 
-若有关内容模仿真实人物、物件、地点、实体或事件，足以令人信以为真，且发布者意图借此犯罪或协助他人犯法，一旦罪成，可被判处最高七年监禁、罚款最高50万令吉，或两者兼施。这项条文不局限于特定AI工具，还涵盖通过电脑系统生成或修改的视听内容。
+在15年NBA生涯中，戴维斯常规赛场均交出24.0分和10.7个篮板，本季在巫师场均也有24.2分和11.3个篮板。
 
-新法令也禁止任何人未经授权或没有合法目的，就非法获取、买卖、散播或持有用于网络犯罪的设备、电脑程序及他人的登入凭证。
+谈及在勇士的定位，他说会与科尔商讨，不排斥从大前锋改打小球阵容的中锋：“球队人人都懂投篮和传球，（打中锋）或许最有效。只要能帮球队赢球、冲击总冠军，我完全配合。”
 
-新法令生效后，马国网络安全专家呼吁企业定期评估安全风险、从严核验文件并加强员工培训，防范黑客入侵与造假。
+Anthony Davis is no stranger to the Stephen Curry experience. Now they get to share the floor in blue and gold. pic.twitter.com/nWF8g0k6hm
 
-网安专家冯宗福对《星报》分析，企业须加强网络风险管理，尤其是新法令纳入了企业法律责任的相关条文。
+过去两年多，戴维斯先是在东契奇（Doncic）的交易中被 洛杉矶湖人 （LA Lakers）送往达拉斯小牛（Dallas Mavericks），随后又转投巫师。被问及是否想在勇士长留时，他坦言：“一直搬家确实很累，谁都想找个地方安顿下来直到退役。不过，续约的事就交给总经理邓利维（Dunleavy）和我的经纪人里奇（保罗，Rich Paul）去谈，我只管打球。”
 
-他说，遭黑客攻击不代表公司董事自动承担责任，但若企业涉及违法行为，董事仍可能须负个人责任，除非符合法定抗辩条件。
+邓利维也向球迷派定心丸，强调球队并非把戴维斯当成短期租借品，而是放眼长远合作。
 
-標籤：马来西亚、网络诈骗、人工智能、AI
+至于送走效力973场的格林，邓利维坦言心情既振奋又难舍，但为了球队利益不得不痛下决定。他赞扬了格林和穆迪的职业态度，但痛批开营前夕拒绝报到的波尔津吉斯，称其“举动低级”。并且邓利维感谢老板拉科布（Joe Lacob）甘愿扛下近1亿美元（约1亿3000万新元）的薪资与豪华税开销，保留波尔津吉斯的合约作为交易筹码。
+
+戴维斯预计在新加坡时间星期天（3日）对阵布鲁克林网（Brooklyn Nets）的比赛中，迎来勇士首秀。
+
+Hello No. 3 👋 pic.twitter.com/3HVfUkJ67U
+
+標籤：NBA、柯里、美国职业篮球赛、金州勇士
+
+
+---
+### 家人曾遭死亡恐吓 卡尔弗特—卢因英超破旧主大门献胜果
+
+*2027-01-02 16:11｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b66667949cea0ae75ebb3e7c879e9141d66e53d5a2500f7f7dd748c730b429a?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡尔弗特—卢因（右）在攻破旧东家埃弗顿的龙门后，张开双手庆祝。 （路透社）</em></p>
+
+（利兹综合电）利兹（Leeds）在2027年的第一场 英超联赛 中，主场以3比1击败埃弗顿（Everton），进球者之一的前锋卡尔弗特—卢因（Calvert-Lewin）赛后自爆，家人曾在他效力埃弗顿的后期遭遇死亡恐吓，因此他要把这场胜利献给家人。
+
+29岁的卡尔弗特—卢因在埃弗顿效力了长达九年，曾是对方的主力射脚，但后来因表现下滑而遭到球迷辱骂，家人也因此遭殃。
+
+他在新加坡时间星期六（1月2日）凌晨结束的唯一英超赛中，为利兹在第45分钟攻入第三个也是最后一个进球。他在赛后坦言，与旧东家最终不欢而散，而这个进球让他感到格外痛快。
+
+他告诉天空体育：“我在埃弗顿的生涯以一种很艰难的方式结束。毕竟我在那里待了很长一段时间。
+
+“我离开球队时，情况并不容易。当时，我的妻子在Instagram上发文支持我，却因此遭到许多恶意抨击。我的家人甚至收到死亡威胁，还有其他类似的事情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a&q=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29cdf64c3a9e8d4b8771a5582143483f865c7ff5b1e80710531f102a3f504dcd?w=1200&ssl=1&quality=75"></div><p align="center"><em>切尔西四球大胜为2026年收官 阿隆索深受鼓舞大赞球队表现</em></p>
+
+“所以对我来说，今天这场比赛的意义已经超越了足球。我为球衣胸前的队徽而战，也为背后的名字而战。今天，我代表的是整个卡尔弗特—卢因家庭。”
+
+埃弗顿曾于2025年5月谴责针对卡尔弗特—卢因妻子的辱骂行为，并形容有关言论带有“威胁性、种族歧视及厌女色彩”。
+
+卡尔弗特—卢因的妻子桑德拉（Sandra）此前在社交媒体发文，庆祝丈夫为埃弗顿效力期间创下的进球纪录，却因此遭到网民恶意攻击。
+
+她当时在Instagram上发文写道：“在古迪逊公园攻入30球，队史排名前三。或许他们不会大声说出来，但我们每天都为此感到骄傲。”
+
+由于卡尔弗特—卢因在该赛季的表现其实并不好，在古迪逊公园仅攻入两球，因此他妻子的这番言论引来了部分埃弗顿球迷的恶评。
+
+不过，这名英格兰国脚本季以自由转会的方式加盟利兹后却表现出色，至今已攻入12个联赛进球。
+
+本场开赛仅九分钟，卡尔弗特—卢因便助攻队友奥卡福（Okafor）进球，朗斯塔夫（Longstaff）在第24分钟再下一城，加上卡尔弗特—卢因在第45分钟的进球，利兹在上半场便牢牢奠定了胜利基础。
+
+阿尔卡拉斯（Alcaraz）在第80分钟为埃弗顿扳回一城，但为时已晚。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee427cd6cdd5cff730f21a069e8ad0f4a8fb32736bcf4ac8789d201a2fe83dda?w=1200&ssl=1&quality=75"></div><p align="center"><em>主帅法尔克刚获利兹续约就带队取得胜利，心情自然大好。（路透社）</em></p>
+
+这场胜利让利兹凭借净胜球优势超越利物浦（Liverpool），升上英超积分榜第四位，跻身欧冠资格区，也让球队时隔近25年重返欧洲赛场的希望进一步增强。
+
+原本本季后约满的利兹主帅法尔克（Farke），一天前才刚获球会续约至2029年，这场胜利对他而言，无疑是最好的庆祝方式。他在接受英国广播公司访问时说：“我非常开心，因为圣诞新年期间的赛程安排实在太密集了。
+
+“下半场我们在控球时可以表现得更加沉稳、成熟一些，但整体而言，球员们踢出了一场非常出色的比赛，也成功拿下三分。”
+
+这场败仗则让埃弗顿的不胜战绩延续至九场，令主帅莫伊斯（Moyes）承受着越来越大的压力。
+
+埃弗顿目前在英超积分榜上排名第14位，领先降级区六分。尽管如此，这名“二进宫”的苏格兰籍主帅仍表示，有信心带领球队扭转颓势。
+
+他说：“我们过去做得到，这次也一定能再次做到。这家球会曾经历过比现在更艰难的处境，因此我相信我们能够扭转局面。”
+
+標籤：英超联赛、英超、恐吓、死亡、足球
+
+
+---
+### 刚满42岁再刷三双纪录 詹姆斯率76人NBA挫公鹿
+
+*2027-01-02 15:43｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8cc634082f7ca1c64cde4f641158c4031c4e96184b208e90af0173fd82c4561?w=1200&ssl=1&quality=75"></div><p align="center"><em>刚满42岁的詹姆斯（前）宝刀未老，在个人第24个NBA赛季仍能打出全面数据。 （法新社）</em></p>
+
+（密尔沃基综合电）刚过完42岁生日两天的老将勒布朗· 詹姆斯 （LeBron James），当地时间星期五（1月1日）在新年首战中便刷新由自己保持的最年长三双纪录，率领费城76人（Philadelphia 76ers）在 美国职业篮球赛（NBA） 客场以113比101力克近况低迷的密尔沃基公鹿（Milwaukee Bucks）。
+
+詹姆斯在生日当天为养背伤休战，缺席了球队以117比123不敌菲尼克斯太阳（Phoenix Suns）的比赛。他此役复出即交出17分、11次助攻和11个篮板的数据，连续两场拿下三双；星期二（12月29日）客场以128比85大胜萨克拉门托大王（Sacramento Kings）一役，他贡献了16分、11次助攻和10个篮板。
+
+这是詹姆斯40岁后第八度砍下三双，期间所在球队八战全胜。NBA史上除了他之外，唯一曾在40岁高龄拿下三双的球员只有名宿卡尔·马龙（Karl Malone）。
+
+76人此役大将手感不俗，杰伦·布朗（Jaylen Brown）攻下全队最高的30分，马克西（Maxey）和恩比德（Embiid）分别进账28分和26分，助球队以4胜1负战绩结束这波五连客战之旅。
+
+公鹿则苦吞13连败，是本季第二次陷入如此长的连败低潮。公鹿队史上唯一比这更长的连败纪录，是在1996年3月吞下的15连败。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0&q=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1?w=1200&ssl=1&quality=75"></div><p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em></p>
+
+同日，NBA东、西部领头羊波士顿凯尔特人（Boston Celtics）与圣安东尼奥马刺（San Antonio Spurs）双双把旺势带入新年，分别写下14连胜和8连胜。
+
+东部榜首凯尔特人靠保罗·乔治（Paul George）独揽33分，客场以121比107击败犹他爵士（Utah Jazz）；西部第一的马刺则在文班亚马（Wembanyama）24分的领衔下，客场以120比101大胜华盛顿巫师（Washington Wizards）。
+
+马刺首节中段便反客为主，全场最多领先34分，早早就收起多名主力。文班亚马连续19场至少得25分的队史纪录就此中断；队友迪伦·哈珀（Dylan Harper）交出21分和12次助攻，但在抢下九个篮板、距离生涯首个三双只差一个篮板时，被主帅米奇·约翰逊（Mitch Johnson）换下。
+
+约翰逊赛后说：“我知道这些个人纪录很重要……但我很欣慰他们也明白球队放眼的是更远大的目标。不过，他俩今晚确实打得很好。”
+
+赢下这场比赛后，马刺战绩推进至全联盟最佳的31胜6负，本季20场客仗赢了18场。
+
+其他场次方面，东部第三的底特律活塞（Detroit Pistons）靠詹金斯（Jenkins）攻下全队最高的25分，以119比104击退奥兰多魔术（Orlando Magic），拿下四连胜。
+
+达拉斯小牛（Dallas Mavericks）虽少了伤缺的当家球星弗拉格（Flagg），仍全程压制休斯敦火箭（Houston Rockets），以114比104取胜；多伦多猛禽（Toronto Raptors）则以130比95狂胜洛杉矶快艇（LA Clippers）。
+
+此外，NBA也宣布对丹佛金块（Denver Nuggets）后卫邓恩（Dunn）处以停薪禁赛一场的处罚。他在星期四（12月31日）金块击败明尼苏达灰狼（Minnesota Timberwolves）的比赛中，用力推搡灰狼中锋戈贝尔（Gobert）的面部，引发冲突。
+
+標籤：NBA、詹姆斯、美国职业篮球赛
+
+
+---
+### 柯里首次发声回应格林被交易：未参与决策 仍感“麻木”
+
+*2027-01-02 15:36｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9c8850fbce00ed0181542e74b22466b3d9617c2366fd6a7021a062ebb66017a?w=1200&ssl=1&quality=75"></div><p align="center"><em>柯里（右）明确指出他没有参与格林（左）的交易决策，但仍然对这名多年战友的离去感到“麻木”。 （路透社）</em></p>
+
+（旧金山综合电） 在 金州勇士 （Golden State Warriors）交易了 柯里 （Curry）长期队友“追梦”格林（Green）后，这名超级球星对此首次接受访问时明确指出，自己并没有参与这笔交易的执行。
+
+柯里星期五（1月1日）晚上说：“我不是金州勇士队的（总经理），迈克·邓利维（Mike Dunleavy）负责做出对球队正确的决定。我信任他并深信这一点。但这并不会让事情变得更容易。”
+
+柯里说，邓利维在星期二（12月29日）早上、就在ESPN爆出这笔重磅交易消息前不久给他打了电话：勇士将格林、波尔津吉斯（Porzingis）、穆迪（Moody），以及一个2032年无保护首轮选秀权送往华盛顿巫师（Washington Wizards），换取10届全明星中锋安东尼·戴维斯（Anthony Davis）。
+
+柯里说：“我一直在寻找合适的形容词，因为我对这一现实仍然感到有点麻木。”
+
+柯里在随后的几天里与格林进行几次“反思性”的对话，包括一次面对面的交谈，共同回忆他们在一起的15个赛季和夺下的四座总冠军。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3546f286d3af4599c2d3277a9af2871d7c3541bbb90f2515748233601e9c3cd1?w=1200&ssl=1&quality=75"></div><p align="center"><em>文班亚马破马刺队史 率队擒黄蜂取七连胜迎新年</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3262cabe6c6fab14858b115cc169b280c4b59e1d284bb6ba53b9dfcbe2064c4d?w=1200&ssl=1&quality=75"></div><p align="center"><em>最终协议已签署 163亿元收购NBA湖人交易近敲定</em></p>
+
+邓利维在上赛季交易截止日前首次将格林作为交易选项进行讨论，就“字母哥”安特托孔波（Antetokounmpo）与密尔沃基公鹿（Milwaukee Bucks）的谈判中提到他的名字。
+
+格林本赛季以一份一年期、价值2760万美元（约3600万新元）的到期合同回归，并放弃他固有的交易否决权，因此双方都明白存在这种可能性。这在他状态下滑、球队战绩降至16胜17负的情况下尤为如此。
+
+柯里说：“这显然很令人震惊。我知道我们曾处于这种境地，过去几年一直被问及结局会是什么样子……（但）直到它真正变成现实、事情看起来变得不同之前，你并不会真的相信它。”
+
+邓利维也没有在交易格林的决定上过多咨询勇士主帅科尔（Kerr）。科尔说他只是得到稍微更早一点的预告，邓利维在上星期天（27日）晚上告诉他这种可能性。但这笔交易是由邓利维和老板拉科布（Lacob）执行的，与科尔和柯里无关。
+
+科尔称在事后“百分之百支持”这笔交易，并说：“鉴于我和斯蒂芬（柯里）与德雷蒙德（格林）的关系，我认为这是处理这件事的正确方式。”
+
+科尔指出，他在交易后与柯里进行一次交谈，谈到失去格林的感伤悲痛，但也客观地理解到这必须发生。格林本赛季场均得到4.3分和4.5个篮板。戴维斯在为巫师效力的27场比赛中场均得到24.2分和11.3个篮板。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1810cf1179c52bb4dc608da8e4671180c7bb48b7cefd49d5c81887a501c1fe36?w=1200&ssl=1&quality=75"></div><p align="center"><em>勇士主帅科尔（图）认为，球队之前若少了格林绝不可能夺下总冠军戒指。（法新社）</em></p>
+
+科尔说：“两件事并不矛盾，我们可以为德雷蒙德的离开感到悲伤，同时也可以对未来的前景感到兴奋。我们现在有一支更好的球队了，安东尼·戴维斯可以让我们变得更好。这就是我们当下所处境况的全部意义。”
+
+当被问及自己是否应该像 勒布朗·詹姆斯 （LeBron James）过去所做的那样利用自己的影响力时，柯里感到有些不快。柯里在强调幕后隐私性时说：“我们在球队内部处理这些事是有原因的。我认为没有人能说出勒布朗做了什么或没做什么。我认为没有人能说出我做了什么或没做什么。我们都处在不同的环境中，并以自己认为合适的方式处理这些事。”
+
+戴维斯在星期五下午参加他在勇士的第一次训练，并已获准在星期六（2日）晚上对阵布鲁克林网队（Brooklyn Nets）的比赛中上演首秀。柯里因右膝骨挫伤缺席前两场比赛，但目前被列为大概率出战，预计将上场。
+
+柯里当天与戴维斯一起参加训练，并称两人就他们希望一起打出的一些特定战术配合进行交谈。目前战绩为17胜17负的勇士希望凭借这对全新的双王组合重振他们的赛季。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a2925ec9bffe5f95b1a7c43b4eabde8356373808487c65a7a9fba6923b215a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>勇士希望凭借戴维斯（图）和柯里的双星搭档，重振球队接下来的表现。（法新社）</em></p>
+
+然而在训练结束后，科尔和柯里不由自主地缅怀他们在赛季中期突然失去的搭档。科尔甚至说，如果他的球队里没有格林，他多年前就已被勇士队解雇了。“没有德雷蒙德，就没有总冠军戒指。我们可能会有过很棒的球队。我们可以得很多分。但不会拿到总冠军戒指。”
+
+通过他们的夺冠征程，科尔、柯里与格林建立起深厚的情谊，这也让他们都同意，必须把个人情感排除在用格林交易戴维斯的商业决定之外。
+
+柯里说：“事情本来就应该是这样的。这样的设计是为了让迈克（邓利维）能够完成他的工作。我不是总经理。在过去环境不同的时候，我曾被征求过意见。”
+
+標籤：NBA、勇士、柯里、金州勇士
 
 
 ---
@@ -1692,7 +1884,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 “过去两周没有周中比赛，我们在训练场上有更多时间磨合，现在感觉一切都渐入佳境。我们必须保持这种势头，我们的任务还没完成呢！”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a?w=1200&ssl=1&quality=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a&q=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8694ac9b15855046b2f1086a49b6c8459ea56e576beb43b0597f6fbd4dc376e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>利兹英超排名高居第五 主帅法尔克获续约至2029年</em></p>
 
@@ -1802,149 +1994,105 @@ Nuggets-Timberwolves got chippy 😳 Kris Dunn and Rudy Gobert were both assesse
 
 
 ---
-### 最终协议已签署 163亿元收购NBA湖人交易近敲定
+### 三巴旺河惊现男浮尸 29岁死者当场被证实身亡
 
-*2027-01-01 16:09｜联合早报*
+*2027-01-02 13:25｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/606ec6e3311bd38a4581472886cb7a3cdae6331d27a5f887773cff08ef4b8f08?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾格（左）和库什纳（中）距离成为湖人新老板又近一步。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23197fae7a1d1a5f95e9eb9defac7d32c3288e8ab74c111bbc01a925358a92f9?w=1200&ssl=1&quality=75"></div>
 
-（洛杉矶法新电）美国职业篮球赛（NBA）球队 洛杉矶湖人 （LA Lakers）星期四（12月31日）宣布，买家乔什·库什纳（Josh Kushner）和鲍勃·艾格（Bob Iger）已签署最终收购协议，令这笔总值125亿美元（约163亿新元）的球队收购案接近拍板。
+小红书用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。 （取自小红书用户“BoxBox66C34CA6”）
 
-湖人在文告中说：“由乔什·库什纳和鲍勃·艾格领衔的财团，今天已就收购洛杉矶湖人达成最终协议。我们期待在新的一年进入NBA的审核程序。”
+通往三巴旺河的一条沟渠惊现一具浮尸，民防人员抵达后将浮尸捞起。死者已被证实是一名29岁男子，警方在完成初步调查后已经排除他杀的可能性。
 
-这笔破纪录的收购案早于2026年8月公布，但随后因面临诉讼威胁而一度停滞。
+这起事件发生在星期六（1月2日）早上约7时，地点是兀兰10道旁一条通往三巴旺河（Sembawang River）、在财神庙旁的大沟渠。
 
-据ESPN报道，现任球队控股老板珍妮·巴斯（Jeanie Buss）早前兴讼，反对家族脱售所持的湖人股份，但她如今计划撤诉，为交易扫除一大障碍。
+根据小红书用户“BoxBox66C34CA6”星期六发文称，自己当时目睹警方封锁事发河道，展开调查的情形。
 
-2025年，亿万富豪马克·沃尔特（Mark Walter）以当时创纪录的100亿美元买下湖人时，巴斯家族六名兄弟姐妹保留球队17.8%的股份，珍妮·巴斯也留任控股老板。她自2013年父亲杰里·巴斯（Jerry Buss）去世后，便一直担任这一职务。
+这名用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbb62a09dd16d72abf3dde7d66a486605f1ece5ec41037b1b54af63a4a0ef85d0&q=75"></div><p align="center"><em>詹姆斯42岁生日前夕砍三双 助76人NBA狂胜大王43分</em></p>
+和答复《联合早报》询问时证实，警方于早上约7时接获求助通报，指三巴旺河沿线的沟渠有一具浮尸。这名29岁男子的遗体随后被打捞上岸，由民防部队救护人员当场宣告死亡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6322168d2b1ac702d8d0fe3dccdc84bdda433d0ab9a40d6169a8fc385c558f9?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴斯兄弟姐妹望售NBA湖人股份 控股老板珍妮公开反对</em></p>
+殡葬业者伸援手 为坠海马国男子办理身后事
 
-巴斯家族的另外五名兄弟姐妹——吉米（Jimmy）、约翰尼（Johnny）、詹妮（Janie）、乔伊（Joey）和杰西（Jessie）向ESPN发表联合声明，表明很高兴“就湖人股权问题达成解决方案，既公平对待所有受益人，也符合湖人的最佳利益”。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7e4b7e785ea7d90f467ec8be448402c859ac5ed4f13974ef034308c51fde2aa?w=1200&ssl=1&quality=75"></div>
 
-珍妮的律师告诉ESPN，这项协议意味着她如今能“与新合作伙伴携手，在父亲的成功基业上更上一层楼”。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db?w=1200&ssl=1&quality=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
 
-据报道，根据收购条款，美国总统 特朗普 女婿贾里德·库什纳（Jared Kushner）的弟弟乔什·库什纳，将接任湖人控股老板一职。迪士尼前首席执行官艾格则负责球队的日常营运。
+根据初步调查，警方排除这起案件涉及他杀的可能。
 
-这笔交易仍有待NBA董事会批准，董事会可能于1月就此表决。
-
-与此同时，湖人也正卷入一场转播权官司。美国家庭宽带供应商特许通讯（Charter Communications）近期宣布，将退出旗下Spectrum SportsNet频道转播湖人赛事的合约；这项协议原本每年价值2亿美元，有效期到2031至32赛季。
-
-Josh Kushner has taken a critical step toward finalizing his $12 billion-plus purchase of the Los Angeles Lakers, according to sources familiar with the transaction. The deal, initially agreed to in August, has been bogged down by complex tax issues, threats of litigation and a… pic.twitter.com/iy5aYnqQYn
-
-標籤：NBA、美国职业篮球赛、篮球、洛杉矶湖人
+標籤：民生民声、新加坡警察部队、新加坡民防部队、三巴旺
 
 
 ---
-### 利兹英超排名高居第五 主帅法尔克获续约至2029年
+### 联邦通道印度庙跨年夜失火 点灯仪式活动提早结束无人伤
 
-*2027-01-01 15:50｜联合早报*
+*2027-01-02 11:37｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37f58a209d3e75826e798ad1b81500497fd5d3cc6bbd40d8b0b15a317012ace0?w=1200&ssl=1&quality=75"></div><p align="center"><em>利兹与主帅法尔克续约至2029年。 （路透社）</em></p>
+位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生火患，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
 
-（伦敦综合电）利兹（Leeds）上赛季刚升级 英超 ，本季联赛目前的排名高居第五，球会老板肯定笑得合不拢嘴，在2026年的最后一天给主帅法尔克（Farke）送上续约合同。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6418d84a682696d4d776979a0c8b74964435a16f6df956666346358cc3c9c84?w=1200&ssl=1&quality=75"></div>
 
-利兹星期四（12月31日）宣布与法尔克签下新合同，后者将执教至2029年。
+位于联邦通道3号的曼尼哇拉印度庙在跨年夜发生火患，起火原因仍在调查中。 （取自Muneeswaran Temple Society, Commonwealth脸书）
 
-这名50岁的德国籍教练原有合同将在本赛季结束后到期，但由于球队本赛季开局表现出色，利兹决定以新合同予以肯定。
+位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
 
-利兹目前在英超积分榜上排名第五，仅落后排名第四的 利物浦 （Liverpool）三分，并在星期二（29日）以5比0大胜赫尔市（Hull City）。
+这起火患发生在2026年12月31日晚上约8时，地点是联邦通道3号的曼尼哇拉（Sri Muneeswaran）印度庙。
 
-法尔克上赛季率领利兹升上英超后，在联赛中排名第14，并闯入英格兰足总杯半决赛。本季联赛，他们在18轮后取得八胜六和四负积30分，其中4比1大胜 纽卡斯尔 （Newcastle）和 切尔西 （Chelsea），无疑最让人惊艳。
+答复《联合早报》询问时证实，火患涉及受影响场所大厅内的货架以及周边范围。民防人员抵达现场后，使用干粉灭火器将火扑灭。这起事故没有造成人员伤亡，失火原因仍在调查中。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/630c040203e617f0235933ce1eab42090698014999b96fbace969a75d002592a?w=1200&ssl=1&quality=75"></div><p align="center"><em>获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约</em></p>
+根据网上资料，曼尼哇拉庙事发时正在举行“十万盏明灯节”（Letcha Deepam）活动，原定以点燃10万零8盏灯的方式迎接2027年。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/03d531a005779ad99151854f85134d6fa0943978be4ca8acd052abb5d0b6ecfd?w=1200&ssl=1&quality=75"></div><p align="center"><em>红军五球完胜少一人维拉 英超积分榜升至第四</em></p>
+事故发生后，主办方发文通知信众，指为了大家的安全与福祉着想，活动不得不比原定时间提前结束。“对此造成的不便，我们深表歉意。”
 
-对于获得续约，法尔克说：“我非常高兴，也心怀感激，能够继续为利兹这样一家伟大而出色的球会效力和贡献。
-
-“我感谢球会主要管理层对我的信任，包括球队所有者49人企业、主席马拉泰（Marathe），以及董事总经理埃文斯（Evans）。我们已经取得不少好成绩，也希望继续向前迈进。这是一份莫大的荣誉，在这样的时刻，我更感到谦卑。”
-
-曾执教诺里奇（Norwich）的法尔克于2023年加盟利兹，此前他也曾执教德甲球队门希格拉德巴赫（Monchengladbach），但因率队仅取得联赛第10名而遭解雇。
-
-2025年，法尔克率领利兹以创球会纪录的100分赢得英冠冠军，成功升上英超。
-
-马拉泰则代表利兹全体成员说：“我们非常高兴看到丹尼尔·法尔克签下多年期新合同。
-
-“法尔克在执教球会的三年半里，交出非常出色的成绩。”
-
-標籤：英超、足球
+標籤：民生民声、火患、庙宇、新加坡民防部队
 
 
 ---
-### 获阿特塔盛赞宛如梅西 阿申纳新星道曼17岁生日签首份职业合约
+### 宏茂桥静山巴刹与熟食中心失火 约50人疏散10摊受影响
 
-*2027-01-01 14:59｜联合早报*
+*2027-01-02 11:28｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abfe5e5599d4bd32d71e9795a7c71ee8a79f44fb742dbc5b92b160a7455eb58a?w=1200&ssl=1&quality=75"></div><p align="center"><em>道曼虽然刚满17岁，却已在阿申纳一线队留下深刻印象，并在此过程中打破多项纪录。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74d7ffd498c7b10d4bf03f505c40ad67e8b2f5a9f358dc29c4283ed3c68c68af?w=1200&ssl=1&quality=75"></div><p align="center"><em>鱼汤摊位上方的排油烟管事发时冒出熊熊烈火，约50人紧急疏散。 （新明日报）</em></p>
 
-（伦敦法新电）星期四（12月31日）是 阿申纳 （Arsenal）新星道曼（Dowman）的生日，就在他庆祝17岁的这一天，他与这支英超冠军球队签下个人首份职业合同。
+宏茂桥静山巴刹与熟食中心发生 火患 ，一个鱼汤摊摊贩疑在煎蛋花期间离开片刻，上方排油烟管不知何故起火，约50人紧急疏散。民防到场喷水灭火，同一用餐区域共10个摊位在迈入2027年的第二天便无法营业，蒙受损失。
 
-据报道，这份合同将持续至2029年，并附带延长两年的续约选项。
+这起火患发生在星期六（1月2日）早上8时10分，地点在位于宏茂桥10道第527座的静山巴刹与熟食中心。
 
-阿申纳在声明中说：“尽管马克斯（道曼）今天才刚满17岁，但他已经在一线队让人留下深刻印象，并在此过程中打破多项纪录。”
+《联合早报》摄影记者早上9时40分抵达现场时，火已被扑灭，但封锁线还未拆除，空气中仍弥漫着一股浓浓的烧焦味，不少公众则聚集在熟食中心外看热闹。
 
-道曼星期三（30日）在阿申纳客场以2比1战胜富勒姆（Fulham）的英超联赛中替补登场。他曾在3月对阵埃弗顿（Everton）的联赛中取得进球，成为 英超 史上最年轻的进球者。
+据观察，火势相信始于一个潮州鱼汤摊，其排油烟管有被烧的痕迹。一名民防人员正在摊位展开调查。
 
-此外，他上赛季也成为首名在欧冠赛场亮相的15岁球员。去年11月，他更取代贝林厄姆（Bellingham），成为英格兰21岁以下国家队史上最年轻的出场球员和进球者。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bab2795b3509af0a791bac1607ba1e9a08326f7245b44d47326ed1d6b4c7b1d?w=1200&ssl=1&quality=75"></div><p align="center"><em>消防员事后在涉事摊位内进行检查与调查。（陈斌勤摄）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29cdf64c3a9e8d4b8771a5582143483f865c7ff5b1e80710531f102a3f504dcd?w=1200&ssl=1&quality=75"></div><p align="center"><em>切尔西四球大胜为2026年收官 阿隆索深受鼓舞大赞球队表现</em></p>
+为了安全起见，与潮州鱼汤摊列同一排的另外四个摊位，以及后排另外五个摊位都暂时停业，这10个摊位使用的相信是同一排排油烟管。为了避免公众走近，警方也在受影响的摊位周围拉起封锁线。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd016161101ef57ec1efc45422961b1a2b6d12e9f28a481ab08bb9202fb0342a?w=1200&ssl=1&quality=75"></div><p align="center"><em>门将拉亚神级手抛球 助炮兵逆转富勒姆以六分优势迎新年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8d6d081df459bc979e72a87d69398dbcd037c1450659a97a31fa0fce5783a38?w=1200&ssl=1&quality=75"></div><p align="center"><em>跑马埔路组屋走廊火患烧毁20衣物</em></p>
 
-道曼说：“过去这一年多的经历实在太不可思议了，我很感激球队给予我的机会，也迫不及待希望继续与球会创造更多历史。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea71f0f7631de5531e07a9b8ec58988e050d9ad1b2de8680c2fe1565173eaa50?w=1200&ssl=1&quality=75"></div><p align="center"><em>“没安娣帮忙恐葬身火海” 邻居果断捧走起火油灯避免火灾</em></p>
 
-他补充道：“我现阶段的目标是巩固自己在队中的位置，但最重要的，还是与球队一起创造历史。希望我能在这里效力很长一段时间，未来能有更多像上赛季那样的时刻，并与队友一起尽可能赢得更多奖杯，回馈球迷。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80df4c09fcbdaee1281b84c5c6798d9352b6271762cdec3e2f2ac2f49588dfd3?w=1200&ssl=1&quality=75"></div><p align="center"><em>火势扑灭后，熟食中心地面留有大片灭火后的积水，受影响的摊位周围已拉起封锁线。（陈斌勤摄）</em></p>
 
-这名少年本赛季至今仅在英超首发过一次，但在各项赛事中已出场12次。他在本赛季首次亮相时便梅开二度，协助阿申纳在去年9月的联赛杯赛中以4比2击败伊普斯维奇（Ipswich）。
+与失火摊位位于同一排、售卖印度食物的摊主受访时说，据他了解，潮州鱼汤摊摊贩事发时正在煎鸡蛋，过程中排油烟管突然起火烧了起来。
 
-阿申纳主帅阿特塔（Arteta）去年早些时候曾指出，自8岁便加入阿申纳青训体系的道曼，让他想起八届金球奖得主 梅西 （Messi）。
+也有摊贩指鱼汤摊摊贩在煎蛋时离开摊位，后来返回时火势已猛烈，虽然对方尝试灭火，但为时已晚。潮州鱼汤摊的摊主事后则拒绝受访。
 
-当被问及道曼在他见过的青训球员中处于什么水平时，这名西班牙籍主帅说：“毫无疑问，他绝对是其中最出色的球员之一。
+《新明日报》报道，食客洪先生（53岁，自雇人士）指出，他事发时前来用餐，看见不少人疏散，但也有不知情的食客继续用餐。据他了解，失火的鱼汤摊开业约四年，摊主为人勤劳且记性很好，得知对方摊位失火后感到相当惊讶。
 
-“他在我们队中所展现的一切，就我个人而言，是我以前从未见过的。只有一名曾经在巴塞罗那（Barcelona）踢球的球员让我有过类似的感觉——但甚至未必能与之相比。”
+位于鱼汤摊后方的饮料摊摊主沈先生（65岁）则说，火患导致停水停电，他也因此无法继续营业。他透露，以前虽然也曾碰过类似情况，但这次的火势非常猛烈，排油系统被烧毁，机器和备好的饮料也报销，估计损失至少3万元。
 
-阿特塔在球员时代与梅西同时出身于 巴塞罗那 的青训体系。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fa47726fcbb41519d463064f34651aba2697ca781f30914ceb9046612620762?w=1200&ssl=1&quality=75"></div><p align="center"><em>失火的鱼汤摊位内，油锅及周边墙面可见明显熏黑痕迹。（陈斌勤摄）</em></p>
 
-標籤：阿申纳、英超、梅西、英超联赛
+多名摊主受访时也说，事发后有一对父子尝试灭火，他们分别是父亲陈福源（75岁）和儿子陈世达（44岁）。陈福源受访时说，他在听闻火患后马上提醒摊贩先关掉煤气，再使用两支灭火器灭火，儿子则拉了水管协助父亲。
 
+新加坡民防部队 答复《联合早报》询问时指出，火患涉及熟食中心的排油烟管。民防人员到场后动用一支水柱将火扑灭。
 
----
-### 跨年夜喜迎二胎 骆建佑晒照报喜
+作为预防措施，警方和民防部队从受影响场所疏散约50人。这起事故没有造成人员伤亡，失火原因仍在调查中。
 
-*2027-01-01 13:32｜卓舒畅*
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2cf44408137b1d725597c207176c783ac1dec89eb54e0038726359e968cab04?w=1200&ssl=1&quality=75"></div><p align="center"><em>民防部队促请公众遵守图中贴士，预防厨房排油烟管导致的火患。（新加坡民防部队提供）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/202767b6e6699ca4e417d65378d180233dfaff877d1a4179ed0c7690d9d5f5ce?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国羽毛球名将骆建佑在跨年夜晒出宝宝小脚丫的照片，宣布喜迎二胎。 （取自骆建佑Instagram）</em></p>
+民防部队也促请公众，尤其是摊主，注意预防排油烟管可能导致的火患，要保持炉灶、其周围区域以及排气管开口处没有累积油脂和油渍，并且每年至少清洗一次排油烟管。
 
-正逢全国上下准备欢庆跨年之际，我国羽毛球名将 骆建佑 与家人则迎来另一个值得庆祝的里程碑。
-
-这名29岁新加坡羽毛球“一哥”星期四（12月31日）晚上约10时在社交媒体Instagram发文，宣布第二个孩子顺利降生，并晒出宝宝小脚丫的照片。
-
-他在贴文中附上金牌和礼物的符号，写道：“我的奥运奖牌和圣诞礼物。”
-
-他也用华文对妻子说：“老婆，辛苦了”，并配上一颗爱心符号。
-
-骆建佑并未透露宝宝的性别与出生日期，但其中一张照片可见新生儿身穿带有蝴蝶结设计的红色婴儿服，让不少网民认为是女儿。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8eccab5d0099cdbc586101aa5be40d219893d97223a3ae8ab3bfc4b2cd4c3d76?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡队出战亚洲羽球混合团体赛 适应15分制与备战2027年东运会</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15a5dda62593acd9f1fc169be549050af40106cab5586abad1b70a3750bcae3b?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡羽将骆建佑社媒宣布将升格为二宝爸</em></p>
-
-他的好友、已退役的丹麦前世界第一安赛龙随后留言祝贺：“现在你才要真正体会到有两个小孩在家的生活了。恭喜你们，朋友。”
-
-骆建佑随即开玩笑回应：“请把生存指南发给我。谢谢你，兄弟！”
-
-在2024年巴黎奥运会上，骆建佑首次闯入男单淘汰赛，但在复赛不敌后来夺冠的安赛龙。
-
-骆建佑夫妇早在12月24日平安夜当天，便已在Instagram预告二宝即将到来。这名目前世界排名第12的我国男单当时晒出一个看似是性别揭晓蛋糕的照片，并提问“粉色还是蓝色？”，并在限时动态发起投票，让粉丝猜测“二宝”的性别。
-
-两人于2024年7月迎来长子，当时骆建佑正在丹麦集训备战巴黎奥运会。
-
-2026年见证了骆建佑职业生涯的数个重要节点，其中分量最重的一笔，当属9月在爱知—名古屋亚运会摘下的银牌。凭借这一战绩，他成功打破纪录，成为新加坡首位在亚运会羽毛球项目夺牌的男将，他最终在决赛中惜败于泰国好手昆拉武特。 赛场之外，伤病却在下半年打乱了他的参赛节奏。自6月腹部受伤后，同一伤患在亚运会结束后再次找上门来，迫使他暂时挂起免战牌专心调养。直到11月的香港羽毛球公开赛他才迎来了最近一次出赛，但在复赛输给印度选手叻斯亚·森后，未能闯入四强。
-
-標籤：骆建佑、羽毛球
+標籤：火患、熟食中心、宏茂桥、民生民声、新加坡民防部队
 
 
 ---
@@ -1952,7 +2100,7 @@ Josh Kushner has taken a critical step toward finalizing his $12 billion-plus pu
 
 *2027-01-02 00:12｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccb36cb72e4ba1f53b02b7aca41fd7694b301f746529832c4fbdec7b10de46cf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>元旦多多奖金为500万元；在公众踊跃下注下，第一组奖金在开彩前累计超过539万5000元。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccb36cb72e4ba1f53b02b7aca41fd7694b301f746529832c4fbdec7b10de46cf?w=1200&ssl=1&quality=75"></div><p align="center"><em>元旦多多奖金为500万元；在公众踊跃下注下，第一组奖金在开彩前累计超过539万5000元。 （档案照片）</em></p>
 
 元旦多多星期五（1月1日）晚开彩，三注平分第一组奖金，各赢得超过179万元。
 
@@ -2446,121 +2594,39 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
-### 全球城市抢夺顶级品牌方和盛事主办权 狮城将添三新场馆补齐硬件缺口
+### 中国驻伊朗、以色列等多国使馆提醒公民加强安全防范
 
-*2027-01-01 17:03｜王辉雯*
+*2027-01-02 12:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06b892c5abb5fa3d35322840d2305aa8fbff1d9a767212713f325f0065521139%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Live Nation宣布，位于乌节路、可容纳3000人的新场馆“Grange House”将于2027年年中开业。 （Live Nation提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
 
-随着亚洲区域尤其是东南亚可供举办大型活动的地点，如泰国首都曼谷、菲律宾首都马尼拉不断加建 演唱会 场馆或给予主办方各种优惠补贴，各大城市抢夺全球顶级IP和盛事活动主办权的竞争已日趋白热化。
+美国和以色列重启打击伊朗，中国驻伊朗、以色列等多国使馆分别发文，提醒在当地的中国公民提高警惕，加强安全防范。
 
-新加坡旅游局休闲旅游活动署长郭特伊接受《联合早报》专访时说，旅游局每年支持约30场具备旅游潜力的盛事，涵盖艺术、餐饮、零售、音乐、体育、流行文化、节庆生活方式及传统文化等八大类别。参与这些盛事的海外访客平均占比约25%至30%，其余七成至七成半是本地人。
+中国驻伊朗大使馆星期六（1月2日）发布通知称，伊朗再次遭受军事打击，当地安全形势极为严峻复杂。
 
-郭特伊笑称自己有时就像一位“超级红娘”，拼命地牵线与推销新加坡，除了通过津贴、营销和跨政府部门协调审批来支持活动，她还得花上两三年时间品牌方建立相互信任，有了良好的基础才能吸引大型活动落户新加坡。
+使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。
 
-郭特伊直言，新加坡拥有国际一流的机场和航线衔接、可靠的专业场地与本地执行团队，加上完善的餐饮住宿与零售配套，以及举办大型国际演出的丰富经验等，但毕竟本土人口仅约600万，市场规模也有限，因此在向国际主办方推介时，必须将新加坡清楚定位为“东南亚的跳板与枢纽”。
+中国驻以色列大使馆星期六也发文称，以色列当地安全形势极为严峻。使馆特别提醒在以中国公民密切关注形势发展变化，务必提高警惕，全面加强安全防范措施，做好防范导弹、火箭弹、无人机等各类袭击的准备，听到防空警报后立即进入避弹设施，切勿观望、逗留甚至拍摄照片或视频，以免因弹片坠落危及生命或因泄露敏感信息招致法律责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c7626430d700b95ac68a39608498eb7af892a40fc3a2d4adf0da0ed60298d6f&q=75"></div><p align="center"><em>Live Nation宣布，位于乌节路、可容纳3000人的新场馆“Grange House”将于2027年年中开业。（Live Nation提供）</em></p>
+使馆同时也提醒中国公民，坚决避免前往军事单位、敏感机构等周边区域，远离政府机构和电厂电站、炼厂、通讯中心等基础设施，切勿麻痹大意。
 
-为保持竞争力，新加坡正在加速补齐硬件上的缺口。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3227cd44a29df6154eee56d9aa20b5701e0df40d828f2565ef25c8b936d0d4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>以总理：与伊朗外交走到尽头 以色列寻求长期战略收益</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b904ae16429c409a650626a362ac98dc7d62a3f16e6bd3b69760fbc6a474a7f&q=75"></div><p align="center"><em>新加坡旅游局“全城狂欢”模式奏效 “参与感”成未来演出收益关键</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd24a7ba343649443d8556a4609c80d94f6efe17298b308e81429e79657b4f99f&q=75"></div><p align="center"><em>BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐换纪念品</em></p>
+美国和以色列当地时间星期六凌晨重启对伊朗军事行动，打击伊朗境内多个目标。美国总统特朗普过后在社交平台发文，证实发动袭击。以色列总理艾森科特在社媒平台X上发布视频声明说，以色列与美国联合发起的对伊朗打击行动，目标是伊朗核能力和其他军事能力。
 
-除了现有的 国家体育场 与室内体育馆，未来几年将陆续迎来三座新场馆：
+伊朗军方随后宣布启动“明确胜利”行动，对美以目标发起反击。战火重燃后，中东多个国家报告遭袭或拦截来自伊朗的导弹。
 
-■位于索美塞、可容纳约3000人的Live Nation中型演出场地Grange House，将填补小型表演艺术中心与大型体育场之间的空白，承接新晋艺人的演出需求；
+中国驻沙特大使馆星期六发布安全提醒称，美、英等国已对沙特、阿联酋等国发布最高级别旅行警示(请勿前往)，战事还有可能进一步扩大。
 
-■面向滨海湾水岸、可容纳3万人的户外圆形场馆；
+使馆再次提醒在沙中资机构和中国公民密切关注地区局势发展，务必留意沙特有关部门公告、警报及中国驻沙使领馆安全提醒，远离军事、能源交通等重要基础设施以及地标建筑。
 
-■以及预计2031年落成、在滨海湾金沙扩建项目中新增的一座1万5000人室内现场演出场地。
+使馆也提醒公民勿拍摄、发布或传播任何与沙特政府机关、军事单位、外国使领馆、军事活动或遭受袭击相关的照片和视频。
 
-標籤：旅游业、新加坡旅游局、演唱会、狮城脉搏、狮城记忆、国家体育场
+中国驻伊拉克、阿联酋、卡塔尔大使馆，星期六也分别发布通知，提醒公民加强安全防范，远离敏感区域，确保人身安全。
 
-
----
-### 新加坡旅游局“全城狂欢”模式奏效 “参与感”成未来演出收益关键
-
-*2027-01-01 16:51｜王辉雯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d2ca25e1b5fd58721cbe65ffb920471e61929c4089f183ba11431e1325bf34%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国天团BTS在国家体育场连开四场、创下除韩日外亚洲最长一站的纪录，吸引海外购票量逾10万张。 （郑一鸣摄）</em></p>
-
-从圣淘沙的粉丝路跑、夜店Zouk的主题派对，到国家美术馆的艺术步道，2026年12月的新加坡，几乎到处都能看到 防弹少年团 （BTS）的印记。
-
-这个韩国天团在国家体育场连开四场、创下除韩日外亚洲最长一站的纪录，吸引海外购票量逾10万张，但演出之余在本地营造的持续一整月的“全城狂欢”，才是演唱会经济的隐形旅游收益的关键。
-
-“人们今天来旅游，不只是按照清单打卡地标就结束了。”新加坡旅游局休闲旅游活动署长郭特伊接受《联合早报》专访时说，那些平时只在网上互动的社群，愈发渴望一个能面对面交流的实体空间。
-
-这也是为何新加坡旅游局与BTS演唱会主办方改变思路，联手把整座狮城化作 一场大型的线下粉丝聚会 。除了上述活动，本地服装品牌也顺势推出联名配件，不同商家通过大大小小的活动与促销，把这份期待演唱会的热情延烧了整整一个月，让海外与本地歌迷体验到在新加坡看大型演唱会的非一般全方位体验。
-
-郭特伊说，2024年 泰勒丝 演唱会带来的“独家效应”曾为新加坡创造旅游高峰，也让外界频频追问：新加坡能否复制下一个巨星神话？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb11a75552329acb286b45f6a740f6ca6f719d504b92c282f14599c1368de367c&q=75"></div><p align="center"><em>全球城市抢夺顶级品牌方和盛事主办权 狮城将添三新场馆补齐硬件缺口</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F9399d8af1a6f04bfa89ec0a08d812ebd4a9a2a34b1589fea02ec18e8d5b346ff&q=75"></div><p align="center"><em>BTS光顾过的商家 粉丝跟风消费</em></p>
-
-她认为，全球顶级巨星数量有限，且消费者喜好高度分化，“我们不能把所有鸡蛋放在同一个篮子里，关键永远在于多元化”。
-
-相较于泰勒丝的独家巡演模式，这次BTS团队与旅游局以“东南亚最长一站”，以及全城联动创造不可替代的体验，用“节庆化”（festivalise）的氛围，吸引更多海外旅客前来新加坡观演。
-
-对比触手可及的线上影音与短视频，这些强调“现场参与感”和“人与人连接”的大型活动，反而成了推动旅游业的核心引擎，也成了新加坡旅游业真正想押注的未来。
-
-从经济账面来看，Live Nation委托牛津经济研究院（Oxford Economics）发表的2026年报告显示，专程来新加坡看演唱会的海外访客，在购买门票之余，平均还会消费约940元，其中25%用于住宿、20%用于餐饮，其余则流向零售、交通与娱乐消费。
-
-不过，郭特伊指出，评估一场盛事的价值与成功，不能只盯着门票价格或单一访客人数的多寡。
-
-例如，在国家体育场举行的一场演唱会门票动辄超过300元，动漫或潮流展的门票可能只需30元，但后者往往能带来可观的周边商品消费与跨界合作。另外，有不少粉丝虽未购票出席演唱会，他们仍专程飞来新加坡“感受氛围”并消费，这些都是单纯的售票数据无法捕捉的隐形收益。
-
-“这从来都不只是钱的问题。那只是众多考量之一。更重要的是，整座城市如何合力办成这样的盛事。”
-
-郭特伊说，国际主办方看重的是新加坡的整体生态系统：从樟宜机场的航线连接度、可靠的场地与本地执行团队、完善的餐饮住宿与零售配套，到过往成功举办 一级方程式 （F1）赛车等大型赛事的经验。例如，去年F1赛事就吸引到30万1000名观众。
-
-根据旅游局公布的重点日程，今年新加坡将迎来多项极具号召力的盛事： 2月有日本双人组合YOASOBI在国家体育场举办的东南亚唯一一站演出 ；6月迎来史上首届在亚洲登场的迪士尼粉丝盛会“D23 Asia”；8月则有《迈克尔·杰克逊》音乐剧（MJ: The Michael Jackson Musical）的东南亚首演与唯一一站。
-
-此外，“宝可梦世界锦标赛”（Pokémon World Championships）也将在今年8月首次移师东南亚，新加坡届时将是继美国、加拿大、英国和日本之外的第五个主办国。
-
-標籤：旅游业、新加坡旅游局、演唱会
-
-
----
-### 2026年骨痛热症病例跌8% 七年来最低
-
-*2027-01-01 16:30｜周岳翔*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2577bf0f83770430ef31442a0806e5a8501b73a019c7387c3b1fabedf3f290b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>受访专家认为，在强厄尔尼诺现象下，本地骨痛热症病例2026年仍维持低位，这主要归功于伊蚊绝育计划。 （档案照片）</em></p>
-
-新加坡 骨痛热症 病例2026年共有3701起，比前一年减少8%，连续第二年下跌，并创下七年来最低纪录。
-
-受访专家认为，去年病例下跌属于正常波动；更值得注意的是，在强 厄尔尼诺现象 下，本地病例仍维持低位，这主要归功于伊蚊绝育计划（Project Wolbachia）。
-
-国家环境局 星期五（1月1日）公布骨痛热症2026年全年数据。本地病例数近年起伏剧烈：最近一次大规模暴发是在2022年，病例达3万2255起，隔年骤降69%至9949起；2024年回升37%至1万3652起，2025年又大跌70%至4036起。
-
-新加坡国立大学苏瑞福公共卫生学院副院长（全球健康）古阿烈（Alex Cook）教授接受《联合早报》采访时说，在这样的波动幅度下，2026年的跌幅并不显著。“或许更值得注意的是，尽管2026年出现厄尔尼诺现象，病例却没有上升。”
-
-2026年确认出现厄尔尼诺现象，世界气象组织说，本轮厄尔尼诺现象是1950年有现代观测记录以来最强的一次。厄尔尼诺现象是指太平洋海面温度周期性升高的现象，它会改变全球天气模式，通常导致气温升高。外界担忧气温升高会缩短伊蚊繁殖周期和加快病毒在蚊体内的繁殖，导致5月至10月这一骨痛热症传统高峰期的传播加剧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4471fc11d2ff692d389db4aa060f564ffd365b377b58d1f42d7191c99d1e1983&q=75"></div><p align="center"><em>本地骨痛热症病例连升三周 上周通报123起</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9619b2521e61ed494f0ee415b24b8b6783c08d46f5eeaf2aeb9cb15dcb3617d&q=75"></div><p align="center"><em>伊蚊绝育计划10周年覆盖过半家庭 当局评估数据制定下一步策略</em></p>
-
-古阿烈判断，2026年病例持续保持低位，很大程度上要归因于伊蚊绝育计划，这项计划覆盖范围现已占全国约半数人口的居住区，当局研究也证实能有效降低骨痛热症风险。
-
-我国自2016年推出伊蚊绝育计划，环境局在计划下释放带有沃尔巴克氏菌的雄性埃及伊蚊，雌蚊与它们交配后产下的卵无法孵化，从而抑制伊蚊繁衍。计划2026年迎来10周年，覆盖范围扩大至超过84万户家庭，占全国住户的53%。
-
-环境局2022年至2024年开展的多地点实地研究发现，释放地点的骨痛热症感染风险降低超过70%。
-
-杜克—新加坡国立大学医学院新发传染病重点研究项目的黄英勇教授认为，尽管面对厄尔尼诺现象，但本地灭蚊措施的成效、民众经历上一次暴发后获得的免疫力，以及目前流行的病毒株等因素，共同压低了病例数。
-
-他受访时也指出，本地大规模暴发之间的间隔多为七年至九年，距2022年仅四年，目前出现暴发仍属过早。
-
-同一项目创始主任兼荣休教授、骨痛热症专家咨询小组主席杜安·古柏勒（Duane Gubler）则认为，厄尔尼诺现象不一定伴随传播增加，仍取决于本地具体情况。他表示目前难以预测2027年的传播活动，会留意年初是否出现传播加剧迹象，并监测引起骨痛热症的病毒主要血清型。
-
-古阿烈建议密切关注两项指标：全国每周病例数的变化，以及病例集中区的地理分布。他说，伊蚊绝育计划释放点内仍会出现零星病例，因为“居民可能在外出或出国期间受感染，但释放点内形成病例集中区的情况迄今极为罕见”。
-
-他提醒，低传播期持续越久，日后暴发的风险就越高；不过随着伊蚊绝育计划逐年扩大，能够形成病例集中区的地带也在逐年缩小。
-
-標籤：骨痛热症、国家环境局、厄尔尼诺现象、伊蚊
+標籤：伊朗、以色列、美国、美伊冲突
 
 
 ---
@@ -2676,7 +2742,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
 
 台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。这是萧美琴担任副总统以来第三次访问欧洲。
 
@@ -2688,7 +2754,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 据报道，萧美琴此次访问与上月中旬维也纳铜管乐团应邀赴台演出有关。台湾在邀请乐团的过程中据称一度面临北京阻挠，但乐团最终顺利赴台演出，萧美琴也出席音乐会，并由此促成此次访欧行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017&q=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
 
 根据台湾总统府公开行程，萧美琴星期六下午将与媒体举行茶叙。总统府发言人郭雅慧当天上午受询时说，有关萧美琴海外访问事宜，将在下午的媒体茶叙上对外说明。
 
@@ -2720,9 +2786,9 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 中国驻美国大使馆发言人刘畅在星期五通过电邮强调，中古两国合作“公开透明，受国际法及两国法律保护。中古合作不针对任何第三方，也不会对任何人构成威胁”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746&q=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d&q=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
 
 美国总统特朗普本周下令对古巴发动打击，称打击目标是哈瓦那的进攻性无人机和导弹项目，并指相关设施正在制造和测试攻击型无人机。不过，民主党成员对于古巴所构成的威胁提出质疑。
 
@@ -2738,7 +2804,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:28｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e81f5f61367b267556f3538425d9a053a50cb24bf0e8c4277045437a92753f3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。图为北京住宅楼附近的一处建筑工地，摄于2022年4月14日。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e81f5f61367b267556f3538425d9a053a50cb24bf0e8c4277045437a92753f3?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。图为北京住宅楼附近的一处建筑工地，摄于2022年4月14日。 （路透社档案照片）</em></p>
 
 中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。
 
@@ -2750,9 +2816,9 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 其他机构的数据也显示，二手房在重点城市楼市交易中进一步占据主导地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432&q=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
 
 克而瑞研究中心监测数据显示，2026年中国20个重点城市新建商品住宅与二手住宅合计成交2.72亿平方米，同比增长1.3%，结束连续两年的下滑势头。其中，新房成交8648万平方米，同比下降10.8%，连续第五年萎缩；二手住宅成交约1.86亿平方米，同比增长8.2%，创2021年以来新高，占总成交面积的比重升至68.2%。
 
@@ -2768,7 +2834,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 08:56｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2a344ada61df459597aa7ba302c11e4925e4de2d51795f6f9db886174f43266%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国安徽卫视转播由爱奇艺制作的AI跨年晚会，AI主持人和历史人物同台亮相。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2a344ada61df459597aa7ba302c11e4925e4de2d51795f6f9db886174f43266?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国安徽卫视转播由爱奇艺制作的AI跨年晚会，AI主持人和历史人物同台亮相。 （视频截图）</em></p>
 
 中国安徽卫视在元旦前夕（12月31日）转播由爱奇艺制作的跨年晚会，节目大量使用人工智能（AI）形象，有AI主持人和演员，连观众都是AI生成。
 
@@ -2796,7 +2862,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 08:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548?w=1200&ssl=1&quality=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
 
 中国汽车在挪威的市场份额持续攀升，2026年首次突破两成，但中国电动汽车日益普及也引发挪威官员对数据安全的担忧。
 
@@ -2834,7 +2900,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 07:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
 
 美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。中国机电产品进出口商会表示坚决反对，并称在必要时将通过行业磋商和法律途径，维护中国汽车企业正当合法权益。
 
@@ -2846,7 +2912,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 商会并称，注意到中方将公布反制措施，对此表示欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47&q=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
 
 商会也强调，中国汽车产业不会因为一项歧视性法律而改变开放合作的方向。愿与各国行业组织、企业和消费者一道，维护以规则为基础的多边贸易体制，维护汽车产业全球化配置资源的客观规律，维护各国消费者获得高质量、可负担、安全可靠的绿色出行产品的权利。
 
@@ -2864,7 +2930,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 05:00｜刘柳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622?w=1200&ssl=1&quality=75"></div>
 
 上万民众在2026年跨年夜齐聚在重庆解放碑步行街，聆听新年钟声。 （中新社）
 
@@ -2932,39 +2998,53 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 
 ---
-### 比亚迪去年全球销量仅增0.07% 增幅创六年新低
+### 万斯为美军祈祷 尚未就对伊战事作明确评论
 
-*2027-01-01 21:05｜联合早报*
+*2027-01-02 11:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F584ffdf7ea4566ca0efc6db37fa865ef3b404ce783f9a8e6018700f87212096f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>去年12月3日，一名男子走过中国电动车巨头比亚迪位于澳大利亚悉尼亚历山德里亚区的大型汽车展销中心。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caea6136b007850d15c0652512949ad07acb448e9f6ecb8e74be8a939ed8c4bf?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国副总统万斯曾表示反对与伊朗开战。图为万斯12月19日在凤凰城一场保守派活动上发表讲话。 （路透社档案照片）</em></p>
 
-随着中国国内汽车市场竞争加剧，海外扩张也面临越来越多阻力，中国电动车巨头比亚迪去年全球销量仅增长0.07%，增幅创六年来新低。
+美国副总统万斯在美以重启对伊朗战事后首度发声，但仅提及参与此次行动的美国军队。
 
-综合路透社和汽车之家报道，比亚迪星期五（1月1日）公布的产销数据显示，公司2026年12月售出48万3860辆汽车，同比增加15.1%，增幅较11月的4.2%明显扩大。
+万斯曾表示反对与伊朗开战。美以联军新加坡时间星期六（1月2日）凌晨对伊朗发动新一轮军事打击后，万斯在社媒平台X上发文，为美军祈祷。
 
-不过，年底销量回暖仅让比亚迪勉强实现全年销量正增长。公司2026年累计售出460万5774辆汽车，仅比2025年多3338辆，销量增幅从2025年的7.7%大幅收窄至0.07%。
+他写道：“愿上帝保佑我们的军队。他们在各自的岗位上是世界上最优秀的，他们的服役经历激励着我们所有人。愿上帝护佑并指引他们。”
 
-比亚迪海外销量增速也明显放缓。公司2026年在海外售出185万2552辆乘用车和皮卡，同比增长76.5%，远低于2025年的145%。
+God bless our troops. They're the best in the world at what they do and their service is an inspiration to us all. May God protect and guide them.
 
-面对国内市场的激烈竞争，比亚迪近年来日益依赖海外市场拉动销量增长。不过，随着越来越多中国车企加快出海步伐，国内市场的竞争也延伸至海外，日益高筑的贸易壁垒更为车企拓展海外业务增添阻力。
+尽管曾声称暂无迫在眉睫的打伊计划，特朗普仍于星期四（12月31日）晚间做出发动新打击的决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387fed003ee930a236c74e567b7169240a323cf1efe09695efdcc53312c46cfc&q=75"></div><p align="center"><em>比亚迪电子执行董事江向荣被刑事拘留</em></p>
+战事重燃在美国国内引发政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划星期天（1月3日）提交针对特朗普的弹劾议案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee4162b5bf651c0af346bc2fed1e48f23dac35591789a001085bae31914225d9&q=75"></div><p align="center"><em>比亚迪进军欧洲 自产自供模式面临考验</em></p>
+標籤：美伊冲突、万斯
 
-美国总统特朗普本周签署法案，禁止中国汽车进入美国市场，禁令至少持续至2042年。
 
-在欧洲，面对欧盟拟出台的零部件本土化要求，比亚迪正加快在当地设厂。公司2026年11月底证实，正就收购英国汽车制造商英力士位于法国的工厂展开独家谈判。比亚迪也计划2027年在匈牙利投产。
+---
+### 特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡
 
-比亚迪在中国国内的主要竞争对手吉利汽车，2026年海外销量突破100万辆，并计划在美国福特汽车位于西班牙的工厂生产电动运动型多用途车（SUV）。
+*2027-01-02 10:46｜联合早报*
 
-吉利汽车2026年整体销量同比增长3%，达312万辆。公司星期五宣布，将2027年的销量目标定在350万辆。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
 
-在中国国内，新一轮汽车消费补贴政策有望缓解车企的销售压力。2027年起，消费者即使不报废或置换旧车，购买符合条件的新能源乘用车和新能源皮卡，也可获得相当于车价6%的补贴。
+美国总统特朗普告诉美媒，伊朗最高领袖穆杰塔巴和伊斯兰革命卫队领袖，有约五成概率都在美以袭击中死亡。
 
-中国汽车流通协会乘用车市场信息联席分会秘书长崔东树为此将2027年中国国内乘用车零售销量的增长预测，从此前的约2%上调至约3%。
+特朗普美东时间星期五（1月1日）晚间与《纽约时报》进行一场15分钟谈话，其间发表上述言论。
 
-標籤：比亚迪、电动车、中国、财经看点
+他说，美国发动一次打击，目标据信是一场有穆杰塔巴和革命卫队领导人参加的会议；这两人都在袭击中丧生的可能性为“五五开，甚至可能七三开”。
+
+《纽时》早前引述两名伊朗高官报道称，美以袭击中，针对伊朗圣城马什哈德的打击目标包括穆杰塔巴藏身的地堡；地堡遭袭时，革命卫队总司令瓦希迪（Ahmad Vahidi）也跟穆杰塔巴在一起。
+
+特朗普告诉《纽时》，穆杰塔巴是死是活，应该很快就有结果，“等遗体抬出来时”就能确认。“或许在24到48小时内，我们就有结果了。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
+
+另据伊朗国家广播机构“新闻电视台”（Press TV）星期六（1月2日）报道，伊朗最高领袖高级顾问、前核谈判代表贾利利（Saeed Jalili）和家人在一次美以袭击中死亡。
+
+贾利利是伊朗极端保守派代表人物，曾参加2024年伊朗总统选举。他在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。
+
+標籤：美伊冲突、穆杰塔巴、特朗普
 
 
 ---
@@ -3036,7 +3116,7 @@ During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. for
 
 *2027-01-02 09:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
 
 以色列总理艾森科特说，以色列与美国联合发起的 对伊朗打击行动， 目标是伊朗核能力和其他军事能力，此举亦旨在实现长期战略收益。
 
@@ -3050,7 +3130,7 @@ During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. for
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6b4fc65700fa7929b498095afb5ec7dc471d9081438bc1e087e1d1eac0b29c3&q=75"></div><p align="center"><em>伊朗首都再发生爆炸 当局暂时关闭领空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
 
 与以色列前强人总理内坦亚胡的论调不同，一名军方官员透露，这次的打击行动并非为了实现伊朗政权更迭。
 
@@ -3070,7 +3150,7 @@ During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. for
 
 *2027-01-02 09:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
 
 伊朗伊斯兰革命卫队说，已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。
 
@@ -3092,7 +3172,7 @@ At the direction of the Commander in Chief, U.S. Central Command has initiated m
 
 *2027-01-02 09:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a?w=1200&ssl=1&quality=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
 
 美国总统特朗普对伊朗重启军事行动的举动引起国内政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划提交针对特朗普的弹劾议案。
 
@@ -3114,7 +3194,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 08:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 伊朗首都德黑兰星期六（1月2日）凌晨发生爆炸，一团火球冲天而起。 （法新社）
 
@@ -3134,7 +3214,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 08:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗战事后，伊朗启动防空系统。图为2026年9月27日德黑兰街头展示的伊朗导弹和国旗，以及最高领袖穆杰塔巴的巨幅肖像。 （路透社档案照片）
 
@@ -3156,7 +3236,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 08:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d2dfa83dfcd2048af3c97466d99046130ed8bbe73e70054ec21153c1e0b4f7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国和以色列星期六（1月2日）凌晨重启对伊朗军事行动，图为凌晨时分的德黑兰。 （路透社）</em></p>
 
 美国总统特朗普证实对伊朗发动导弹和无人机袭击，并称“规模之大在现代军事史上极为罕见”。
 
@@ -3168,7 +3248,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 伊朗国家电视台此前报道，伊朗武装部队已开始“向目标开火”，回应美以袭击。报道未作进一步说明。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97d695c1b703797a91844da196fc3351160464454889437deef53171e887eee9&q=75"></div><p align="center"><em>伊朗军方回应美以袭击 以军发现伊朗导弹来袭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbdb46083b8924e272d9a56297042f8935826becf8e2856dc53479f38a90e663&q=75"></div><p align="center"><em>伊朗德黑兰与马什哈德传出多起爆炸声</em></p>
 
@@ -3186,7 +3266,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 07:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcaa23bce553a6c09c8104ce83fc061f9fa38a010650515682a0454a10e49c9c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 美以星期六（1月2日）凌晨重启对伊朗军事打击，图为伊朗首都德黑兰当天凌晨的街景。 （路透社）
 
@@ -3200,7 +3280,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 以色列全国多地也拉响防空警报。以军星期六说，已发现从伊朗射向以色列领土的导弹。
 
-標籤：美伊冲突、伊朗、以色列
+標籤：美伊冲突、伊朗、以色列、美国
 
 
 ---
@@ -3208,7 +3288,7 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 
 *2027-01-02 07:38｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4377a790aa6b1ffa4c9ba965fc82fdc60e91f93b57d6ed67cf6f2cc50ae62d7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4377a790aa6b1ffa4c9ba965fc82fdc60e91f93b57d6ed67cf6f2cc50ae62d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 英国首相伯纳姆在通话中敦促各方考虑除军事行动以外的所有其他方案，并重申伊朗有必要开展有意义的外交接触。 （路透社）
 
@@ -3225,51 +3305,3 @@ Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. 
 英国外交部星期五早些时候说，鉴于当前安全局势，已暂时撤回在伊朗的工作人员，同时提醒国民不要前往伊朗。
 
 標籤：美伊冲突、英国、英国首相、中东局势
-
-
----
-### 俄乌48小时元旦停火正式结束
-
-*2027-01-02 07:36｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b60bd00108afbe78e460c5c02d3d5e97d4a9319837c85a8e779a01b6e2f1f059?w=1200&ssl=1&quality=75"></div>
-
-俄乌元旦期间停火48小时，乌克兰首都基辅的民众1月1日在国家展览中心滑冰，庆祝新年。 （法新社）
-
-俄罗斯与乌克兰之间为期48小时的新年停火结束。乌克兰首都基辅曾在停火到期前几秒响起导弹袭击警报。
-
-路透社报道，俄乌元旦停火已于新加坡时间星期六（1月2日）凌晨5时正式结束。
-
-俄方早前声称前线存在违反停火协议的行为；乌方则报告停火期间有六人死于俄军袭击。
-
-尽管如此，由美国斡旋达成的节日停火总体上得到维持。
-
-停火正式到期之际，乌克兰当局在基辅和其他地区发布导弹劲爆，但其中多项警报在半小时内便解除。乌北和乌东部分地区针对无人机或导弹的警报依然有效。
-
-乌克兰指俄军违反新年停火协议 已致六名平民死亡
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b25c1c4d121715b438cdc3672ffdfcb165e80af526ab3dbd94d90a58ef42128a?w=1200&ssl=1&quality=75"></div>
-
-俄乌完成战俘交换 俄指乌方违反新年停火协议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a20e669e596aa5f195aee63039182efcca1bd34eecba2cd57c5345f5b9d9d30&q=75"></div>
-
-俄乌之间达成三轮节日临时停火安排，元旦停火是第二轮。第三轮停火定于1月6日至8日实施，纪念东正教圣诞节。
-
-標籤：俄乌战争、停火、元旦
-
-
----
-### 以色列全国多地拉响防空警报
-
-*2027-01-02 07:35｜联合早报*
-
-以色列各地拉响防空警报，军方说这是预警举措，以便提醒公众提防可能射向以色列的导弹。
-
-综合新华社和路透社报道，以色列多座城市星期六（1月2日）凌晨拉响防空警报。以色列本土守备司令部发布预警信息，要求民众立即确认最近防空避难设施位置，避免一切非必要出行。
-
-以色列军方说，此举为预防警报，旨在让公众为可能向以色列发射的导弹做好准备。
-
-以色列和美国早前重启对伊朗的军事打击，袭击伊朗境内多个目标。
-
-標籤：美伊冲突、以色列

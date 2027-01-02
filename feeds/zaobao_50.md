@@ -1,3 +1,93 @@
+### 马林百列路 两男驾驶路中央爆激烈争执
+
+*2027-01-02 15:58｜曾薪机*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4483b0f82c7521e1e93789398ccc351ba9e0379d85b1679d70e5edffa1849f5b?w=800&ssl=1&quality=75"></div>
+
+两名驾驶者在路上爆发激烈争执，被民众拍下。 （取自Stomp）
+
+这起事件发生于星期三（12月30日）下午约3时58分，地点在马林百列路的iMall附近。
+
+51岁的艾玛拍下这一幕，并发送给Stomp。，当时她正准备过马路，看到两名男子在路中央激烈争吵，但不清楚争执起因。
+
+根据艾玛拍下的视频，年长驾驶者不断质问对方为何辱骂他，甚至称他的母亲在多年前就已经去世，还说道“你算什么男人？真可耻。”
+
+此外，年长驾驶者似乎也不满对方在孩童面前爆粗，并质问对方怎么可以在孩子面前这样做。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cc402663d8dcd98c776d2b87eea9fcf3df8af997dc94f28e2f465233d958993a?w=800&ssl=1&quality=75"></div><p align="center"><em>疑酒后爆争执 七男芽笼当街混战</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/aad7ead4eeb43b3eedfa206d9a55a4c6e7e1b7aff48f9a7024e7620b6cdee7cb?w=800&ssl=1&quality=75"></div><p align="center"><em>三男抄椅街头开打 好心公众停车劝架</em></p>
+
+画面背景不时传出其他车辆的鸣笛声。疑穿着机师制服的男子最后坐上一辆蓝色马赛地轿车离开现场，年长驾驶者则走回一辆停在行人过道上的棕色宝马轿车。
+
+標籤：民生民声、马林百列、纠纷
+
+
+---
+### 女子申诉订购咖喱饭“附送”钥匙
+
+*2027-01-02 15:51｜李高乐*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ff1136b279e6fe4d794ecccb57f7ffc891af6158fbef55f443ace020966433c?w=800&ssl=1&quality=55"></div><p align="center"><em>女事主说 ，所订购的剪刀剪咖喱饭里，多“送”一把钥匙。 （读者提供）</em></p>
+
+女子通过外卖平台向“剪刀剪咖喱饭”订购两份餐点，不料却在其中一份咖喱饭中发现一把钥匙，最终无奈扔掉餐点。
+
+这名女事主告诉《新明日报》，上个月30日晚上9时许从Grab平台向美芝律剪刀剪咖喱饭位于惹兰勿刹的总店下单，订购两份价值21元4角的卤肉猪扒咖喱饭。
+
+岂料，外卖在晚上10时许送达后，在吃到一半时，竟然发现其中一盒的咖喱饭里藏有一把钥匙。
+
+“我点的食物里多‘送’一把钥匙。我已经向商家和平台反馈。”
+
+不愿具名的女事主说，发现食物“加料”后，她最终并未继续食用。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75567a61ef0e18ab98ff17d39dbf37a52acdcab1ccc31f8b5940e00fc4f25312?w=800&ssl=1&quality=75"></div><p align="center"><em>金文泰烧腊档被指蚂蚁爬烧鸭 记者走访现场干净 食客照排队</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/554b54a154200426a2e58df3343a1734d3805bbce544ef4cca22f17f73d5fdd5?w=800&ssl=1&quality=75"></div><p align="center"><em>吃粥险吞螺丝 食客指店家仅赔偿了事</em></p>
+
+她也说，原先把食物留到隔天早上当作证据，但因食物已经发臭，最终连同“加料”钥匙也一并丢弃。
+
+根据女事主提供的照片，咖喱饭里的是一把黑色柄的小钥匙。
+
+记者日前趁着午餐时间走访惹兰勿刹的店面，一名员工说，自己是值午班，并不清楚晚班的情况，因为是两批不同的员工值班。
+
+《新明日报》过后也致电负责人了解详情。负责人李先生却说，目前并未接到平台反馈，但会跟进此事，并交代员工多加注意。
+
+標籤：民生民声、食物、卫生
+
+
+---
+### 兰博基尼涉连环车祸 网民：最贵交通事故
+
+*2027-01-02 15:48｜黄慧君*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4618e100f9f4401d6f4727320b141230ef024739ec241c01df8202818a96b455?w=800&ssl=1&quality=75"></div>
+
+三辆车连撞，其中第二和第三辆白色汽车情况较为严重。 （受访者提供）
+
+三辆车连撞，其中一辆是兰博基尼，网民感叹“这是一场昂贵的交通事故”。
+
+车祸发生在去年12月29日晚上约11时，地点是朝友诺士连路方向的后港3道。
+
+廖先生（34岁）在小红书上发布一则视频，并配文称这是一起“昂贵的车祸”。根据视频画面，三辆车连撞，其中第二和第三辆白色汽车损坏情况较为严重，第三辆车的车头与第二辆车的车尾紧贴，地面也可见被撞毁的汽车零件。
+
+这起事故中引起网民热议的，是首辆被撞的银黑色兰博基尼跑车。跑车车身被撞得越过白色车道线，不少网民惊叹应赔偿多少钱给兰博基尼。
+
+廖先生接受《新明日报》问询时指出，当时他恰好下班路过，现场已经有警车和救护车。
+
+保时捷撞上垃圾车 66岁女子协助警方调查
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cc7637cd433bc3c0baf6b42ffde91f023c52561fe8384ab30ee7cc0e6f13b0d?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/41c356a4b0412e79062ec0aea0d69aab12e4bbaa8a65bfdd29d31fdd38b9bbbf?w=800&ssl=1&quality=75"></div><p align="center"><em>劳斯莱斯与比亚迪相撞 72岁女乘客送院</em></p>
+
+新加坡警察部队受询时证实接获报案，一名39岁男乘客在意识清醒下被送院，一名53岁男驾驶正协助调查，案件仍在调查中。
+
+新加坡民防部队则指出，一人被送往盛港综合医院，另一人经评估后属轻伤，拒绝送院。
+
+標籤：民生民声、兰博基尼、连环车祸、车祸
+
+
+---
 ### 樟宜机场地毯大有讲究 降噪舒缓疲劳兼具美感
 
 *2027-01-02 15:24｜王辉雯*
@@ -122,11 +212,11 @@
 
 《新明日报》记者接获通报赶抵现场时，警方已围起警戒线正在进行调查，地面可见多处滴状式血迹，以及染血的纸巾，伤者也已被送进医院。
 
-咖啡店不愿具名的员工受访时透露，事发时那名男子在咖啡店喝茶和看手机，忽然一名身穿浅蓝色衣服的阿叔出现，并亮刀挥向对方。她指两人当时推搡了一阵后，一起往外逃窜，事发太突然，大家根本来不及反应。“后来我看到那名阿叔把刀收进口袋后逃走。”
+咖啡店不愿具名的员工受访时透露，事发时那名男子在咖啡店喝茶和看手机，忽然一名身穿浅蓝色衣服的阿叔出现，并亮刀挥向对方。她指两人当时推搡了一阵后，一起往外逃窜，事发太突然，大家根本来不及反应。“后来我看到那名阿叔把刀收进口袋逃走。”
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/e59dd5e8cf67ecb373d9c22a8a09a650ef119c0b5ba6e1527e9013e1caa189e1?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔猛然扑向黑衣男子并猛烈挥刀数次，男子反应过来后起身抵抗。（受访者提供）</em></p>
 
-伊先生（41岁，摊主）指出，事发时他正在厨房忙碌，只听见档口外有一阵骚动，待他出来查看时只知道两名男子打架，甚至有人持刀，非常吓人。
+伊先生（41岁，摊主）指出，事发时他正在厨房忙碌，只听见档口外一阵骚动，待他出来查看时只知道两名男子打架，甚至有人持刀，非常吓人。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c76e3ae426f079a8962ee921c4796998305cfa6023302d4bb5d423989f57f20?w=800&ssl=1&quality=75"></div><p align="center"><em>阿叔与邻居爆冲突 亮刀被夺 持串签追人</em></p>
 
@@ -136,7 +226,7 @@
 
 警方受询时证实接获报案，两名相信彼此认识的男子发生肢体冲突。其中一名65岁男子受伤，在意识清醒的情况下被送往医院，随后他因涉嫌参与殴斗被捕。警方也在现场起获一把美工刀。
 
-目前，警方正努力追查另一名涉事男子，案件仍在调查中。民防指出，在接获求助电话后抵达现场，一人送往陈笃生医院。
+目前，警方正努力追查另一名涉事男子，案件仍在调查中。民防部队指出，在接获求助电话后抵达现场，将一人送往陈笃生医院。
 
 完整报道，请翻阅2027年1月2日的《新明日报》。
 
@@ -240,103 +330,41 @@
 
 
 ---
-### 三巴旺河惊现男浮尸 29岁死者当场被证实身亡
+### 中国国产宽体客机C929迎来国家评审转段
 
-*2027-01-02 13:25｜姚进顺*
+*2027-01-02 16:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23197fae7a1d1a5f95e9eb9defac7d32c3288e8ab74c111bbc01a925358a92f9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/57c2aeb75eb4b63a37f414354d1427cbdb69e412967c74d4757d5acaf0fcea49?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商飞星期五（1月1日）发布消息称，C929稳步推进详细设计，迎来国家评审转段。图为珠海航展上中国商飞展台展出的C929客机模型，摄于2026年12月7日。 （路透社）</em></p>
 
-小红书用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。 （取自小红书用户“BoxBox66C34CA6”）
+中国国产宽体客机C929迎来国家评审转段，中共中央机关报《人民日报》指出，这标志着C929详细设计工作取得阶段性进展，为后续制造和试验奠定坚实基础。
 
-通往三巴旺河的一条沟渠惊现一具浮尸，民防人员抵达后将浮尸捞起。死者已被证实是一名29岁男子，警方在完成初步调查后已经排除他杀的可能性。
+综合澎湃新闻和央视财经等报道，中国商飞星期五（1月1日）发布消息称，C929稳步推进详细设计，迎来国家评审转段。
 
-这起事件发生在星期六（1月2日）早上约7时，地点是兀兰10道旁一条通往三巴旺河（Sembawang River）、在财神庙旁的大沟渠。
+中国商飞同期公布的2026年国产商用飞机运营数据显示，全年国产民机累计完成25万次起降，飞行时间达44万小时。其中，C919客机累计安全承运旅客突破1000万人次，C909客机累计载客达4300万人次。
 
-根据小红书用户“BoxBox66C34CA6”星期六发文称，自己当时目睹警方封锁事发河道，展开调查的情形。
+C929是中国自主研制的首款双通道远程宽体客机，与主要用于短途航线的C909和C919不同。C929设计载客量约290座，航程达1万2000公里，据称可广泛满足全球国际间、区域间航空客运市场需求。
 
-这名用户附上的视频显示，当时至少有四名警员在场，沟渠旁的草坪上已经搭起蓝色帐篷遮盖尸体，警方则在周围拉起封锁线展开调查。现场也停了两辆警车。
+《人民日报》指出，国产商用飞机是国家综合实力和工业水平的集中体现。宽体客机技术壁垒高、研发周期漫长。国家评审转段只是研制路上的一个节点，后续还有零部件试制、地面试验、总装下线、试飞取证等一系列关键环节，需要持续攻坚克难。
 
-和答复《联合早报》询问时证实，警方于早上约7时接获求助通报，指三巴旺河沿线的沟渠有一具浮尸。这名29岁男子的遗体随后被打捞上岸，由民防部队救护人员当场宣告死亡。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d21eec25990e64595ed27fd6babe4926581eb5a5bc048c799579fd8431d85cb?w=800&ssl=1&quality=75"></div><p align="center"><em>陆港澳首次联合召开C929客机适航审定会议</em></p>
 
-殡葬业者伸援手 为坠海马国男子办理身后事
+文章称，C929宽体客机将应用先进气动力、大比例复合材料、先进发动机、飞控、综合航电等新技术，使客机更加经济舒适、绿色环保。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f7e4b7e785ea7d90f467ec8be448402c859ac5ed4f13974ef034308c51fde2aa?w=800&ssl=1&quality=75"></div>
+文章指出，C929的研制将进一步完善国产商用飞机产品谱系，带动中国民机产业体系、适航能力和供应链水平整体提升，也为国产商用飞机参与全球民航市场竞争提供更有力的支撑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81a0e99ab7469d5249dacde1261bd041d6e34b19b24d3f37107f00f2949ec3db?w=800&ssl=1&quality=75"></div><p align="center"><em>义顺水坝惊现男子遗体 初步调查排除他杀</em></p>
+文章认为，随着C919、C909规模化和系列化发展持续推进，以及C929后续研制工作有序展开，中国国产商用飞机“必将在更加广阔的蓝天上书写新的篇章”。
 
-根据初步调查，警方排除这起案件涉及他杀的可能。
-
-標籤：民生民声、新加坡警察部队、新加坡民防部队、三巴旺
+標籤：中国、飞机
 
 
 ---
-### 联邦通道印度庙跨年夜失火 点灯仪式活动提早结束无人伤
-
-*2027-01-02 11:37｜姚进顺*
-
-位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生火患，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6418d84a682696d4d776979a0c8b74964435a16f6df956666346358cc3c9c84%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-位于联邦通道3号的曼尼哇拉印度庙在跨年夜发生火患，起火原因仍在调查中。 （取自Muneeswaran Temple Society, Commonwealth脸书）
-
-位于联邦通道的一间印度庙跨年夜举办点灯活动期间发生，主办方为了安全提早结束活动。无人在事故中受伤，起火原因仍在调查中。
-
-这起火患发生在2026年12月31日晚上约8时，地点是联邦通道3号的曼尼哇拉（Sri Muneeswaran）印度庙。
-
-答复《联合早报》询问时证实，火患涉及受影响场所大厅内的货架以及周边范围。民防人员抵达现场后，使用干粉灭火器将火扑灭。这起事故没有造成人员伤亡，失火原因仍在调查中。
-
-根据网上资料，曼尼哇拉庙事发时正在举行“十万盏明灯节”（Letcha Deepam）活动，原定以点燃10万零8盏灯的方式迎接2027年。
-
-事故发生后，主办方发文通知信众，指为了大家的安全与福祉着想，活动不得不比原定时间提前结束。“对此造成的不便，我们深表歉意。”
-
-標籤：民生民声、火患、庙宇、新加坡民防部队
-
-
----
-### 宏茂桥静山巴刹与熟食中心失火 约50人疏散10摊受影响
-
-*2027-01-02 11:28｜姚进顺*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa16f4cc6dd383952e29e259218392220b47cbb6e876602b3f3d5cfd683b1fd7e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>宏茂桥静山巴刹与熟食中心星期六（1月2日）早上发生火患，消防员事后在涉事摊位内进行检查与调查。 （陈斌勤摄）</em></p>
-
-宏茂桥静山巴刹与熟食中心发生 火患 ，一个鱼汤摊上方的排油烟管不知何故着火，约50人紧急疏散。民防到场喷水灭火，同一用餐区域共10个摊位在迈入2027年的第二天便无法营业，蒙受损失。
-
-这起火患发生在星期六（1月2日）早上8时10分，地点在位于宏茂桥10道第527座的静山巴刹与熟食中心。
-
-《联合早报》摄影记者早上9时40分抵达现场时，火已被扑灭，但封锁线还未拆除，空气中仍弥漫着一股浓浓的烧焦味，不少公众则聚集在熟食中心外看热闹。
-
-据观察，火势相信始于一个潮州鱼汤摊，其排油烟管有被烧的痕迹。一名民防人员正在摊位展开调查。
-
-为了安全起见，与潮州鱼汤摊列同一排的另外四个摊位，以及后排另外五个摊位都暂时停业，这10个摊位使用的相信是同一排的排油烟管。为了避免公众走近，警方也在受影响的10个摊位周围拉起封锁线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8d6d081df459bc979e72a87d69398dbcd037c1450659a97a31fa0fce5783a38&q=75"></div><p align="center"><em>跑马埔路组屋走廊火患烧毁20衣物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea71f0f7631de5531e07a9b8ec58988e050d9ad1b2de8680c2fe1565173eaa50&q=75"></div><p align="center"><em>“没安娣帮忙恐葬身火海” 邻居果断捧走起火油灯避免火灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80df4c09fcbdaee1281b84c5c6798d9352b6271762cdec3e2f2ac2f49588dfd3&q=75"></div><p align="center"><em>火被扑灭后，熟食中心地面留有大片灭火后的积水，受影响的摊位周围已拉起封锁线。（陈斌勤摄）</em></p>
-
-与失火摊位位于同一排、售卖印度食物的摊贩受访时说，据他了解，潮州鱼汤摊摊贩事发时正在煎炸食物，过程中排油烟管突然起火烧了起来。潮州鱼汤摊的摊贩事后拒绝受访。
-
-新加坡民防部队 答复《联合早报》询问时指出，火患涉及熟食中心的厨房排油烟管。民防人员随后使用一支水柱将火扑灭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6f33a52d34971ec1076c70e4737834b23993d5f198f6ab953164d9ad96f39e7&q=75"></div><p align="center"><em>警方在受影响的10个摊位周围拉起封锁线。（陈斌勤摄）</em></p>
-
-作为预防措施，警方和民防部队从受影响场所疏散约50人。这起事故没有造成人员伤亡，失火原因仍在调查中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2cf44408137b1d725597c207176c783ac1dec89eb54e0038726359e968cab04&q=75"></div><p align="center"><em>民防部队促请公众遵守图中贴士，预防厨房排油烟管导致的火患。（新加坡民防部队提供）</em></p>
-
-民防部队也促请公众，尤其是摊主，注意预防排油烟管可能导致的火患，要保持炉灶、其周围区域以及排气管开口处无油脂和油渍，并且每年至少清洗一次排油烟管。
-
-標籤：火患、熟食中心、宏茂桥、民生民声、新加坡民防部队
-
-
----
-### 特朗普未签署或否决 涉华晶片出口管制法案生效
+### 特朗普未签署或否决 涉华晶片出口法案生效
 
 *2027-01-02 15:29｜联合早报*
 
-美国收紧对华先进晶片出口管制法案星期六（1月2日）在总统特朗普未签署的情况下生效，此举恐将导致全球两大经济体之间的贸易紧张局势再度升温。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc144761e7f1de3f8123bbeae7ea3b59e65620f1b8f99cc2f0fb79ecfdb3be97?w=800&ssl=1&quality=75"></div><p align="center"><em>美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效。 （路透社档案照片）</em></p>
+
+美国收紧对华晶片出口法案星期六（1月2日）在总统特朗普未签署的情况下生效，此举恐将导致全球两大经济体之间的贸易紧张局势再度升温。
 
 据路透社报道，特朗普在1月1日截止日期前，既未签署也未否决这项法案。在涉及英伟达的事件曝光后，美国国会上月通过了这项法案。
 
@@ -350,9 +378,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=800&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
 
-路透社早前曾报道，一旦法案生效，中国考虑出台新措施，对稀土出口实施进行广泛限制，其中包括可能彻底禁止出口。
-
-另一方面，特朗普已签署法案，将中国汽车拒于美国市场之外至少15年。中国商务部批评美国此举“性质极其恶劣”，表明将坚决采取反制措施。
+中国商务部曾批评美国此举“性质恶劣”，并警告必将采取反制措施。路透社也曾报道，一旦法案生效，中国考虑出台新措施，对稀土出口实施进行广泛限制，其中包括可能彻底禁止出口。
 
 標籤：晶片、中美关系、美国、特朗普
 
@@ -576,37 +602,65 @@
 
 
 ---
-### 中国驻伊朗、以色列及沙特使馆提醒公民加强安全防范
+### 报复美以新一轮袭击 伊朗向至少七国发动打击
 
-*2027-01-02 12:29｜联合早报*
+*2027-01-02 16:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
+为报复美国和以色列对其领土发动的新一轮袭击，伊朗官方声明和媒体报道显示，伊朗星期六（1月2日）向至少七个国家发动打击，使西亚地区的军事升级进一步扩大。
 
-美国和以色列重启打击伊朗，中国驻伊朗、以色列及沙特使馆分别发文，提醒在当地的中国公民提高警惕，加强安全防范。
+遭到袭击的包括以色列以及六个阿拉伯国家，即沙特阿拉伯、阿联酋、卡塔尔、巴林、科威特和约旦。
 
-中国驻伊朗大使馆星期六（1月2日）发布通知称，伊朗再次遭受军事打击，当地安全形势极为严峻复杂。
+伊朗伊斯兰革命卫队宣布， 已对美国和以色列目标发动导弹和无人机袭击 ，随后证实对以色列、科威特、沙特、卡塔尔和阿联酋境内的目标展开了行动，称这是其名为“法特赫·穆宾”（Fath al-Mobin）行动的一部分。
 
-使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。
+沙特阿拉伯国防部说，防空系统拦截并摧毁了七枚从伊朗发射、飞向沙特中部赫尔季省的导弹。
 
-中国驻以色列大使馆星期六也发文称，以色列当地安全形势极为严峻。使馆特别提醒在以中国公民密切关注形势发展变化，务必提高警惕，全面加强安全防范措施，做好防范导弹、火箭弹、无人机等各类袭击的准备，听到防空警报后立即进入避弹设施，切勿观望、逗留甚至拍摄照片或视频，以免因弹片坠落危及生命或因泄露敏感信息招致法律责任。
+在阿联酋，当局宣布侦测到连续的导弹威胁，并敦促居民留在安全地点。
 
-使馆同时也提醒中国公民，坚决避免前往军事单位、敏感机构等周边区域，远离政府机构和电厂电站、炼厂、通讯中心等基础设施，切勿麻痹大意。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8bb5ea1e0d98ef513c58671b7db07e2f5726e757d08c94cafedc91ad3536f79?w=800&ssl=1&quality=75"></div><p align="center"><em>伊媒：美以袭击已致至少14死25伤</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3227cd44a29df6154eee56d9aa20b5701e0df40d828f2565ef25c8b936d0d4f?w=800&ssl=1&quality=75"></div><p align="center"><em>以总理：与伊朗外交走到尽头 以色列寻求长期战略收益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
+迪拜媒体办公室说，防空拦截坠落的碎片击中纳德阿尔舍巴区的一栋建筑物，造成一名印度籍人士死亡，另有两人受伤。
 
-美国和以色列当地时间星期六凌晨重启对伊朗军事行动，打击伊朗境内多个目标。美国总统特朗普过后在社交平台发文，证实发动袭击。以色列总理艾森科特在社媒平台X上发布视频声明说，以色列与美国联合发起的对伊朗打击行动，目标是伊朗核能力和其他军事能力。
+卡塔尔国防部也宣布，武装部队正在拦截敌对的空中袭击；内政部则说，初步评估显示住宅区没有人员伤亡或财产损失。
 
-伊朗军方随后宣布启动“明确胜利”行动，对美以目标发起反击。战火重燃后，中东多个国家报告遭袭或拦截来自伊朗的导弹。
+巴林国防军说，防空系统拦截并摧毁了多次伊朗空中袭击。
 
-中国驻沙特大使馆星期六发布安全提醒称，美、英等国已对沙特、阿联酋等国发布最高级别旅行警示(请勿前往)，战事还有可能进一步扩大。
+科威特军方也宣布，防空部队正在应对敌对导弹袭击。
 
-使馆再次提醒在沙中资机构和中国公民密切关注地区局势发展，务必留意沙特有关部门公告、警报及中国驻沙使领馆安全提醒，远离军事、能源交通等重要基础设施以及地标建筑。保管好重要证件，保持手机电量充足，适量储备应急物资。
+据约旦官方的佩特拉通讯社报道，一名军方发言人说，武装部队拦截并摧毁了七枚从伊朗领土射来的导弹。
 
-使馆也提醒公民勿拍摄、发布或传播任何与沙特政府机关、军事单位、外国使领馆、军事活动或遭受袭击相关的照片和视频。
+標籤：伊朗、中东局势、美伊冲突、以色列
 
-標籤：伊朗、以色列、美国、美伊冲突
+
+---
+### 黎巴嫩总统吁国民勿让国家卷入冲突
+
+*2027-01-02 15:58｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f627573a7d83da2b6cce295900e1844eaccb386740cd14a73011595d39f66426?w=800&ssl=1&quality=75"></div><p align="center"><em>图为去年12月30日，黎巴嫩士兵在贝鲁特，清理一条此前遭真主党支持者封锁抗议的街道上燃烧的杂物。 （路透社）</em></p>
+
+在美国和以色列对伊朗发动新一轮袭击后 ，黎巴嫩总统奥恩发表声明，敦促所有黎巴嫩人不要让国家受到当前对抗的波及。此前，以色列曾警告，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
+
+法新社报道，一名以色列军方官员星期六（1月2日）说，若黎巴嫩境内的武装分子发动任何袭击，以色列都将作出严厉回应。
+
+这名军方官员也强调，以色列“已为多线作战的情况做好准备”。
+
+在美国和以色列此前袭击伊朗期间，获德黑兰支持的黎巴嫩真主党曾向以色列开火，以示声援。以色列近日加大了对黎巴嫩的打击力度，并击毙了真主党的一名高级指挥官。
+
+黎巴嫩总统奥恩随后发表声明，敦促所有黎巴嫩人不要让国家卷入当前对抗的余波，也不要让黎巴嫩被拖入不符合自身利益的冲突之中。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f49b8da54690e74f7cc78f123d76bc2b373d8fa67ddfe170939752adae68b96?w=800&ssl=1&quality=75"></div><p align="center"><em>以军发布疏散警告后空袭黎巴嫩东部</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
+
+黎巴嫩总理萨拉姆（Nawaf Salam）当天也在不点名真主党的情况下，呼吁“让理性占上风”，并“把黎巴嫩和黎巴嫩人民的利益置于一切其他考量之上”。
+
+他在社媒平台X发文说：“我们的国家被拖入并非我们选择的战争，我们已经为此付出了沉重代价。让我们团结一致，保护黎巴嫩免受这些冲突的危害，以守护我们的人民并巩固我们的国家。”
+
+据黎巴嫩政府统计，自去年3月以来，以色列在黎巴嫩的军事行动已造成超过4300人死亡。
+
+標籤：黎巴嫩、以色列、美伊冲突
 
 
 ---
@@ -795,56 +849,6 @@
 The powerful hand of IRAN's Armed Forces will strike hard at the interests of the U.S., the Zionist regime & all those engaged in the war, even beyond the region. We’ll deliver a historic and unforgettable lesson to a desperate enemy. You'll be left utterly miserable.
 
 標籤：美伊冲突、伊朗、伊朗核问题
-
-
----
-### 万斯为美军祈祷 尚未就对伊战事作明确评论
-
-*2027-01-02 11:26｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caea6136b007850d15c0652512949ad07acb448e9f6ecb8e74be8a939ed8c4bf?w=800&ssl=1&quality=75"></div><p align="center"><em>美国副总统万斯曾表示反对与伊朗开战。图为万斯12月19日在凤凰城一场保守派活动上发表讲话。 （路透社档案照片）</em></p>
-
-美国副总统万斯在美以重启对伊朗战事后首度发声，但仅提及参与此次行动的美国军队。
-
-万斯曾表示反对与伊朗开战。美以联军新加坡时间星期六（1月2日）凌晨对伊朗发动新一轮军事打击后，万斯在社媒平台X上发文，为美军祈祷。
-
-他写道：“愿上帝保佑我们的军队。他们在各自的岗位上是世界上最优秀的，他们的服役经历激励着我们所有人。愿上帝护佑并指引他们。”
-
-God bless our troops. They're the best in the world at what they do and their service is an inspiration to us all. May God protect and guide them.
-
-尽管曾声称暂无迫在眉睫的打伊计划，特朗普仍于星期四（12月31日）晚间做出发动新打击的决定。
-
-战事重燃在美国国内引发政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划星期天（1月3日）提交针对特朗普的弹劾议案。
-
-標籤：美伊冲突、万斯
-
-
----
-### 特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡
-
-*2027-01-02 10:46｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
-
-美国总统特朗普告诉美媒，伊朗最高领袖穆杰塔巴和伊斯兰革命卫队领袖，有约五成概率都在美以袭击中死亡。
-
-特朗普美东时间星期五（1月1日）晚间与《纽约时报》进行一场15分钟谈话，其间发表上述言论。
-
-他说，美国发动一次打击，目标据信是一场有穆杰塔巴和革命卫队领导人参加的会议；这两人都在袭击中丧生的可能性为“五五开，甚至可能七三开”。
-
-《纽时》早前引述两名伊朗高官报道称，美以袭击中，针对伊朗圣城马什哈德的打击目标包括穆杰塔巴藏身的地堡；地堡遭袭时，革命卫队总司令瓦希迪（Ahmad Vahidi）也跟穆杰塔巴在一起。
-
-特朗普告诉《纽时》，穆杰塔巴是死是活，应该很快就有结果，“等遗体抬出来时”就能确认。“或许在24到48小时内，我们就有结果了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01cafe93bdd2f097cdafd9f11fe11f8d8667ef64b15128a3c0a49e922a4789f8&q=75"></div><p align="center"><em>美军动用“炸弹之母” 伊朗最高领袖地堡据报遭袭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div><p align="center"><em>美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴</em></p>
-
-另据伊朗国家广播机构“新闻电视台”（Press TV）星期六（1月2日）报道，伊朗最高领袖高级顾问、前核谈判代表贾利利（Saeed Jalili）和家人在一次美以袭击中死亡。
-
-贾利利是伊朗极端保守派代表人物，曾参加2024年伊朗总统选举。他在2007年至2013年间，担任伊朗最高国家安全委员会秘书兼首席核谈判代表。
-
-標籤：美伊冲突、穆杰塔巴、特朗普
 
 
 ---
@@ -1244,6 +1248,40 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 
 ---
+### 马国巴生港去年吞吐量破1600万大关创新高
+
+*2027-01-02 16:13｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5d03c494c3e9113aae46d60b26e7714c1fbf80376adee55484281932f842fa3f?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚巴生港2026年集装箱吞吐量达到1608万个标准箱，创下年度吞吐量新高。 （档案照片）</em></p>
+
+马来西亚 最大港口巴生港2026年集装箱吞吐量首次突破1600万大关，达到1608万个标准箱，创下年度吞吐量新高。
+
+马国交通部长 陆兆福 星期六（1月2日）发声明说，巴生港去年吞吐量比2025年的1514万个标准箱（TEU）增长6.2%。
+
+他说，在面对地缘政治局势不明朗、全球贸易格局演变及国际供应链持续重组之际，巴生港取得的这项成绩令人鼓舞。这不仅反映马国海事与物流业的韧性，也体现国际航运公司和港口用户对巴生港的信心。
+
+他补充说，巴生港旗下两大港口运营商去年表现均录得增长。其中，西港处理了1165万个标准箱，比2025年的1133万个标准箱增长2.8%；北港取得16.3%的双位数增长，从2025年的380万个标准箱，增至去年的443万个标准箱。
+
+货运结构方面，转运业务占巴生港总吞吐量的55.6%，其余44.4%为马国进出口贸易集装箱，其中进口占22.4%，出口占22%。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d4df79d23be4d98e650b7fa20509a7959eb0adb6fb1368ddfa5c34e7a3eab71?w=800&ssl=1&quality=75"></div><p align="center"><em>开始限制临时卸货 马国巴生港集装箱爆满</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccdce43897dbd54db00cdd7f2ceff03b7e4053618029617712b49f362f03883a?w=800&ssl=1&quality=75"></div><p align="center"><em>马国政府正式批准巴生港第三码头发展计划</em></p>
+
+陆兆福指出，这种相对均衡的货运比例，凸显巴生港作为主要国际转运枢纽及马国对外贸易门户的战略地位。
+
+为应对持续增长的货运需求，陆兆福强调，当局须超前规划与投资扩充港口容量，避免基础设施瓶颈制约马国经济增长。
+
+他说，西港第二期扩建计划将在满足巴生港中期容量需求及提升区域竞争力方面发挥关键作用。
+
+至于长远规划，位于凯利岛的第三港口筹备工作已进入最后阶段，马国政府正敲定港口私营化模式。
+
+陆兆福补充说，交通部下来将继续提升港口运营效率、推动数码化与自动化转型、加强港口与工业腹地之间的铁路衔接，并推广节能设备与绿色港口运作，以巩固马国作为全球航运与物流投资首选地的地位。
+
+標籤：马来西亚、集装箱、雪兰莪、交通部、陆兆福、物流业
+
+
+---
 ### 马国旅游局拟办柔佛午夜购物促销活动留新加坡客过夜
 
 *2027-01-02 15:10｜联合早报*
@@ -1260,7 +1298,7 @@ FSM Global研究及投资组合管理部研究分析员潘哲川也认为，投�
 
 他举例，过去曾有约60名新加坡脚车爱好者经柔佛长堤入境，骑行前往居銮县，形成具发展潜力的特色旅游市场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=800&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
 
 此外，柔佛还有丰富的海岛旅游资源，因此，旅游促进局也将配合迪沙鲁海岸及当地业者开发更多旅游配套，同时透过渡轮及巴士服务推广补助，协助业者加强海外宣传。
 
@@ -1326,7 +1364,7 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 美媒：以色列试图暗杀伊朗最高领袖穆杰塔巴
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/041eaf3edda251d47862aee4cf36925cdb02565d7803eb4d919ab115dbb84094?w=800&ssl=1&quality=75"></div>
 
 特朗普的新一轮打击行动在美国国内引起政治反弹，
 
@@ -1344,7 +1382,7 @@ SPM相当于新加坡O水准考试。2026年的笔试从11月23日至12月17日�
 
 *2027-01-01 21:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdb9fdda964d747ab6acabdc22aabea9372fa72cf1557aea9dd5dc006bde8e41?w=800&ssl=1&quality=75"></div><p align="center"><em>1月1日，菲律宾民众在马尼拉卢内塔公园观看跨年庆祝烟花。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdb9fdda964d747ab6acabdc22aabea9372fa72cf1557aea9dd5dc006bde8e41%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>1月1日，菲律宾民众在马尼拉卢内塔公园观看跨年庆祝烟花。 （法新社）</em></p>
 
 菲律宾 多个地区在燃放烟花爆竹迎接新年后出现严重 空气污染 ，全国共有九个空气质量监测站录得紧急级别的空污水平，大部分在马尼拉大都会地区。
 
@@ -1356,9 +1394,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 另有八个监测站的空气质量达到极度不健康水平。菲律宾全国18个监测站中，没有一个的PM2.5读数达到良好或普通水平。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb?w=800&ssl=1&quality=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c5d73a23f625ed11c0cdb28715e8d65cc0da92bf41cb8e988cb8364d3a3cdb&q=75"></div><p align="center"><em>跨年极端天气：北美迎风暴 南美陷酷暑</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b3efed38d1ed9603f7df89d7df27ed251d14bf40165148dd0a075ea16995a2f?w=800&ssl=1&quality=75"></div><p align="center"><em>法国跨年营火爆炸23人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b3efed38d1ed9603f7df89d7df27ed251d14bf40165148dd0a075ea16995a2f&q=75"></div><p align="center"><em>法国跨年营火爆炸23人受伤</em></p>
 
 根据菲环境管理局的标准，空气污染指数（AQI）介于301点至500点为最高的紧急级别。当局建议所有人留在室内，除医疗和紧急用途外，应禁止车辆通行，并限制可能危及公共卫生和安全的工业活动。
 
@@ -1372,7 +1410,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 21:34｜萧郡瑜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b813fdaeb55b3ceccf303c5cdeac4f8db65616163fb11b76f83fc0f3c1c93f7c?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统对部长去留问题出现分歧。随着三名柔佛州部长被指将出席内阁会议，部分网民猜测“柔佛帮”或与党中央切割。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb813fdaeb55b3ceccf303c5cdeac4f8db65616163fb11b76f83fc0f3c1c93f7c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统对部长去留问题出现分歧。随着三名柔佛州部长被指将出席内阁会议，部分网民猜测“柔佛帮”或与党中央切割。 （档案照片）</em></p>
 
 马来西亚 国民阵线未在期限前就部长去留作出最终决定，但政府首席秘书山苏阿兹里确认，有四名巫统部长将出席来临的内阁会议。由于其中三人来自柔佛州，引发部分网民猜测巫统“柔佛帮”或与党中央切割。
 
@@ -1384,9 +1422,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 《星洲日报》报道，也有网民将此事与柔佛州务大臣翁哈菲兹的立场联系起来。翁哈菲兹星期一（12月28日）召开柔佛巫统特别会议后发文告说，柔佛巫统遵从国家元首苏丹依布拉欣有关维持中央政府现状及让国阵正副部长复职的谕令。依布拉欣也是柔佛苏丹。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15397b387e19340e07a04d247c4233faa5c2d2edfb58beb1f58b4f8927143b70&q=75"></div><p align="center"><em>安华：所有巫统部长将继续履职</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edc64f50ecf5f5ecb6e6d2ef1db8945e0d9340ff6b2766cc5772222bd082cd7e?w=800&ssl=1&quality=75"></div><p align="center"><em>马国2027年1月6日首次内阁会议 四巫统部长确认出席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedc64f50ecf5f5ecb6e6d2ef1db8945e0d9340ff6b2766cc5772222bd082cd7e&q=75"></div><p align="center"><em>马国2027年1月6日首次内阁会议 四巫统部长确认出席</em></p>
 
 登嘉楼苏丹再纳阿比丁大学法律与国际关系学院讲师旺罗希拉（Wan Rohila Ganti）向《联合早报》分析，若柔佛的巫统部长证实重返内阁，将加深巫统领导层的裂痕，也印证柔佛巫统早前的声明与党主席阿末扎希的立场有别。
 
@@ -1414,7 +1452,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 21:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/457133f68a35189f714700249b2fd2cd87ffcbe8b1c0308d9dd21c5f2aad2c5b?w=800&ssl=1&quality=75"></div><p align="center"><em>随着马来西亚禁止未满16岁的人士拥有社交媒体账号，脸书、Instagram、TikTok及YouTube将分阶段实施多层年龄验证措施，违规账号将被停用。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F457133f68a35189f714700249b2fd2cd87ffcbe8b1c0308d9dd21c5f2aad2c5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着马来西亚禁止未满16岁的人士拥有社交媒体账号，脸书、Instagram、TikTok及YouTube将分阶段实施多层年龄验证措施，违规账号将被停用。 （档案照片）</em></p>
 
 马来西亚 四家社交媒体平台将分阶段实施多层年龄验证措施，未满16岁者将被禁止注册新账号。
 
@@ -1426,9 +1464,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 通讯及多媒体委员会提醒，家长和监护人不应让孩子使用成人账号。若平台发现有人借用亲友证件验龄，相关账号将被限制或停用。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3?w=800&ssl=1&quality=75"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19b8d7f48f0bd5ea61757cef5032f81c068510be083efca8e270114c718f58d3&q=75"></div><p align="center"><em>意大利通过新法 禁13岁以下儿童用社媒</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/662f23c7da3bcf3ee8b9cf7e080bad6bbf7f7a5e3cdea71da0f16240274afa8a?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟拟禁未满13岁儿童使用社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F662f23c7da3bcf3ee8b9cf7e080bad6bbf7f7a5e3cdea71da0f16240274afa8a&q=75"></div><p align="center"><em>欧盟拟禁未满13岁儿童使用社交媒体</em></p>
 
 这项禁令适用于在马国拥有至少800万名用户的持牌社交平台服务商。通讯及多媒体委员会将通过每月审查，以及业者提交的合规报告监督落实情况，并可对不合规的业者采取监管行动。
 
@@ -1442,7 +1480,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 21:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f8afa913be0aae87613270542ed7c5afbfa96c69ccaac704f40583498115ef8?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围。不过，曼谷市区及周边大部分地区仍须按计程表收费。图为2025年曼谷市中心。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f8afa913be0aae87613270542ed7c5afbfa96c69ccaac704f40583498115ef8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围。不过，曼谷市区及周边大部分地区仍须按计程表收费。图为2025年曼谷市中心。 （档案照片）</em></p>
 
 泰国陆路交通部拟放宽曼谷注册德士的收费规定，扩大允许司机与乘客协商车资的地区范围，为双方提供更大的灵活性。不过，曼谷市区及周边大部分地区仍须按计程表收费。
 
@@ -1454,9 +1492,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 新条例拟将议价范围扩大至北柳府（Chachoengsao）全境、巴吞他尼府（Pathum Thani）的农瑟县（Nong Suea），以及佛统府（Nakhon Pathom）的甘烹盛县（Kamphaeng Saen）、敦敦县（Don Tum）、班伦县（Bang Len）和佛统直辖县（Mueang Nakhon Pathom）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d5fcdf6ecbfa9dc80d305295788904f0f1832020c59f0e5655357269848657e?w=800&ssl=1&quality=75"></div><p align="center"><em>油价飙升：浮罗交怡渡轮减班次 曼谷机场德士减少</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d5fcdf6ecbfa9dc80d305295788904f0f1832020c59f0e5655357269848657e&q=75"></div><p align="center"><em>油价飙升：浮罗交怡渡轮减班次 曼谷机场德士减少</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6a8ee6ade0d08bffbf9ecab4b3be5ccae13fccdca345c78ada24d8c42fc86a1?w=800&ssl=1&quality=75"></div><p align="center"><em>中东战火推高油价 泰国普吉岛德士司机宣布罢工</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6a8ee6ade0d08bffbf9ecab4b3be5ccae13fccdca345c78ada24d8c42fc86a1&q=75"></div><p align="center"><em>中东战火推高油价 泰国普吉岛德士司机宣布罢工</em></p>
 
 曼谷全境、暖武里府、北榄府、龙仔厝府，以及巴吞他尼府和佛统府未获豁免的地区，仍须按计程表收费。这意味着乘客从曼谷市中心前往位于北榄府的素万那普国际机场，仍须支付按计程表计算的车资。
 
@@ -1472,7 +1510,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 20:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4aa3990aab3795ca54bb385ce02f95d17bc68f37b62e0492dfd183abcdea217?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。 （示意图/路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4aa3990aab3795ca54bb385ce02f95d17bc68f37b62e0492dfd183abcdea217%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国反假新闻中心去年首11个月监测了近4500万条网络消息，其中超过778万条须核实，8494条转交相关部门联合调查。 （示意图/路透社）</em></p>
 
 （曼谷讯） 泰国 当局提醒，受到人工智能技术发展的推动，2027年预计会出现更多更尖锐、更复杂的虚假信息浪潮。同时，贸易摩擦、人工智能投资放缓及不断上升的网络安全威胁，可能在新一年里拖累泰国的经济表现。
 
@@ -1484,9 +1522,9 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 当局预计，2027年有四种虚假信息传播手法将日益普遍，包括利用 人工智能 （AI） 深伪技术冒充公众人物或亲友诈骗、针对不同群体的喜好和观念批量生成假新闻、利用虚假账号跨平台传播误导性短视频，以及对真实照片、报道或数据断章取义，误导公众。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f1adbbc6dc2f9d182d3827ea6eaac9a9b50ad85330e149f0f7289ef7318eec5?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国政府揭示新年施政重点 加速经济转型布局未来产业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f1adbbc6dc2f9d182d3827ea6eaac9a9b50ad85330e149f0f7289ef7318eec5&q=75"></div><p align="center"><em>泰国政府揭示新年施政重点 加速经济转型布局未来产业</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e23c5573567996a6d3a9938321f93e838eaba81fe8e7673f89dedb5b1a2f091?w=800&ssl=1&quality=75"></div><p align="center"><em>AI与电动车投资带动外贸激增 泰国拟扩建林查班港</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e23c5573567996a6d3a9938321f93e838eaba81fe8e7673f89dedb5b1a2f091&q=75"></div><p align="center"><em>AI与电动车投资带动外贸激增 泰国拟扩建林查班港</em></p>
 
 对此，泰国国家经济与社会发展委员会秘书长达努差提醒，虚假信息的影响力日益扩大，加上民众容易轻信未经核实的消息，是容易被忽视的风险。
 
@@ -1512,7 +1550,7 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 *2027-01-01 19:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f?w=800&ssl=1&quality=55"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8996b8d9e9c2c3ec1d0ae9d18b2f0e57f11a63d96f9f41df6c3c00ef3159076f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国家综合移民系统（NIISe）星期五（1月1日）发文告指出，因部分旅客使用MyNIISe 2.0遇阻，当局允许旅客通过其他管道提交电子入境卡。 （取自NIISe脸书）</em></p>
 
 因部分入境 马来西亚 的旅客在转用全新的MyNIISe 2.0手机应用期间遇阻，马国当局宣布，过渡期间仍允许旅客通过网站或旧版应用提交电子入境卡。
 
@@ -1524,44 +1562,10 @@ PM2.5污染达到紧急级别的监测站中，有七个位于大马尼拉地区
 
 文告指出，过渡期间，旅客除了通过NIISe官网，也可通过现有的移民局门户网站提交电子入境卡；仍在使用旧版应用的用户，亦可继续通过该应用提交马国电子入境卡（Malaysia Digital Arrival Card，简称MDAC）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604?w=800&ssl=1&quality=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F158509a6a9172d123f65c77bc74ce6db9f2d351d484b106e6f53760cc77cb604&q=75"></div><p align="center"><em>马国关卡通关系统疑故障 大批旅客排长龙通关兀兰关卡出境拥堵</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c?w=800&ssl=1&quality=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dfc2da10cbc4703961ad5e329b85d9d9ead7dc8b367a2ef4fc80302d242a57c&q=75"></div><p align="center"><em>准证费上涨叠加新柔地铁竞争 新山跨境德士忧生计</em></p>
 
 文告也感谢旅客在当局持续改善服务、致力提供更顺畅出行体验期间，保持耐心，并给予理解与配合。
 
 標籤：马来西亚、入境、新加坡
-
-
----
-### 马国网络犯罪法令生效 严打AI诈骗与数码威胁
-
-*2027-01-01 17:55｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed6aa55b1d844920cb2e1f6eef8a9cb6eb6e1539a1963a8da4dfb7a96916bce4?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚《2026年网络犯罪法令》星期五（1月1日）正式生效，以应对网络诈骗、身份盗窃及滥用AI技术等网络犯罪。 （法新社）</em></p>
-
-（吉隆坡综合讯） 马来西亚 《2026年网络犯罪法令》正式生效，将人工智能诈骗等数码威胁明确纳为刑事罪，以应对日益复杂的网络犯罪。
-
-马国警察总长莫哈末卡立星期五（1月1日）发文告说，新法令是强化国家网络安全及保障人民权益的重要举措，让执法机构将能更全面有效地打击网络犯罪，增强民众对国家数码环境安全的信心。
-
-他指出，新法令扩大刑事罪行范围，并加强预防、调查及执法机制，以应对网络诈骗、身份盗窃、滥用人工智能（AI）技术，以及针对国家关键资讯基础设施的网络攻击等威胁。
-
-莫哈末卡立强调，警方将以专业及廉正态度执法，加强与相关政府机构的战略合作，确保预防及打击网络犯罪取得成效。
-
-新法令2027年1月1日生效 ，取代此前的《1997年电脑犯罪法令》，进一步扩大网络犯罪涵盖范围。其中，任何人通过电脑系统传送、散播、发布、出售或以其他方式提供他人的私密影像，一旦罪成，可被判处最高五年监禁、罚款30万令吉（约9万3000新元），或两者兼施。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c?w=800&ssl=1&quality=75"></div><p align="center"><em>应对网络威胁 马来亚银行与联昌银行调低海外转账限额</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c?w=800&ssl=1&quality=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
-
-若有关内容模仿真实人物、物件、地点、实体或事件，足以令人信以为真，且发布者意图借此犯罪或协助他人犯法，一旦罪成，可被判处最高七年监禁、罚款最高50万令吉，或两者兼施。这项条文不局限于特定AI工具，还涵盖通过电脑系统生成或修改的视听内容。
-
-新法令也禁止任何人未经授权或没有合法目的，就非法获取、买卖、散播或持有用于网络犯罪的设备、电脑程序及他人的登入凭证。
-
-新法令生效后，马国网络安全专家呼吁企业定期评估安全风险、从严核验文件并加强员工培训，防范黑客入侵与造假。
-
-网安专家冯宗福对《星报》分析，企业须加强网络风险管理，尤其是新法令纳入了企业法律责任的相关条文。
-
-他说，遭黑客攻击不代表公司董事自动承担责任，但若企业涉及违法行为，董事仍可能须负个人责任，除非符合法定抗辩条件。
-
-標籤：马来西亚、网络诈骗、人工智能、AI

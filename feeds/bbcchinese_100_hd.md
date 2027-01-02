@@ -4,8 +4,6 @@
 
 美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0698%2Flive%2F19631f60-0655-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一枚導彈劃過夜空。</em></p>
-
 圖像加註文字， 以色列「鐵穹」防空系統在以色列北部上空攔截伊朗發射的彈道導彈。
 
 圖像來源， EPA/Shutterstock
@@ -183,8 +181,6 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 特朗普 在社交平台Truth Social發文 ，證實美國對伊朗發動了導彈、空中及無人機攻擊，形容其規模在現代軍事史上罕見。
 
 他隨後接受霍士新聞（Fox News）訪問時表示，攻擊不會在一兩天內結束，美方將持續採取軍事行動，直至摧毀伊朗的軍事基礎設施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 特朗普指責伊朗近月的行為愈來愈肆無忌憚。他聲稱，伊朗策劃暗殺美國政要及軍事人員、發展化學武器、加強對國際航運的攻擊，以及重啟研發核武器的計劃。不過，他未有提供相關證據。
 
@@ -461,8 +457,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 「這項立法在最近記憶中，任何重大法案在國會通過時擁有最強的跨黨派支持聯盟，」眾議院中國問題特選委員會共和黨主席、法案贊助人約翰·穆勒納爾（John Moolenaar）說。
 
 此外，共和黨的伯尼·莫雷諾（Bernie Moreno）與民主黨的埃莉莎·斯洛特金（Elissa Slotkin）是所謂《聯網汽車安全法》（Connected Vehicle Security Act）的作者之一，他們主張需要禁令保護美國汽車產業免受中國的「生存威脅」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 他們稱中國國家的大量補貼使其他經濟體處於風險，並指控中國汽車功能如同「輪子上的監控器」，收集美國人與敏感地點的數據。
 
@@ -754,8 +748,6 @@ BBC北美事務總編輯加里・奧多諾霍（Gary O'Donoghue）分析指，�
 
 「我曾經擔心自己無法再說話或唱歌。但我獲得了第二次機會，對此我永遠心存感激。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
-
 「我以為一切到此為止，但我獲得了第二次機會。」
 
 她的故事被拍成一部新的紀錄片 《獨一無二的蘇珊·波伊爾》（There's Only One Susan Boyle） ，於蘇格蘭除夕夜（Hogmanay）在BBC電視一台蘇格蘭版本（BBC One Scotland）播出。
@@ -851,8 +843,6 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 該演員稱，他於2022年和2023年與Take 2 Productions簽署的合同，將他指定為「主要」表演者，同時也使用了「本地居民」這一稱謂。
 
 理查森表示，他參與了「與身體表演相關的程序、動作捕捉準備工作」以及其他掃描和錄製工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b34%2Flive%2Fdee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg.webp&q=75"></div><p align="center"><em>2025年8月25日，在中國東部江蘇省南京市，某公寓大樓上可見「恆大集團」的標誌。</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
 

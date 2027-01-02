@@ -1,3 +1,147 @@
+### 网传警员遭民众包围视频 警驳斥交通事故现场
+
+*2027-01-02 08:43｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75"></div>
+
+（北海2日讯）警方否认社交媒体流传一段警员在路旁遭民众包围的视频，并澄清有关画面实际上涉及一宗交通事故，现场情况已受到控制。
+
+威北警区主任安努亚助理总监指出，警方于昨日下午2时30分发现有关视频在社交媒体流传，惟视频所拍摄的情况并非警员遭民众包围，而是涉及一名轿车司机的交通事故。
+
+他说，事故发生在从峇眼亚占收费站（Tol Bagan Ajam）方向，经Paku Lima岔路驶往北海的路段。
+
+他今日发文告指出，事发时，在场警员已采取行动控制局势及缓和现场情况，以避免发生任何扰乱公共秩序的事件。
+
+“现场情况已获得妥善控制，并没有发生任何不愉快事件。”
+
+他说，有关交通事故已援引1959年陆路交通规则第10条文（LN 166/59）调查。
+
+安努亚也促请民众勿轻信、传播或揣测未经证实的消息，以免引起公众不安，影响社会安宁。
+
+標籤：威北警区主任、交通事故
+
+
+---
+### 优先劝导无牌违规商家 MBSA助业者合规经营
+
+*2027-01-02 08:27｜Adam Azman*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/7a1d62cc8f853a44091c243248fb3ff7.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/294a06d73609cffa645e39a8eb05853f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/7b505ecac93e542230934b9cf07ddcc1.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南2日讯）莎阿南市政厅（MBSA）处理违规商家，尤其是无照营业者时，优先采取教育及劝导方式，协助业者遵守条例，而非立即采取关闭营业场所等执法行动。
+
+莎阿南市政厅规划组主任阿妮扎指出，市政厅希望通过主动接触及协助商家申请营业执照，提高业者的守法意识，让他们能够合法经营。
+
+她说，在莎阿南部分地区逾200间商业单位中，约20%未持有合法营业执照。
+
+“市政厅官员已主动走访商家，携带营业执照申请表格，并现场协助业者提交申请，以简化申请程序，鼓励他们合法营业。”
+
+她日前在莎阿南市政厅会展中心举行的雪兰莪地方政府大会上，接受《雪兰莪媒体》访问时，如是指出。
+
+不过，阿妮扎强调，对于可能影响公共卫生及安全的违规行为，市政厅仍会采取执法行动，包括商家未安装隔油器，以及任由排水沟堵塞等问题。
+
+她表示，单靠开出罚单并不能彻底解决问题，市政厅仍需持续与商家沟通，并获得业者积极配合，才能确保各方遵守相关条例。
+
+她说，市政厅希望商家了解自身责任及遵守条例的重要性，同时确保商业活动能够有序及持续进行。
+
+標籤：MBSA、违规商家
+
+
+---
+### 阿米鲁丁推动河流复育见成效 改善雪州60%河流水质
+
+*2027-01-02 08:00｜Nadiah Zamlus*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/7d890f5398c1f535ec839427278a36ca.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/08/ac086695cd5e0153097117ed3a06dab4.jpg?w=800&ssl=1&quality=60"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/841beb8cc1cd1d94fd469f282a668845.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/03/9cebb0bacc9cde6d93ff4f8d34c022f9.jpg?w=800&ssl=1&quality=75"></div>
+
+雪兰莪州务大臣拿督斯里阿米鲁丁领导的州政府积极推动河流复育工作，除了加强滤水厂体系，更着重改善河流水质及保护水源，确保原水供应获得 洁净河流 的支持。
+
+有关努力已取得一定成效，雪州有60%的河流水质获得改善，从第4级提升至第3级。
+
+其中，第4级河流水质属于低品质，主要适用于灌溉用途；第3级则可用于休闲活动及其他用途。
+
+截至去年，雪州共有16条河流展开复育工作，包括贡河（Sungai Gong）、森峇河（Sungai Sembah）、白沙罗河（Sungai Damansara）、冷岳河（Sungai Langat）及士毛月河（Sungai Semenyih）等。
+
+万挠的贡河便是其中一项复育案例。雪州水务管理局（LUAS）于2021年在当地推行一项全长5.6公里的生物修复试点计划，以改善河流水质。
+
+阿米鲁丁领导的州政府，也积极解决 老旧水管 网络所带来的挑战，通过持续更换老旧水管，减少水管破裂及漏水情况，避免处理后的净水在输送至用户之前流失。
+
+在阿米鲁丁的领导下，雪州自2016年起推行旧水管更换计划，初期目标为每年更换最多150公里水管，并于2024年进一步将年度更换目标提高至300公里，展现州政府持续提升水供基础设施的决心。
+
+截至2025年8月，雪州已完成更换980.18公里水管，至2026年8月，累计更换长度进一步增至1231.01公里，反映阿米鲁丁领导的州政府持续推动水供基础设施更新工作。
+
+为加快更换进度，雪州政府也为这项计划拨出5亿5900万令吉，以降低水供中断风险，并减少无效益水（NRW）比率。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/3c183480e457347c6bfb2a502e444c69.jpg?w=800&ssl=1&quality=75"></div>
+
+在阿米鲁丁领导的雪州政府推动下， 雪州达鲁益山免费水计划 （SADE）也持续为低收入群体提供援助，符合资格的家庭每月可享有20立方公尺免费水供，以减轻家庭水费负担。
+
+这项援助于2019年重新包装推出，初期开放予家庭月收入不超过4000令吉的群体申请，并于2022年进一步放宽资格，将家庭月收入上限提高至5000令吉。
+
+为确保低收入家庭持续受惠，雪州政府随后将计划延长5年，从2025年1月1日起至2029年12月31日止。
+
+根据雪州议会记录，截至2025年5月31日，当局共接获36万9917份申请，其中截至同年4月30日，已有33万1193份申请获批。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/07dfd0de209d7a8f5a5c92e9802b8b47.webp?w=800&ssl=1&quality=75"></div>
+
+此外，廉价组屋平均每月也有5万7403名使用总水表的用户受惠于这项计划。
+
+阿米鲁丁领导的州政府不仅着重提升水务基础设施，也通过免费水供援助，确保低收入家庭能够共享水务发展成果，进一步减轻人民的日常生活开销。
+
+去年，雪州政府再度调整计划申请资格，将家庭月收入上限进一步提高至6000令吉，让更多家庭符合受惠条件，同时开放民众通过“我的雪兰莪综合应用系统”（AKSES）网站提出申请。
+
+这项调整旨在扩大援助覆盖范围，并通过针对性援助机制，确保资源更有效地分配予有需要的群体。
+
+標籤：河流、雪州、阿米鲁丁、水管
+
+
+---
+### 巴生港口去年吞吐量创新高 交长：破1600万标准箱大关
+
+*2027-01-02 07:48｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/08/29a63988486d26c4a2133193541b38e7.jpg?w=800&ssl=1&quality=75"></div>
+
+（布城2日讯）交通部长陆兆福指出，巴生港口2026年集装箱吞吐量创下历史新高，达到1608万标准箱（TEU），首次突破1600万标准箱。
+
+他在文告中说，这项成绩比2025年的1514万标准箱增长6.2%。
+
+“考虑到当前地缘政治的不确定性、全球贸易格局的变迁，以及国际供应链的持续调整，这项成绩尤为令人鼓舞。
+
+“这凸显马来西亚海事与物流领域的韧性，也反映国际航运公司及港口用户持续对巴生港口保持信心。”
+
+他说，西港的集装箱吞吐量为1165万标准箱，比2025年的1133万标准箱增长2.8%；北港则从前一年的380万标准箱，增加16.3%至443万标准箱。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/19724e8901dd1190040c6aa1fc88487f.jpg?w=800&ssl=1&quality=75"></div>
+
+在货物组成方面，他说，转运业务占巴生港口集装箱总吞吐量的55.6%，进口及出口业务分别占22.4%及22%。
+
+他说，集装箱吞吐量持续增长，凸显扩大港口处理能力的必要性，以确保基础设施限制不会阻碍马来西亚经济增长。
+
+“西港第二期扩建计划将在满足巴生港口中期处理能力需求及加强区域竞争力方面发挥关键作用。”
+
+陆兆福也祝贺巴生港务局、西港及北港，并赞扬海事及物流业界，尤其是数以千计的港口作业人员，为确保贸易活动顺利进行作出贡献。
+
+谈及长期扩建计划时，他说，政府在加厘岛兴建第三座港口码头的筹备工作已进入最后阶段，目前正敲定港口私营化模式。
+
+“交通部也将优先提升营运效率、推动数码化及自动化，并加强铁路连接，同时采用节能设备及推动更环保的港口作业。”
+
+他强调，这些措施旨在巩固马来西亚作为全球航运公司及物流投资首选目的地的地位，同时让本地企业及出口商能够高效且具竞争力地将货物运往国际市场。
+
+標籤：交通部、陆兆福、巴生港口、吞吐量
+
+
+---
 ### 雪州新生儿基金发放1500令吉 2009年出生会员分阶申请
 
 *2027-01-02 07:40｜雪兰莪媒体团队*
@@ -588,60 +732,6 @@ MAHB今天发布通告，敦促乘客在前往机场之前，先向航空公司�
 
 
 ---
-### 阿米鲁丁推动RS-1及RS-2 雪州发展告别仓促规划
-
-*2027-01-02 03:58｜Nadiah Zamlus*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/8fa118b4be74adcaeaf6d71320bfdf3f.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/36841c60a252deb3fa07c91ca3a5a8c8.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/07/84a145c626cd6b5dcf83af91eb5eaa44.jpg?w=800&ssl=1&quality=75"></div>
-
-随着 第一雪兰莪计划（ RS-1）及第二雪兰莪计划（RS-2）的推行，雪州各领域的发展逐步走向系统化，涵盖人民生活各个层面的规划也更加明确及全面。
-
-这两项为期5年的发展蓝图，在制定过程中经过各方讨论、深入研究及评估，确保短期与长期发展影响均纳入考量，让发展成果惠及更广泛的群体。
-
-雪州政府不再仓促推出未经充分研究的计划，也避免以临时方式制定政策，以免为未来接任的领导层及人民带来潜在风险。
-
-雪州作为马来西亚重要的经济支柱，其发展表现与国家息息相关，无论经济或社会领域，州内的发展变化都可能对国家带来直接且深远的影响。
-
-此外，雪州的发展蓝图并非由雪州大臣办公室单方面制定，而是广邀各方参与，尤其是相关领域的专家，并在将任何构想纳入发展计划前，通过研讨会及交流会深入探讨和评估有关建议。
-
-雪州大臣拿督斯里阿米鲁丁认为，这项做法可视为大马五年发展计划的替代方案，惟规划范围仅限于州级层面。
-
-“如果马来西亚有第12大马计划（RMK12），我们就有第一雪州计划（RS-1）。我们不能单纯依赖中央政府，而是必须拥有其他替代方案。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/7947a03c7e7eac9129c072f5a3256b57.jpg?w=800&ssl=1&quality=75"></div>
-
-RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目数量及相关预测，同时设下各项目标，包括发展成果及项目进展指标。
-
-阿米鲁丁于2021年7月27日提呈RS-1时，着重于平衡经济增长与提升人民生活素质，并设定14项宏观指标。
-
-其中，雪州国内生产总值（GDP）年增长率目标为6.5%至7%，每年吸引投资额则高达350亿令吉。
-
-在改善人民生活方面，RS-1也放眼让380万人受惠，确保经济发展成果能惠及更多人民。
-
-阿米鲁丁指出，RS-1不仅放眼在2025年前为国家国内生产总值贡献30%，更重要的是在推动经济增长的同时，兼顾人民生活素质的提升。
-
-“这项计划将通过为雪州各地居民提供所需的发展设施，尤其是城市化进程迅速的地区，进一步缩小现有的发展差距。”
-
-通过RS-1，雪州的发展版图不再局限于主要城市，更进一步延伸至较偏远的县区，包括 沙白安南发展区 （SABDA）及 雪州南部综合发展区 （IDRISS），推动各地区均衡发展。
-
-至于RS-2，则以公平正义为政策制定的核心理念，强调财富公平分配，确保不同阶层及地区的家庭都能共享发展成果。
-
-这项发展蓝图旨在通过均衡的县区发展带动经济增长，同时打造更宜居、关怀人民的生活环境，并提升州政府的公共服务效率。
-
-于2026年8月提呈的RS-2，是延续雪州长期发展方向的重要蓝图，放眼2030年实现更均衡、包容且具韧性的经济与社会发展。
-
-该计划共设下6大核心使命、25项优先发展领域及98项倡议，作为推动州内未来发展的主要方向。
-
-配合人文经济理念，RS-2也将提升人民生活素质列为重要衡量标准，确保人民享有合理且有尊严的生活，同时让各阶层更公平地共享发展机遇与成果。
-
-標籤：雪州、阿米鲁丁、RS-1、RS-2、SABDA、IDRISS
-
-
----
 ### 大使馆：海湾地区安全局势升温 在卡塔尔大马公民受促保持警惕
 
 *2027-01-02 03:48｜马新社*
@@ -768,11 +858,11 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 *2027-01-02 02:00｜刘淑美*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F7d2bee38f0f93f08b33182164cba8dd6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/7d2bee38f0f93f08b33182164cba8dd6.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F3760f4e976e06e36c498638247343454.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fce953b52bd6843bb6c0155248b8c43d4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ce953b52bd6843bb6c0155248b8c43d4.jpg?w=800&ssl=1&quality=75"></div>
 
 （仁嘉隆2日讯）一笔一画勾勒祥羊，一点一墨寄托新春祝福！百名来自不同年龄层的艺友齐聚佛光山东禅寺，以画笔描绘生肖羊，在挥毫创作中迎接2027丁未羊年，展现对绘画艺术的热忱，也为传统中华文化注入新活力。
 
@@ -780,7 +870,7 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 参与者年龄层广泛，最年长者为76岁的郑素明，最年轻者则是年仅12岁的谢芷欣，年龄相差64岁，展现艺术不分年龄，也体现不同世代透过艺术交流，共同传承中华文化的精神。参与者大部分来自墨典文化中心的学员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fba6dc0bd49562b2c82c4264547299c1b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ba6dc0bd49562b2c82c4264547299c1b.jpg?w=800&ssl=1&quality=75"></div>
 
 来自巴生的郑素明接受媒体访问时坦言，自己是在退休后，约60多岁才开始接触绘画，后来因兴趣加入墨典文化中心，进而学习水墨画，至今已有约7至8年。
 
@@ -788,13 +878,13 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 “为了参与这次活动，我们也提早开始练习，希望能够呈现出最好的作品。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fb84fd256ac6afd96c991d0ada9ab6d57.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/b84fd256ac6afd96c991d0ada9ab6d57.jpg?w=800&ssl=1&quality=75"></div>
 
 年仅12岁的谢芷欣已有3年书法经验，适逢自己也是生肖属羊的“羊宝宝”，她认为能够与大家一起参与如此大型的巨幅长卷创作，是一次难得且有趣的体验。她今天主要负责以楷书书写。
 
 “我希望未来有机会参与更多这类活动，父母也非常支持我参加这次活动。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fccf1e23e3f1424ccce405a5282cbdba2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/ccf1e23e3f1424ccce405a5282cbdba2.jpg?w=800&ssl=1&quality=75"></div>
 
 32岁的叶宝雁已有多年书法学习经验，当天负责书写“羊名天下”中的香港影帝周润发名字部分。
 
@@ -804,7 +894,7 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 “如今越来越少人接触这类传统文化活动，因此能够每年举办这样的活动并不容易。我很开心能在农历新年前夕与大家一起创作，感受浓浓的新年气氛。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Faf43b71b3bf712fcb001a2838c5f14a4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/af43b71b3bf712fcb001a2838c5f14a4.jpg?w=800&ssl=1&quality=75"></div>
 
 另一方面，49岁的张佩君分享，自己过去几年主要负责书写一个大字，今年则进一步挑战绘画生肖羊及象征丰收的葡萄，逐步从书法跨足绘画。
 
@@ -816,69 +906,57 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 
 ---
-### 美以袭击伊朗多名高官住宅 伊朗发射导弹猛烈反击美以
+### 阿米鲁丁推动RS-1及RS-2 雪州发展告别仓促规划
 
-*2027-01-02 01:56｜马新社-新华社*
+*2027-01-02 03:58｜Nadiah Zamlus*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fa9afc5a94312e6a4aa136e37817001fe.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/8fa118b4be74adcaeaf6d71320bfdf3f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Ffad9e06508e8fe241fbf3769eccf2f47.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/36841c60a252deb3fa07c91ca3a5a8c8.jpg?w=800&ssl=1&quality=75"></div>
 
-（华盛顿1日讯）美国《纽约时报》援引两名伊朗官员和一名革命卫队成员消息报道称，美以对伊朗袭击目标包括第一副总统穆罕默德礼萨阿雷夫、议长卡利巴夫以及司法总监和内政部长等高官的住宅。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/07/84a145c626cd6b5dcf83af91eb5eaa44.jpg?w=800&ssl=1&quality=75"></div>
 
-根据报道，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭袭。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。
+随着 第一雪兰莪计划（ RS-1）及第二雪兰莪计划（RS-2）的推行，雪州各领域的发展逐步走向系统化，涵盖人民生活各个层面的规划也更加明确及全面。
 
-美国国防部长赫格塞思1日说，根据美国总统特朗普的命令，美军对伊朗伊斯兰革命卫队实施精确导弹、空中及无人机打击。
+这两项为期5年的发展蓝图，在制定过程中经过各方讨论、深入研究及评估，确保短期与长期发展影响均纳入考量，让发展成果惠及更广泛的群体。
 
-赫格塞思援引所谓“情报”指责伊朗从事“恐怖活动”，包括刺杀阴谋、在美国城市使用化学武器、袭击霍尔木兹海峡、重新推进核计划，以及协调恐怖袭击以杀害美国人。
+雪州政府不再仓促推出未经充分研究的计划，也避免以临时方式制定政策，以免为未来接任的领导层及人民带来潜在风险。
 
-美国总统特朗普1日在社交媒体发文说，美国对伊朗发动了导弹、无人机等袭击。他威胁称，伊朗如果报复，其能源设施和基础设施将被摧毁。
+雪州作为马来西亚重要的经济支柱，其发展表现与国家息息相关，无论经济或社会领域，州内的发展变化都可能对国家带来直接且深远的影响。
 
-特朗普在文中说，伊朗近几个月来策划了对包括他在内的美国官员、国会议员和美军人员的“致命阴谋与暗杀行动”。
+此外，雪州的发展蓝图并非由雪州大臣办公室单方面制定，而是广邀各方参与，尤其是相关领域的专家，并在将任何构想纳入发展计划前，通过研讨会及交流会深入探讨和评估有关建议。
 
-特朗普还声称，伊朗加速研发化学武器，试图在霍尔木兹海峡布雷并封锁该海峡，企图制造全球石油与能源短缺，以及重新寻求发展核武器和研发导弹和攻击型无人机等。
+雪州大臣拿督斯里阿米鲁丁认为，这项做法可视为大马五年发展计划的替代方案，惟规划范围仅限于州级层面。
 
-特朗普强调伊朗“绝不能拥有核武器”，如果伊朗以任何方式攻击该地区的能源设施，那么伊朗自身的能源设施，乃至其基础设施和经济的其他组成部分都将被摧毁”。
+“如果马来西亚有第12大马计划（RMK12），我们就有第一雪州计划（RS-1）。我们不能单纯依赖中央政府，而是必须拥有其他替代方案。”
 
-据以色列国防军2日凌晨公布的信息，自以美联合对伊朗发动新一轮打击以来，伊朗已向以色列发射约30枚弹道导弹，目前尚未有人员伤亡报告。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/7947a03c7e7eac9129c072f5a3256b57.jpg?w=800&ssl=1&quality=75"></div>
 
-另一方面，伊朗伊斯兰共和国广播电视台2日报道，伊朗伊斯兰革命卫队已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。
+RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目数量及相关预测，同时设下各项目标，包括发展成果及项目进展指标。
 
-该队声明指出，美国和以色列再次对伊朗发动大规模军事袭击，但未能实现其预定目标，而革命卫队正使用导弹和无人机，对美以目标实施猛烈打击。
+阿米鲁丁于2021年7月27日提呈RS-1时，着重于平衡经济增长与提升人民生活素质，并设定14项宏观指标。
 
-声明强调，敌人自行决定了这场战争的开始，但战争何时结束、以何种方式结束，将由伊朗决定。
+其中，雪州国内生产总值（GDP）年增长率目标为6.5%至7%，每年吸引投资额则高达350亿令吉。
 
-標籤：美国、伊朗、以色列
+在改善人民生活方面，RS-1也放眼让380万人受惠，确保经济发展成果能惠及更多人民。
 
+阿米鲁丁指出，RS-1不仅放眼在2025年前为国家国内生产总值贡献30%，更重要的是在推动经济增长的同时，兼顾人民生活素质的提升。
 
----
-### 云顶返亚罗士打旅游巴士意外 警:疑煞车故障失控翻覆
+“这项计划将通过为雪州各地居民提供所需的发展设施，尤其是城市化进程迅速的地区，进一步缩小现有的发展差距。”
 
-*2027-01-02 01:35｜雪兰莪媒体团队*
+通过RS-1，雪州的发展版图不再局限于主要城市，更进一步延伸至较偏远的县区，包括 沙白安南发展区 （SABDA）及 雪州南部综合发展区 （IDRISS），推动各地区均衡发展。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/874787ea26098f72a873b5bbd4c804a3.jpg?w=800&ssl=1&quality=75"></div>
+至于RS-2，则以公平正义为政策制定的核心理念，强调财富公平分配，确保不同阶层及地区的家庭都能共享发展成果。
 
-（莎阿南2日讯）一辆载有26名游客的旅游巴士，昨日在峇冬加里通往云顶高原的路段，疑煞车系统出现故障而失控冲出道路，酿成1死24伤惨剧。
+这项发展蓝图旨在通过均衡的县区发展带动经济增长，同时打造更宜居、关怀人民的生活环境，并提升州政府的公共服务效率。
 
-这起事故于上午约11时发生，事发时巴士正从云顶高原驶往吉打，由一名40余岁的男子驾驶。
+于2026年8月提呈的RS-2，是延续雪州长期发展方向的重要蓝图，放眼2030年实现更均衡、包容且具韧性的经济与社会发展。
 
-乌鲁雪兰莪警区主任马尼马兰警监发文告指出，初步调查显示，巴士在驶经一个右弯路段时突然失控，冲向道路左侧。
+该计划共设下6大核心使命、25项优先发展领域及98项倡议，作为推动州内未来发展的主要方向。
 
-他说，一名乘客当场证实死亡，遗体随后被送往新古毛医院法医部解剖。
+配合人文经济理念，RS-2也将提升人民生活素质列为重要衡量标准，确保人民享有合理且有尊严的生活，同时让各阶层更公平地共享发展机遇与成果。
 
-“另有19名乘客因受伤被送往医院治疗，其余5名受轻伤的乘客则在现场接受治疗。”
-
-他指出，另一名乘客及巴士司机则没有受伤。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/8fb8031ca09b8add78e2eb111e9c3c75.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Masalah brek dipercayai punca nahas bas di Genting Highlands</em></p>
-
-根据《每日新闻》报道，警方目前援引1987年陆路交通法令第41（1）条文调查此案。
-
-较早前，媒体报道指出，一名女乘客在事故中被抛出巴士外，不幸丧命，另有3名乘客受困在车内。
-
-在昨早11时06分接获紧急投报后，立即派出9名消拯员赶往现场，并在云顶消拯局支援下展开救援行动。
-
-標籤：乌鲁雪兰莪警区主任、云顶、旅游巴士、失控翻覆
+標籤：雪州、阿米鲁丁、RS-1、RS-2、SABDA、IDRISS
 
 
 ---
@@ -1096,7 +1174,7 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 雪州地方政府改革建议必须经过全面审视，尤其需要考量地方政府的工作负担及人力资源能力，确保公共服务能够更有效地落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=800&ssl=1&quality=75"></div>
 
 （雪邦2日讯）雪兰莪州地方政府改革建议必须经过全面审视，尤其需要考量地方政府的工作负担及人力资源能力，确保公共服务能够更有效地落实。
 
@@ -1110,7 +1188,7 @@ RS-1及RS-2均制定了明确的发展框架，列明预计开销、发展项目
 
 她日前在雪邦市议会举行的记者会上，这么表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F4118e2f3a532134b4f0312134727c4e5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/4118e2f3a532134b4f0312134727c4e5.jpg?w=800&ssl=1&quality=75"></div>
 
 阿妮指出，随着发展迅速及人口增加，地方政府面对的管理工作日益繁重，除了服务需求增加，涉及地方问题的投诉也持续上升，但现有编制人数却没有相应增加。
 
@@ -1268,15 +1346,15 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 12:00｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F90c9cfcffe9f8207a45d77945a54c4f6.webp&q=40"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/90c9cfcffe9f8207a45d77945a54c4f6.webp?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fc1e0c0b4d8c9b841cf6b5090e3622787.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/c1e0c0b4d8c9b841cf6b5090e3622787.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）尽管季候风期间天气不稳定，降雨及水灾风险增加，雪州多家旅游住宿业者表示，相关因素目前未对住宿需求造成明显影响，预订情况依然理想，部分住宿单位的订单更已排至明年初。
 
 包括度假木屋、度假村及民宿在内的各类住宿设施，尤其在周末、公共假期及学校假期期间，持续获得游客青睐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0590c31190d67d9838af34157548967f.webp&q=35"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0590c31190d67d9838af34157548967f.webp?w=800&ssl=1&quality=55"></div>
 
 位于龙邦的The Nahara度假屋助理经理艾娜艾兹丽娜指出，迄今为止，天气因素并未对度假村的住宿需求造成显著影响。
 
@@ -1294,7 +1372,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 她说，每间住宿单位每晚征收5令吉的永续费，也会在顾客预订时事先告知，目前游客普遍能够接受。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa814eb9af40cd867493d907125f689e0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a814eb9af40cd867493d907125f689e0.webp?w=800&ssl=1&quality=75"></div>
 
 另一方面，位于沙白安南的Laman Bendang民宿业主莫哈末舒益指出，尽管天气变化不定，民宿周末预订依然畅旺，顾客通常会提前5至6个月预订。
 
@@ -1308,7 +1386,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 他说，只有一至两间住宿单位的小型民宿业者，在财务能力及收入方面与大型度假村或拥有更多住宿单位的经营者存在差异，不应一律采用相同收费标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F011b5fc38285f5a4327dac654c669406.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/011b5fc38285f5a4327dac654c669406.jpg?w=800&ssl=1&quality=75"></div>
 
 此外，位于丹绒士拔甘榜拉当峇都（Kampung Ladang Batu）的Tapakku民宿经理诺丽莎指出，该民宿截至今年12月31日的住宿单位已经全部订满，主要受惠于年终、学校假期及公共假期带动的需求。
 
@@ -1328,7 +1406,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 11:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F95a94e7a408dc7bc966e1e76c1feb45f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/95a94e7a408dc7bc966e1e76c1feb45f.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南1日讯）警方配合2027年新年庆祝活动展开取缔酒驾行动，在巴生一带逮捕4名涉嫌酒后驾驶的男女，当中包括3男1女，年龄介于26岁至50岁。
 
@@ -1348,11 +1426,11 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 *2027-01-01 11:33｜Hafiz Othman*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa83c0632423e904b47cb853631ac0ce1.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a83c0632423e904b47cb853631ac0ce1.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F78c54cffae2c9dbe1f0be753184111fd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/78c54cffae2c9dbe1f0be753184111fd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc10b226f78f740de08562dc98b0dfc54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c10b226f78f740de08562dc98b0dfc54.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年，雪州各地举办了许多活动，从官方仪式、社区计划，到文化庆典及日常生活中的点滴，每一场活动都承载着不同意义。
 
@@ -1374,7 +1452,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F9ed58765271ce03290fd6941fd8cbdc4.jpg&q=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Fc5f69aeb1667f053eadbd00c3ab10a5b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/c5f69aeb1667f053eadbd00c3ab10a5b.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2Ff5df71361de5af7ed43e1a4437b9ef44.jpg&q=75"></div>
 
@@ -1386,7 +1464,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 他说，整幅长卷共设有24个创作主题，由24个小组分别负责，各组艺友通过不同构思与艺术表现手法，为生肖羊赋予丰富的文化意境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F9dcd90cee15412f56caa66c802ed7957.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/9dcd90cee15412f56caa66c802ed7957.jpg?w=800&ssl=1&quality=75"></div>
 
 他指出，各主题也涵盖我国著名地标、象征物及动物等元素，其中“羊名天下”是长卷中别具人文意义的创作专题。
 
@@ -1400,7 +1478,7 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 
 他表示，这幅长达2027尺的巨幅羊年长卷，不仅是大型集体艺术创作，也象征百位艺友通过笔墨凝聚情谊，并以艺术传承中华文化的共同心愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F105fa212156ca35fc793ff001da751db.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/105fa212156ca35fc793ff001da751db.jpg?w=800&ssl=1&quality=75"></div>
 
 24主题各展创意 祥羊融入山水花果与人文景致
 
@@ -1415,56 +1493,6 @@ JPS将根据各地区的优先程度，决定需要采取行动的地点；地�
 在传统文化与艺术表现方面，作品也融入印章、书法及建筑装饰艺术，包括“羊瑞六时”以印章艺术呼应活动主题；”羊眉吐气”以红纸创作展现新春喜庆；”羊字千秋”则将不同形态与书体的“羊”字融入金色瓦当纹饰，结合汉字艺术与传统建筑装饰元素，探索文字与图案的文化美感。
 
 標籤：佛光山东禅寺、仁嘉隆、羊年
-
-
----
-### 巴生蒲种商家违反价格及磅秤法 执法人员开5张罚单
-
-*2027-01-01 09:27｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2027/01/a7ddd2c09c926f49947e4002139fe664.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南1日讯）雪兰莪州国内贸易及生活成本部（内贸部）执法人员昨日在巴生及蒲种一带检查商铺的标价及秤后，针对商家违反价格管制及磅秤相关法令的行为，开出5张罚单。
-
-雪州内贸部发文告指出，执法人员是根据民众通过该部门投诉系统提交的举报，展开上述检查行动。
-
-当局表示，相关罚单分别援引2011年价格管制及反暴利法令及1972年磅秤及衡量法令 开出。
-
-除了检查商家是否遵守价格规定及使用符合标准的秤具，执法人员也检查销售汽车引擎油的商店，确保相关产品具备SIRIM认证及标签标识。
-
-这项检查是依据2024年贸易说明（汽车引擎油认证及标记）条例展开。
-
-雪州内贸部指出，执法行动旨在确保商家遵守相关法律规定，同时保护消费者免受违规商业行为侵害。
-
-標籤：内贸部、磅秤、巴生、蒲种
-
-
----
-### 安邦工地发现3个黑斑蚊滋生容器 市议会开出3张罚单
-
-*2027-01-01 08:47｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2027%2F01%2F6b096131f49941002f58075d3db0ff2b.jpg&q=75"></div>
-
-（莎阿南1日讯）安邦再也市议会（MPAJ）前天在安邦班登美华花园一处建筑工地展开检查时，发现3个容器有黑斑蚊滋生迹象，随后开出3张罚单。
-
-安邦再也市议会发文告指出，这项行动由市议会城市服务及卫生组展开，旨在确保当地环境卫生、公共卫生安全，以及建筑发展项目符合技术规定。
-
-当局指出，市议会援引1976年地方政府法令（第171号法令）第74条文，针对发现黑斑蚊滋生容器的情况开出罚单。
-
-检查工作也包括展开“搜寻与消灭”（Search and Destroy，S&D）行动，清除黑斑蚊滋生地点，并监督环境污染情况。
-
-市议会通过脸书发文指出，检查期间并未发现狗只活动、环境污染或污水排入公共排水沟的情况。
-
-当局也向发展商提供有关预防骨痛热症的健康教育与劝告，并指示对方定期展开清洁及骨痛热症防控工作。
-
-此外，市议会也检查工地的回收设施、卫生告示牌及排水系统，确保工地管理不会对周边环境造成负面影响。
-
-另一方面，根据雪兰莪州卫生局（JKNS）报告，截至2026年第48个流行病学周（12月5日），雪州累计通报3万7414宗骨痛热症病例，较去年同期的2万1550宗增加73.6%。
-
-安邦再也市议会表示，未来将继续加强建筑工地监督，确保业者遵守环境卫生、公共卫生及环境永续管理规定。
-
-標籤：MPAJ、黑斑蚊、孑孓
 
 
 ---

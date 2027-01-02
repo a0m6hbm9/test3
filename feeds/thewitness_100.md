@@ -152,7 +152,7 @@
 
 謝忠存亦被控一項「協助及教唆他人違反逗留條件」罪，指控他在同日同地協助及教唆陈永顺、许文鹏、陈加湖、陈德根、黄振强、温双进、ADDAUE Andrea Bananao、CACHO Hanilyn Calicdan 及徐佐浩違反對他們的訪港有效逗留條件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0368_01_content_02-copy.jpg&q=60"></div><p align="center"><em>飛鵝山奪命工傷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0368_01_content_02-copy.jpg&q=65"></div><p align="center"><em>飛鵝山奪命工傷</em></p>
 
 <h5><strong>5 雙程證男被控做黑工</strong></h5>
 
@@ -344,7 +344,7 @@
 
 飛鵝山道芙蓉泌村周一（28 日）發生奪命工傷，一幅約八米高的山坡倒塌，活埋一名 50 歲福建懷疑黑工。連日共 17 人被捕，包括公司董事涉嫌誤殺，及多名懷疑黑工。其中 5 名福建持雙程證男子被控違反逗留條件，案件周四（31 日）在觀塘裁判法院首提堂。 控方申請押後 8周，指案件複雜，並有機會加控其他控罪，另反對被告保釋。辯方反對押後過長時間，指被告已準備好認罪，若押後兩個月，還押時間恐超出刑期，對被告不公。署理主任裁判官李志豪最後批准案件押後 6 周，明年 2 月 12 日再訊，並拒絕被告保釋，須還押候訊。 相關報道： 飛鵝山奪命工傷｜地主公司董事王丁本與兩男被控僱用黑工 還押明年2.25再訊
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0368_01_content_02-copy.jpg&q=60"></div><p align="center"><em>飛鵝山奪命工傷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0368_01_content_02-copy.jpg&q=65"></div><p align="center"><em>飛鵝山奪命工傷</em></p>
 
 <h5><strong>控方申押後 8 周　辯方憂被告「坐凸」</strong></h5>
 

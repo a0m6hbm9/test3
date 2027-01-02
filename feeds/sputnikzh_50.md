@@ -48,7 +48,7 @@ GBU-43/B大型空爆炸弹是美国武器库中最大的非核炸弹。有分析
 
 美国和以色列于1月2日凌晨开始打击伊朗多座城市。德黑兰在遭到打击后表示，已开始打击美国在本地区的空军基地。伊朗国家广播电视台还表示，伊朗已展开对以色列的新一轮导弹攻击。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:167:1201:647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A167%3A1201%3A647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：美国民主党、弹劾、特朗普
 
@@ -116,7 +116,7 @@ Axios网站还报道称，以色列据称曾试图暗杀哈梅内伊。路透社
 
 伊朗军方则表示已发起反击，目标包括美国在本地区的军事设施。伊朗伊斯兰革命卫队称，报复性行动"取得了无可置疑的胜利"。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103156/78/1031567808_0:167:1201:647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103156%2F78%2F1031567808_0%3A167%3A1201%3A647_1920x0_80_0_0_860b7b8703938f0e7d3f84d0635c380a.jpg&q=75"></div><p align="center"><em>五角大楼：针对伊朗的大规模行动仍在继续 - 俄罗斯卫星通讯社, 1920, 02.01.2027</em></p>
 
 標籤：新闻发布会、军事行动
 

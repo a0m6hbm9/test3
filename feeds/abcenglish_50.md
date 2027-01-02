@@ -1,3 +1,13 @@
+### Iran's Supreme Leader targeted in fresh attacks, US President says
+
+*2027-01-02 08:22*
+
+US President Donald Trump says the Supreme Leader of Iran and the head of the Islamic Revolutionary Guards Corps were the targets of early morning strikes, saying he would know within "24 or 48 hours" if they had been killed.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
 ### Cummins fronts sandpaper forum as CEO says saga has taken a toll on players
 
 *2027-01-02 07:16*
@@ -12,7 +22,7 @@ Cricket Australia boss Todd Greenberg has conceded the renewed ball-tampering fu
 
 *2027-01-02 06:28｜Laura Tingle*
 
-The global scepticism about what now drives Donald Trump's international actions — and therefore his renewed attack on Iran — is now profound.
+The global scepticism about what is driving Donald Trump's international actions — and therefore his renewed attack on Iran — is now profound.
 
 標籤：War、World Politics
 
@@ -58,7 +68,7 @@ A man who was allegedly punched in the head in the early hours of New Year's Day
 
 
 ---
-### Police video shows dramatic arrest after woman killed in random roadside attack
+### Community in shock, arrest video released after woman killed in random attack
 
 *2027-01-02 04:07｜Andrew Chounding, Kirsty Lichtenstein, and Georgia Loney*
 
@@ -142,13 +152,13 @@ Western Australian Adriana Della Franca has competed in horseback archery around
 
 *2027-01-02 00:03｜Tabarak Al Jrood*
 
-The city swelters through its hottest day of summer so far after December wasted little time reminding Western Australians just how intense summer can be — with our readers' photographs telling the story.
+The city swelters through its hottest day of summer so far after December wasted little time reminding Western Australians just how intense the season can be — with our readers' photographs telling the story.
 
 標籤：Weather、Photography
 
 
 ---
-### Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation
+### Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'
 
 *2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, and Lucia Stein*
 
@@ -235,13 +245,3 @@ Cape York in Far North Queensland is flanked by two tropical systems that could 
 The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.
 
 標籤：Orchestral Music、Music、Music Education
-
-
----
-### Rainstorm postpones California's Rose Bowl game
-
-*2027-01-01 21:23*
-
-One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.
-
-標籤：American Football、Sport

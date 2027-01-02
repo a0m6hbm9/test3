@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2027-01-02T07:26:36.277000+00:00</updated>
+  <updated>2027-01-02T08:16:23.024000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,56 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/29ya0tx0zb9mk</id>
+    <title>如果你有 Gmail 账号，建议看看这篇。</title>
+    <updated>2027-01-02T08:16:23.024000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>谷歌的AI会扫描你的邮件内容（包括附件），用于提供智能回复、邮件摘要、分类、写作建议等功能。银行对账单、税务文件、医疗相关邮件等，只要还在收件箱里，就可能被系统处理。这些功能在很多地区默认开启（欧盟、英国、日本、瑞士等地区默认关闭），且相关设置分散在多个位置。已有用户就此提起集体诉讼（Thele v. Google），目前案件仍在进行中，尚未结案或达成和解。
+</p>
+<p>谷歌官方表示，这些处理主要用于提供个性化功能，不会用你的 Gmail 内容来训练 Gemini 等生成式 AI 模型。但如果你不希望邮件被用于智能功能，仍可以手动关闭。
+</p>
+<p>以下是关闭步骤（需要关两处主开关）：
+</p>
+<p>1. 桌面版主开关
+</p>
+<p>Gmail（网页版）→ 右上角 ⚙️ 设置 → 查看所有设置 → 常规 → 智能功能和个性化 → 取消勾选「在 Gmail、Chat 和 Meet 中开启智能功能」→ 保存更改。
+</p>
+<p>2. 隐藏开关（很多人漏掉）
+</p>
+<p>还是在同一个设置页面往下找：Google Workspace 智能功能 → 管理 Workspace 智能功能设置 → 取消勾选两个选项（Workspace 智能功能 + 其他 Google 产品的智能功能）→ 保存。
+</p>
+<p>两个开关都要关，只关一个不够。
+</p>
+<p>3. 手机端再检查一次
+</p>
+<p>设置不一定会自动同步，建议单独检查。
+</p>
+<p>Gmail 应用 → 菜单（☰）→ 设置 → 选择你的账号 → 关闭「智能功能和个性化」（以及相关的 Workspace 智能功能选项）→ 确认。
+</p>
+<p>4. 清理 Gemini 历史记录
+</p>
+<p>如果你之前用过 Gemini，聊天记录可能已被保存，部分内容还可能被人工审核。
+</p>
+<p>前往 myactivity.google.com/product/gemini → 关闭 Gemini 应用活动记录 → 删除活动记录 → 选择「所有时间」。
+</p>
+<p>这会清除过往记录，并阻止未来对话被继续保存。
+</p>
+<p>5. 敏感邮件建议另开账号
+</p>
+<p>关闭智能功能能减少处理，但对于医疗、法律、财务等高度敏感的邮件，更稳妥的做法是使用端到端加密的独立邮箱（例如 Tuta Mail、Proton Mail 等）。这类服务默认不扫描邮件内容，也不用 AI 分析。
+</p>
+<p>Gmail 仍可继续用来收新闻通讯、促销邮件和普通通知。敏感内容单独存放，更安心。
+</p>
+<p>建议设置完后过几天再回头检查一次，确认没有被系统重新开启。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/29ya0tx0zb9mk"/>
+    <summary>如果你有 Gmail 账号，建议看看这篇。</summary>
+    <published>2027-01-02T08:16:23.024000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2mwey4vnlzcwk</id>
     <title>《我應該回去找他們的》</title>
@@ -1521,31 +1571,5 @@
     <link href="https://cofacts.tw/article/-zqfy6IBEY7yIwhpNE2m"/>
     <summary>遠傳電信</summary>
     <published>2026-12-31T10:22:18.268000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/19qxouubxp2av</id>
-    <title>中華民國開國紀念幣壹圓</title>
-    <updated>2026-12-31T10:22:17.557000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>外觀：正面為孫中山側像，環文「中華民國開國紀念幣」，兩側有梅花紋；背面為「壹圓」
-</p>
-<p>包漿／歷史痕跡：整體呈金黃色，是銀幣原有包漿
-</p>
-<p>圖案／色彩：人物、花飾、嘉禾及英文銘文可辨
-</p>
-<p>完整度：所見無明顯大裂，邊齒、磕碰、磨平、修補沒有經過清洗
-</p>
-<p>到代：民國開國紀念壹圓
-</p>
-<p>市場價：330萬-560萬台幣
-</p>
-<p>本司拍賣價：350萬
-</p>]]></content>
-    <link href="https://cofacts.tw/article/19qxouubxp2av"/>
-    <summary>中華民國開國紀念幣壹圓</summary>
-    <published>2026-12-31T10:22:17.557000+00:00</published>
   </entry>
 </feed>
