@@ -1,8 +1,8 @@
-### 美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？
+### 伊朗戰爭：美國、以色列的最新一輪攻擊，我們目前已知什麼？
 
-*2027-01-02 04:26｜道格·福克納（Doug Faulkner）*
+*2027-01-02 04:26｜更新：2027-01-02 16:12｜道格·福克納（Doug Faulkner）、卡切拉·史密斯（Cachella Smith）*
 
-美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。
+美國表示已對伊朗投下「炸彈之母」，據稱這是美方威力最強大的非核武器。
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
@@ -10,39 +10,49 @@
 
 圖像來源， EPA/Shutterstock
 
-美國和以色列對伊朗發動一連串攻擊，重燃這場代價沉重、過去一年對全球經濟造成巨大衝擊的戰爭。
+美國和以色列對伊朗發動一連串攻擊，重燃去年2月爆發的戰爭。伊朗則向中東多國發動攻擊作為反擊。
 
-伊朗首都德黑蘭及全國多地傳出爆炸聲。美國總統特朗普（Donald Trump）證實對伊朗發動了「導彈、空中及無人機攻擊」，以色列國防軍（IDF）則表示，攻擊目標包括「伊朗中部和西部的軍事指揮官、導彈發射設施及防空系統」。
+美國總統特朗普（Donald Trump）指控伊朗策劃刺殺美國領導人，並發展化學及生物武器。他將勝利定義為「伊朗永遠不會擁有核武器」。
 
-伊朗領導層誓言作出「毀滅性」反擊。以色列各地響起防空警報，中東其他地區，包括約旦和迪拜，也傳出爆炸聲或面臨導彈威脅。
+伊朗當局表示，全國多地的民用、經濟及軍事設施遭到攻擊，已造成161人死亡。伊朗最高領袖穆傑塔巴·哈梅內伊（Mojtaba Khamenei）也是攻擊目標之一。
+
+伊朗領導層誓言作出「毀滅性」反擊。伊朗表示，已向以色列及區內其他國家發動導彈和無人機攻擊。
 
 在持續數月的施壓和外交斡旋未能取得進展後，雙方再度爆發大規模軍事衝突。
 
-這場戰爭始於近一年前。去年2月，美國和以色列聯手攻擊伊朗，導致伊朗最高領袖阿亞圖拉·阿里·哈梅內伊（Ayatollah Ali Khamenei）身亡。
+這場戰爭始於去年2月，當時美國和以色列聯手攻擊伊朗，導致伊朗最高領袖阿亞圖拉·阿里·哈梅內伊（Ayatollah Ali Khamenei）身亡。
 
-伊朗官方媒體從週五格林尼治標準時間22時15分左右開始報道，多個城市接連發生爆炸。德黑蘭、馬什哈德（Mashhad）和伊斯法罕（Isfahan）均是遭到攻擊的城市。
+伊朗官方媒體於週五格林尼治標準時間22時15分左右首次報道，德黑蘭、馬什哈德（Mashhad）和伊斯法罕（Isfahan）等地發生爆炸。
 
-美國中央司令部證實，美軍向伊朗投下了一枚俗稱「炸彈之母」的GBU-43大型空爆炸彈。司令部表示，這枚炸彈在攻擊開始後首小時內投向伊朗一座島嶼。多方報道指，這是美國武庫中威力最大的非核武器。
+負責美軍在中東地區軍事行動的美國中央司令部（Centcom）於格林尼治標準時間凌晨0時46分發表聲明，稱已「對伊朗伊斯蘭革命衛隊展開大規模作戰行動」。
 
-由於當地情況難以核實，目前尚不清楚破壞程度。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
-BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影片。畫面顯示，馬什哈德升起大量濃煙，德黑蘭一幢建築物受損，另有住宅區發生火警。
+特朗普在其社交媒體平台Truth Social上發文，證實美國發動了這些攻擊，並表示他已將有關伊朗計劃的秘密情報解密。
 
-特朗普在其社交媒體平台Truth Social上發文，證實美國發動了這些攻擊。
+特朗普指責伊朗「近幾個月的行為愈來愈肆無忌憚」，並提出一連串指控，包括策劃刺殺美國官員，以及計劃在人口密集地區使用芬太尼。
 
-以色列國防軍也證實參與行動，稱：「我們已恢復攻擊，以削弱伊朗的核計劃，並阻止其重建核計劃的努力。」
+特朗普表示，此次攻擊的另一目的是確保伊朗永遠無法擁有核武器。
 
-美國高級軍事及情報官員向BBC在美國的合作夥伴哥倫比亞廣播公司新聞部（CBS News）透露，伊朗最高領袖穆傑塔巴·哈梅內伊（Mojtaba Khamenei）是此次攻擊的目標之一。
+以色列國防軍表示，伊朗高級軍事指揮官是此次攻擊的目標，隨後又稱正對納坦茲（Natanz）核設施發動「大規模攻擊」。以軍指，該設施在去年美國和以色列最初發動的攻擊中已遭到破壞。
 
-消息人士表示，目前不清楚哈梅內伊的情況。BBC尚未能獨立核實他是否成為攻擊目標。
+國際原子能機構（IAEA）表示，已獲悉伊朗的伊斯法罕和福爾多（Fordo）核設施也遭到攻擊。
+
+就在幾天前，特朗普還曾表示，美國沒有即將對伊朗採取行動的計劃。
+
+美國高級軍事及情報官員向BBC在美國的合作夥伴哥倫比亞廣播公司新聞部（CBS News）透露，穆傑塔巴·哈梅內伊是此次攻擊的目標之一。
+
+特朗普接受《紐約時報》訪問時表示，哈梅內伊及伊朗伊斯蘭革命衛隊（IRGC）指揮官身亡的可能性是「五五開，也許是七三開」。
+
+以色列政府發言人丹尼爾·哈加里（Daniel Hagari）表示，特朗普與以色列總理加迪·艾森科特（Gadi Eisenkot）在海湖莊園會面時，已就發動攻擊達成共識。
+
+上任僅三週的艾森科特發表聲明，警告此次軍事行動可能持續較長時間，「未來幾天將充滿挑戰」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa580%2Flive%2F9dff1630-064f-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>伊朗地圖：標示遭到攻擊的德黑蘭、伊斯法罕和馬什哈德</em></p>
 
@@ -50,17 +60,13 @@ BBC事實查核團隊（BBC Verify）已核實多段在社交媒體流傳的影�
 
 伊朗官方媒體報道，伊朗最高領袖的高級顧問、前核問題談判代表賽義德·賈利利（Saeed Jalili）及其家人在攻擊中身亡。
 
-據伊朗官方媒體報道，伊朗西北部城市大不里士（Tabriz）附近兩座主要橋樑在攻擊中受損。當地官員也報告有多人死傷。
+伊朗半官方的塔斯尼姆通訊社（Tasnim）還報道，伊朗最高國家安全委員會副秘書阿里·巴蓋里·卡尼（Ali Bagheri Kani）也已身亡。
+
+據伊朗官方媒體報道，攻擊目標包括伊朗西北部城市大不里士（Tabriz）附近的兩座主要橋樑，以及靠近伊拉克邊境的阿巴丹（Abadan）煉油廠。
+
+伊朗官方媒體稱，此輪攻擊迄今已造成97人死亡，近400人受傷。
 
 自去年2月戰事爆發以來，隨着衝突蔓延，官方傷亡報告估計，伊朗及中東其他地區已有數千人死亡，但專家認為實際死亡人數仍被低估。
-
-週六，伊朗最高聯合軍事指揮機構表示，伊朗武裝部隊已開始對美國和以色列的攻擊作出「毀滅性和果斷的回應」。
-
-以色列據報遭到一連串導彈攻擊，迪拜傳出爆炸聲，約旦、沙特阿拉伯和科威特等國則表示，正應對導彈威脅。
-
-格林尼治標準時間凌晨0時46分，負責美軍在中東地區軍事行動的美國中央司令部發表聲明，稱已「對伊朗伊斯蘭革命衛隊展開大規模作戰行動」，行動仍在持續。
-
-BBC獲悉，美國此次攻擊伊朗並未使用英國在該地區的軍事基地。英國政府此前表示，美國只能使用英國基地執行其所稱的「特定防禦行動」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F74c6%2Flive%2F636818e0-0655-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>賽義德·賈利利留有白色短髮和鬍鬚，戴着眼鏡</em></p>
 
@@ -68,35 +74,45 @@ BBC獲悉，美國此次攻擊伊朗並未使用英國在該地區的軍事基�
 
 圖像來源， WANA (West Asia News Agency) via REUTERS
 
-對伊朗的攻擊開始後不久，以色列各地響起防空警報。BBC駐耶路撒冷記者表示，她被警報聲和手機發出的警示訊息吵醒，並聽到數聲巨響。
+美國中央司令部表示，在攻擊行動展開的第一個小時內，美軍對法爾西島（Farsi Island）投下了一枚 GBU-43 大型空爆炸彈。該彈藥被廣泛視為美軍軍火庫中威力最強大的非核武器之一，亦被稱為「炸彈之母」（MOAB）。這座伊朗島嶼上設有一處關鍵的海軍設施。
 
-以色列國防軍表示，伊朗已向以色列發射導彈，並呼籲民眾前往避難場所。
+「炸彈之母」長 30 英尺（約 9 公尺），重達 21,600 磅（約 9,800 公斤），屬於具備 GPS 導引功能的彈藥，會在觸地前引爆。
 
-照片顯示，以色列多個城市上空出現導彈，部分來襲武器被「鐵穹」防空系統攔截。
+此外，以色列國防軍（IDF）指出，其麾下超過 200 架軍機參與了針對「伊朗西部及中部飛彈發射指揮中心與防空系統」的攻擊行動。
+
+由於當地情況難以核實，目前尚不清楚伊朗各地的破壞程度。
+
+經BBC核實的 社交媒體影片 顯示，馬什哈德升起大量濃煙，德黑蘭一處住宅區有建築物受損，並發生火警。
+
+BBC獲悉，美國此次攻擊伊朗並未使用英國軍事基地。英國政府此前表示，美國只能使用英國軍事基地執行其所稱的「特定防禦行動」。
+
+週六，伊朗聯合軍事指揮機構表示，武裝部隊已開始作出「毀滅性和果斷的回應」。
+
+伊朗伊斯蘭革命衛隊表示，已動用彈道導彈及「蜂群式」無人機，攻擊美國和以色列發動軍事行動所使用的基地。
+
+它指出，目標包括科威特的阿里·薩利姆（Ali Al Salem）空軍基地、沙烏地阿拉伯的哈立德國王（King Khalid）空軍基地、卡達的烏代德（Al-Udeid）空軍基地，以及阿聯酋的明哈德（Al-Minhad）空軍基地。
+
+迪拜當局表示，防空攔截產生的殘骸造成一名印度公民死亡，另有兩人受傷。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F189b%2Flive%2Fe4825440-0655-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>伊朗發動導彈攻擊後，耶路撒冷老城阿克薩清真寺建築群附近上空進行攔截，夜空中出現一道道亮光。猶太人稱該處為聖殿山。</em></p>
 
 圖像加註文字， 「鐵穹」防空系統在耶路撒冷上空試圖攔截導彈。
 
-上任僅三週的以色列總理加迪·艾森科特（Gadi Eisenkot）發表聲明，警告對伊朗的軍事行動可能會持續較長時間，「未來幾天將充滿挑戰」。
+阿布扎比媒體辦公室表示，斯韋漢（Sweihan）地區一幢建築物被墜落的殘骸擊中，造成尼泊爾公民受傷。
 
-以色列救護服務部門一名發言人表示，截至當地時間凌晨2時45分（格林尼治標準時間0時45分），救護人員已為40名在躲避伊朗導彈攻擊時受傷的人提供治療，其中17人被送往醫院。
+沙特阿拉伯國防部表示，伊朗向阿爾卡吉縣（Al-Kharj Governorate）發射的彈道導彈已被攔截。
 
-特朗普宣佈，將於美國東部時間週六上午9時（格林尼治標準時間14時）在海湖莊園舉行記者會，介紹這場他形容為「非常成功」的軍事行動的最新情況。
+隨着伊朗、以色列和伊拉克關閉領空，禁止民航飛機通行，多家航空公司已暫停或延誤區內航班。
 
-特朗普在Truth Social發表長文證實攻擊行動，指責伊朗「近幾個月的行為愈來愈肆無忌憚」，並在未提供證據的情況下提出一連串指控。
+美國和以色列對伊朗發動攻擊後，以色列各地響起防空警報，當局向民眾的手機發送緊急警示訊息，敦促他們留在避難設施附近。
 
-特朗普隨後接受霍士新聞（Fox News）訪問時表示，美軍在夜間攻擊中動用了B-1轟炸機，如有需要，也可能動用B-2轟炸機。他還稱，美國「極有可能」攻擊與伊朗核計劃有關的鎬山（Pickaxe Mountain）。
+照片顯示，以色列多個城市上空出現導彈，部分來襲武器被「鐵穹」防空系統攔截。
 
-特朗普此次軍事行動是在民主黨接掌國會前兩天發動的，遭到多名民主黨人士強烈反對和譴責。
+週六上午，以色列官員表示，已有108人在前往避難場所途中受輕傷，並接受了治療。
 
-美國和以色列發動攻擊後，中東其他國家也受到波及。由於這些國家設有美國軍事基地，或擁有支援美軍在區內部署的基礎設施，因此成為伊朗的攻擊目標。
+特朗普形容對伊朗的攻擊「非常成功」，並宣佈於週六稍後在海湖莊園舉行記者會，交代最新情況。
 
-阿聯酋國家應急管理部門表示，週六凌晨偵測到導彈威脅。有目擊者向法新社表示，迪拜傳出爆炸聲。
-
-科威特也響起防空警報。科威特軍方表示，其防空系統正應對來自伊朗的導彈威脅。
-
-沙特阿拉伯國防部表示，伊朗向阿爾卡吉縣（Al-Kharj Governorate）發射的五枚彈道導彈均被攔截並摧毀。
+不過，民主黨人譴責這場在該黨接掌國會前兩天發動的軍事行動。
 
 標籤：以伊戰爭（2025年）、美國、War、伊朗、以色列、唐納德·川普（唐納德·特朗普）、伊朗核問題
 
@@ -128,11 +144,11 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 目前也不清楚，為了打破這場持續數月、陷入不穩定僵局的衝突，這位美國總統願意在動用軍事力量方面走多遠。不過，他對外交途徑似乎已經失去耐性。
 
@@ -180,7 +196,7 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 特朗普稱，美國將持續攻擊直至摧毀伊朗的「戰爭機器」。伊朗最高領袖哈梅內伊下落未明，伊朗的反擊已波及多個中東國家，區內航運及航空交通受到干擾。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 圖像加註文字， 2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。
 
@@ -206,7 +222,7 @@ BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -330,11 +346,11 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 在涉及兩岸關係的部分，賴清德說，2027年將適逢英國向中國移交香港30週年，「香港的經驗告訴我們，和平不能只靠一紙協定，也不能只寄望強權的承諾。和平必須靠實力，也必須靠共同維護。」
 
@@ -408,7 +424,7 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 圖像加註文字， 新年前夕，中國國家主席習近平發表2026年新年賀詞。
 
@@ -430,7 +446,7 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
@@ -524,9 +540,9 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
@@ -632,11 +648,11 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 地方當局最早於星期四接獲雪崩通報，但尚未確定雪崩發生的確切時間。雪崩亦導致通訊中斷。
 
@@ -682,11 +698,11 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 伊芙（Eve）說：「吸煙對國民保健署（NHS）造成沉重負擔，我認為阻止人們吸煙是好事。」
 
@@ -780,11 +796,11 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 
@@ -846,11 +862,11 @@ BBC首席北美事務記者（Gary O'Donoghue）分析指，特朗普與國會�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 「我以為一切到此為止，但我獲得了第二次機會。」
 
@@ -952,11 +968,11 @@ Rockstar Games將布比·艾克描述為「罪惡都市（Vice City）的本土�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 他聲稱，與他本人「相對應的」身體特徵「被融入或複製到了布比·艾克這一角色及部分相關宣傳圖像中」，且旁人也曾評論過這種相似之處。
 
@@ -1010,11 +1026,11 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 如果你曾懷疑「好細菌」的重要性，人類母乳含有嬰兒無法消化但可滋養某些細菌物種的物質。
 
@@ -1102,11 +1118,11 @@ BBC新聞已聯繫Take-Two Interactive尋求進一步回應。
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8351%2Flive%2Fc7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp&q=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 達賴喇嘛2016年訪問蒙古期間，首次認定他為第十世博格多格根活佛，但這項決定直到2023年才公開。
 
@@ -1260,11 +1276,11 @@ BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 美國華府智庫「戰略與國際研究中心」（CSIS）美洲項目研究員亨利·齊默（Henry Ziemer）則指出，中國是古巴重要的貿易夥伴及外國投資來源，尤其在港口、電訊及能源領域。
 
@@ -1370,11 +1386,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2469%2Flive%2F852b08c0-065a-11f2-8c5b-d15a73053691.jpg.webp&q=75"></div><p align="center"><em>伊朗為報復美國和以色列的襲擊而發射的導彈，出現在耶路撒冷上空。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 許多評論認為，特朗普選擇「不簽也不否決」，既避開與國會正面衝突，又向北京釋出「這不是我的主張」的訊號。
 
@@ -1462,11 +1478,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 特朗普星期日在其「真相社交」（TRUTH Social）帖文中，形容這項法案對中國「充滿敵意和侮辱性」。
 
@@ -1530,11 +1546,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1604,11 +1620,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -1696,11 +1712,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa32%2Flive%2F52017240-ff02-11f1-9fa6-cf13276c3d88.jpg.webp&q=75"></div><p align="center"><em>一名烏克蘭士兵在克拉馬托爾斯克的廢墟中巡邏。該市是頓涅茨克州仍由烏克蘭控制的最後兩座主要城市之一（29/11/2026）</em></p>
 
@@ -1834,11 +1850,11 @@ CSIS 研究員齊默表示，古巴與中國及俄羅斯的盟友關係很可能
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 危機傳訊策略顧問林楚佩（Cho Pei Lin）指出，德梅奧的言論「令人質疑」Gucci 與最忠實顧客之間的關係是否真誠。
 
@@ -1948,11 +1964,11 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 人類像處理醫療緊急情況般對待機器的畫面，令人聯想到維多利亞時代人們對描繪「兒童照顧玩偶」的畫作深感著迷，例如威廉·鮑威爾·弗里思（William Powell Frith）於1885年創作的 《生病的玩偶》（The Sick Doll） 。
 
@@ -2132,11 +2148,11 @@ BBC 已就事件聯絡 Lululemon要求置評。
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 文章指稱，經常出現在電視廣告中的「鴻茅藥酒」（文中以「鴻毛」指稱），存在廣告誇大其詞等問題，稱「中國神酒，只要每天一瓶，離天堂更近一點」，並呼籲有高血壓、糖尿病的老年人注意不能飲酒。
 
@@ -2214,11 +2230,11 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -2348,11 +2364,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 此外，俄羅斯全面入侵烏克蘭至今已近五年，一些學者也指出，核戰爭的威脅仍然存在。今年5月，俄羅斯舉行了一系列核軍事演習，包括試射導彈。
 
@@ -2540,11 +2556,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
@@ -2690,11 +2706,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 香港創新科技及工業局局長孫東上月在記者會上表示，「全球網絡安全形勢急劇惡化，」而香港與全球一樣，正遭受到前所未有的瘋狂網絡攻擊，並形容這波網絡攻擊「來勢洶洶」。
 
@@ -2792,11 +2808,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -2884,11 +2900,11 @@ Anthropic的頂尖安全研究員埃文·休賓格（Evan Hubinger）表示，�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -3058,11 +3074,11 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 社交生活可能透過多種方式影響健康。身邊有一群親近的人，可以為我們提供人際支援網絡，令照顧子女等日常生活中的實際挑戰變得較容易應付，減少壓力。另一方面，感到被社會排斥，本身也會帶來壓力。
 
@@ -3172,11 +3188,11 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 但這些技術簡單的玩具，究竟有甚麼魅力，令孩子、家長以至成年愛好者都如此渴望入手？
 
@@ -3308,11 +3324,11 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 她向BBC解釋，新冠疫情帶來的不穩定，可能是態度轉向這些較非傳統實踐的部分原因。「我們活在非常不確定的時代——真相價值正在侵蝕的時代」。
 
@@ -3424,11 +3440,11 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
@@ -3564,11 +3580,11 @@ Z世代是英國最大的 AI 使用群體——約有60%使用過 ChatGPT 等工
 
 <p align="center"><em>一枚導彈劃過夜空。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
+<p align="center"><em>2027年1月2日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園舉行記者會。美國與以色列聯手對伊朗發動大規模軍事打擊，目標包括高級官員、軍事據點及核設施。</em></p>
 
 <p align="center"><em>一輛橙色的比亞迪鯊魚卡車正在路上行駛。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
+<p align="center"><em>新年前夕，中國國家主席習近平發表2026年新年賀詞。</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 

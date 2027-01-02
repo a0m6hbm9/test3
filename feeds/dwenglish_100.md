@@ -1,3 +1,13 @@
+### Venezuela's oil industry one year after Nicolas Maduro's capture
+
+*2027-01-02 15:52*
+
+After US forces captured President Nicolas Maduro, Venezuela opened its oil industry to foreign investors. Production has risen, but aging infrastructure and political uncertainty threaten its recovery.
+
+標籤：Business
+
+
+---
 ### Iranians brace for wider war as US, Israel strike
 
 *2027-01-02 14:03*
@@ -183,16 +193,6 @@ From the Pacific islands to New York's Times Square, people around the world bid
 *2027-01-01 11:11*
 
 The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.
-
-標籤：News
-
-
----
-### US raises tariffs on Canadian vehicles, auto parts
-
-*2027-01-01 08:37*
-
-Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
 
 標籤：News
 

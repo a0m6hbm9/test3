@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-02T15:20:32+00:00</updated>
+  <updated>2027-01-02T16:21:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,23 +22,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck0557qgqrppo</id>
-    <title>Burnham says UK does not support US-Israel strikes on Iran</title>
-    <updated>2027-01-02T15:11:15+00:00</updated>
-    <content type="html"><![CDATA[<p>In a statement, the prime minister said "more conflict in the Middle East is not the answer".
+    <title>Military action not the answer when dealing with Iran, Burnham tells</title>
+    <updated>2027-01-02T16:03:14+00:00</updated>
+    <content type="html"><![CDATA[<p>The prime minister says he told Trump a "stronger response in terms of economic pressure" is the right way to go.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck0557qgqrppo"/>
-    <summary>In a statement, the prime minister said "more conflict in the Middle East is not the answer".</summary>
-    <published>2027-01-02T15:11:15+00:00</published>
+    <summary>The prime minister says he told Trump a "stronger response in terms of economic pressure" is the right way to go.</summary>
+    <published>2027-01-02T16:03:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck9ddqxx042do</id>
     <title>What we know about US and Israel's latest strikes on Iran</title>
-    <updated>2027-01-02T14:05:09+00:00</updated>
+    <updated>2027-01-02T16:21:30+00:00</updated>
     <content type="html"><![CDATA[<p>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do"/>
     <summary>US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.</summary>
-    <published>2027-01-02T14:05:09+00:00</published>
+    <published>2027-01-02T16:21:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c699915z3329o</id>
@@ -132,7 +132,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sounds/play/p0px27bn</id>
-    <title>Listen: Iran retaliates after new US-Israeli strikes</title>
+    <title>Listen: Tehran retaliates after new US-Israeli strikes</title>
     <updated>2027-01-02T15:06:00+00:00</updated>
     <content type="html"><![CDATA[<p>Iran says more than 90 people have been killed as the US and Israel hit nuclear sites
 </p>]]></content>
@@ -152,7 +152,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw77715y23r2o</id>
-    <title>UK flights to Middle East disrupted as travel warnings issued</title>
+    <title>Hundreds of Middle East flights cancelled as Foreign Office advises against travel</title>
     <updated>2027-01-02T14:40:58+00:00</updated>
     <content type="html"><![CDATA[<p>British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.
 </p>]]></content>
@@ -231,6 +231,16 @@
     <published>2027-01-02T06:47:21+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1dv22z4q6po</id>
+    <title>Dog attack victim meets doctor who saved her sight</title>
+    <updated>2026-12-28T07:06:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1dv22z4q6po"/>
+    <summary>Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.</summary>
+    <published>2026-12-28T07:06:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c35yn8x748e9o</id>
     <title>Will I get the £100 energy payment and when will I receive it?</title>
     <updated>2027-01-01T01:36:19+00:00</updated>
@@ -241,34 +251,24 @@
     <published>2027-01-01T01:36:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o</id>
-    <title>Pine martens spotted in Glasgow as species recovers from near extinction</title>
-    <updated>2026-12-29T15:15:38+00:00</updated>
-    <content type="html"><![CDATA[<p>Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.
+    <id>https://www.bbc.co.uk/news/articles/ck9884z04z56o</id>
+    <title>Emma Watson completes Oxford Uni master's degree</title>
+    <updated>2026-12-30T11:57:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The actress, who grew up in Oxford, has been studying at the university since 2023.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o"/>
-    <summary>Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.</summary>
-    <published>2026-12-29T15:15:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck9884z04z56o"/>
+    <summary>The actress, who grew up in Oxford, has been studying at the university since 2023.</summary>
+    <published>2026-12-30T11:57:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo</id>
-    <title>From call centre to composing music for Minecraft</title>
-    <updated>2026-12-26T07:27:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Jee Choong says the experience of writing music for the world-famous game has been "overwhelming".
+    <id>https://www.bbc.co.uk/news/articles/ckddd7j3dl92o</id>
+    <title>Rescued donkey recovers and gives birth to foal</title>
+    <updated>2026-12-26T07:06:58+00:00</updated>
+    <content type="html"><![CDATA[<p>The Donkey Sanctuary says Pineapple the donkey welcomed her foal on December 1.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo"/>
-    <summary>Jee Choong says the experience of writing music for the world-famous game has been "overwhelming".</summary>
-    <published>2026-12-26T07:27:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwddd7l337pqo</id>
-    <title>Can the food we eat boost our mood?</title>
-    <updated>2026-12-31T01:18:06+00:00</updated>
-    <content type="html"><![CDATA[<p>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwddd7l337pqo"/>
-    <summary>There is a deep connection between our mind and our gut - so could the right foods boost our mental health?</summary>
-    <published>2026-12-31T01:18:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckddd7j3dl92o"/>
+    <summary>The Donkey Sanctuary says Pineapple the donkey welcomed her foal on December 1.</summary>
+    <published>2026-12-26T07:06:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -309,6 +309,16 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo</id>
+    <title>Brook is not scared of high pace, says Root</title>
+    <updated>2027-01-02T15:47:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo"/>
+    <summary>Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.</summary>
+    <published>2027-01-02T15:47:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do</id>

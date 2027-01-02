@@ -32,6 +32,36 @@
 
 
 ---
+### 马克龙派遣防空护卫舰助力保护塞浦路斯 意大利、希腊亦将派舰
+
+*2027-01-02 16:32｜更新：2027-01-02 16:33｜弗林*
+
+法国总统马克龙周六宣布，将向东地中海派遣一艘防空护卫舰，以确保塞浦路斯——该国“直接面临伊朗的打击风险”——以及更广泛意义上的欧洲安全。塞浦路斯表示，欧盟盟友法国、意大利和希腊正派遣援助力量，协助保卫其领土。此前，在位于地中海岛国塞浦路斯境内的英国阿克罗蒂里空军基地上空，有两枚飞行物被拦截；此次事件发生之际，伊朗正就美国与以色列发起的最新袭击采取报复行动。
+
+发表时间： 02/01/2027 - 17:32 更改时间： 02/01/2027 - 17:33
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f113f774-1056-11ea-836e-005056bf7c53/w:1024/p:16x9/macfron.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总统马克龙资料图片</em></p>
+
+法国总统马克龙资料图片 © 路透社图片
+
+马克龙周六下午通过社媒平台X发文指，“中东地区的袭击威胁着整个地区的安全。塞浦路斯直接面临来自伊朗的打击风险。这是不可接受的。继刚才与赫里斯托祖利季斯（Nikos Christodoulides）总统进行交谈后，我已下令‘福尔班’号防空护卫舰前往该地区，旨在以防御性姿态，为保护塞浦路斯及欧洲贡献力量”。
+
+马克龙说：“我们部署在中东的部队也为保护我们的伙伴提供了助力；这些伙伴正面临来自伊朗无人机和导弹的频繁袭击”。他强调：“法国始终信守承诺，与该地区的盟友坚定地站在一”。
+
+据尼科西亚的一位政府发言人称，塞浦路斯总统赫里斯托祖利季斯与马克龙及意大利总理梅洛尼进行了交谈；两人均承诺各派遣一艘护卫舰，以保卫塞浦路斯。此前不久，塞浦路斯国防部长帕尔马斯（Vasilis Palmas）向记者表示，希腊已同意在周日之前向该岛派遣一艘军舰。
+
+发言人莱蒂姆比奥蒂斯（Konstantinos Letymbiotis）称，在有爆炸消息传出后，他从岛上的英国基地——属于英国主权领土——获悉了拦截事件。
+
+莱蒂姆比奥蒂斯在早些时候的一份声明中表示，“目前尚无人员受伤或财产受损的迹象”。英国基地方面尚未置评。据塞浦路斯媒体报道，英国首相伯纳姆（Andy Burnham）周六与赫里斯托祖利季斯通话，讨论了事态发展。
+
+周六稍早时，马克龙在X平台发文称：“美国和以色列目前针对伊朗开展的军事行动，正在加剧中东地区的不稳定局势。这些行动必须尽快停止。为此，我敦促伊朗不要进一步扩大战争。伊朗必须立即同意进行谈判，以解决其核计划以及在地区内和针对国际伙伴所开展的危险活动所构成的威胁”。
+
+马克龙补充道：“法国坚定支持其在中东的朋友与盟友，并正在保护当地的法国公民及法国设施。我正与我们的伙伴保持密切联系。在此艰难时刻，我时刻确保法国及法国人民的利益得到充分考量——无论是涉及我们的安全、能源供应，还是中东局势紧张所带来的经济影响”。他宣布周日将召开国防与国家安全委员会会议，以应对当前局势。
+
+標籤：法国、伊朗、欧洲、中东
+
+
+---
 ### 以方认为伊朗最高领袖穆杰塔巴在打击中丧生 前代理防长遇袭身亡
 
 *2027-01-02 15:13｜更新：2027-01-02 15:22｜弗林*
@@ -132,13 +162,13 @@
 
 *2027-01-02 10:45｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"></div>
 
 发表时间： 02/01/2027 - 11:45
 
 2026年12月美国纽约华裔厨师梁杰财（Jacky Liang）在返家途中遭三名美国未成年青少年围殴致死，再度引爆全美与欧洲、加拿大各地的「停止仇恨亚裔」抗议与悼念浪潮。在美国有超过 100 座城市出现悼念与反亚裔暴力集会，在英国则爆发近年规模最大的反亚裔仇恨和平集会与游行，超过1.2万上走上街头。同样的诉求也在网上热议，微博上网友怎么看待此议题？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3b0c7798-f65a-11f1-a52d-79671445f994/w:1024/p:16x9/2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0c7798-f65a-11f1-a52d-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
 
 2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。 REUTERS - Eduardo Munoz
 
@@ -204,7 +234,7 @@ Jimmy Wu表示，在短短几周内，全球超过100个城市响应倡议，发
 
 发表时间： 02/01/2027 - 12:49 更改时间： 02/01/2027 - 13:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/12d5a044-c9bf-11ee-8072-005056a97e36/w:1024/p:16x9/000_1M74PU.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架以色列F-35战斗机资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F12d5a044-c9bf-11ee-8072-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F000_1M74PU.jpg&q=75"></div><p align="center"><em>一架以色列F-35战斗机资料图片</em></p>
 
 一架以色列F-35战斗机资料图片 © 法新社图片
 
@@ -230,13 +260,13 @@ Jimmy Wu表示，在短短几周内，全球超过100个城市响应倡议，发
 
 *2027-01-02 10:50｜艾娃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 02/01/2027 - 11:50
 
 各位听友新年好，法国全国性大报在2027年出版的第一期报纸的头版头条关注的重点各不相同，《美国民主党人能阻止特朗普吗？》是左派解放报的大标题，指出美国去年11月举行的中期选举产生的新一届国会多数派将于本周日正式就职。面对一位明确表示将频繁动用否决权的总统，民主党人正在寻求应对策略。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e47a11a6-05c2-11f2-84ac-dda51d11c6f2/w:1024/p:16x9/2027-01-01T012843Z-1213507520-RC2CJPAOUI63-RTRMADP-3-NEW-YEAR-TAIWAN.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日，台湾总统赖清德在台湾台北的总统府发表新年致辞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe47a11a6-05c2-11f2-84ac-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T012843Z-1213507520-RC2CJPAOUI63-RTRMADP-3-NEW-YEAR-TAIWAN.jpg&q=75"></div><p align="center"><em>2027年1月1日，台湾总统赖清德在台湾台北的总统府发表新年致辞。</em></p>
 
 2027年1月1日，台湾总统赖清德在台湾台北的总统府发表新年致辞。 © Fabian Hamacher, Reuters
 
@@ -267,70 +297,6 @@ Jimmy Wu表示，在短短几周内，全球超过100个城市响应倡议，发
 《解放报》认为，这番话既是对北京的回应，也是对华盛顿的提醒。在中美关系和台海局势面临新一轮考验之际，台湾正试图明确自己的政治定位，并为2027年这一充满不确定性的年份做好准备。
 
 標籤：法国、台湾、赖清德、港台、法国报纸摘要
-
-
----
-### 要闻解说 - 美以袭击伊朗 中东战火再起
-
-*2027-01-02 14:11｜艾米*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div>
-
-发表时间： 02/01/2027 - 15:11
-
-美国和以色列周五（1月1号）夜间对伊朗发动了新的联合打击，目标据称是伊朗高级官员以及军事和核设施，这标志着这场持续10个月、扰乱全球经济的战争在经历了数月的平静期后，重新恢复了大规模军事行动。美以与伊朗的冲突持续蔓延，其影响远远超出两国国界。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/07c610b8-0688-11f2-a8ac-c96e65c7c051/w:1024/p:16x9/2027-01-02T081747Z-1288420349-RC28KPA7JTHE-RTRMADP-3-IRAN-CRISIS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，在伊朗马什哈德，据报道，在“史诗狂怒行动”期间，美以两国对伊朗发动新一轮空袭，袭击发生后，现场升起滚 滚黑烟。</em></p>
-
-2027年1月2日，在伊朗马什哈德，据报道，在“史诗狂怒行动”期间，美以两国对伊朗发动新一轮空袭，袭击发生后，现场升起滚 滚黑烟。 © 视频截图 Social Media via REUTERS
-
-美国中央司令部发布了从航母打击群发射战斗机和“战斧”陆攻导弹的视频，称恢复美以联合打击伊朗的军事行动“史诗狂怒行动”。以色列军方发言人证实，在与美国联合对伊朗发动的空袭中，试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊，因为他的行为对以色列国构成了生存威胁。以方正密切关注此次空袭的结果，并将发布任何新的信息。特朗普接受媒体采访时证实，空袭的目标是哈梅内伊与伊斯兰革命卫队司令的会面。预计官员们将在24至48小时内确定两人是否遇难。
-
-今年2月，美国和以色列发动战争，以色列的一次空袭导致哈梅内伊的父亲——该国前最高领袖阿亚图拉·阿里·哈梅内伊——身亡。小哈梅内伊在那次袭击中受伤，并被任命为他父亲的继任者，但此后一直没有公开露面。
-
-美国中央司令部在社交媒体上表示，美军罕见使用了其军火库中威力最大的非核炸弹GBU-43巨型空爆炸弹,“炸弹之母” 袭击了伊朗革命卫队在霍尔木兹海峡一座岛屿上的阵地，美方称该岛屿威胁着霍尔木兹海峡的交通。
-
-伊朗国家媒体报道称，包括首都德黑兰在内的全国各地都发生了爆炸。伊朗卫生部周六宣布，在经历了数月的相对平静之后，美国和以色列对伊朗发动的空袭造成 97 人死亡，数百人受伤。
-
-特朗普在社交媒体上发帖称，由于“伊朗近几个月来日益肆无忌惮的行为”，包括一项由来已久但迄今为止尚未成功的暗杀美国官员的计划，因此有必要发动新的袭击。他声称伊朗正在“迅速发展化学武器，包括计划在人口稠密的大城市散布芬太尼气溶胶，并不断升级对全球航运和世界贸易的袭击”，但并未提供任何具体证据予以佐证。
-
-美国国家情报总监杰伊·克莱顿和中央情报局局长约翰·拉特克利夫在发表的联合声明中同样没有提供证据，但坚称自去年11月以来，伊朗“一直在加速研发装有化学武器的弹头，用于投放化学制剂，目标是在几个月内研制出可投送的导弹”。
-
-白宫在社群平台X上的官方帐号发布相关解密文件，贴文称“美国情报显示，伊朗伊斯兰革命卫队持续策划的暗杀行动，在规模与范围上不断扩大，“德黑兰正策划一系列致命行动，目标包括美国总统及其家人，以及多名美国重要官员”。
-
-这份报告据报由美国国家反恐中心编制，并由国家情报总监办公室于12月31日批准发布。内容涵盖对伊朗在多国相关行动的评估，以及对伊朗疑似拥有化学与生物武器能力的关切。有分析认为，特朗普政府透过公布这些文件强化对德黑兰采取行动的正当性，将伊朗疑似的跨国行动能力，描绘为这次再次发动军事打击的理由。
-
-与此同时，尽管特朗普和以色列官员都在为一场旷日持久的冲突做准备，但他们都没有具体说明他们认为新的军事行动将有助于实现什么目标。
-
-伊朗革命卫队在电视台发表声明称，虽然美国和以色列选择了发动战争，“但战争结束的时间和方式将掌握在我们手中”。
-
-伊朗最高国家安全委员会秘书雷扎伊在官方媒体发布的视频中表示，伊朗已经新近发现了“敌人的所有弱点”，并誓言要给美国及其盟友“一个美国从未见过的重击”。
-
-美以与伊朗的冲突持续蔓延，其影响远远超出两国国界。最新发生的空袭标志着这场冲突的重大升级。这场冲突已经动摇了全球经济，削弱了特朗普总统及其共和党在美国选民中的支持率，并对能源市场造成了严重冲击。就在 民主党即将掌控国会 并采取措施进一步限制其发动冲突能力的前两天，特朗普却决定重启军事行动。就在几天前，美军袭击了 古巴 首都的一个海军造船厂。
-
-美国第120届国会将于 1月3日中午宣誓就职并正式开议，民主党人誓言要利用新获得的权力，大幅加强对特朗普政府的监督，并限制总统的行动——尤其是在不得人心的伊朗战争方面。
-
-民主党参议员查克·舒默表示，民主党新获得的多数席位“将动用一切宪法赋予的手段”来遏制特朗普。即将重新担任参议院多数党领袖的舒默表示，他周五晚间与国务卿马可·卢比奥通了电话，并强调这场战争必须立即结束。
-
-据两名知情人士透露，美国已做好发动持续数日空袭的准备。这两名人士因未获授权公开讨论相关计划而要求匿名。同样，一名向记者通报情况的以色列军方官员也指出，如有必要，以色列军队已做好准备，应对这场可能持续“很长时间”的新一轮军事行动。
-
-在最近一次疫情爆发之前，这场战争在去年夏天演变成一场争夺霍尔木兹海峡控制权的僵局。战前，霍尔木兹海峡对所有人开放，无需缴纳通行费，当时全球五分之一的石油和天然气贸易都要经过这里。
-
-最近几周，伊朗加大了对 霍尔木兹海峡 油轮的袭击力度，试图限制石油流动，以回应美国海军的封锁，该封锁使德黑兰失去了能源收入。
-
-在袭击事件再次发生后，伊朗革命卫队表示，将不允许油轮停靠在波斯湾和阿曼湾的码头，这一威胁可能会进一步阻碍天然气和石油的运输。
-
-“从现在开始，我们不再需要寻找违规船只。我们将直接打击他们装载货物的地点，”国民警卫队海军司令部在一份声明中表示。
-
-周六清晨，迪拜居民听到爆炸声，当局称，防空拦截飞机的碎片落入人口稠密地区，造成一人死亡，两人受伤。
-
-科威特、约旦、巴林、卡塔尔和沙特阿拉伯也发布了袭击警报，但目前尚无人员伤亡或财产损失的报告。
-
-伊拉克军方周六早些时候表示，安巴尔省一处陆军基地遭到空袭，造成一名中尉和一名士兵死亡，另有六名士兵受伤。军方没有透露此次袭击的责任方。巴格达和卡尔巴拉也听到了爆炸声。安全部队已封锁了戒备森严的绿区入口。
-
-以色列紧急救援部门表示，截至当地时间凌晨4点25分，他们已救治了80名在转移到防空洞时受轻伤的人员，但尚未收到伊朗导弹袭击造成人员伤亡的报告。美国驻以色列大使迈克·赫卡比表示，使馆人员已接到就地避险的命令。
-
-標籤：美国、以色列、伊朗、中东、要闻解说
 
 
 ---
@@ -428,6 +394,70 @@ Jimmy Wu表示，在短短几周内，全球超过100个城市响应倡议，发
 
 
 ---
+### 要闻解说 - 美以袭击伊朗 中东战火再升温
+
+*2027-01-02 14:11｜艾米*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+
+发表时间： 02/01/2027 - 15:11
+
+美国和以色列周五（1月1号）夜间对伊朗发动了新的联合打击，目标据称是伊朗高级官员以及军事和核设施，这标志着这场持续10个月、扰乱全球经济的战争在经历了数月的平静期后，重新恢复了大规模军事行动。美以与伊朗的冲突持续蔓延，其影响远远超出两国国界。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/07c610b8-0688-11f2-a8ac-c96e65c7c051/w:1024/p:16x9/2027-01-02T081747Z-1288420349-RC28KPA7JTHE-RTRMADP-3-IRAN-CRISIS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，在伊朗马什哈德，据报道，在“史诗狂怒行动”期间，美以两国对伊朗发动新一轮空袭，袭击发生后，现场升起滚 滚黑烟。</em></p>
+
+2027年1月2日，在伊朗马什哈德，据报道，在“史诗狂怒行动”期间，美以两国对伊朗发动新一轮空袭，袭击发生后，现场升起滚 滚黑烟。 © 视频截图 Social Media via REUTERS
+
+美国中央司令部发布了从航母打击群发射战斗机和“战斧”陆攻导弹的视频，称恢复美以联合打击伊朗的军事行动“史诗狂怒行动”。以色列军方发言人证实，在与美国联合对伊朗发动的空袭中，试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊，因为他的行为对以色列国构成了生存威胁。以方正密切关注此次空袭的结果，并将发布任何新的信息。特朗普接受媒体采访时证实，空袭的目标是哈梅内伊与伊斯兰革命卫队司令的会面。预计官员们将在24至48小时内确定两人是否遇难。
+
+今年2月，美国和以色列发动战争，以色列的一次空袭导致哈梅内伊的父亲——该国前最高领袖阿亚图拉·阿里·哈梅内伊——身亡。小哈梅内伊在那次袭击中受伤，并被任命为他父亲的继任者，但此后一直没有公开露面。
+
+美国中央司令部在社交媒体上表示，美军罕见使用了其军火库中威力最大的非核炸弹GBU-43巨型空爆炸弹,“炸弹之母” 袭击了伊朗革命卫队在霍尔木兹海峡一座岛屿上的阵地，美方称该岛屿威胁着霍尔木兹海峡的交通。
+
+伊朗国家媒体报道称，包括首都德黑兰在内的全国各地都发生了爆炸。伊朗卫生部周六宣布，在经历了数月的相对平静之后，美国和以色列对伊朗发动的空袭造成 97 人死亡，数百人受伤。
+
+特朗普在社交媒体上发帖称，由于“伊朗近几个月来日益肆无忌惮的行为”，包括一项由来已久但迄今为止尚未成功的暗杀美国官员的计划，因此有必要发动新的袭击。他声称伊朗正在“迅速发展化学武器，包括计划在人口稠密的大城市散布芬太尼气溶胶，并不断升级对全球航运和世界贸易的袭击”，但并未提供任何具体证据予以佐证。
+
+美国国家情报总监杰伊·克莱顿和中央情报局局长约翰·拉特克利夫在发表的联合声明中同样没有提供证据，但坚称自去年11月以来，伊朗“一直在加速研发装有化学武器的弹头，用于投放化学制剂，目标是在几个月内研制出可投送的导弹”。
+
+白宫在社群平台X上的官方帐号发布相关解密文件，贴文称“美国情报显示，伊朗伊斯兰革命卫队持续策划的暗杀行动，在规模与范围上不断扩大，“德黑兰正策划一系列致命行动，目标包括美国总统及其家人，以及多名美国重要官员”。
+
+这份报告据报由美国国家反恐中心编制，并由国家情报总监办公室于12月31日批准发布。内容涵盖对伊朗在多国相关行动的评估，以及对伊朗疑似拥有化学与生物武器能力的关切。有分析认为，特朗普政府透过公布这些文件强化对德黑兰采取行动的正当性，将伊朗疑似的跨国行动能力，描绘为这次再次发动军事打击的理由。
+
+与此同时，尽管特朗普和以色列官员都在为一场旷日持久的冲突做准备，但他们都没有具体说明他们认为新的军事行动将有助于实现什么目标。
+
+伊朗革命卫队在电视台发表声明称，虽然美国和以色列选择了发动战争，“但战争结束的时间和方式将掌握在我们手中”。
+
+伊朗最高国家安全委员会秘书雷扎伊在官方媒体发布的视频中表示，伊朗已经新近发现了“敌人的所有弱点”，并誓言要给美国及其盟友“一个美国从未见过的重击”。
+
+美以与伊朗的冲突持续蔓延，其影响远远超出两国国界。最新发生的空袭标志着这场冲突的重大升级。这场冲突已经动摇了全球经济，削弱了特朗普总统及其共和党在美国选民中的支持率，并对能源市场造成了严重冲击。就在 民主党即将掌控国会 并采取措施进一步限制其发动冲突能力的前两天，特朗普却决定重启军事行动。就在几天前，美军袭击了 古巴 首都的一个海军造船厂。
+
+美国第120届国会将于 1月3日中午宣誓就职并正式开议，民主党人誓言要利用新获得的权力，大幅加强对特朗普政府的监督，并限制总统的行动——尤其是在不得人心的伊朗战争方面。
+
+民主党参议员查克·舒默表示，民主党新获得的多数席位“将动用一切宪法赋予的手段”来遏制特朗普。即将重新担任参议院多数党领袖的舒默表示，他周五晚间与国务卿马可·卢比奥通了电话，并强调这场战争必须立即结束。
+
+据两名知情人士透露，美国已做好发动持续数日空袭的准备。这两名人士因未获授权公开讨论相关计划而要求匿名。同样，一名向记者通报情况的以色列军方官员也指出，如有必要，以色列军队已做好准备，应对这场可能持续“很长时间”的新一轮军事行动。
+
+在最近一次疫情爆发之前，这场战争在去年夏天演变成一场争夺霍尔木兹海峡控制权的僵局。战前，霍尔木兹海峡对所有人开放，无需缴纳通行费，当时全球五分之一的石油和天然气贸易都要经过这里。
+
+最近几周，伊朗加大了对 霍尔木兹海峡 油轮的袭击力度，试图限制石油流动，以回应美国海军的封锁，该封锁使德黑兰失去了能源收入。
+
+在袭击事件再次发生后，伊朗革命卫队表示，将不允许油轮停靠在波斯湾和阿曼湾的码头，这一威胁可能会进一步阻碍天然气和石油的运输。
+
+“从现在开始，我们不再需要寻找违规船只。我们将直接打击他们装载货物的地点，”国民警卫队海军司令部在一份声明中表示。
+
+周六清晨，迪拜居民听到爆炸声，当局称，防空拦截飞机的碎片落入人口稠密地区，造成一人死亡，两人受伤。
+
+科威特、约旦、巴林、卡塔尔和沙特阿拉伯也发布了袭击警报，但目前尚无人员伤亡或财产损失的报告。
+
+伊拉克军方周六早些时候表示，安巴尔省一处陆军基地遭到空袭，造成一名中尉和一名士兵死亡，另有六名士兵受伤。军方没有透露此次袭击的责任方。巴格达和卡尔巴拉也听到了爆炸声。安全部队已封锁了戒备森严的绿区入口。
+
+以色列紧急救援部门表示，截至当地时间凌晨4点25分，他们已救治了80名在转移到防空洞时受轻伤的人员，但尚未收到伊朗导弹袭击造成人员伤亡的报告。美国驻以色列大使迈克·赫卡比表示，使馆人员已接到就地避险的命令。
+
+標籤：美国、以色列、伊朗、中东、要闻解说
+
+
+---
 ### 日本首相表示：作为重大关心事项关注美以再次攻击伊朗
 
 *2027-01-02 12:05｜更新：2027-01-02 12:05｜东京特约记者 楚良一*
@@ -436,7 +466,7 @@ Jimmy Wu表示，在短短几周内，全球超过100个城市响应倡议，发
 
 发表时间： 02/01/2027 - 13:05 更改时间： 02/01/2027 - 13:05
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8416f676-fad2-11f1-b285-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75"></div><p align="center"><em>日本首相高市早苗资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本首相高市早苗资料图片</em></p>
 
 日本首相高市早苗资料图片 © 路透社图片
 
@@ -468,7 +498,7 @@ Jimmy Wu表示，在短短几周内，全球超过100个城市响应倡议，发
 
 发表时间： 02/01/2027 - 11:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e314568-9cf5-11ed-8d02-005056a90321%2Fw%3A1024%2Fp%3A16x9%2Fla-chine-et-les-usa-coopereront-pour-regler-les-differends-commerciaux-indique-pekin.png&q=75"></div><p align="center"><em>les drapeaux chinois et américain</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e314568-9cf5-11ed-8d02-005056a90321/w:1024/p:16x9/la-chine-et-les-usa-coopereront-pour-regler-les-differends-commerciaux-indique-pekin.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>les drapeaux chinois et américain</em></p>
 
 les drapeaux chinois et américain © REUTERS
 
@@ -496,7 +526,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 02/01/2027 - 11:43 更改时间： 02/01/2027 - 12:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9327fade-1b6e-11ef-b318-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FAP21145379541751.jpg&q=75"></div><p align="center"><em>伊朗前首席核谈判代表赛义德·贾利利资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9327fade-1b6e-11ef-b318-005056a90284/w:1024/p:16x9/AP21145379541751.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗前首席核谈判代表赛义德·贾利利资料图片</em></p>
 
 伊朗前首席核谈判代表赛义德·贾利利资料图片 © 美联社图片
 
@@ -528,7 +558,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 02/01/2027 - 10:59 更改时间： 02/01/2027 - 11:16
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/493733da-82f1-11f1-92db-005056a97e36/w:1024/p:16x9/AP26195647347050.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊画像资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F493733da-82f1-11f1-92db-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FAP26195647347050.jpg&q=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊画像资料图片</em></p>
 
 伊朗最高领袖穆杰塔巴·哈梅内伊画像资料图片 © 美联社图片
 
@@ -550,15 +580,15 @@ les drapeaux chinois et américain © REUTERS
 
 
 ---
-### 台湾副总统萧美琴罕见访问奥地利 展开“文化外交”之旅
+### 台湾副总统萧美琴罕见访问奥地利 开展“文化外交”之旅
 
-*2027-01-02 09:40｜更新：2027-01-02 09:42｜艾米*
+*2027-01-02 09:40｜更新：2027-01-02 16:17｜艾米*
 
 台湾副总统萧美琴本周在外交部长林佳龙的陪同下访问了奥地利，并于周六（1月2号）上午返回台北。对于台湾如此高级别的领导人而言，此次欧洲之行实属罕见。
 
-发表时间： 02/01/2027 - 10:40 更改时间： 02/01/2027 - 10:42
+发表时间： 02/01/2027 - 10:40 更改时间： 02/01/2027 - 17:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/50964a94-0690-11f2-96d8-595a5dbdf734/w:1024/p:16x9/2027-01-02T072031Z-861055063-RC26KPA2SON4-RTRMADP-3-TAIWAN-AUSTRIA-VISIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，台湾副总统萧美琴从奥地利返回台湾后，在台北举行记者会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F50964a94-0690-11f2-96d8-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F2027-01-02T072031Z-861055063-RC26KPA2SON4-RTRMADP-3-TAIWAN-AUSTRIA-VISIT.jpg&q=75"></div><p align="center"><em>2027年1月2日，台湾副总统萧美琴从奥地利返回台湾后，在台北举行记者会。</em></p>
 
 2027年1月2日，台湾副总统萧美琴从奥地利返回台湾后，在台北举行记者会。 REUTERS - Fabian Hamacher
 
@@ -602,7 +632,7 @@ les drapeaux chinois et américain © REUTERS
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b4e764c-dce5-11f1-a7c7-f71d22e7fea9/w:1024/p:16x9/2026-11-04T091938Z-1938943587-RC2TGOAVZ893-RTRMADP-3-IRAN-CRISIS-TEHRAN-US.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊画像资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b4e764c-dce5-11f1-a7c7-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F2026-11-04T091938Z-1938943587-RC2TGOAVZ893-RTRMADP-3-IRAN-CRISIS-TEHRAN-US.jpg&q=75"></div><p align="center"><em>伊朗最高领袖穆杰塔巴·哈梅内伊画像资料图片</em></p>
 
 伊朗最高领袖穆杰塔巴·哈梅内伊画像资料图片 © 路透社图片
 
@@ -622,7 +652,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 02/01/2027 - 09:27 更改时间： 02/01/2027 - 09:51
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03cda99c-0680-11f2-994b-b345180e84f4/w:1024/p:16x9/2027-01-02T072202Z-194801336-RC27KPAQDGID-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月2日，从耶路撒冷拍摄的导弹拦截画面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03cda99c-0680-11f2-994b-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2027-01-02T072202Z-194801336-RC27KPAQDGID-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg&q=75"></div><p align="center"><em>2027年1月2日，从耶路撒冷拍摄的导弹拦截画面。</em></p>
 
 2027年1月2日，从耶路撒冷拍摄的导弹拦截画面。 © Reuters/Ronen Zvulun
 
@@ -682,13 +712,13 @@ les drapeaux chinois et américain © REUTERS
 
 *2027-01-01 23:01｜阿曼亭*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 02/01/2027 - 00:01
 
 法国世界报指出，11月14日，中国商飞（Comac）研发的CE-25A纯电动客机首次完成载人飞行。中国电动飞机取得的突破震动了全球航空业，但中国电动飞机的商业前景仍然有限。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -728,13 +758,13 @@ les drapeaux chinois et américain © REUTERS
 
 *2027-01-01 21:50｜肖曼*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 01/01/2027 - 22:50
 
 罗马天主教教宗良十四世（Pope Leo XIV）2027年1月1日主持元旦弥撒时呼吁不要“崇拜权力”，无论是追求支配地位或科技进步，都无法满足人类对于和平与自由的渴望。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9cb84c70-05db-11f2-9aa1-b345180e84f4/w:1024/p:16x9/AP27001354829836.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗 2027年1月1日 Pope Leo XIV celebrates Mass on the Solemnity of Mary, Mother of God, marking the 60th World Day of Peace, in St. PeterÂ¥s Basilica, at the Vatican, Friday, Jan.1, 2027. (AP Photo/Andrew Medichini)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9cb84c70-05db-11f2-9aa1-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP27001354829836.jpg&q=75"></div><p align="center"><em>教宗 2027年1月1日 Pope Leo XIV celebrates Mass on the Solemnity of Mary, Mother of God, marking the 60th World Day of Peace, in St. PeterÂ¥s Basilica, at the Vatican, Friday, Jan.1, 2027. (AP Photo/Andrew Medichini)</em></p>
 
 教宗 2027年1月1日 Pope Leo XIV celebrates Mass on the Solemnity of Mary, Mother of God, marking the 60th World Day of Peace, in St. PeterÂ¥s Basilica, at the Vatican, Friday, Jan.1, 2027. (AP Photo/Andrew Medichini) AP Photo/Andrew Medichini - Andrew Medichini
 
@@ -796,7 +826,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 01/01/2027 - 23:31
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9763e868-05fb-11f2-972a-595a5dbdf734/w:1024/p:16x9/2027-01-01T154250Z-2146915205-RC2RJPA1KGEQ-RTRMADP-3-CUBA-CRISIS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日，在古巴哈瓦那卡萨布兰卡，一名媒体成员在参观12月28日遭到美国空袭的军事设施时，站在一架无人机旁。美国总统特朗普声称，这些设施是威胁美国安全的无人机技术计划的一部分。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9763e868-05fb-11f2-972a-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T154250Z-2146915205-RC2RJPA1KGEQ-RTRMADP-3-CUBA-CRISIS.jpg&q=75"></div><p align="center"><em>2027年1月1日，在古巴哈瓦那卡萨布兰卡，一名媒体成员在参观12月28日遭到美国空袭的军事设施时，站在一架无人机旁。美国总统特朗普声称，这些设施是威胁美国安全的无人机技术计划的一部分。</em></p>
 
 2027年1月1日，在古巴哈瓦那卡萨布兰卡，一名媒体成员在参观12月28日遭到美国空袭的军事设施时，站在一架无人机旁。美国总统特朗普声称，这些设施是威胁美国安全的无人机技术计划的一部分。 REUTERS - Norlys Perez
 
@@ -815,30 +845,6 @@ les drapeaux chinois et américain © REUTERS
 报告最后还提到，朝鲜军队目前正在乌克兰战场上与俄罗斯并肩作战。由于乌克兰无人机的打击效果十分显著，朝鲜军队遭受了重大损失。面对这一情况，朝鲜决定对自己的无人机项目进行现代化升级。
 
 標籤：美国、古巴、国际
-
-
----
-### 印控克什米尔雪崩死亡人数升至72人，救援工作面临重重困难
-
-*2027-01-01 22:49｜更新：2027-01-01 22:54｜左依*
-
-印度军方称，印控克什米尔地区一处遭雪崩袭击的偏远村庄积雪深厚、气温严寒，给救援工作带来困难。法新社周五（1月1日）援引警方声明报道，喜马拉雅山区古雷兹山谷雪崩造成的死亡人数已升至72人，另有10人失踪。此前官方的数据是雪崩已造成至少65人死亡。
-
-发表时间： 01/01/2027 - 23:49 更改时间： 01/01/2027 - 23:54
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f884ae52-0623-11f2-9272-595a5dbdf734/w:1024/p:16x9/AP27001565547062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A Kashmiri villager carries dried grass as he walks on the snow-covered field in Suranwari village, Bandipora, about 65 kilometers (40 miles) from Gurez Valley, where an avalanche was reported Thursda</em></p>
-
-2027年1月1日星期五，在印控克什米尔地区，一名克什米尔村民背着干草，走在班迪波拉（Bandipora）苏兰瓦里（Suranwari）村一片白雪覆盖的田野上。该村距离古雷兹山谷（Gurez Valley）约65公里（40英里）；据报道，古雷兹山谷于周四发生了雪崩。（美联社照片/Dar Yasin） AP Photo/Dar Yasin - Dar Yasin
-
-印度军方一名官员周五表示，随着救援人员陆续发现更多遇难者遗体，当局也开始疏散附近地区的居民。这场灾难发生四天后才首次得到通报。当时，幸存者终于抵达有通信网络信号的地区，并拨打电话求救。
-
-印度军方官员称，救援队伍必须穿越积雪深达约4.3米的地区，导致前往偏远灾区的进度缓慢。他补充说，目前据信仍有数人被困在积雪之下。这名官员还表示，印度空军周五上午出动直升机，从古雷兹地区的高风险区域疏散了81人。而当地一名官员表示，截至周五早些时候，救援人员已找到55具遇难者遗体。
-
-由于极端强降雪引发多起雪崩，GG谢赫村已与外界失去联系长达一周。恶劣天气导致多个山区村庄被孤立，数千人受困。印度军方公布的照片和视频显示，救援人员携带救援设备和救灾物资登上印度空军直升机。当地官员表示，救援部门已在谢赫村附近设立直升机起降场，以便印度国家灾害应急部队进入灾区，加快人员疏散和搜救行动。
-
-据悉，谢赫村距离斯利那加不到200公里，海拔约2400米，四周群山环绕，山峰覆盖着厚厚的积雪。正常情况下，从斯利那加驾车前往该村约需6小时，但每到冬季，这一地区往往因大雪而与外界交通中断。
-
-標籤：自然灾害、社会
 
 
 ---
@@ -870,6 +876,30 @@ les drapeaux chinois et américain © REUTERS
 
 
 ---
+### 印控克什米尔雪崩死亡人数升至72人，救援工作面临重重困难
+
+*2027-01-01 22:49｜更新：2027-01-01 22:54｜左依*
+
+印度军方称，印控克什米尔地区一处遭雪崩袭击的偏远村庄积雪深厚、气温严寒，给救援工作带来困难。法新社周五（1月1日）援引警方声明报道，喜马拉雅山区古雷兹山谷雪崩造成的死亡人数已升至72人，另有10人失踪。此前官方的数据是雪崩已造成至少65人死亡。
+
+发表时间： 01/01/2027 - 23:49 更改时间： 01/01/2027 - 23:54
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff884ae52-0623-11f2-9272-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2FAP27001565547062.jpg&q=75"></div><p align="center"><em>A Kashmiri villager carries dried grass as he walks on the snow-covered field in Suranwari village, Bandipora, about 65 kilometers (40 miles) from Gurez Valley, where an avalanche was reported Thursda</em></p>
+
+2027年1月1日星期五，在印控克什米尔地区，一名克什米尔村民背着干草，走在班迪波拉（Bandipora）苏兰瓦里（Suranwari）村一片白雪覆盖的田野上。该村距离古雷兹山谷（Gurez Valley）约65公里（40英里）；据报道，古雷兹山谷于周四发生了雪崩。（美联社照片/Dar Yasin） AP Photo/Dar Yasin - Dar Yasin
+
+印度军方一名官员周五表示，随着救援人员陆续发现更多遇难者遗体，当局也开始疏散附近地区的居民。这场灾难发生四天后才首次得到通报。当时，幸存者终于抵达有通信网络信号的地区，并拨打电话求救。
+
+印度军方官员称，救援队伍必须穿越积雪深达约4.3米的地区，导致前往偏远灾区的进度缓慢。他补充说，目前据信仍有数人被困在积雪之下。这名官员还表示，印度空军周五上午出动直升机，从古雷兹地区的高风险区域疏散了81人。而当地一名官员表示，截至周五早些时候，救援人员已找到55具遇难者遗体。
+
+由于极端强降雪引发多起雪崩，GG谢赫村已与外界失去联系长达一周。恶劣天气导致多个山区村庄被孤立，数千人受困。印度军方公布的照片和视频显示，救援人员携带救援设备和救灾物资登上印度空军直升机。当地官员表示，救援部门已在谢赫村附近设立直升机起降场，以便印度国家灾害应急部队进入灾区，加快人员疏散和搜救行动。
+
+据悉，谢赫村距离斯利那加不到200公里，海拔约2400米，四周群山环绕，山峰覆盖着厚厚的积雪。正常情况下，从斯利那加驾车前往该村约需6小时，但每到冬季，这一地区往往因大雪而与外界交通中断。
+
+標籤：自然灾害、社会
+
+
+---
 ### 电车热销推动法国汽车市场2026年恢复增长，中国品牌表现亮眼
 
 *2027-01-01 20:32｜更新：2027-01-01 21:36｜左依*
@@ -878,7 +908,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 01/01/2027 - 21:32 更改时间： 01/01/2027 - 22:36
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6391a618-0508-11f2-9ea5-b345180e84f4/w:1024/p:16x9/2026-12-09T220045Z-1090053937-RC240PANDDLP-RTRMADP-3-AUSTRALIA-AUTOS-CHINA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6391a618-0508-11f2-9ea5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T220045Z-1090053937-RC240PANDDLP-RTRMADP-3-AUSTRALIA-AUTOS-CHINA.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Hollie Adams
 
@@ -906,7 +936,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 01/01/2027 - 21:32
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b8dfe08a-fbad-11f1-aa9b-216aed18483f/w:1024/p:16x9/AFP-20261219-E2ZL9A4-v1-MidRes-FranceSocialDemo.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片: 2026年12月19日，在巴黎蒙马特附近，抗议者们（其中包括一名挥舞着法国国旗的女子）参加了一场示威活动；此次活动是全国性动员的一部分，旨在反对高昂的生活成本。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb8dfe08a-fbad-11f1-aa9b-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261219-E2ZL9A4-v1-MidRes-FranceSocialDemo.jpg&q=75"></div><p align="center"><em>资料图片: 2026年12月19日，在巴黎蒙马特附近，抗议者们（其中包括一名挥舞着法国国旗的女子）参加了一场示威活动；此次活动是全国性动员的一部分，旨在反对高昂的生活成本。</em></p>
 
 资料图片: 2026年12月19日，在巴黎蒙马特附近，抗议者们（其中包括一名挥舞着法国国旗的女子）参加了一场示威活动；此次活动是全国性动员的一部分，旨在反对高昂的生活成本。 AFP - SIMON WOHLFAHRT
 
@@ -932,7 +962,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 01/01/2027 - 19:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/499134d8-05fb-11f2-9c3a-59ec80bf33d0/w:1024/p:16x9/2027-01-01T154901Z-1113766390-RC2RJPACQDMN-RTRMADP-3-CUBA-CRISIS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日，古巴哈瓦那卡萨布兰卡（Casablanca），媒体人员在参观遭美军空袭的军事设施时进行拍摄。美国总统唐纳德·特朗普声称，这些设施属于一项威胁美国安全的无人机技术项目。路透社/Norlys Perez</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F499134d8-05fb-11f2-9c3a-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T154901Z-1113766390-RC2RJPACQDMN-RTRMADP-3-CUBA-CRISIS.jpg&q=75"></div><p align="center"><em>2027年1月1日，古巴哈瓦那卡萨布兰卡（Casablanca），媒体人员在参观遭美军空袭的军事设施时进行拍摄。美国总统唐纳德·特朗普声称，这些设施属于一项威胁美国安全的无人机技术项目。路透社/Norlys Perez</em></p>
 
 2027年1月1日，古巴哈瓦那卡萨布兰卡（Casablanca），媒体人员在参观遭美军空袭的军事设施时进行拍摄。美国总统唐纳德·特朗普声称，这些设施属于一项威胁美国安全的无人机技术项目。路透社/Norlys Perez REUTERS - Norlys Perez
 
@@ -960,7 +990,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 01/01/2027 - 20:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8fddb7c-05f9-11f2-802a-59ec80bf33d0/w:1024/p:16x9/2027-01-01T085418Z-825364001-RC2JJPAHFCJY-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列在加沙发动袭击，造成至少20人死亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8fddb7c-05f9-11f2-802a-59ec80bf33d0%2Fw%3A1024%2Fp%3A16x9%2F2027-01-01T085418Z-825364001-RC2JJPAHFCJY-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg&q=75"></div><p align="center"><em>以色列在加沙发动袭击，造成至少20人死亡。</em></p>
 
 以色列在加沙发动袭击，造成至少20人死亡。 REUTERS - Dawoud Abu Alkas
 
@@ -992,7 +1022,7 @@ les drapeaux chinois et américain © REUTERS
 
 发表时间： 01/01/2027 - 20:14
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f0e1dcbe-0615-11f2-9adf-dda51d11c6f2/w:1024/p:16x9/AP090312024830.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Police work at the scene where a sport utility vehicle crashed at the end of a police pursuit in downtown Los Angeles on Thursday, March 12, 2009. Police spokesman Lorenzo Quezada says the suspect wa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff0e1dcbe-0615-11f2-9adf-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP090312024830.jpg&q=75"></div><p align="center"><em>Police work at the scene where a sport utility vehicle crashed at the end of a police pursuit in downtown Los Angeles on Thursday, March 12, 2009. Police spokesman Lorenzo Quezada says the suspect wa</em></p>
 
 资料图片: 2009年3月12日星期四，在洛杉矶市中心，一辆SUV在警方追捕行动的终点发生碰撞，警察正在现场展开工作。警方发言人洛伦佐·克萨达（Lorenzo Quezada）表示，嫌疑人在周四早些时候被警员开枪击中；目前尚不清楚嫌疑人究竟是死于枪伤，还是死于追捕结束时与警车的碰撞。（美联社照片/尼克·乌特） AP - Nick Ut
 
@@ -1005,40 +1035,6 @@ les drapeaux chinois et américain © REUTERS
 德国当局周四深夜至周五凌晨表示，至少两人在新年庆祝活动中因燃放烟花爆竹死亡，再次引发有关德国现行烟花管理法规的争论。据德国《图片报》报道，柏林一处公寓疑似存放大量烟花爆竹，随后发生爆炸，导致公寓被毁。该报称，公寓住户身受重伤，另有9人获救。
 
 標籤：美国、欧洲、政治
-
-
----
-### 为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪
-
-*2027-01-01 21:46*
-
-台湾的台中去年爆发首例非洲猪瘟案例后，政府逐步让厨馀养猪退场，并将于2027年年元旦起全面禁止厨馀养猪，如果违规使用厨馀首次最高可裁罚100万元台币。
-
-发表时间： 01/01/2027 - 22:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F13532ed2-712f-11ec-ad0d-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2Ftwtwtw.png&q=75"></div><p align="center"><em>台湾</em></p>
-
-台湾 © 维基百科 照片
-
-台湾行政院长卓荣泰年前最后一天表示，环境部预计透过新台币14.66亿元经费，推动补助事业设置厨馀机、补助民间再利用机构委託处理费及补助焚化处理费等3项措施。
-
-台湾农业部与环境部去年12月31日在行政院会报告“禁用厨馀养猪的最后一哩路”，行政院发言人李慧芝在记者会时转述，卓荣泰会中指出，禁止厨馀养猪是防范非洲猪瘟、守护养猪产业与环境卫生的重要政策，请农业部及地方政府持续辅导符合资格的240场AIoT厨馀养猪场，在明年1月底前提出第二阶段转型补助申请，地方政府也应加强掌握养猪场内剩馀厨馀清运及处理。
-
-卓荣泰说，环境部规划推动厨馀去化协助措施及补助方案，透过特别统筹分配税款支应，投入补助经费14.66亿元，藉以补助事业设置厨馀机、补助民间再利用机构委託处理费及补助焚化处理费等措施。
-
-他提醒，请环境部尽速完成上述补助计画的报院程序，同时也要与地方政府研商订定厨馀去化补助的审查作业要点，核实推动办理，并督导地方政府妥善办理申请、审查及查核作业，并加强宣导，鼓励受补助业者选用合格设备、合理订价，务必让价格透明化。
-
-在去年转型期间，台湾政府分别依照动物传染病法及废料清除法，合计开罚超过50件违规。台湾环境部表示，2027年起将制定专案稽查计画，结合地方强化稽查辖内养猪场，并持续追踪监控厨馀清运的车辆。
-
-中央社报道：据非洲猪瘟中央灾害应变中心第70次会议资料，台湾全境查获疑似违规搬运或使用厨馀案件26件，均为未依规定搬运厨馀，已依照违反《动物传染病防治条例》裁处，其中24件为一般养猪场，不具有厨馀再利用资格。
-
-此外，台湾环境部环境管理署统计，去年至12月22日止，全国环保机关共查获厨馀再利用养猪场违规35件次，并依《废弃物清理法》开罚，累计裁处金额为新台币26万4000元。
-
-台湾环境部也补助地方政府推动厨馀多元再利用设施，包含肥料化、能源化及养黑水虻去化等，同时建置“事业厨馀去化专区”，公开公有焚化、公有再利用及民间再利用设施的收受价格资讯，提供业者清楚的市场行情参考，避免不当哄抬价格。
-
-至于部分地方政府因地制宜补助民众购置厨馀处理机，环境部表达支持与乐观态度，但提醒市售厨馀机多为乾燥型，不具发酵功能，产出物未经腐熟，不适合直接当肥料使用。乾燥后的厨馀仍须交由清洁队，或委託合法业者清运至合法再利用场所。
-
-標籤：台湾、医疗卫生、农业、生态
 
 
 ---
@@ -1270,6 +1266,40 @@ Entretien avec Shen Yuan (II)
 
 
 ---
+### 为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪
+
+*2027-01-01 21:46*
+
+台湾的台中去年爆发首例非洲猪瘟案例后，政府逐步让厨馀养猪退场，并将于2027年年元旦起全面禁止厨馀养猪，如果违规使用厨馀首次最高可裁罚100万元台币。
+
+发表时间： 01/01/2027 - 22:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F13532ed2-712f-11ec-ad0d-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2Ftwtwtw.png&q=75"></div><p align="center"><em>台湾</em></p>
+
+台湾 © 维基百科 照片
+
+台湾行政院长卓荣泰年前最后一天表示，环境部预计透过新台币14.66亿元经费，推动补助事业设置厨馀机、补助民间再利用机构委託处理费及补助焚化处理费等3项措施。
+
+台湾农业部与环境部去年12月31日在行政院会报告“禁用厨馀养猪的最后一哩路”，行政院发言人李慧芝在记者会时转述，卓荣泰会中指出，禁止厨馀养猪是防范非洲猪瘟、守护养猪产业与环境卫生的重要政策，请农业部及地方政府持续辅导符合资格的240场AIoT厨馀养猪场，在明年1月底前提出第二阶段转型补助申请，地方政府也应加强掌握养猪场内剩馀厨馀清运及处理。
+
+卓荣泰说，环境部规划推动厨馀去化协助措施及补助方案，透过特别统筹分配税款支应，投入补助经费14.66亿元，藉以补助事业设置厨馀机、补助民间再利用机构委託处理费及补助焚化处理费等措施。
+
+他提醒，请环境部尽速完成上述补助计画的报院程序，同时也要与地方政府研商订定厨馀去化补助的审查作业要点，核实推动办理，并督导地方政府妥善办理申请、审查及查核作业，并加强宣导，鼓励受补助业者选用合格设备、合理订价，务必让价格透明化。
+
+在去年转型期间，台湾政府分别依照动物传染病法及废料清除法，合计开罚超过50件违规。台湾环境部表示，2027年起将制定专案稽查计画，结合地方强化稽查辖内养猪场，并持续追踪监控厨馀清运的车辆。
+
+中央社报道：据非洲猪瘟中央灾害应变中心第70次会议资料，台湾全境查获疑似违规搬运或使用厨馀案件26件，均为未依规定搬运厨馀，已依照违反《动物传染病防治条例》裁处，其中24件为一般养猪场，不具有厨馀再利用资格。
+
+此外，台湾环境部环境管理署统计，去年至12月22日止，全国环保机关共查获厨馀再利用养猪场违规35件次，并依《废弃物清理法》开罚，累计裁处金额为新台币26万4000元。
+
+台湾环境部也补助地方政府推动厨馀多元再利用设施，包含肥料化、能源化及养黑水虻去化等，同时建置“事业厨馀去化专区”，公开公有焚化、公有再利用及民间再利用设施的收受价格资讯，提供业者清楚的市场行情参考，避免不当哄抬价格。
+
+至于部分地方政府因地制宜补助民众购置厨馀处理机，环境部表达支持与乐观态度，但提醒市售厨馀机多为乾燥型，不具发酵功能，产出物未经腐熟，不适合直接当肥料使用。乾燥后的厨馀仍须交由清洁队，或委託合法业者清运至合法再利用场所。
+
+標籤：台湾、医疗卫生、农业、生态
+
+
+---
 ### 风暴“埃里克”来袭：法国两省发布最高级别红色预警，超40万户家庭停电
 
 *2027-01-01 18:26｜更新：2027-01-01 18:56｜左依*
@@ -1278,7 +1308,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 01/01/2027 - 19:26 更改时间： 01/01/2027 - 19:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/945324d0-05f7-11f2-91eb-595a5dbdf734/w:1024/p:16x9/AP27001442522907.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年1月1日星期五，在布列塔尼地区圣马洛，一场海浪在“埃里克”风暴（Storm Eric）期间拍打着木栈道。（美联社照片/Jeremias Gonzalez）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F945324d0-05f7-11f2-91eb-595a5dbdf734%2Fw%3A1024%2Fp%3A16x9%2FAP27001442522907.jpg&q=75"></div><p align="center"><em>2027年1月1日星期五，在布列塔尼地区圣马洛，一场海浪在“埃里克”风暴（Storm Eric）期间拍打着木栈道。（美联社照片/Jeremias Gonzalez）</em></p>
 
 2027年1月1日星期五，在布列塔尼地区圣马洛，一场海浪在“埃里克”风暴（Storm Eric）期间拍打着木栈道。（美联社照片/Jeremias Gonzalez） AP Photo/Jeremias Gonzalez - Jeremias Gonzalez
 
@@ -1308,7 +1338,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 01/01/2027 - 16:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bb567f0-05f6-11f2-89bb-b345180e84f4/w:1024/p:16x9/AP26321624149737.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片——2026年6月25日，在北京举行的中国国际供应链促进博览会上，一名男子在人工智能展位旁浏览手机。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bb567f0-05f6-11f2-89bb-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26321624149737.jpg&q=75"></div><p align="center"><em>资料图片——2026年6月25日，在北京举行的中国国际供应链促进博览会上，一名男子在人工智能展位旁浏览手机。</em></p>
 
 资料图片——2026年6月25日，在北京举行的中国国际供应链促进博览会上，一名男子在人工智能展位旁浏览手机。 AP Photo/Andy Wong - Andy Wong
 
@@ -1350,7 +1380,7 @@ Entretien avec Shen Yuan (II)
 
 发表时间： 01/01/2027 - 15:26 更改时间： 01/01/2027 - 15:28
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1659a6bc-0359-11f2-8bb1-c96e65c7c051/w:1024/p:16x9/AP26350685492834.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à Ottawa, le 16 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1659a6bc-0359-11f2-8bb1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26350685492834.jpg&q=75"></div><p align="center"><em>Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à Ottawa, le 16 décembre 2026.</em></p>
 
 Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à Ottawa, le 16 décembre 2026. © Adrian Wyld/The Canadian Press via AP
 
@@ -1374,13 +1404,13 @@ Le Premier ministre canadien, Mark Carney, lors d'une conférence de presse à O
 
 *2027-01-01 14:59｜更新：2027-01-01 15:41｜瑞迪*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 01/01/2027 - 15:59
 
 世界告别2026年，迈进2027年之际，台海议题在节日庆典中重回中美台三方互动的中心。台海两岸领导人的新年贺词都不同程度谈及两岸关系，而美国总统特朗普近期将台湾与中国混为一谈的表述引发对美国对台政策出现调整的疑虑之际，白宫网站12月30日宣布，总统特朗普签署了被称作“豪猪法案”的文件，美国对台军售审批程序将因此而加快。中国国防部31日在例行记者会上特别就此做出回应，强调任何阻挠统一的图谋都不会得逞。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5b1bf24-05f2-11f2-aa9c-b345180e84f4/w:1024/p:16x9/AP27001079506171.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月31日，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园的跨年晚会上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5b1bf24-05f2-11f2-aa9c-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP27001079506171.jpg&q=75"></div><p align="center"><em>2026年12月31日，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园的跨年晚会上。</em></p>
 
 2026年12月31日，美国总统特朗普在佛罗里达州棕榈滩的海湖庄园的跨年晚会上。 AP Photo/Alex Brandon - Alex Brandon
 
@@ -1496,37 +1526,11 @@ SpaceX于12月24日表示，乌克兰从未获授权利用星链和星盾系统�
 
 
 ---
-### 印控克什米尔特大雪崩已确认31人丧生，尚有26人下落不明
-
-*2027-01-01 12:03｜瑞迪*
-
-2027年元旦，印度救援人员仍在在印控克什米尔一处偏远村庄搜救12月27日晚特大雪崩的可能幸存者。 法新社元月1日发自印度斯利那加的消息引述当地不同消息来源报道，目前已知有至少31人丧生，另有26人下落不明。
-
-发表时间： 01/01/2027 - 13:03
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bdc437dc-0502-11f2-b6ca-dda51d11c6f2/w:1024/p:16x9/2026-12-31T095947Z-1581180658-RC2XIPAUUDLF-RTRMADP-3-ASIA-WEATHER-INDIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印控克什米尔地区12月25日以来遭遇特大暴风雪天气，引发特大雪崩以及山体滑坡等灾难，数十人丧生。图为12月30日印度陆军在斯利那加国道附近协助救援人员运送受难者遗体。</em></p>
-
-印控克什米尔地区12月25日以来遭遇特大暴风雪天气，引发特大雪崩以及山体滑坡等灾难，数十人丧生。图为12月30日印度陆军在斯利那加国道附近协助救援人员运送受难者遗体。 via REUTERS - Indian Army
-
-自12月25日起，克什米尔地区遭遇半个多世纪以来最严重的冬季暴风雪天气，降雪量和降雨量都达到创纪录水平。12月27日晚，一场特大雪崩淹没了地点偏远的高山河谷图莱尔河谷一个村庄。由于出事地点偏远，通讯不畅，有关当局只是在几天后才得知雪崩事件。
-
-印度国防部表示，已经向当地派出了空军、陆军人员，协助当地的救援队伍。
-
-法新社引述印度军方发布的一则公报指出，根据首批统计，当时当地大约有163人，其中107人已经获救。救援人员已经找到30具尸体，另有26人目前下落不明。
-
-一名当地国会议员向法新社表示，已经找到31具尸体，但他尚不了解下落不明的村民的具体人数。他表示，当地的天气条件使得救援工作十分困难。查谟和克什米尔直辖区行政负责人在社交媒体平台X上贴文指出，他难以想象人员伤亡会如此严重。他表示，附近许多其它村庄因雪崩而处于与外界完全隔绝的状态。
-
-根据法新社1日发自斯利那加的报道，有些地区被近四米厚的积雪淹没。恶劣天气也引发山体滑坡，雪崩导致多个本就地处偏远的地区与外界失去联系。当地大部分地区仍然处于供电以及通讯中断状态。而在这次雪崩事件之前，当局已经通报至少有30人在自12月25日以来的恶劣天气中丧生。12月30日，当地最大城市斯利那加数十名居民曾集会抗议，指责当局对他们此前发出的恶劣天气警报以及撤离要求置之不理。
-
-標籤：印度、自然灾害、亚洲
-
-
----
 ### 法国世界报 - 英伟达间谍风波，揭开了美中科技冷战中比较隐蔽的一面
 
 *2026-11-11 08:22｜阿曼亭*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 11/11/2026 - 09:22
 
@@ -1618,7 +1622,7 @@ U.S. President Trump visits China REUTERS - Maxim Shemetov
 
 *2027-01-01 10:25｜更新：2027-01-01 10:29｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 01/01/2027 - 11:25
 
@@ -1676,7 +1680,7 @@ U.S. President Trump visits China REUTERS - Maxim Shemetov
 
 *2026-12-31 20:04｜更新：2026-12-31 20:13｜肖曼*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 31/12/2026 - 21:04
 
@@ -1842,7 +1846,7 @@ U.S. President Trump visits China REUTERS - Maxim Shemetov
 
 *2026-12-31 11:17｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 31/12/2026 - 12:17
 
@@ -1900,13 +1904,13 @@ U.S. President Trump visits China REUTERS - Maxim Shemetov
 
 *2026-12-30 23:48｜阿曼亭*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 31/12/2026 - 00:48
 
 欢迎收听法国世界报摘要节目，今天，主要摘播该报刊出的两篇和中国有关的经济类文章。 第一篇文章事关华为在法国的一座全新的工厂正在挂牌出售。第一篇文章讲的是，2026年底，中国汽车制造商的日子很不好过。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -1982,7 +1986,7 @@ WilmerHale本身亦曾与特朗普政府发生法律争议。特朗普第二个�
 
 *2026-12-30 19:54｜更新：2026-12-30 19:55*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 30/12/2026 - 20:54
 
@@ -2164,7 +2168,7 @@ MERS，即中东呼吸综合征，2012年首次在沙特阿拉伯和约旦被发
 
 *2026-12-30 10:56｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 30/12/2026 - 11:56
 
@@ -2394,7 +2398,7 @@ Chine © 网络
 
 *2026-12-29 11:43｜罗拉*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 12:43
 
@@ -2516,13 +2520,13 @@ Chine © 网络
 
 *2026-12-28 23:19｜更新：2026-12-28 23:19｜阿曼亭*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 29/12/2026 - 00:19
 
 法国世界报周一刊出的社论，试图解释中国为什么对《沙丘3》和姆巴佩如此敏感？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -2700,7 +2704,7 @@ DeepSeek也已公开针对华为昇腾芯片进行优化的部分软件源代码
 
 *2026-12-27 14:04｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 27/12/2026 - 15:04
 

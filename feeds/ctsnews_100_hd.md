@@ -192,7 +192,7 @@
 
 2026/12/31 13:05 / 武廷融 綜合報導 / 臺北市
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/57/70/a0/47/5770a047f96d669288eb7caca60566c5.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F70%2Fa0%2F47%2F5770a047f96d669288eb7caca60566c5.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 有民眾在國發會公共政策網路參與平台提案「建請兩蔣遺體火化及安葬處置」，以終結國家資源的長期特權配置。該提案在短短8天內就達標，內政部今(31)日表示，將與國防部會商處理程序。而台北市長蔣萬安則表態，希望中央能以尊重歷史和家屬意見為原則。
 
@@ -336,7 +336,7 @@
 
 2026/12/30 11:22 / 綜合報導 / 臺北市
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f6/02/da/57/f602da5772475903bae50c49aa5b9b8e.webp"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff6%2F02%2Fda%2F57%2Ff602da5772475903bae50c49aa5b9b8e.webp&q=75"></div><p align="center"><em>圖一、非價格討論與正面話題類型佔比</em></p>
 
 咖啡已從提神飲品，轉變為日常生活中的儀式感與自我犒賞；便利商店則因取得方便、價格親近，成為許多消費者接觸精品咖啡的入門場域。從近兩年「超商精品咖啡」討論聲量表現可觀察到，2026 年 1–11 月討論筆數達 5,724 筆，較 2025 年同期的 3,837 筆成長約 49%，顯示精品咖啡話題逐漸由小眾圈層擴散到一般消費者的日常討論。
 
@@ -348,7 +348,7 @@
 
 相較全家 Let’s café 單品咖啡的討論多聚焦於特定豆款及品項名稱「阿里山、黃水晶、巴西、堅果」，統一超商CITY PRIMA 精品咖啡更展現豐富且具深度的風味討論，凸顯其在咖啡市場的專業形象與品牌差異化優勢。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c5/61/23/5b/c561235bb7566594f85a6fe4d14c5a2b.webp"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F61%2F23%2F5b%2Fc561235bb7566594f85a6fe4d14c5a2b.webp&q=75"></div><p align="center"><em>圖二、風味相關文字雲</em></p>
 
 進一步觀察，從統一超商 CITY PRIMA 精品咖啡的風味討論面向表現可觀察到，網友最常提及「順口不苦」，其次為「果香調性」、「產區處理法」與「層次尾韻」，顯示網友對統一超商 CITY PRIMA的印象，除了好入口，也延伸到果香、產區與層次等精品咖啡的風味語彙。
 
@@ -360,11 +360,11 @@
 
 從統一超商 CITY PRIMA 精品咖啡的聯名討論表現可觀察到，正面內容以「收藏價值」67.0%與「設計質感」53.3%為主，「情緒價值」也占 43.2%，顯示聯名商品不僅是「買來收藏」，也帶出開心、驚喜與心動等情緒連結。由此可見，超商精品咖啡除價格競爭外，也正在發展出以收藏、設計與情緒為核心的多元消費價值。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/61/8c/56/09/618c56093ffd3d4f85238c791820bdef.webp"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F61%2F8c%2F56%2F09%2F618c56093ffd3d4f85238c791820bdef.webp&q=75"></div><p align="center"><em>圖三、風味面向雷達圖</em></p>
 
 從價格討論、風味口碑到創新飲品與跨界聯名，可以觀察到，超商精品咖啡除了價格競爭，也正發展更多元的消費價值。統一超商 CITY PRIMA 精品咖啡以精品風味為核心，透過創新飲品豐富消費體驗，再以跨界聯名延伸品牌的情緒價值與生活風格，讓消費者選擇一杯咖啡的理由，不再只是優惠。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/70/12/0f/76/70120f76a52a337fc4726e5e8b22b689.webp"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F70%2F12%2F0f%2F76%2F70120f76a52a337fc4726e5e8b22b689.webp&q=75"></div><p align="center"><em>圖四、聯名正面話題類型佔比</em></p>
 
 分析區間與資料來源：本文分析期間為 2026 年 1 月 1 日至 11 月 30 日。
 

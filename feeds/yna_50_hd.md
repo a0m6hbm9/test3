@@ -26,7 +26,7 @@
 
 韩联社首尔1月2日电 【要闻回顾】SM娱乐宣布EXO三名成员将退出组合；金俊秀翻唱版《落笔成书》成中国周庄旅游宣传曲；SM新男团XTNS1月11日正式出道；YG娱乐新人男女团体今年将双双出道。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_08_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_08_i_P4.jpg&q=75"></div>
 
 资料图片 韩联社/各经纪公司供图（图片严禁转载复制）
 
@@ -34,7 +34,7 @@
 
 SM娱乐近日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关系将于2027年1月7日到期终止。因此，自1月8日起，三人将不再是EXO成员。由此，EXO将以六人阵容继续活动。SM娱乐表示，自1月8日起，EXO官方Weverse频道的成员名单及个人资料中将不再显示三人的信息。公司向一直以来支持EXO的粉丝表达感谢，希望大家今后继续给予EXO支持与厚爱。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_03_i_P4.jpg&q=75"></div>
 
 资料图片：CHEN（左起）、伯贤和XIUMIN 韩联社
 
@@ -44,7 +44,7 @@ SM娱乐近日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关�
 
 由金俊秀和金在中组成的小分队“JX”去年11月举行亚洲巡演澳门站和台北站演出，金俊秀用中文演唱了《落笔成书》。金俊秀翻唱版去年12月29日率先在中国主要音源平台公开，随后在全球音源平台上线。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_05_i_P4.jpg&q=75"></div>
 
 资料图片：金俊秀 PALMTREE ISLAND供图（图片严禁转载复制）
 
@@ -52,7 +52,7 @@ SM娱乐近日表示，公司与CHEN、伯贤和XIUMIN之间的所有合约关�
 
 XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在“SMTOWN LIVE 2025”演唱会上登台献唱。XTNS寓意着怀揣炽热的能量与坚定的决心（eXtreme），保持珍视梦想、友谊、好奇心与冒险精神的少年之心（TeeNage），并以同心同德的精神（Spirit）凝聚在一起。继NCT WISH之后，这将是SM娱乐时隔近三年再推新男团。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/31/ACK20261231001000881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F31%2FACK20261231001000881_06_i_P4.jpg&q=75"></div>
 
 男团XTNS SM娱乐供图（图片严禁转载复制）
 
@@ -128,7 +128,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 朝中社当天还单独报道了俄罗斯联邦共产党中央委员会主席根纳季·久加诺夫向金正恩发送贺电的内容。他在贺电中评价称，去年俄朝关系按照全面战略伙伴关系的精神持续向前发展，并取得多方面成果。他还再次感谢朝鲜向库尔斯克地区派兵。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120300960004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F03%2FPYH2026120300960004200_P4.jpg&q=75"></div>
 
 资料图片：朝中社2026年12月3日报道称，朝鲜国务委员会委员长金正恩（左）夫妇前一天在北京与中国国家主席习近平夫妇茶叙，并共进午餐。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -142,7 +142,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 韩联社首尔1月1日电 朝鲜今年再次在平壤五一体育场举行大型新年庆祝活动，国务委员会委员长金正恩出席活动，借此凝聚民心。金正恩的女儿金主爱（音）亮相观礼席中央位置，备受外界关注。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103800004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103800004200_P4.jpg&q=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩（左三）在平壤五一体育场观看了新年庆祝演出。金正恩夫人李雪主（左一）、女儿金主爱（音）同行。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -150,7 +150,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 他还表示，相信即将开始的2027年也将以人民的伟大欣欣向荣，我们推动变革与进步的步伐将以更大动力加速前进。朝鲜人民的英雄斗争必将再次证明，新的一年续写国家繁荣和后代幸福的华彩篇章。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103960004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103960004200_P4.jpg&q=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩（前）在平壤五一体育场观看了新年庆祝演出，并发表讲话。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -160,13 +160,13 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 分析认为，朝鲜旨在将去年九大提出的农业、工业和地方发展建设等各领域发展规划首年目标的完成归功于民众，并借此激发民众的爱国热情。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103830004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103830004200_P4.jpg&q=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩在平壤五一体育场观看了新年庆祝演出。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 此外，平壤还举办了往年惯常举行的新年庆祝活动。午夜零时，金日成广场升起朝鲜国旗，同时响起新年钟声，现场燃放烟花。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010103920004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2027%2F01%2F01%2FPYH2027010103920004200_P4.jpg&q=75"></div>
 
 朝中社1月1日报道称，在新年到来之际，国务委员会委员长金正恩（右）在平壤五一体育场观看了新年庆祝演出。金正恩女儿金主爱（音）同行。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -206,7 +206,7 @@ BTS将于下月继续在澳大利亚墨尔本和悉尼举行世界巡演，之�
 
 金正恩在上月29日举行的最高人民会议上发表施政演说时，严厉谴责美国空袭古巴，称美国再次越过了国际关系中不应逾越的红线。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2018/11/07/PYH2018110702310004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2018%2F11%2F07%2FPYH2018110702310004200_P4.jpg&q=75"></div>
 
 资料图片：2018年11月6日，时任古巴国务委员会主席兼部长会议主席迪亚斯–卡内尔结束为期三天的访朝行程，启程回国。图为金正恩（左）在平壤机场为他送行。 韩联社/《劳动新闻》（图片仅限韩国国内使用，严禁转载复制）
 
@@ -302,7 +302,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 韩联社首尔12月31日电 韩国全国高校总学生会31日表示，若政界不对学生们提出的反对弹劾大法院（最高法院）院长曹喜大的意见作出回应，将于下月8日再次举行大规模集会。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111090001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F31%2FPYH2026123111090001300_P4.jpg&q=75"></div>
 
 12月31日，在首尔东大门的韩国外国语大学，全国高校学生会联合组成的“维护民主宪政秩序全国高校学生会共同行动”代表们发布会议结果。 韩联社
 
@@ -316,7 +316,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 截至当天下午3时，全国已有75所大学学生会通过谴责国会通过弹劾曹喜大的决议案。通过学生大会、全体学生投票等方式参与表决并赞成谴责决议的学生人数已超过10万人。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324590001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324590001300_P4.jpg&q=75"></div>
 
 12月23日，在国会前，大学生团体集会反对弹劾最高法院院长。 韩联社
 
@@ -376,7 +376,7 @@ IU将于明年1月4日发行第六张正规专辑《Unknown Person》。（完�
 
 今年8月26日，尼泊尔与中国接壤的喜马拉雅山区发生特大洪灾，位于尼泊尔中北部巴格马蒂省拉苏瓦地区上崔树里1号水电站施工现场遭遇洪水冲击，导致现场9名韩国工作人员失踪，其中包括6名斗山能源公司所属员工和3名韩国南东发电公司员工。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/09/09/56/PCM20260909000056990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F09%2F09%2F56%2FPCM20260909000056990_P4.jpg&q=75"></div>
 
 资料图片：当地时间9月8日，在尼泊尔拉苏瓦地区，韩国应急救援队（KDRT)队员们与当地军人商讨搜寻方案。 韩联社/韩国应急救援队供图（图片严禁转载复制）
 
@@ -426,7 +426,7 @@ BTS于4月在京畿道高阳市举行“阿里郎”首站演唱会，之后在�
 
 该委员会此次重新审查了前身机构“广电通信委员会”于2024年2月7日作出的相关批准。此前，首尔行政法院去年11月就YTN员工持股会提起的撤销批准诉讼作出判决，认为当时广电通信委员会仅有5名委员中的2人参与表决，存在严重程序违法。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123017660001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F30%2FPYH2026123017660001300_P4.jpg&q=75"></div>
 
 12月30日，在中央政府果川办公大楼，广电媒体通信委员会委员长金钟铁出席第62次会议并发言。 韩联社
 

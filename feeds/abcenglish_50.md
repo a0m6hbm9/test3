@@ -1,3 +1,13 @@
+### 'We're not leaving': Trump officials warn renewed war is in 'early' stages
+
+*2027-01-02 16:11｜Brad Ryan*
+
+The US president and his officials say the renewed Iran war will not end until "victory" is achieved, as the region faces the prospect of another period of destructive violence and chaos.
+
+標籤：World Politics、War
+
+
+---
 ### Iran's Supreme Leader targeted in fresh attacks, US President says
 
 *2027-01-02 08:22*
@@ -158,11 +168,11 @@ The city swelters through its hottest day of summer so far after December wasted
 
 
 ---
-### Live: Trump says US-Israeli strikes will continue as Iran carries out retaliatory attacks
+### Trump says US-Israeli strikes will continue as Iran retaliates — as it happened
 
 *2027-01-01 23:08｜Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, Lucia Stein, Nelli Saarinen, Fergus Gregg, and Thomas Morgan*
 
-Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.
+The US and Israel strike across Iran, accusing its leaders of failing to abandon their nuclear and chemical weapons program, prompting the regime to launch retaliatory strikes across the region.
 
 標籤：Unrest, Conflict and War、World Politics
 
@@ -235,13 +245,3 @@ While the number of pigeon fanciers is dwindling across the nation, two unlikely
 Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday.
 
 標籤：Weather、Public Emergencies
-
-
----
-### Orchestra mentoring program helping aspiring soloist 'realise her dream'
-
-*2027-01-01 21:24｜Caitlin Maloney*
-
-The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.
-
-標籤：Orchestral Music、Music、Music Education

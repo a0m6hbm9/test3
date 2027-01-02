@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-02T14:03:00+00:00</updated>
+  <updated>2027-01-02T15:52:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-all-1573-rdf</id>
+    <title>Venezuela's oil industry one year after Nicolas Maduro's capture</title>
+    <updated>2027-01-02T15:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p>After US forces captured President Nicolas Maduro, Venezuela opened its oil industry to foreign investors. Production has risen, but aging infrastructure and political uncertainty threaten its recovery.
+</p>]]></content>
+    <link href="https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-all-1573-rdf"/>
+    <summary>After US forces captured President Nicolas Maduro, Venezuela opened its oil industry to foreign investors. Production has risen, but aging infrastructure and political uncertainty threaten its recovery.</summary>
+    <category term="Business"/>
+    <published>2027-01-02T15:52:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf</id>
     <title>Iranians brace for wider war as US, Israel strike</title>
@@ -218,17 +229,6 @@
     <summary>The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.</summary>
     <category term="News"/>
     <published>2027-01-01T11:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf</id>
-    <title>US raises tariffs on Canadian vehicles, auto parts</title>
-    <updated>2027-01-01T08:37:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.</summary>
-    <category term="News"/>
-    <published>2027-01-01T08:37:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-all-1573-rdf</id>

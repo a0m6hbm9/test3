@@ -144,7 +144,7 @@
 
 *2027-01-01 23:38｜Lukman Mohd Amin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/PIXX-20270102-KL-TVS-PELANCONGASING-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270102-KL-TVS-PELANCONGASING-01.jpg&q=75"></div>
 
 KUALA LUMPUR, 2 Jan: Kemeriahan suasana ibu kota, kepelbagaian budaya dan keramahan masyarakat antara faktor yang menjadikan Kuala Lumpur pilihan pelancong asing untuk menyambut ketibaan tahun 2027.
 
@@ -206,7 +206,7 @@ Penganjuran festival itu turut menyokong momentum Kempen Melawat Malaysia 2026�
 
 他希望通过这些持续性的活动，进一步促进社区之间的交流与联系，让不同背景的居民都能感受到佳节的温馨。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-08.33.31-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>简单的一份心意，让人民与团队关系更加贴近。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWhatsApp-Image-2027-01-02-at-08.33.31-1.jpeg&q=75"></div><p align="center"><em>简单的一份心意，让人民与团队关系更加贴近。</em></p>
 
 
 ---
@@ -520,7 +520,7 @@ Menteri Luar Itali Antonio Tajani menggesa “semua pihak supaya mengelak daripa
 
 *2027-01-02 04:42｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/05/WATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F05%2FWATERMARK-TVS-DO-NOT-DELETE-2026-05-16T095613.188.jpg&q=75"></div>
 
 （吉隆坡2日讯）大马气象局发布持续豪雨警报，预计彭亨州云冰，以及柔佛州和砂拉越部分地区将受到持续降雨影响。
 
@@ -542,7 +542,7 @@ Menteri Luar Itali Antonio Tajani menggesa “semua pihak supaya mengelak daripa
 
 民进党高级副主席朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2027/01/WATERMARK-TVS-DO-NOT-DELETE-88.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FWATERMARK-TVS-DO-NOT-DELETE-88.jpg&q=75"></div>
 
 （古晋2日讯）民进党高级副主席拿督朋光曼吉表示，民进党党内悬空职位填补事宜，将交由党领导层根据既定内部程序作出决定。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-02T08:22:13+00:00</updated>
+  <updated>2027-01-02T16:11:39+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-03/donald-trump-holds-press-conference-after-iran-strikes/107551798</id>
+    <title>'We're not leaving': Trump officials warn renewed war is in 'early' stages</title>
+    <updated>2027-01-02T16:11:39+00:00</updated>
+    <author>
+      <name>Brad Ryan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US president and his officials say the renewed Iran war will not end until "victory" is achieved, as the region faces the prospect of another period of destructive violence and chaos.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-03/donald-trump-holds-press-conference-after-iran-strikes/107551798"/>
+    <summary>The US president and his officials say the renewed Iran war will not end until "victory" is achieved, as the region faces the prospect of another period of destructive violence and chaos.</summary>
+    <category term="World Politics"/>
+    <category term="War"/>
+    <published>2027-01-02T16:11:39+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/us-israel-attack-on-iran-targets-supreme-leader/107551406</id>
     <title>Iran's Supreme Leader targeted in fresh attacks, US President says</title>
@@ -248,15 +263,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110</id>
-    <title>Live: Trump says US-Israeli strikes will continue as Iran carries out retaliatory attacks</title>
+    <title>Trump says US-Israeli strikes will continue as Iran retaliates — as it happened</title>
     <updated>2027-01-01T23:08:27+00:00</updated>
     <author>
       <name>Elissa Fitzgerald, Jeremy Cook, Rachel Jewell, Rex Siu, Patrick Martin, Brad Ryan, Lucia Stein, Nelli Saarinen, Fergus Gregg, and Thomas Morgan</name>
     </author>
-    <content type="html"><![CDATA[<p>Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.
+    <content type="html"><![CDATA[<p>The US and Israel strike across Iran, accusing its leaders of failing to abandon their nuclear and chemical weapons program, prompting the regime to launch retaliatory strikes across the region.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"/>
-    <summary>Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.</summary>
+    <summary>The US and Israel strike across Iran, accusing its leaders of failing to abandon their nuclear and chemical weapons program, prompting the regime to launch retaliatory strikes across the region.</summary>
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
     <published>2027-01-01T23:08:27+00:00</published>
@@ -360,21 +375,5 @@
     <category term="Weather"/>
     <category term="Public Emergencies"/>
     <published>2027-01-01T21:33:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944</id>
-    <title>Orchestra mentoring program helping aspiring soloist 'realise her dream'</title>
-    <updated>2027-01-01T21:24:11+00:00</updated>
-    <author>
-      <name>Caitlin Maloney</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944"/>
-    <summary>The Canberra Symphony Orchestra's Future Pathways Program provides opportunities for students to develop their technical and performance skills, while being mentored by professional musicians.</summary>
-    <category term="Orchestral Music"/>
-    <category term="Music"/>
-    <category term="Music Education"/>
-    <published>2027-01-01T21:24:11+00:00</published>
   </entry>
 </feed>

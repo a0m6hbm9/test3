@@ -6,17 +6,17 @@ The United States and Israel have reignited their war against Iran. But what is 
 
 
 ---
-### Burnham says UK does not support US-Israel strikes on Iran
+### Military action not the answer when dealing with Iran, Burnham tells
 
-*2027-01-02 15:11*
+*2027-01-02 16:03*
 
-In a statement, the prime minister said "more conflict in the Middle East is not the answer".
+The prime minister says he told Trump a "stronger response in terms of economic pressure" is the right way to go.
 
 
 ---
 ### What we know about US and Israel's latest strikes on Iran
 
-*2027-01-02 14:05*
+*2027-01-02 16:21*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
 
@@ -94,7 +94,7 @@ The US says it has struck Iran's Farsi island using a bomb thought to be one of 
 
 
 ---
-### Listen: Iran retaliates after new US-Israeli strikes
+### Listen: Tehran retaliates after new US-Israeli strikes
 
 *2027-01-02 15:06*
 
@@ -110,7 +110,7 @@ Higher energy costs and mortgage rates are "almost inevitable" if the latest esc
 
 
 ---
-### UK flights to Middle East disrupted as travel warnings issued
+### Hundreds of Middle East flights cancelled as Foreign Office advises against travel
 
 *2027-01-02 14:40*
 
@@ -174,6 +174,14 @@ Game creator Oisín McKnight said it was originally created for his friends to p
 
 
 ---
+### Dog attack victim meets doctor who saved her sight
+
+*2026-12-28 07:06*
+
+Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.
+
+
+---
 ### Will I get the £100 energy payment and when will I receive it?
 
 *2027-01-01 01:36*
@@ -182,27 +190,19 @@ Here is what you need to know about the payment that millions will receive from 
 
 
 ---
-### Pine martens spotted in Glasgow as species recovers from near extinction
+### Emma Watson completes Oxford Uni master's degree
 
-*2026-12-29 15:15*
+*2026-12-30 11:57*
 
-Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.
-
-
----
-### From call centre to composing music for Minecraft
-
-*2026-12-26 07:27*
-
-Jee Choong says the experience of writing music for the world-famous game has been "overwhelming".
+The actress, who grew up in Oxford, has been studying at the university since 2023.
 
 
 ---
-### Can the food we eat boost our mood?
+### Rescued donkey recovers and gives birth to foal
 
-*2026-12-31 01:18*
+*2026-12-26 07:06*
 
-There is a deep connection between our mind and our gut - so could the right foods boost our mental health?
+The Donkey Sanctuary says Pineapple the donkey welcomed her foal on December 1.
 
 
 ---
@@ -235,6 +235,14 @@ It’s a showstopper! Spectacular performances and a previously unseen treat fro
 *2026-12-11 23:18*
 
 A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory
+
+
+---
+### Brook is not scared of high pace, says Root
+
+*2027-01-02 15:47*
+
+Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.
 
 
 ---
