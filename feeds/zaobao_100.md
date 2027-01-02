@@ -368,11 +368,65 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 
 ---
+### 中国驻伊朗、以色列使馆提醒公民加强安全防范
+
+*2027-01-02 12:29｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d8dfd95575687cff641042920a156d555ba30a0aada33087d663019f6c18c45?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列特拉维夫星期六（1月2日）响起防空警报后，家属和医护人员将一名患者转移到苏拉斯基医疗中心的停车场避险。 （法新社）</em></p>
+
+美国和以色列重启打击伊朗，中国驻伊朗、以色列使馆分别发文，提醒在当地的中国公民提高警惕，加强安全防范。
+
+中国驻伊朗大使馆星期六（1月2日）发布通知称，伊朗再次遭受军事打击，当地安全形势极为严峻复杂。
+
+使领馆特别提醒在伊中国公民密切关注形势发展，保持镇定，提高警惕，加强安全防范，立即做好紧急避险，切勿前往敏感地点和人员密集场所。
+
+中国驻以色列大使馆星期六也发文称，以色列当地安全形势极为严峻。使馆特别提醒在以中国公民密切关注形势发展变化，务必提高警惕，全面加强安全防范措施，做好防范导弹、火箭弹、无人机等各类袭击的准备，听到防空警报后立即进入避弹设施，切勿观望、逗留甚至拍摄照片或视频，以免因弹片坠落危及生命或因泄露敏感信息招致法律责任。
+
+使馆同时也提醒中国公民，坚决避免前往军事单位、敏感机构等周边区域，远离政府机构和电厂电站、炼厂、通讯中心等基础设施，切勿麻痹大意。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a3227cd44a29df6154eee56d9aa20b5701e0df40d828f2565ef25c8b936d0d4f?w=800&ssl=1&quality=75"></div><p align="center"><em>以总理：与伊朗外交走到尽头 以色列寻求长期战略收益</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
+
+美国和以色列当地时间星期六凌晨重启对伊朗军事行动，打击伊朗境内多个目标。美国总统特朗普过后在社交平台发文，证实发动袭击。他表明，美国在打击行动中动用导弹和无人机，“规模之大在现代军事史上极为罕见”。
+
+以色列总理艾森科特星期六在社媒平台X上发布视频声明说，以色列与美国联合发起的对伊朗打击行动，目标是伊朗核能力和其他军事能力。他也说，美国在经历几个月的谈判后已做出结论，“与伊朗政权的外交路径目前已走到尽头”。
+
+伊朗伊斯兰革命卫队称，已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。
+
+標籤：伊朗、以色列、美国、美伊冲突
+
+
+---
+### 上海元旦结婚登记2918对 创30年来新高
+
+*2027-01-02 12:03｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1a56a7f14475e20f031ea1abcc85383790a0cf009dce92f4af9090251ef97c4?w=800&ssl=1&quality=75"></div><p align="center"><em>上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。图为2026年12月24日在厦门鼓浪屿参加“琴岛盟约”集体颁证活动的新人。 （中新社）</em></p>
+
+中国上海今年元旦共办理结婚登记2918对，同比增长88.1%，创下30年来元旦单日结婚登记数量新高。
+
+据澎湃新闻报道，上海市民政局星期五（1月1日）公布上述数据。其中，外省市新人共有1642对，占当天结婚登记总量的56.3%。
+
+上海民政部门说，全市各婚姻登记机构去年12月底已提前部署，并在元旦当天通过分时预约、窗口调度和现场引导等措施，缩短新人等候时间，确保登记流程高效有序。各登记场所也举办特色活动，为新人营造喜庆氛围。
+
+近年来，中国结婚登记数量整体呈下滑趋势。2013年全国结婚登记数量达1346.9万对，创下历史新高，2024年则降至610.6万对，为1978年有官方统计以来的第二低水平，仅高于1978年的597.8万对。
+
+中国民政部统计数据显示，2016年至2018年，全国每年结婚登记数量均超过1000万对，2019年起跌破1000万对。冠病疫情后，2023年结婚登记数量为768.2万对，2024年进一步降至610.6万对，2025年则回升至676.3万对。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b19ba9c411f28e68f07beeb35affe573e6f820989dc9822b0b6af521261dcd04?w=800&ssl=1&quality=70"></div><p align="center"><em>不婚化加剧 中国上半年结婚登记同比下降7.46%</em></p>
+
+中国民政部自2021年起在部分地区开展婚姻登记“跨省通办”试点；新修订的《婚姻登记条例》在2025年4月6日公布，同年5月10日起施行，民众办理结婚登记不再受户籍地限制，也无需出示户口本。这些改革旨在简化登记手续、降低办事成本，提高民众结婚登记的意愿。
+
+標籤：上海、结婚、结婚率
+
+
+---
 ### 特朗普签署NASA授权法案 台外交部：有助深化台美太空合作
 
 *2027-01-02 11:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b39b6d3ed1f1438360e29f63334a1b547f31a19ec2fc9244f1418fadccd65887?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。图为美国国家航空暨太空总署（NASA）宇航员梅农（Anil Menon）2026年12月27日在国际空间站外执行太空行走任务。 （法新社）</em></p>
 
 美国总统特朗普签署《2026年美国国家航空暨太空总署授权法案》，完成立法程序。台湾外交部说，这项法案生效将为深化台美民用太空合作奠定更坚实的基础。
 
@@ -406,7 +460,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c17d79fab2f11eb988fe94b38eaa761e620365b1beaff40020a17fcd1400619&q=75"></div><p align="center"><em>习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5&q=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6526f5c1052a0c838af090d578ea248debf39dcf84ed839c913188f76fef1db5?w=800&ssl=1&quality=75"></div><p align="center"><em>回应特朗普涉台言论 赖清德强调台美关系持续强韧</em></p>
 
 他也说，2027年中国大陆将迎来中共二十一大和中国人民解放军建军100周年。“在以习近平同志为核心的中共中央坚强领导下，以中国式现代化全面推进强国建设、民族复兴必将迈出更坚实步伐，实现祖国完全统一必将具备更强大能力。希望广大台湾同胞与我们一道乘势而上、阔步向前，共创中华民族绵长福祉，共享民族复兴伟大荣光。”
 
@@ -418,7 +472,7 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 *2027-01-02 10:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选；国民党宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。图为台北101建筑。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选；国民党宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。图为台北101建筑。 （路透社）</em></p>
 
 台湾“九合一”地方选举后，八名立委当选县市长，所遗留的八席区域立委缺额将于3月13日举行补选。继民进党和民众党陆续公布提名布局后，国民党也宣布征召六人参选，并在另外两个选区分别礼让民众党和无党籍人士。
 
@@ -430,9 +484,9 @@ PEM陪月介绍所也在星期五傍晚发电邮通知客户，发生数据泄�
 
 根据国民党公布的名单，彰化县第四选区征召律师魏平政、云林县第二选区征召具有社群媒体经营专长的颜婉儒、嘉义市征召前市长黄敏惠、台南市第三选区征召市议员蔡宗豪、高雄市第八选区征召前市议员蔡武宏，以及金门县征召前县长杨镇浯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec&q=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6ecd82681bc8443d597abd8512109bfb1169146b0e52bfcfd2bc04447286ec?w=800&ssl=1&quality=75"></div><p align="center"><em>国民党选后陷内忧 郑丽文卢秀燕密会强调“绝不会被外界见缝插针”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10&q=75"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b0c86c16100a90034216c2b85433f34aec3fa6622a91c2135c0f3e18ee23b10?w=800&ssl=1&quality=75"></div><p align="center"><em>庄慧良：国民党败选后的双重团结难题</em></p>
 
 至于台中市第七选区和嘉义县第一选区，国民党均不提名，分别礼让民众党候选人和无党籍前朴子市长吴品叡。
 
@@ -456,7 +510,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b7bfb4bafa8a3920a5532305eb70a5e79c2596eb57a7efad7a928ed313637dd?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。图为萧美琴2026年11月2日在台南举行的台湾海洋科技暨无人载具展览会开幕式上致辞。 （路透社）</em></p>
 
 台湾副总统萧美琴据报罕见访问与台湾没有正式外交关系的奥地利，并在星期六（1月2日）上午返回台北。这是萧美琴担任副总统以来第三次访问欧洲。
 
@@ -468,7 +522,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 据报道，萧美琴此次访问与上月中旬维也纳铜管乐团应邀赴台演出有关。台湾在邀请乐团的过程中据称一度面临北京阻挠，但乐团最终顺利赴台演出，萧美琴也出席音乐会，并由此促成此次访欧行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017&q=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a47dc37329927de2d84482f771baba309a7aa0a7b092249a1dfb31d918be0017?w=800&ssl=1&quality=75"></div><p align="center"><em>北京抗议萧美琴在布鲁塞尔欧洲议会演讲</em></p>
 
 根据台湾总统府公开行程，萧美琴星期六下午将与媒体举行茶叙。总统府发言人郭雅慧当天上午受询时说，有关萧美琴海外访问事宜，将在下午的媒体茶叙上对外说明。
 
@@ -500,9 +554,9 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 中国驻美国大使馆发言人刘畅在星期五通过电邮强调，中古两国合作“公开透明，受国际法及两国法律保护。中古合作不针对任何第三方，也不会对任何人构成威胁”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746&q=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d&q=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e372aecad8ad776f51465316c4d4b4f0754e7820e7031f3ea5a80e5ddec163d?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧</em></p>
 
 美国总统特朗普本周下令对古巴发动打击，称打击目标是哈瓦那的进攻性无人机和导弹项目，并指相关设施正在制造和测试攻击型无人机。不过，民主党成员对于古巴所构成的威胁提出质疑。
 
@@ -518,7 +572,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 09:28｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e81f5f61367b267556f3538425d9a053a50cb24bf0e8c4277045437a92753f3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。图为北京住宅楼附近的一处建筑工地，摄于2022年4月14日。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e81f5f61367b267556f3538425d9a053a50cb24bf0e8c4277045437a92753f3?w=800&ssl=1&quality=75"></div><p align="center"><em>中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。图为北京住宅楼附近的一处建筑工地，摄于2022年4月14日。 （路透社档案照片）</em></p>
 
 中国百城新房与二手房价格走势持续分化，2026年新房价格累计上涨1.69%，二手房价格则累计下跌6.12%，两者涨跌幅均较前年收窄。
 
@@ -530,9 +584,9 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 其他机构的数据也显示，二手房在重点城市楼市交易中进一步占据主导地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf?w=800&ssl=1&quality=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432&q=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432?w=800&ssl=1&quality=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
 
 克而瑞研究中心监测数据显示，2026年中国20个重点城市新建商品住宅与二手住宅合计成交2.72亿平方米，同比增长1.3%，结束连续两年的下滑势头。其中，新房成交8648万平方米，同比下降10.8%，连续第五年萎缩；二手住宅成交约1.86亿平方米，同比增长8.2%，创2021年以来新高，占总成交面积的比重升至68.2%。
 
@@ -548,7 +602,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 08:56｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2a344ada61df459597aa7ba302c11e4925e4de2d51795f6f9db886174f43266%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国安徽卫视转播由爱奇艺制作的AI跨年晚会，AI主持人和历史人物同台亮相。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2a344ada61df459597aa7ba302c11e4925e4de2d51795f6f9db886174f43266?w=800&ssl=1&quality=75"></div><p align="center"><em>中国安徽卫视转播由爱奇艺制作的AI跨年晚会，AI主持人和历史人物同台亮相。 （视频截图）</em></p>
 
 中国安徽卫视在元旦前夕（12月31日）转播由爱奇艺制作的跨年晚会，节目大量使用人工智能（AI）形象，有AI主持人和演员，连观众都是AI生成。
 
@@ -576,7 +630,7 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 *2027-01-02 08:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7999ff3fbf7525a63f0a41ffc7577be24d9d63550ffec00c0c022b0b7ee22548?w=800&ssl=1&quality=75"></div><p align="center"><em>挪威道路联合会星期五（1月1日）公布的数据显示，中国车企2026年在挪威新车市场的份额达到20.1%。图为中国电动汽车制造商蔚来位于挪威首都奥斯陆门店内展出的一辆蔚来ET5电动汽车，摄于2026年12月10日。 （路透社）</em></p>
 
 中国汽车在挪威的市场份额持续攀升，2026年首次突破两成，但中国电动汽车日益普及也引发挪威官员对数据安全的担忧。
 
@@ -610,51 +664,45 @@ ETtoday新闻云报道称，民进党即使在此次补选中拿下所有席次�
 
 
 ---
-### 中国机电商会：必要时通过法律途径等维护车企合法权益
+### 特朗普：对伊朗打击非常成功 今晚召开记者会
 
-*2027-01-02 07:27｜联合早报*
+*2027-01-02 12:25｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a7a2b71df9b95fc9ed9055918d4146c93580372ca67ab1d1fe8b83e1dc0ef39?w=800&ssl=1&quality=75"></div>
 
-美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。中国机电产品进出口商会表示坚决反对，并称在必要时将通过行业磋商和法律途径，维护中国汽车企业正当合法权益。
+特朗普宣布，将在佛罗里达州的海湖庄园召开关于本次对伊朗行动的记者会。图为1月1日晚间的海湖庄园。 （法新社）
 
-特朗普去年12月30日签署《2026年网联汽车安全法案》，禁止与中国相关的机动车及软件从今年起进入美国市场，禁令2030年起扩大至车辆网联系统硬件。禁令将至少持续至2042年。
+美国和以色列对伊朗重启军事打击，美国总统特朗普声称这次打击非常成功，他会就这次行动在海湖庄园召开记者会。
 
-中国机电产品进出口商会星期五（1月1日）指，该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒，商会对此表示严重关切和坚决反对。
+特朗普在自己的社媒账号发文说，他会在新加坡时间星期六（1月2日）晚上10时召开记者会，通报对伊朗“非常成功的打击行动”。
 
-中国机电商会称，将密切关注法案签署后的实施细则、授权清单、合规认定标准及执法动向，协同产业界评估其对中国汽车企业和全球供应链的具体影响，并在必要时通过行业磋商和法律途径，坚决维护中国汽车企业的正当合法权益和全球产供链的安全稳定。
+特朗普称，美国战争部长赫格塞斯、美军参谋长联席会议主席凯恩、中央情报局局长拉特克利夫，以及国家情报总监克莱顿，都会出席这场记者会。
 
-商会并称，注意到中方将公布反制措施，对此表示欢迎。
+美以袭击过后，伊朗武装部队宣布启动代号为“明确胜利”的军事行动，对美以目标发动反击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47&q=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+曾领导伊朗与美国谈判的伊朗伊斯兰议会议长卡利巴夫说，伊朗再次遭到袭击后，德黑兰会对美国、以色列及它们的盟友给予“毁灭性打击”。
 
-商会也强调，中国汽车产业不会因为一项歧视性法律而改变开放合作的方向。愿与各国行业组织、企业和消费者一道，维护以规则为基础的多边贸易体制，维护汽车产业全球化配置资源的客观规律，维护各国消费者获得高质量、可负担、安全可靠的绿色出行产品的权利。
-
-星期五早些时候，中国商务部发言人发声批评上述新法是“典型的单边主义、保护主义措施”，严重违反世界贸易组织最惠国待遇、国民待遇等基本原则。
-
-发言人说，中国将坚决采取反制措施，坚定维护国家主权、安全和发展利益，保护中国企业的正当权益。
-
-中国汽车工业协会同日也发声明，警告美国设置贸易壁垒保护本土产业，只会让美国产业在封闭中进一步丧失竞争力；并指禁令将迫使企业在短期内重构既有体系，大幅推高研发与制造成本，相关代价最终将由各国消费者承担。
-
-標籤：中美贸易、汽车
+標籤：美伊冲突、特朗普
 
 
 ---
-### 刘柳：跨年钟声响不响？
+### 伊朗南部阿巴斯港四人遭袭死亡
 
-*2027-01-02 05:00｜刘柳*
+*2027-01-02 12:14｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bf37a7d09a2c6ecfd6dd0f818daa491e4711ee44bc716ad2ff1b6ba11a954d7?w=800&ssl=1&quality=75"></div>
 
-上万民众在2026年跨年夜齐聚在重庆解放碑步行街，聆听新年钟声。 （中新社）
+阿巴斯港靠近至关重要的霍尔木兹海峡，图为12月31日阿巴斯港沿岸停泊多艘船只。 （法新社）
 
-2026年最后一个晚上，重庆市区气温只有五六摄氏度，街头寒意袭人，但一拨拨涌向解放碑等待跨年钟声的年轻人，却给冬夜的山城带来热气与活力。
+伊朗国家电视台报道，南部港口城市阿巴斯港的一处居民区遭到美以袭击，造成四人死亡。
 
-晚上7时夜幕降临，手持荧光棒的俊男靓女簇拥在地标建筑附近的迎新灯饰下，排队打卡拍照；几名身着洛丽塔风格服饰、超短裙的年轻女孩，丝毫不惧严寒，在冷风中笑靥如花；不少餐馆门前大排长龙，食客们刷着手机等候入座。
+美以联军星期六（1月2日）凌晨对伊朗发动新一轮军事行动，伊朗国家电视台引述当地官员报道，阿巴斯港（Bandar Abbas）一个居民区遭袭，四名死者中包括两名成年女性、一名15岁青少年，以及一名一岁幼儿。
 
-过去一年，中国经济承压、社会情绪低落，岁末街头这股久违的欢腾气息，不免让人感到几分振奋：即便现实有诸多不如意，年轻人依然向往着新一年的到来。
+《纽约时报》报道，伊朗官方媒体在袭击后发布声明说，伊朗网络安全部门已针对本轮攻击发布“红色警报”。
 
-標籤：跨年、跨年倒数、重庆、安全问题、新年、中国早点
+互联网监测机构NetBlocks早些时候说，伊朗正经历近乎全面的互联网中断。目前还不清楚导致此次中断的原因。
+
+標籤：美伊冲突、伊朗
 
 
 ---
@@ -686,7 +734,7 @@ The powerful hand of IRAN's Armed Forces will strike hard at the interests of th
 
 *2027-01-02 11:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcaea6136b007850d15c0652512949ad07acb448e9f6ecb8e74be8a939ed8c4bf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国副总统万斯曾表示反对与伊朗开战。图为万斯12月19日在凤凰城一场保守派活动上发表讲话。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/caea6136b007850d15c0652512949ad07acb448e9f6ecb8e74be8a939ed8c4bf?w=800&ssl=1&quality=75"></div><p align="center"><em>美国副总统万斯曾表示反对与伊朗开战。图为万斯12月19日在凤凰城一场保守派活动上发表讲话。 （路透社档案照片）</em></p>
 
 美国副总统万斯在美以重启对伊朗战事后首度发声，但仅提及参与此次行动的美国军队。
 
@@ -708,7 +756,7 @@ God bless our troops. They're the best in the world at what they do and their se
 
 *2027-01-02 10:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/417e27e2c2891d83cf9b585fc8903a20111c83b7fdc3481ef577c4daf562142a?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）在德黑兰集会示威，抗议美以袭击。一名抗议者举着最高领袖穆杰塔巴的肖像。 （路透社）</em></p>
 
 美国总统特朗普告诉美媒，伊朗最高领袖穆杰塔巴和伊斯兰革命卫队领袖，有约五成概率都在美以袭击中死亡。
 
@@ -764,7 +812,7 @@ God bless our troops. They're the best in the world at what they do and their se
 
 *2027-01-02 10:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F868ca7cc6caf9c4da17f2001707d5ddfd26c1cca0142721dfedc59e249ca739f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美以星期六（1月2日）凌晨对伊朗发动大规模军事打击，德黑兰民众上街示威，抗议美以袭击。一名示威者手持伊朗国旗，以及已故前最高领袖哈梅内伊的肖像。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/868ca7cc6caf9c4da17f2001707d5ddfd26c1cca0142721dfedc59e249ca739f?w=800&ssl=1&quality=75"></div><p align="center"><em>美以星期六（1月2日）凌晨对伊朗发动大规模军事打击，德黑兰民众上街示威，抗议美以袭击。一名示威者手持伊朗国旗，以及已故前最高领袖哈梅内伊的肖像。 （路透社）</em></p>
 
 美国军方官员告诉美媒，在针对伊朗的首轮打击中，美国空军投下“炸弹之母”（mother of all bombs），即GBU-43大型空爆炸弹。这是10年来美军首次使用这款炸弹。
 
@@ -778,7 +826,7 @@ God bless our troops. They're the best in the world at what they do and their se
 
 美国中央司令部（CENTCOM）过后在社媒平台X上发文，证实使用“炸弹之母”。声明称，这枚炸弹投放到伊朗革命卫队所在的一处岛屿，临近石油运输要道霍尔木兹海峡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77&q=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a6c7ef5419fff897cec95335c2d8ed61e7633386cad2840533f8a83c76bbb77?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：伊最高领袖和革命卫队领袖或都遭袭身亡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c1400de312a0fc27f30402fe164a1d3a59fb64a7660c522f756af225b9e232&q=75"></div><p align="center"><em>特朗普：美国对伊朗发动无人机导弹袭击 规模罕见</em></p>
 
@@ -800,7 +848,7 @@ During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. for
 
 *2027-01-02 09:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列总理艾森科特（左）上台后不久，于12月22日首次访美，在海湖庄园与美国总统特朗普会晤。 （法新社）</em></p>
 
 以色列总理艾森科特说，以色列与美国联合发起的 对伊朗打击行动， 目标是伊朗核能力和其他军事能力，此举亦旨在实现长期战略收益。
 
@@ -834,7 +882,7 @@ During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. for
 
 *2027-01-02 09:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46ad811b5b1bf67274614712b76c08bf3c6d66243f357ff9892b12b4015c77a2?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗人星期六（1月2日）凌晨走上首都德黑兰街头集会，抗议美国和以色列的袭击。 （路透社）</em></p>
 
 伊朗伊斯兰革命卫队说，已启动代号为“明确胜利”的军事行动，对美国和以色列目标发动首轮反击。
 
@@ -856,7 +904,7 @@ At the direction of the Commander in Chief, U.S. Central Command has initiated m
 
 *2027-01-02 09:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22b68747d6ab11d45cf67526fe18a7c30e98b1c093257e95f45338fa0019332a?w=800&ssl=1&quality=75"></div><p align="center"><em>即将出任众议院议长的民主党领袖杰弗里斯说，民主党会推进具有约束力的立法，结束对伊朗的战争。 （路透社档案照片）</em></p>
 
 美国总统特朗普对伊朗重启军事行动的举动引起国内政治反弹，民主党誓立法推动结束战争，两名民主党众议员计划提交针对特朗普的弹劾议案。
 
@@ -871,48 +919,6 @@ House Democrats will advance binding legislation to end the reckless and costly 
 Trump has restarted the illegal war in Iran. On top of Cuba. We have no choice. I’m working with @Angela4CA who will introduce articles of impeachment on Jan 3. We must also zero out funding for starting any new wars.
 
 標籤：美伊冲突、民主党、弹劾、特朗普
-
-
----
-### 美媒：美国对伊朗新一轮打击预计持续数日
-
-*2027-01-02 08:42｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-伊朗首都德黑兰星期六（1月2日）凌晨发生爆炸，一团火球冲天而起。 （法新社）
-
-美国媒体报道，美国对伊朗的新一轮军事行动预计持续数天。
-
-美国和以色列于新加坡时间星期六（1月2日）凌晨重启对伊朗的军事打击，袭击伊朗境内多个目标；伊朗全国多地传出爆炸声。
-
-消息人士告诉美国有线电视新闻网（CNN），这轮打击行动预计会持续多日。
-
-互联网监测机构NetBlocks说，伊朗正面临近乎彻底的互联网中断，很可能导致伊朗民众与外界基本隔绝。
-
-標籤：美伊冲突、美国、伊朗
-
-
----
-### 伊朗首都再发生爆炸 当局暂时关闭领空
-
-*2027-01-02 08:18｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美以星期六（1月2日）凌晨重启对伊朗战事后，伊朗启动防空系统。图为2026年9月27日德黑兰街头展示的伊朗导弹和国旗，以及最高领袖穆杰塔巴的巨幅肖像。 （路透社档案照片）
-
-美国和以色列重启对伊朗战事后，伊朗民航当局宣布暂时关闭领空。
-
-伊朗伊斯兰共和国广播电视台星期六（1月2日）报道，伊朗民航机构当天发布公告说，鉴于美国和以色列对伊朗发动袭击，经与伊朗武装力量协调，伊朗领空将关闭至当地时间当天8时（新加坡时间当天中午12时30分）。
-
-法新社两名记者称，伊朗首都德黑兰星期六早间再次发生爆炸。此前，德黑兰已经历过一轮爆炸。
-
-伊朗国家通讯社（IRNA）说，伊朗防空系统已启动。
-
-另据路透社报道，随着战火重燃，伊朗邻国叙利亚也关闭南部领空，并暂停首都大马士革机场的航班。
-
-標籤：美伊冲突、伊朗、航空
 
 
 ---
@@ -2674,6 +2680,54 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
+### 中国机电商会：必要时通过法律途径等维护车企合法权益
+
+*2027-01-02 07:27｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8e5e462f06275a48f922e8a359919ae64298719765da16250bd24b53de8a898%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。图为停放在江苏连云港码头等待装船出口的名爵汽车。 （法新社档案照）</em></p>
+
+美国总统特朗普签署法案，将中国汽车拒于美国市场之外至少15年。中国机电产品进出口商会表示坚决反对，并称在必要时将通过行业磋商和法律途径，维护中国汽车企业正当合法权益。
+
+特朗普去年12月30日签署《2026年网联汽车安全法案》，禁止与中国相关的机动车及软件从今年起进入美国市场，禁令2030年起扩大至车辆网联系统硬件。禁令将至少持续至2042年。
+
+中国机电产品进出口商会星期五（1月1日）指，该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒，商会对此表示严重关切和坚决反对。
+
+中国机电商会称，将密切关注法案签署后的实施细则、授权清单、合规认定标准及执法动向，协同产业界评估其对中国汽车企业和全球供应链的具体影响，并在必要时通过行业磋商和法律途径，坚决维护中国汽车企业的正当合法权益和全球产供链的安全稳定。
+
+商会并称，注意到中方将公布反制措施，对此表示欢迎。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9acec90cc917ad1f35114bcb7a791f0583e77db2553be2a33af8dfd01c4d5a47&q=75"></div><p align="center"><em>特朗普禁中国车进入美国市场至少15年 商务部可无限期延长禁令</em></p>
+
+商会也强调，中国汽车产业不会因为一项歧视性法律而改变开放合作的方向。愿与各国行业组织、企业和消费者一道，维护以规则为基础的多边贸易体制，维护汽车产业全球化配置资源的客观规律，维护各国消费者获得高质量、可负担、安全可靠的绿色出行产品的权利。
+
+星期五早些时候，中国商务部发言人发声批评上述新法是“典型的单边主义、保护主义措施”，严重违反世界贸易组织最惠国待遇、国民待遇等基本原则。
+
+发言人说，中国将坚决采取反制措施，坚定维护国家主权、安全和发展利益，保护中国企业的正当权益。
+
+中国汽车工业协会同日也发声明，警告美国设置贸易壁垒保护本土产业，只会让美国产业在封闭中进一步丧失竞争力；并指禁令将迫使企业在短期内重构既有体系，大幅推高研发与制造成本，相关代价最终将由各国消费者承担。
+
+標籤：中美贸易、汽车
+
+
+---
+### 刘柳：跨年钟声响不响？
+
+*2027-01-02 05:00｜刘柳*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5731c6bb945015d35bb470cb3679160f259f76218eead454a58343a4fa24a622%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+上万民众在2026年跨年夜齐聚在重庆解放碑步行街，聆听新年钟声。 （中新社）
+
+2026年最后一个晚上，重庆市区气温只有五六摄氏度，街头寒意袭人，但一拨拨涌向解放碑等待跨年钟声的年轻人，却给冬夜的山城带来热气与活力。
+
+晚上7时夜幕降临，手持荧光棒的俊男靓女簇拥在地标建筑附近的迎新灯饰下，排队打卡拍照；几名身着洛丽塔风格服饰、超短裙的年轻女孩，丝毫不惧严寒，在冷风中笑靥如花；不少餐馆门前大排长龙，食客们刷着手机等候入座。
+
+过去一年，中国经济承压、社会情绪低落，岁末街头这股久违的欢腾气息，不免让人感到几分振奋：即便现实有诸多不如意，年轻人依然向往着新一年的到来。
+
+標籤：跨年、跨年倒数、重庆、安全问题、新年、中国早点
+
+
+---
 ### 新闻人间：谭秦东与他未能走出的八年
 
 *2027-01-02 05:00｜李政辉*
@@ -2934,7 +2988,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 18:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bdb6c2ef05e26d9274e17ab130ae1b92bd9f626747b50a3a9babacb853ca103%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>广州中级法院星期四（2026年12月31日）裁定，中国恒大地产集团破产。图为香港中国恒大中心，摄于2021年12月7日。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bdb6c2ef05e26d9274e17ab130ae1b92bd9f626747b50a3a9babacb853ca103?w=800&ssl=1&quality=75"></div><p align="center"><em>广州中级法院星期四（2026年12月31日）裁定，中国恒大地产集团破产。图为香港中国恒大中心，摄于2021年12月7日。 （路透社）</em></p>
 
 （上海／班加罗尔综合讯）中国两大民营房企接连陷入财务困境，恒大地产被法院裁定破产，碧桂园则暂停偿付涉及原始本金超过120亿美元（约156亿新元）的境外债务。
 
@@ -2946,9 +3000,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 随着中国房地产市场降温及融资环境收紧，恒大2021年出现债务违约，危机随后蔓延至整个集团。香港高等法院2024年1月下令恒大集团清盘，股票后来于2025年8月从港交所除牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8194cff00c09714392b274c987a601178e038babeda6cdef72172f5c20ec939f&q=75"></div><p align="center"><em>中国据报收紧房企债务重组工具 碧桂园等或受影响</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8194cff00c09714392b274c987a601178e038babeda6cdef72172f5c20ec939f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国据报收紧房企债务重组工具 碧桂园等或受影响</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F603d8c4696c1235fe648abb7729117dc9219c3b7f660015d4a19980bf7b1ccf7&q=75"></div><p align="center"><em>陈婧：许家印“全剧终”后的未完待续</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/603d8c4696c1235fe648abb7729117dc9219c3b7f660015d4a19980bf7b1ccf7?w=800&ssl=1&quality=75"></div><p align="center"><em>陈婧：许家印“全剧终”后的未完待续</em></p>
 
 许家印也因恒大财务造假及多项金融犯罪 被判刑 。深圳市中级法院去年8月20日判处他无期徒刑，并没收个人全部财产；恒大集团及恒大地产分别被判处罚金88亿2000万元和70亿元。
 
@@ -2980,7 +3034,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 他说：“换句话说，现在死刑仍然存在。”无论是前总统马英九、蔡英文或他本人，任内都曾执行死刑。他相信，法务部对现有判处死刑的案件，只要符合前提要件，应该都会依法执行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263&q=75"></div><p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d1c0487acc103f30a42682d730ada05326cde4354698642b7acc1d0b6456263?w=800&ssl=1&quality=75"></div><p align="center"><em>台南杀警案嫌犯改判无期 检方提上诉</em></p>
 
 台湾明德外役监逃犯林信吾2022年8月在台南持弹簧刀杀害两名追查失窃车辆的警员凃明诚和曹瑞杰，并抢走警枪。台南地方法院2023年11月一审以两项强盗杀人罪，分别判处林信吾死刑。
 
@@ -3002,7 +3056,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 17:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67eb039fe809d12c360aaa4f0cdafc7dbca109bb928f9a1fbc287a5ff725d1a5?w=800&ssl=1&quality=75"></div><p align="center"><em>SOHO中国联合创始人张欣（右）星期五（1月1日）在社交平台X晒出与丈夫潘石屹的合照，庆祝新年。两人身穿滑雪服，头戴滑雪头盔，在雪山前相拥而笑。 （张欣X账号）</em></p>
 
 被北京税务部门点名催报个税一周多后，中国房地产企业SOHO中国联合创始人张欣在社交媒体晒出与丈夫潘石屹的合照，向网民送上新年祝福，未提及税务问题。
 
@@ -3014,9 +3068,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 新华社报道，张欣此前将自己持有的SOHO中国股权和潘石屹赠予她的公司股权一并装入离岸信托，夫妻俩共同取得信托收益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf&q=75"></div><p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4efd18a110ef54fe65b058819618bf6bb5330757340758a2380d8ee71b5670bf?w=800&ssl=1&quality=75"></div><p align="center"><em>北京税务部门公告提醒潘石屹妻子等五人办理离岸信托个税申报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e&q=75"></div><p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33e66390518ebb2681779434883ab4ad94992a080bd1054207a58227cbb5fe2e?w=800&ssl=1&quality=75"></div><p align="center"><em>中国地产大亨张欣进军纽约 在曼哈顿打造豪华公寓楼</em></p>
 
 中国财政部和国家税务总局去年7月24日联合发布公告，进一步明确离岸信托个人所得税征管规定，并给予纳税人90天过渡期。凡在过渡期内完成申报缴税，均不加收滞纳金。过渡期已于去年10月22日届满。
 
@@ -3034,7 +3088,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 *2027-01-01 17:43｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27d2d8255f02daac2a1af96f05de7c629f6b02bacca9c5e4ff026a4f0916e456%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>好莱坞科幻电影《沙丘3》星期四（2026年12月31日）如期在华上映。图为北京市一家戏院入口处展示着这部电影的广告看板。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27d2d8255f02daac2a1af96f05de7c629f6b02bacca9c5e4ff026a4f0916e456?w=800&ssl=1&quality=75"></div><p align="center"><em>好莱坞科幻电影《沙丘3》星期四（2026年12月31日）如期在华上映。图为北京市一家戏院入口处展示着这部电影的广告看板。 （路透社）</em></p>
 
 在中国大陆的首映礼和多场点映活动相继取消后，好莱坞科幻电影《沙丘3》（Dune: Part Three）星期四（2026年12月31日）如期在华上映。
 
@@ -3046,9 +3100,9 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 路透社记者星期四到戏院观影后称，男主角所穿的长袍在中国上映版本中十分醒目，似乎未作修改。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814&q=75"></div><p align="center"><em>疑因片中服饰设计灵感与达赖有关 好莱坞大片《沙丘3》中国首映礼取消</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0897299387297571a51ff12cb8ce109a988b243eb7b540783d53c16cb25b814?w=800&ssl=1&quality=75"></div><p align="center"><em>疑因片中服饰设计灵感与达赖有关 好莱坞大片《沙丘3》中国首映礼取消</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d&q=75"></div><p align="center"><em>中国官方电影平台预告《沙丘3》将如期上映</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方电影平台预告《沙丘3》将如期上映</em></p>
 
 报道引述一名在北京房地产公司任职的32岁牛姓观众说，“我觉得（这部电影）终于在年底12月31日上映是好消息。”
 
@@ -3064,79 +3118,45 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 
 ---
-### 日媒：中国在东海中日共同开发区附近试采天然气
+### 美媒：美国对伊朗新一轮打击预计持续数日
 
-*2027-01-01 17:31｜联合早报*
+*2027-01-02 08:42｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ff62e3801f1c5ac55211f5beb5c1a92cb64d97e58e3fc98f41374dd3194bf06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-日本媒体报道，中国去年2月在距离东海中日油气田共同开发区域仅约两公里处试采天然气，是迄今发现的中国钻探地点中，最靠近共同开发区的一处。
+伊朗首都德黑兰星期六（1月2日）凌晨发生爆炸，一团火球冲天而起。 （法新社）
 
-日本共同社星期五（1月1日）报道，日本政府认为，中国在两国尚未划定海洋边界的海域单方面进行开发，“有违协议精神”，已通过外交渠道向中国提出抗议。
+美国媒体报道，美国对伊朗的新一轮军事行动预计持续数天。
 
-中日两国政府2008年就共同开发东海油气田达成共识，并划定共同开发区域。
+美国和以色列于新加坡时间星期六（1月2日）凌晨重启对伊朗的军事打击，袭击伊朗境内多个目标；伊朗全国多地传出爆炸声。
 
-共同社与美国科罗拉多矿业大学佩恩公共政策研究所联合分析美国国家海洋和大气管理局（NOAA）三颗气象卫星的观测数据发现，去年2月16日和18日，卫星在距离共同开发区西北侧边界约两公里处，探测到疑似试采天然气时燃烧气体产生的热源。
+消息人士告诉美国有线电视新闻网（CNN），这轮打击行动预计会持续多日。
 
-日本政府去年1月已在同一地点发现中国设置的移动式钻探设备。
+互联网监测机构NetBlocks说，伊朗正面临近乎彻底的互联网中断，很可能导致伊朗民众与外界基本隔绝。
 
-卫星数据显示，热源温度估计介于1290至1660摄氏度之间。佩恩公共政策研究所地球观测小组研究员日任（Mikhail Zhizhin）指出，这是火焰的典型温度。
-
-据设在东京的日本石油技术协会介绍，为确认天然气储层是否具备生产能力，业者通常会先进行试钻，并通过燃烧试采所得的天然气进行测试。
-
-美国航天科技公司星球实验室（Planet Labs）的卫星去年4月也在上述热源位置拍到钻探设备，附近还有支援船只。中国大型国有石油企业拥有外形相似的钻探设备。
-
-另一组卫星图像显示，上述钻探设备去年5月已撤离相关海域。日本政府正密切关注中国是否会在当地搭建用于开采天然气的永久性设施。
-
-据共同社报道，中国已在东海中日中间线以西海域搭建24座设施，其中最靠近共同开发区的一座距离约12公里。日本政府透露，已在其中16座设施上发现燃烧的火焰。
-
-標籤：中国、日本、天然气、中日关系、中国外交、东海
+標籤：美伊冲突、美国、伊朗
 
 
 ---
-### 张国清主持市委经济工作会议 吁上海用好优势赢得发展主动
+### 伊朗首都再发生爆炸 当局暂时关闭领空
 
-*2027-01-01 17:30｜联合早报*
+*2027-01-02 08:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b0dd53ce69fb1889fd13984f20e13709b5a93dace23eda4ee3993ef2b5a4901%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共上海市委经济工作会议星期三（12月30日）下午举行，由市委书记张国清主持，总结2026年经济工作，分析当前形势，部署2027年经济工作。 （上海发布）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ca6fa92f49f0eb088e1ae45b5a5762056593cbebc5714f1327bdcdcd194fb2b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-中共上海市委书记张国清本周主持市委经济工作会议，要求保持经济平稳健康发展，持续用好上海在产业基础、腹地纵深、改革开放、创新发展等方面优势，更好赢得发展主动。
+美以星期六（1月2日）凌晨重启对伊朗战事后，伊朗启动防空系统。图为2026年9月27日德黑兰街头展示的伊朗导弹和国旗，以及最高领袖穆杰塔巴的巨幅肖像。 （路透社档案照片）
 
-据上海发布消息，中共上海市委经济工作会议星期三（12月30日）下午举行，由市委书记张国清主持，总结2026年经济工作，分析当前形势，部署2027年经济工作。
+美国和以色列重启对伊朗战事后，伊朗民航当局宣布暂时关闭领空。
 
-上海市委副书记、市长朱忠明作工作部署。市人大常委会主任黄莉新、市政协主席胡文容出席会议。
+伊朗伊斯兰共和国广播电视台星期六（1月2日）报道，伊朗民航机构当天发布公告说，鉴于美国和以色列对伊朗发动袭击，经与伊朗武装力量协调，伊朗领空将关闭至当地时间当天8时（新加坡时间当天中午12时30分）。
 
-会议指出，2026年以来，上海全市上下齐心协力、攻坚克难，推动经济运行稳中有进，动能向新、结构向优，展现较强韧性和活力，实现“十五五”（2026年至2030年）良好开局。
+法新社两名记者称，伊朗首都德黑兰星期六早间再次发生爆炸。此前，德黑兰已经历过一轮爆炸。
 
-会议并指出，上海经济新动能持续增长、转型升级持续推进、质量效益持续提高的发展大势不会改变，循环畅通、韧性发展的总体态势不会改变。要坚定信心、保持定力，持续用好上海在产业基础、腹地纵深、改革开放、创新发展等方面优势，更好赢得发展主动。
+伊朗国家通讯社（IRNA）说，伊朗防空系统已启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04005812f7d1e1f5bfb28f5e61a9754dee229a6e1bb95f3e6f87c882c1b3a5bd&q=75"></div><p align="center"><em>张国清：严格规范“一把手”履职用权 让铁规矩长出铁牙齿</em></p>
+另据路透社报道，随着战火重燃，伊朗邻国叙利亚也关闭南部领空，并暂停首都大马士革机场的航班。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
-
-对于2027年经济工作，会议强调，要坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在突出位置，以科技创新为引领、以改革开放为动力、以国家重大战略为牵引、以城市治理现代化为保障。
-
-会议并呼吁抢抓新一轮科技革命和产业变革机遇，增强发展动力，激发社会活力，畅通经济循环，持续防范化解重点领域风险，加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展。
-
-在重点任务方面，会议要求保持经济平稳健康发展。着眼培育和激发内需潜力，把扩内需一揽子政策举措贯彻好落实好，聚焦银发经济、体验消费、文旅康养、家政服务等加快培育服务消费新增长点，推动消费扩容提质，深化文商旅体展融合。
-
-会议并要求扩大有效投资，谋划实施一批带动性强的重大产业项目，促进“六张网”建设协同融合，推进可持续城市更新。推动服务贸易、数字贸易、离岸贸易、跨境电商等新业态加快发展。用好进博会等开放平台。
-
-“六张网”是中共政治局2026年4月明确的建设方向，指水网、新型电网、算力网、新一代通信网、城市地下管网和物流网。
-
-会议还要求抓好跨境和离岸金融、全球供应链管理、大宗商品资源配置、高端航运服务等领域政策举措深化落实。夯实产业基础，放大三大先导产业领先优势，加强重点产业链协同攻关。抢抓人工智能（AI）机遇，着力发展科学智能，更好赋能千行百业。加强重要产品开发，更好形成先发效应、放大效应、规模效应。
-
-会议也要求深化高水平改革开放。深化国资国企改革，加强主责主业认定，推进国有经济布局优化和结构调整。深化高水平自主开放，在人工智能、平台经济、绿色低碳等新兴领域率先加强国际标准的研制应用。建强用好海外综合服务平台。
-
-与此同时，会议承诺以更大力度支持企业发展壮大。练好招商引资和安商稳商的基本功，持续营造市场化、法治化、国际化一流营商环境，提高涉企服务的含金量和针对性，重视做好“育好苗”“留住根”的工作，助力企业加速技术迭代、产品优化、市场开拓。
-
-在就业方面，会议要求抓好稳就业促增收，深入实施稳岗扩容提质行动，加强规模化职业技能培训，规范就业市场秩序。聚焦群众急难愁盼，用心办好惠民实事，持续完善多层次保障性租赁住房供应体系。扎实推进乡村全面振兴，一体推进农业现代化和农村现代化。
-
-会议还要求更好统筹发展和安全，加强风险隐患排查整治，做好超强厄尔尼诺应对，体系化构筑防汛防台风安全屏障，全面推进韧性安全城市建设。
-
-会议也要求把准经济工作的政治方向，树立和践行正确政绩观，展现扎实作风，为人民出政绩、以实干出政绩。各级领导干部要加强学习，提升专业水平，努力成为领导经济工作的行家里手。
-
-標籤：上海、上海经济
+標籤：美伊冲突、伊朗、航空
 
 
 ---
@@ -3352,7 +3372,7 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 
 一名官员说，五角大楼已指示美军南方司令部“完善短期应急计划”，以防古巴对美国关塔那摩湾基地，或是美国的地区资产实施报复。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746&q=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/92d019a0ca0556a95dbae27c283f706e00399421271e3331d392205999353746?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称海湖庄园受威胁 美情报机构未见古巴导弹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d4ea2790737006b633a9ce40e51d3dbb3ccb8215fc62b12048962a85181a407&q=75"></div><p align="center"><em>美国打击古巴凸显墨西哥湾航运风险</em></p>
 
@@ -3407,63 +3427,3 @@ Plaud发言人星期五（1月1日）向《联合早报》证实发生上述网�
 以色列和美国此前要求这支维和部队撤离黎巴嫩，但法国积极争取将部分任务延长至2027年底，并于去年12月获得联合国安理会批准。
 
 標籤：联合国、黎巴嫩、撤离
-
-
----
-### 瑞士酒吧大火一周年 调查仍未取得重大突破
-
-*2027-01-01 23:09｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca2b994a7488b0c9ae4620ab2fc89627964270e52c6407487ecf253004baa067%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>瑞士西部滑雪胜地克莱恩蒙塔纳发生致命元旦火灾满一周年，民众于元旦当天在已关闭的星座酒吧外的临时纪念处献花，悼念遇难者。 （法新社）</em></p>
-
-瑞士滑雪胜地克莱恩蒙塔纳酒吧大火造成41人死亡 ，事隔一年，刑事调查仍未取得重大突破。瑞士联邦主席卡西斯承诺，遇难者家属和幸存者有权知道真相，并获得公道。
-
-法新社报道，瑞士星期五（1月1日）在克莱恩蒙塔纳附近的格罗讷村举行官方悼念仪式，约500人出席，包括幸存者、遇难者家属、救援人员、当地居民及多国外交官。
-
-卡西斯在仪式上说：“悲剧发生一年后，我们对你们的责任不应仅限于缅怀和表达慰问。”
-
-“你们有权知道当晚发生了什么、悲剧为何发生，以及谁应承担责任。你们有权知道真相，也有权获得公道。”
-
-去年元旦，克莱恩蒙塔纳的星座酒吧发生大火，造成41人死亡、115人受伤，死伤者大多是青少年和年轻人。约半数遇难者为外国公民，主要来自法国和意大利。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F673a3dafca211c2b21389905edbbe1d1d63cfc015387ce3fb6517a4a227f3e7e&q=75"></div><p align="center"><em>瑞士制裁朝鲜儿童营 金与正扬言重新审视双边关系</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0707d5dfd0b2c23cfa83c9691fe7e99b5b2d28ff4d9f328ed66df95a35ee62b&q=75"></div><p align="center"><em>美国拟提高对瑞士商品关税 经济学家：冲击有限</em></p>
-
-检方认为，有人将插有烟花棒的香槟酒瓶举得太靠近酒吧地下室的天花板，导致隔音泡沫材料起火。
-
-调查主要围绕经营酒吧的法国籍莫雷蒂夫妇，以及地方当局是否存在疏忽展开。目前，包括莫雷蒂夫妇和克莱恩蒙塔纳镇长费罗在内的17人受到刑事调查，涉嫌过失致死、过失伤人及过失引发火灾。
-
-尽管司法当局已举行数次听证会，但在厘清事故责任方面仍未取得重大突破。
-
-卡西斯说，他理解每天承受悲剧后果的人们，会觉得司法程序进展缓慢。他强调，司法机关必须独立、严谨和勤勉地开展工作，但当局不应等到司法程序结束后，才向受害者及家属提供援助。
-
-標籤：瑞士、火灾、调查、酒吧
-
-
----
-### Anthropic接连披露隐私事件 将全面审查数据收集机制
-
-*2027-01-01 22:46｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a386db53872a9b9268cf8a70cdcd811e019ee4f7f8aeb36263f239d885641d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能公司Anthropic星期四（12月31日）宣布，将审查其数据收集机制及与第三方服务供应商的合作关系。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。 （路透社）</em></p>
-
-美国人工智能（AI）公司 Anthropic 过去一周接连披露两起涉及用户隐私的事件，公司星期四宣布将审查其数据收集机制及与第三方服务供应商的合作关系。
-
-Anthropic首席技术官帕蒂尔（Rahul Patil）星期四（12月31日）在公司官方社媒账号发文说，公司在审查用户隐私保护措施和反欺诈系统时发现一些疏失，但未具体说明。
-
-Anthropic同天另发公告说，公司无意间将旗下人工智能服务Claude的用户聊天记录标题、项目及生成内容（Artifacts）的标题，以及少数用户的手机定位数据，共享给提供反欺诈服务的第三方供应商Sift。
-
-公司指出，聊天记录标题通常是Claude自动生成的简短摘要，但有时也会逐字引用用户输入的提示词。不过，完整的聊天内容并未被共享。
-
-此外，对于曾授权Claude手机应用获取设备定位信息的用户，Sift在少数情况下可能也收集了他们的定位数据，涉及2025年9月至2026年7月间发布的应用版本。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87&q=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F966d07ca3a05897bb1d4f5cb12f5186ebec1ca24319f3126a107b31db8e83e3a&q=75"></div><p align="center"><em>马斯克：与Anthropic化解模型使用争议</em></p>
-
-Anthropic说：“我们正在为所有用户修复这一问题，Sift也正与我们合作，尽快从其系统中删除相关数据。”
-
-帕蒂尔说，公司将公布一套隐私保护原则，并公开对第三方供应商的审查结果。公司也将停止收集不必要的数据，增派人手并加大基础设施投入，以防止类似事件重演。
-
-標籤：Anthropic、人工智能、数据、AI

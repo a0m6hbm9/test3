@@ -1,118 +1,50 @@
-### 马国SPM六科本月11日至18日重考 逾42万名考生应考
+### 节庆期间回收机或爆满 退费制至今回收瓶罐破2亿
 
-*2027-01-02 11:28*
+*2027-01-02 11:21｜8world*
 
-摘要：[x] 简体 繁体
+摘要：饮料瓶罐退费制（BCRS）自去年4月1日推行以来，已经回收超过两亿个饮料瓶罐。针对退费制的实施，负责的公司BCRS表示，将虚心学习，改善回收体验。
+
+《8视界新闻网》早前报道，不少民众申诉饮料瓶罐回收机（RVM）时常爆满，飘出难闻异味，周遭环境也被残余饮料弄脏。
+
+BCRS也提醒，佳节期间回收瓶罐的需求预料会激增，呼吁公众善用网页查询附近回收机的状态再出门。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F21%2F7428f73c-6a41-4975-80e4-01cc66a855e8.jpg%3Fitok%3Dhf6I-2wn&q=75"></div>
 
-8world
+分类后的饮料瓶罐被压缩打包，方便运送给回收商进一步处理。（图：BCRS有限公司）
 
-- [x] 简体 繁体
+饮料瓶罐退费制（BCRS）自去年4月1日推行以来，已经回收超过两亿个饮料瓶罐。针对退费制的实施，负责公司表示，将虚心学习，改善回收体验。 《8视界新闻网》早前报道 ，不少民众申诉饮料瓶罐回收机（RVM）时常爆满，飘出难闻异味，周遭环境也被残余饮料弄脏。 也有人发现，从邻国带回新加坡的已注册瓶罐， 竟能在没有缴付押金的情况下成功退费 。 负责收集和回收塑料和金属饮料容器的非盈利公司BCRS上个星期四（2026年12月24日）在Facebook发文指出，计划在九个月来共回收超过两亿个饮料瓶罐。团队清楚退费制的执行仍有进步空间，并会虚心聆听民众意见。 “我们会持续学习，进步并寻找更好的方式，让回收瓶罐变得更加方便。” 团队也感谢伙伴、前线和幕后人员的付出。 此外，BCRS也提醒公众，佳节期间回收瓶罐的需求预料会激增，使得回收机更快爆满。 公司吁请民众在回收饮料容器之前，先上网查询附近的回收机状态，并避免前往即将满载（Filling Fast）或已填满（Bin Full）的回收机。网址是 returnright.sg/p/find-my-nearest-rvm 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+標籤：饮料瓶罐退费制、BCRS、recycling、beverage container return scheme、回收
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
 
-- [x]
+---
+### 马国SPM六科本月11日至18日重考 逾42万名考生应考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+*2027-01-02 11:28｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+摘要：马来西亚SPM大规模泄题后，逾42万名考生将于1月11日至18日重考6个科目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+重考涉及全国3334个考场，包括数学、历史等核心科目及生物、商业、科学、物理部分试卷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+马国考试局称重考试卷已准备就绪，将确保考试按既定时间表进行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 东南亚
-
-* 发布: 02 Jan 2027 11:31 * 更新: 12分钟前
-
-点选设定，提升 Google搜索功能。知道了
+---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fspm.jpg%3Fitok%3D1MI5WE8z&q=75"></div>
 
 马国逾42万名考生将于本月11日至18日重考马来西亚教育文凭考试（SPM）的六个科目。（图：Sinar Harian）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 马来西亚教育文凭考试（SPM）早前爆发大规模泄题风波，超过42万名考生将于本月11日至18日重考六个科目。
 
 马国考试局表示，所有重考试卷已准备就绪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
-
 马国媒体《中国报》报道，马国考试局总监阿布阿兹接受《马来西亚前锋报》访问时透露，此次重考共涉及42万879名考生，他们将在全国3334个考场应考。
-
-<h4>考试局确保考试顺利进行</h4>
 
 他说，涉及重考的六个科目，包括数学和历史两个核心科目，所有试卷均已准备就绪，考试局也已做好各方面准备，确保考试按照既定时间表顺利进行。
 
@@ -120,115 +52,21 @@ UH-OH! 难免有故障。请稍后再试。
 
 涉及重考的试卷分别为数学试卷二、历史试卷一、生物试卷一及二、商业试卷二、科学试卷一及二，以及物理试卷一。
 
+標籤：SPM考试、Malaysia、重考、学生、马来西亚
+
 
 ---
 ### 狮城老板越南设厂产燃油添加剂 开拓国际市场销往多国
 
-*2026-12-30 10:14*
-
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 文: 关佑昇
-
-* 发布: 02 Jan 2027 11:30 * 更新: 10分钟前
-
-点选设定，提升 Google搜索功能。知道了
+*2026-12-30 10:14｜关佑昇*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_dennis_chew_1.jpeg%3Fitok%3DeWjC1szp&q=75"></div>
 
 赵贤生除了经营汽油增强剂公司，也经营一家市场营销及会展业务公司。（图：关佑昇）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 经营市场营销及会展业务超过20年，本地商人赵贤生将事业版图，进一步拓展至汽车相关产业，从日本引进燃油添加剂技术，再到越南投资设厂，逐步打开国际市场。
 
 现年60岁的赵贤生，是燃油添加剂 公司Yamamoto FE的董事。他接受《8视界新闻网》访问时说，自己修读市场营销，早年主要是在酒店及展览中心举办名牌商品特卖会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 后来发现，他也能为其他商家筹办活动，于是逐渐涉足会展行业，并于2009年注册成立一家私人有限公司。他曾参与筹办“春到河畔”等本地大型的活动，因此累积了开拓市场的经验和人脉关系。
 
@@ -237,8 +75,6 @@ UH-OH! 难免有故障。请稍后再试。
 赵先生与他越南工厂生产的燃油添加剂。（图：关佑昇）
 
 赵贤生表示，他至今仍经营市场营销及会展业务，但他并不满足于单一的业务领域，希望通过业务多元化，为企业开拓更多发展空间。
-
-<h4>经商界朋友介绍引进日本技术</h4>
 
 在2019年期间，赵贤生经商界朋友介绍，接触到一名专研发燃油添加剂技术的日本发明家。
 
@@ -256,8 +92,6 @@ UH-OH! 难免有故障。请稍后再试。
 
 赵贤生与越南工厂营运经理，在当地工厂外合影。（图：受访者提供）
 
-<h4>赴越南投资设厂遇冠病疫情</h4>
-
 经过多方考量，他最终选择在越南建立生产基地，从构思到设厂历时约一至两年。
 
 他说，越南的劳动力及营运成本较具竞争力，有助于降低生产成本，同时也能为当地创造就业机会。
@@ -274,8 +108,6 @@ UH-OH! 难免有故障。请稍后再试。
 
 他说，两项业务同时受到疫情冲击，也让赵贤生更加意识到业务多元化及灵活调整经营策略的重要性。
 
-<h4>最大挑战寻找各地合适经销商</h4>
-
 公司的海外业务拓展受阻约两年，直到2023年市场情况逐渐好转，才重新推动国际市场拓展工作。
 
 赵贤生说，如今公司每月销量介于约1万至5万支添加剂，视市场需求、季节性因素及经销商的销售表现而定。产品目前销往新加坡、马来西亚、越南和中国。
@@ -290,153 +122,7 @@ UH-OH! 难免有故障。请稍后再试。
 
 他说：“谈不妥就再找别人谈，又不是谈不妥就走到绝路。每件事情都要有耐心。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-<h3>下载《8视界》应用程序</h3>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-<h3>加入Telegram群组</h3>
-
-天天送上精选好内容！
-
-<h4>视频精选</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
-
-2m 18s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
-
-35s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
-
-1m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
-
-37s
-
-<h3>热门 Popular</h3>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f920122ed0dd52ab3823dfbe2ebc0fa484f2afd63fffa7976c2972cf72fc4aa7de0b29e0f178be6748188043dcd9174a53613f1b422930233e4ea36604bbcf4ddb9d849c4ddbcfccf732071863cd865cd275412413ed4913ed2a926e3e71dda83139ea18e84eaf670d9f621ccab1ea8620d7d9357ee826fda6da0d235493a4f37642a017b61401a9e68d79680cf98e91846424bde48c72946fe35cb8ae34206e81da0b22ae4fae1561359684bb9122b042d61ead8eeddac60226c4780672b10b9a84de6d09b31434840aa9bd4593c178a0f231c85bc905e90646f55d4c2f74a91c01e4f24f1a5f5e4e99df3aa579a45aa60dc6798a25bce982a3d93cc2dff07c159ed2e9b49c7ce3492b647b9cc1a269c43d56c4c7092df26a57c850e1996a9d50fada3635db561b6cb389e4468338fd4baba9c360e8ca5d737af9d30487214e0f10aaa12fc8c5b6f4a946aea21d20ea737cbc39385463eb90498dcee1d8dc3c76be91378400d0c5b34f62982c2afc1976896e6c7038118b21830389779e6975ee23a70526a6a08e345b184458dd7356c4c4c169ee1d4e3797d945d8843727d916287201b860c700d0e4b0e28aa29e945db3f4afb0d69c0551d56257d8c2926aaf73d21ec66e7e9cca03f4bac515c683ff0ea7f79b237908eefe4cafec1aa8a8452465b901cd98d38c6ebaaf5d25260ccc62af09025dfae50af4c5ce00e28816171d23a6d3af81721769a377494047c5fa45145530ef4392b41333e46ba9973b6121b3b6bd2741d50d932074619e54a62ddc4f8ac343a41acdc19bcb5b8de185548da5c4f41f38cff64f3fcc6dae067acbcc1a377a5ee9504bcc7752f9e8a0e666938ff07f1d6436fec04fff0eb3399bb0a8a59f564ce31d1e8e5ab0bf944d7b94797b13749d0236803f6613c16076fc75484b5f0d489b363d16cf1ff9f5b4517b5e3b4a904db8ad0806dcd3fda71b4c6b8470656848e713b2c2e276df0ba02f7/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
-
-* 东南亚
-
-01/01/2027 03:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffe031286e7ac982f933b6f7e5c16241da0089070d1a23b837cdbd7714009b87f597a4c64bd83c4c4a36f853d2eefdc901bcdf5cc44c579422af70d906266776e7a0ae5c6040cffc091da6f777a25e9d3a93aadc34d2a95219802c872c8b359e71eae26fa4efd54621130930945749e7189c50efe2347c6077af37e5202344b4508817d3268ccbe7471de1d8ff5e6e5ff0ca4b9dd6f5855073768522af6cf459e593182f5a96a6258df579fffe25e6ce22f5b6367afc4d7d9bab906c3d860156eac71457340608011585d235f63da646c1996d5fa81c259374ceffcc09a3a3abdbcefb9313d5dcdf1807d743cb40cd3bb291f1a201c5e36cefb893b554d15ba0314a228ccdefbdfa777f1a4bb371e83aeba0965f9e38a90beb5210b91ad3d51ccb61ba5d567fb099c7546c50440fde82d25f6b566d34ee92df4f089b768db9d459c9724ff6ffccd456cbaec289089e199aa1240ce6330dcf2420e8f2a3cdd6856fbd92a639c8a8c41752864b02197516d60c524704d01d5f18990e1560d746a349e0a35e75b824ee29a5ac438cb3f1fc58d2b982210d9621c49f03d36d4d7aaab8a9df1d573fc5202cd9588297fd8e22b95b663da151df4a6870058909840bf483889aff918cc7a8dfe89aa56e589309291eccecdb3215a48ea07fbe2d2b898593c023ea49219a2e030d082e343e1f580e12c7aa8d9a672e792c6d944729d0010a4ce37a3eab3d2a3242b52912caf2c9371a54dc9fbab231afe88f66e9e5c1eb13f8722afbe8cd418e5d0cd6f2f2d30e67e0b0033ed45bd5d0de3d1a35d34d0017edf758bf327962b349e1f6fb902a19adcabbd2dd22622b1fa2ad1b579b1309674326880e29c248e83ce820c3b7ab65bd290785671208ba18f5b1ef6b1f022db8c7602a7eb1501500356b75a2b44d01760b5fbb688963dea0ba46cd072c705d4d9/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b753d3e0ddccd98cbbaf6159922cbb6272d98fee04c1f65f0ef33058691c9adcff8a2580fbace1281c71e967a67b213879515484cde75b05efccdf5caf751be5d25303cc20d23701911ae0adf659b9623/my-genting-accident-follow-up-3387341">云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同</a></h4>
-
-01/01/2027 07:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3DpjsinZKS&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffe031286e7ac982f933b6f7e5c16241da08ab6a3d7a5beb2791577fb1737050973097e23c22c3272d6685fcce38eb02d58a58e4bc6d8daeea206d13b67160b0f6c55a58838ab3d74848327ff3dec40f3de814ffc824737740b0d957fc30f478e876c1c6358d0ff85a8a7c5f3225aa0b9bb2ad5db92d2f0cf8618d5f47010fe551a516cf5e4e07f6e2e5fb2ffb62f4a8664d92ecdabb8f90ad16ffb2546ccee8eb3b04db419374c19e4b660335c7a4e2269bd26e590c42764780cf7947f96c4f1d92103a2c5cab54ea5cd47d593c5fd06c8d8a504ab541761ef662d6819f0c63f2eee008d64954fd9663c4966df16334b7d63d67361a3631cccda7ad2b6d9f3ce6e35da02ea414f0d42ceee967fd564eb534e405868ce054ab06cb0c9d15f4e2e2d9d371e0785f5e007df45b6834911e377201899c690a148990513a95b3dda0020b21b73c9ad2d92fef61ec2546e760c0b2206b3ccc1e3c866df65606ef9a41fc6c63235098089d8c14825f49bf204f5a87c5a28c9a45a060c5b196d39da3d21cccd9c0d09dc3ec3031df8f44dabbe5f46b9c81a81bbfc93cb7b4f499d4af05cca117935c30e6ede2785a79fc7714495a290bb7cef2d3c4dcbaad8a2b14b8dfaa4a05a9cbf26b162fac1129df49ac30a2b2513de410abcee18169822a0e4c075ceea0fa71993036f4294106967cd49f329843d397a724d88f1b9caca0dc0dc739d0bd943b9f051ea7099080ae76ac6c1ae2433320c4d650cb92fc2eca0a571203c6a0f0f15b2dbd077a305cd53ca659113b0f264274e96629dac305dff475cb6df4741074f54d1ce073567ff344b4e54a328f18eb1cb159ae459ad0763e62824453011fc123e020f4830d05a9708d987f3cb62e4a259cec229d1252bb6bdfd1ec30939d39ef7f764960ecf3d347a80911bab15e3666700f42193536aa2107437b2/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
-
-* 国际
-
-01/01/2027 16:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffef314122c1ba15e3c4d9da37119d1c4d65652a29aa5204e43a754a0c569c75120b8ca8745c289d4f037290d5f7fc92396337439bafeb7eabcf9137caaa7f070b6bea94b26a97a13b35e8602ded482653c465ca090c74b885faa109c1f54fe3c8d45c5c7e23ec776af013f97c8b6a3fb9688589017e9ac92d2e959b70b83f33b6ea0f772bc6ef142a406af44099186cc16fb76e3f5a7ec5ac2406f0e5d5f17b58004d051d1c5c4b7b0175ea82bd1457a6605b9881e15ef028b8be4506c67b4ebce319550657e1143e8d299b0a54d8588ff5775bbfe14fc7896344e007415aa1b29f065288e5bfaf067ea0141d0a4831c3555d257acaf604ef4c9b88112123ac552688a6c2f411d112f338ca65e02e6f9d81eae64cdb50cc1af3123e6c9b16b76485e9b3a2b6b18d9dee189c1222a5fd16ff003d0b499199cc0bd6dee851f283ed4b76c4b279f0ae2f0ce482aa12ef79606a351ed311d1c5a448ec57fdf8a8b53b6dca039ea2385d9a84a5840219306e9f482cf78a522b1325c55e1243f145c9422c26051829f3e8aee70e4ea7746c6dd87c0db578e740e3728fb4dbc2aad0acd24d0465f21be7eeec01d64183effdc52b3bf743c56b96a1442410682ce80274eb64ef0a9af90be700a3cb05f06706852282d7fac46832c9476d2726d9c630bdf53f01b65847bc0809b9be57b11015e00ea0d1aac0f716a0d7c40a293c763e553e3565508d2d86127e036320459405e4b2a36910e346029ee1c03a00629d626cfde4bbf5c947687ad0f6187fdaa6d833c045036aa877fe0235b1efe00790a02bd64458be371c765fed4af942e91b6576b592b82200b82e394cee3fe728bb42ed17f23842816f3e38be12756581f297b7ae548d3d3a9c16365f913bf70f16dc657e7d243a9f78818ce9d43607436f14a35d5e5266e847b68ede92b4382cf07422458/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
-
-01/01/2027 18:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cdea9ad89e7181eb2300ba7000ec27ffe0f5d6115bb9bc6e6e75b9d41d6bc78f194f1382dbf052e8c956c7157db83794786f2921cdde22d7c140439ec924584826ae57e5a307c064cdef09fd38377e0c94a7fc9456155c978fb3eeb76e5aaeced94e856a7b537c982a195e5f682035cd8bfe409940d2c4cc5e95bc2d59af7dec42ee59996ca2dee850b1900aefc7d4feb28e6b2042d7790dfccd9507775bd0ede890e44f6faf3f271ff68172a47354c002367c082430eea722253c52662380b8348cc3df464a3117b81737f66c7df520684ccf27377c24c267846515f26a9fbb3d5c554432aad6c844ccdbd812fd4e0adcebbec3ab03fbc7b9326361f904c03996c696442ba19a51655bb33e74beb4e84315a3a86fd6dc0824b132ec5f61e57bba24f274db157f3261212c858d18b7cf619f01e87efee8fd5626c8e9a8391edc197d6efd12fce2e1382ea7f64e4df3748877a2ac7ce630313c9c2ebd8b2d173b45eb69505b450fe89d97c91063f7cd175244e22befc9e18bbd9f83772e1ab0cd3321ba239cda4f2e43ee677b388a9dde38654177cf1edb188f4dd3620922b30ea80210adec33cffc08f50b31a64098fe9b476776574cdc41a06ec75655f741db61470890b099d4efa4b0056ba935db88b3acafef580c6eecd138a2710b0e4734f7da30dc04accece1216205d2507d216030bba7ff74f0e896bd830572be30f861a42edf490356f092fa51a23b516c38d8bcd84d5d58d90c8a211e2c07d55166c602966f940a22c6864068b260cb6ce20f582229b958958cef6a49a986ee7b9b4b007d5ead058372b0fe414cb425dd0bde55c3cdbfdf8c6e52208f62a1b3f700caffdceae3c2488f484c65a95fb4c2c0c31911bacd9a3dbe0443e076c1fb9b5ca4633f56d2b522a7c20f22f9e9342c9bbfea38f78d6ebf084dce3dbe4584bea8368f8ed4a08d671f445f32e5ff96752f51/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
-
-01/01/2027 04:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f3391c468215e0eca232770a62919c117c169baa5d9da1c12f2668a6d825bfd712272478df7efcb5b62f564bcbf3b94dab222194b9017194c3ecc23c12d8c45bf40e88f07e462ba5c3d8db875ec25107aae583843913926ad0a71ea57f71423b368ae7434f8ee6e8ff43478e409aa8caeb7aa46306cf7dec10f131dcae0c60b74ca9351bbe0c3d80c8d17234f3761cdac9f49bba239cf02d9fcaf8a938c5c736839c21ddb4c548ed78959cb3604eb580674f9c3d2c047e69ff2a2ea93f05f3754ccf0530d51fdd46a8d7621996d20c1ba5d3645001fe841de90d6ecfc84e9f19b9fbcbc55fd5e1a83e12b7f0b7d6b47c7dbab6048a197e3bf44b672c9b271062867bfa292db7e867677da6eea28b88dee6d5dd558ebd3bf35af8b71728b5bd420d91a03d0eb933daafcf8b7bf89bb0167019e4b6119ef959b82d6552fc403c51cc1b91bd9bf477c8f7607aae15dfb270a650ac3e1ffd2fb5cf84d2e035c35fdb5b585763aac04ec6b055ead42f148dd90f99bc6be21089b72076ea3986f995cbf49d1548e73641b263c06e644d11f477afe2ec6b052c788de52af1101275ec7959f49c300092a8bb1e54475b71c12c600dbf4bf5defbbe60bccde34fe5833d60724700a87992650a55947bf9bf48581af8cfa0e162b911d21b363f91ae301f8c756b66ac50fbe76423019e359a59a5a4e3f89c80864a3d7765788a345e63059493aa157fdc5d8523138777574bb3e344dcdd827bfd77f7b6c1384cfc9fe8cc658b48f032445f39f8a8bf7907734ddb38bb20af399c337d4719d72d9d59ba961ee4cabf1c97884caf92fd4aa16d4d1323ef00a9bc11d63d3fb7a4f2052795f81fe591c5b017ac79dd64e8cc81898d92294b7e7f706d2aa284fe41a736cfc57aab283c03d4d274231d500d436dc06471bc7cbb2758b1723dd5d95c02af20d65934f4fef8808b72abd59c2c53b41cc4c74393865f0add78f8ef14f87eb8af9f37650/5720ffe6dd8cd7490ac606371e1d1e0973f50fb692f3afcaac293c21d697e92d0afcadee092472f1bf2027baa176c522d8d1d7de9c4f31e05b8c7717248c7d9525a302195299913ab9bd287f5096d6a71afdf1a348cfef137ff604fb3d7ffa11214b3bf9ade1666dc21127b224281849/hacker-weaponize-ios-vulnerabilities-3387116">不点击链接也可能中招 全球3.5亿部苹果手机恐遭入侵</a></h4>
-
-01/01/2027 02:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3DvvT5msxt&q=75"></div>
-
-<h3>头条新闻</h3>
-
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
-
-02/01/2027 07:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
-
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
-
-02/01/2027 07:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
-
-02/01/2027 11:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
-
-01/01/2027 21:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
-
-02/01/2027 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
-
-01/01/2027 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
-
-<h4>订阅电邮简报</h4>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
-
-<h4>下载 8world 应用程序</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
-
-Mediacorp News Group © 2027
-
-✓
+標籤：商人、businessman、越南、胡志明市、Vietnam、ho chi minh city、日本、Japan、工厂、Factory
 
 
 ---
@@ -518,123 +204,31 @@ Axios引述知情人士称，以色列把穆杰塔巴列为袭击目标，并在
 ---
 ### 伊媒：伊朗最高领袖高级顾问贾利利于美以袭中身亡
 
-*2027-01-02 10:04*
+*2027-01-02 10:04｜8world*
 
-摘要：[x] 简体 繁体
+摘要：伊朗媒体报道，最高领袖高级顾问贾利利在美国和以色列发动的袭击中身亡。
+
+伊朗官方通讯社称，贾利利的妻子和一名孩子也丧命，并形容袭击为“罪恶的恐怖袭击”。
+
+贾利利曾任伊朗首席核谈判代表，是强硬派保守政治人物。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 发布: 02 Jan 2027 11:02 * 更新: 22分钟前
-
-点选设定，提升 Google搜索功能。知道了
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_105942.png%3Fitok%3D6vec7OS3&q=75"></div>
 
 伊朗最高领袖高级顾问贾利利。（图：路透社/WANA/Majid Asgaripour）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
 
 伊朗媒体报道，伊朗最高领袖高级顾问贾利利（Saeed Jalili）在美国和以色列发动的袭击中身亡。
 
 伊朗官方伊斯兰共和国通讯社报道，贾利利是伊朗最高领袖派驻最高国家安全委员会的代表。他和妻子及一名孩子在袭击中丧命。报道形容，这是一起“罪恶的恐怖袭击”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
-
 贾利利曾担任伊朗首席核谈判代表，是一名强硬派保守政治人物。他1965年出生在马什哈德，曾参加两伊战争，并在战争中失去部分右腿。
 
 据报道，贾利利是穆杰塔巴（Mojtaba Khamenei）的门生，以极端保守立场，以及坚定维护伊朗伊斯兰革命核心价值观而闻名。
 
-_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、伊朗最高领袖高级顾问、穆杰塔巴
 
 
 ---
@@ -732,235 +326,55 @@ _ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
 ---
 ### 英促美考虑非军事方案 沙特吁停止局势升级
 
-*2027-01-02 09:13*
+*2027-01-02 09:13｜8world*
 
-摘要：[x] 简体 繁体
+摘要：美国和以色列对伊朗发动新一轮军事打击，引发中东局势进一步紧张。
+
+英国首相伯纳姆1日同美国总统特朗普通话，敦促美国考虑军事行动以外的替代方案。
+
+沙特阿拉伯对美伊紧张升级表示担忧，呼吁停止局势升级。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 发布: 02 Jan 2027 09:59 * 更新: 1小时前
-
-点选设定，提升 Google搜索功能。知道了
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--MQrD5X-3--%2Fc_crop%2Ch_1080%2Cw_1920%2Cx_0%2Cy_0%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_1.jpg%3Fitok%3DJ9XG9u7Z&q=75"></div>
 
 英国首相伯纳姆。（图：英国广播公司BBC）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 美国和以色列对伊朗发动新一轮军事打击，英国敦促美国考虑军事行动以外的解决方案，沙特阿拉伯则呼吁停止局势进一步升级。
 
 《法新社》报道，英国首相办公室表示，首相伯纳姆昨天（1日）同美国总统特朗普通话时，敦促特朗普考虑在中东地区采取军事行动以外的所有替代方案，并重申伊朗有必要展开实质性的外交对话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
-
 另一方面，沙特外交部今天（2日）在社交网站X平台发表声明，对美国和伊朗之间不断升级的紧张局势深表担忧，并呼吁停止局势升级。
 
-_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、英国、沙特阿拉伯
 
 
 ---
 ### 伊拉克称四设施遇袭酿多人死伤 未说明何方施袭
 
-*2027-01-02 09:38*
+*2027-01-02 09:38｜8world*
 
-摘要：[x] 简体 繁体
+伊拉克人民动员部队表示，组织的四个设施遭到袭击，造成多人死伤。《路透社》报道，遇袭地点包括位于伊拉克首都巴格达绿区的人民动员部队参谋部总部。人民动员部队发表声明说，袭击也造成财物损失，但鉴于目前的安全局势，暂时无法评估损失程度。组织没有透露具体伤亡人数，也没有说明袭击是由哪一方发动的。人民动员部队是由多个武装派别组成的联盟，也是伊拉克国家安全体系的一部分。这起袭击发生之际，美国和以色列在谈判陷入僵局数月后，再次联手对伊朗发动大规模军事打击。在这同时，《法新社》报道，阿拉伯联合酋长国表示，已启动防空系统应对导弹威胁，并呼吁居民留在室内。阿联酋内政部在社交网站X平台发文说，防空系统正在应对导弹威胁，并呼吁居民遵循官方渠道发布的指示。
+
+摘要：伊拉克人民动员部队称4个设施遭袭，包括巴格达绿区参谋部总部，造成多人死伤和财物损失。
+
+组织未公布具体伤亡和损失，也未说明袭击由哪一方发动。
+
+袭击发生时，美国和以色列再度对伊朗发动大规模军事打击；阿联酋也启动防空系统应对导弹威胁。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 国际
-
-* 发布: 02 Jan 2027 09:46 * 更新: 1小时前
-
-点选设定，提升 Google搜索功能。知道了
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_093933.png%3Fitok%3Dcyk59Qf3&q=75"></div>
 
 伊拉克人民动员部队的武装人员。（图：路透社/Alaa Al-Marjani）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 伊拉克人民动员部队表示，组织的四个设施遭到袭击，造成多人死伤。
 
 《路透社》报道，遇袭地点包括位于伊拉克首都巴格达绿区的人民动员部队参谋部总部。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 人民动员部队发表声明说，袭击也造成财物损失，但鉴于目前的安全局势，暂时无法评估损失程度。组织没有透露具体伤亡人数，也没有说明袭击是由哪一方发动的。
 
@@ -972,155 +386,7 @@ UH-OH! 难免有故障。请稍后再试。
 
 阿联酋内政部在社交网站X平台发文说，防空系统正在应对导弹威胁，并呼吁居民遵循官方渠道发布的指示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-<h3>下载《8视界》应用程序</h3>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-<h3>加入Telegram群组</h3>
-
-天天送上精选好内容！
-
-<h4>视频精选</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
-
-2m 18s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
-
-35s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
-
-1m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
-
-37s
-
-<h3>热门 Popular</h3>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cf7a40a1b03b8e1ed26487f13fb9afcbfc6275c4dd3fac67915338230ba572e9f186db52add44c956f913eddee4ebc3b57307f7c61ad5945d6862c31002d9b3943d46338f1850dcfff3791998585bb2f7e86cdff0955462fb3990bd3ed0adb1daba6e523cc234d827c7b9604fefe20595c56afc9d312cd40df1f999b641e2b4edd8e3198075231d1399f88a3e3260bcd24a6d5cbc500a8271eac646a2f8fbc11b91fac445d748d1a54d10cab2b4b214169153a441436447490fba634fe60d48b5f818cb99008db876fcb2a21ff8598cd3e8e69bfb6a66d956d9cf8700b94c72554bce3997673261e7111a1df9c53b3678765cfffd8c0ca80b5ad3abf1d132f3ad0c359cc6154d2ecd6b9e53e708d2081d1b936007abd9f799630891cae9ee88fefb2caab6dbc9115669479877bab8899e2256add4234e9f3f59df2302e39a48208f4b76df94255001770a0cb346fc3d8c88dfbd987efa9459fadaa096373349d340e8b99d13923328d14f34c070e234ba2cb861d007fc83922f5f441e52e740660f6863e324f4d26c0a05434c863efe9655c73c81d15e166a5a992c306c780b9b5e593d6cf7460f32ae93cd0f63c22129735c546736fd7a284930dd2edbd380ae8a091f0deb0b995b088e41ee367ff72d23b1e449c0dbde57f456749d9794d765267f603a91c5ebaae5efbccc54fdff88b0fca363128cb4d8482d66b3370c70b7023218529ffa2e7d5623979704687da7c5c8d10b1faae5abac5249d0a821b043b0ca88542904977d021764333c27506c779c95dcc434a135d315c6f10e93ced60c1b99b0a3dfac867a48a374ab7556f35bb9d750328b8f4c40de7582ef2e6c4820e693cdbcf1adb15cd4f39aab855d95fb075805c754c4c5ecfff62359bbec79105095c18733e1616edff3bd1f79d4c3fe6e5461c340df195ecb5422b990c91315215bd094c916286b70e648a1d7990f/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
-
-* 东南亚
-
-01/01/2027 03:25
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f0b3a2270d4e7bc15e143b22d0f3c899c95698e90957472955a48d86b5a595944c4bbc15d80e08dcaac711ac8acfb18bbfc9763412e13da9d443727831f027121377437ebea37e13849991d6577c9ccfd8f630c3d167a384007daa8fcf0e369ce1ed0f951c1819767a68a3eadd8915d16597037f6b25ea3aa1f1f0485be3c5dceee3bf7508fb641c7f1f687bdf34a6c8e333fbc6bc46f87def5628c5b9a9c0a13336ffb0599af4b3149bcb9afbf29cac2f65b7e35c8358dc80ebb74ef2b0ee230aac380248e385b445669450e42d9fbe1bbc3dddd71655e57ed484283299f45701525a1660ebe3d771cbece024d0db22a8b7b8a7fd1ce5f9ad7d029d2d29f67e43a0164f752b8bc6f1557f13d8723c96ee68ead265fa0fc46c0c6962c4c0f863268b8f069933e107151ac63a19946df9494bbe2ae36eb8ac9bc9aa10773c4fde89763c7b7fbd234808d40ce577f44673ca8e86a163a952ce2e4b0845dfad5ccfa9b9416bc737b805edf498e187723445b54a2b1ac6dfaffd74538b73a415c45361fac109099b093731f99bc9849ce6862d8a57a432e8936fc823d62f14590aff6d27707c1041c8c000378dca603e8775f81346ad219899d9fca6ae85dc3ffcdae4237e5ea64d0eb434118acadfbd2bec3ac0f709803ad0d75bf429f99410111e80208e5a71ca338290e28d9e560bb10b135f2bf66afc859b303707f10c94f8423f7f93b945924c9aa7198f187e8be144b866fad304b4a6278def23259963f4a56c21531855770f3557de15dd352e7737ccc33c3227ad068b0ef431e6d2d79e5f4573a92e6c8720453ed7b0b8bc74a289e1c43de692d941b496846500a7dfc8602b070cc320c922b6b4d107a2c09a47852f6c520b4159ee130def24f031fc5c6051a70a838a9ffee782d6389236350d53e283f635733c229e3659212f8e586386fee37cefa42fde4af42675f04d3887aacf1ed32be1495f9123fec97ba5d315c38/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed21493cc225edaf8055f84f615f47e776ab6958c9311d320cd6fadbbdd5a9dea918ec6f92d40edaacbb99e3e0c539b01a9691fae7ab1b95f37e8d7aea86dd0eed6fbe0a7c6d9bb1bb507d4a1bb484bff3da0729f155fc0d605b465db4ec3e8ffc01defbabc67cd956bbd06c8b1fc05d2ca61/israel-eisenkot-said-iran-strikes-target-nuclear-capacity-3387556">以总理：以美联手旨在削弱伊朗核能力和军力</a></h4>
-
-01/01/2027 19:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XthitHy8--%2Fc_fill%2Cg_auto%2Ch_468%2Cw_830%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3DBRE2zlYY&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f27169adcbfa582729ddbab1a2d70a490a85894f3b0a707a8bab275b39dc859774b32e124e8084a3014395669fe600ca13e6baf5d2e682b803b7ae81327e72055abfb90e9b37461376f339557c86ee91429fc4e6a33b37b196c5b567390d3656cb63dd9499ce1099fa84e895aa61758202bb368dff0975143dfd34b7f1dde92b58d2dde4615d64d96938d2f73a42ca8a26b7477f508057ef010ecf5698aff55c1b02d2dba9fef3198921cb93b132994928791435df55d9981dbfcfbba2e7dfee419127af4fccad5a0e733142119df27b3cc967f21a8852f27b3ab87387d25461bdfba8945cd1af9e19fee0ffdebadc03960588a413adea8ad407d0ee6eb3a38a610538f75ae9362440570b6c882f4488a877794b664f89e877615e799ddb952c4a9560aaa7ad83c09b59cadf9d75d2bcfa1f9de34bb9e0f780f8a17c6ef8a50c7792325fb2a25287fa98e8d09bae009c0effd167f9439276be5fb58d624c46a3e31350ec4f24a2bb80a247aeaa85a6aca83dc96e58d95b98bba53057eb7fd5e2f47320ed398e9a899e05c3df01ad1d62fab8347e76610413238670395ce0a20abc9f6e67ddc355b7c496e10ec01116309eb38283a358b510086fea3daff677a620853758041e863721f6080564f96637554f83dd28254d3badea3a5b78e3361f7fddac6be0c233e33d25b008843ad969ba34e024255ac20d5b0e267bde5173bfbb3b86f989a82a6c328f14b6a2748a8d295e022d868f9c81d8ee1d400af255220dd4bb72028452f6194ad1168d98abbdbac64fb12a9e93d8006d33a46ae11e3e8e57d0b7015854d6a36eff1a94747396e7c3b6307ba2c4f52193f2c3555a0cbc6c79236cfce74ac0ecbee797b50cc5b8de4e8b3898fdce14c4fc5b50ddf6e47153ab070923a6737104e49cc75332c993453e98997a562968f40c844e85f6e35af5120563df3d6e3ad0b2c0e54eb93481291d8a3a21a18b6902fd122f76033319e/5720ffe6dd8cd7490ac606371e1d1e097c6b884f89a73e4c28a59136c9a0642c702872ba7d328ba98d3978005279c767b660e5f3c8e6b00dca2fe8e55273897288264c232376becf7ca01208f6993e1f11e93ab4d133320cda5a96d39d208cce66c11e58664b560f0ef05566834b5a411d5c152e87febc48e23796ed23f22f03/tw-man-stabbed-and-abandon-in-mountain-3386536">台湾嘉义传掳人弃尸命案 三人涉案包括两名少年</a></h4>
-
-* 中港台
-
-31/12/2026 06:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3Dbo_A3UKF&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cc1ae69b19def05143c40e2ae340ceac665d31c7256c5fad7c482ec461a86f0604e9873a51d3ca4dbc8cd61c2115f9ac738f8f7f6fedb2c318966e669536544b503895d489a2c441ef942cc34de78cc653603e99be5153b75a7c4aaa505a32a994163088c4eff4557e1905d8c82e1120e46a84d3ca721b63f162069ebe12bfbfab91600e3bb5a87d7d249cae33ec18996940be21e2874362789c96b0215361a6fa242334b3bf1fedc3ce41240553cedd91eb57a5a2ceccc6ecafd23577286ec2ad3ea9a84e3b9127f9dab34f0bc8a63286d2ec7e7a4506210d7a8cd4631f4920767318b967ab209d076cda2cbe23122541758cc961b41d4854a660a99a1cb3bb6aadec7d2a0b5ea674a6630e89cd1d59b72ba5fe579c2f15aba278f943c12319b59e08063bbcba6845334d89162066d025daa04ecdee9a81ff38cb56f6af930589925ca1949edc8a30b1d33de3157ea1250c22d73891fb13b2933a0333e84f315a0bbce15fb5ccb17365fce78b0905ada59332b8f9f27f7a84225f4f94a93751f59eee93433d276345812b1dfcca776ab4581fdcf4fedfc7aa2409ea8a31ec60711903072c6e86304ad0f1915058b064ca9dbc3d39f8376dd5e16210c02ffb995a23b731276662212775e118e7548f50e5749f820432ff61b9aba4a327bc5230511d6795659eab8ae40a96f15f929dc8e1c932c16221439350a19787220b28f9869c3f6f50118c428bd9fbddf6143e39c75f26a3f2c6fc1e4fd39511e4c832dcaa55824b7ad17bd17201dfd7ef036ba402851700c885c91b11142bf3274d1308c06de3f49237598b1c2e037ca10b1cde7016cea51050a758c5929fa1987ede808ecebfd97ecedfb6565081b23421dfe15e991d50739ca1e9f8b4644071439297b9e863def25b6448a139b90c64497f361ce8e79e91a871a8308eff6bc627158b9d0c3ee6a14b401adddf4a84310dca580/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
-
-01/01/2027 16:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7255ac57f418f06b05afaabfcda6ef4cc1ae69b19def05143c40e2ae340ceac665d31c7256c5fad7c482ec461a86f060639a55b5a5eec393a526acf8d2711b56dcc21c5870fc24070beb803650d1341066f26859f0996a0b8e0ea96adc590a64641b7832bc6eb597573e7d73dde43ccde831d64d427fbd3ba9db2af9f47b98bf06fe5775822a7d5aaf4b8477fa2a1b03e7d7be1edea9a67c4c67ed23061f6bd254108c65d001c014026c9c07fa1aae43b823f674c71cc60c496781a088bea9fc0f823603fbe74e9e3458df2cb137216631a20067edce47fd30348581cf66b61287bf8e44607844a94da10085b2781a61210c852363b22609ba1c970e7ab4a14bf25d2770b5351954e62a312679796f47dd66a3aca76cf1f22307f9dac6afb8282b8ca2c0a3c53c82c6fdefd072832a412b8a68623bdc6e1bbcfb4667938caac7aca7ae29b2b45951070723f9e2bb4d82237d2013f5880ecee588161f4bfcf13b672c3f62a8109c76325123f5746af03bf415a7f78c2888472074c00688142756bcc11dd6bc81c1a942482e4352a913650821b1d304cbf6e98ab0f4bf5f443e0353d8dd0b6ea019c1d824dfbd793850fb30c31e0d1e7373c756364c3d576c0f6ad23ad8ae23158125ed63b1114b1f7239030c07939c4da4c04e4e18fafe48adfbc8af6048eafc899ea9a17cc0015125e30f8986fc845409bd072d65a89b258720b30bb07923dd3d8eb174c4ee4e91b23ffed7b1f15e682da76e1b2c918814e8ee242fe1ed711b65d2e10653d4692c89806ff32d20df7622548e3197cc8b6a2daac240450469faff70fd47f84360e7bb599162c331e0de21dfbf326a3b4c65ab0cba1dd68a61e669514405a5e811e2e12051c16c9becb94bf0dc2c46e6a21aeaed5446d6d4e78dea1b2da5eb68bdf9914d87ae7810bcb063bbd5a9335dd29fa67db8492847197f0b8770ebd4ee5012950b67b5fcc8bc087916621ca5c25492e747/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0317ac68e8c94d5167c2b82878a93f64d9748d6664fca06e36a2a2f2ac7e459edc29899dba56605f6f87477b14ec4c1a8ac11d8ca3e9ee22c1498914a63e5380bfdbc6d83d0cc8e9074c071bd59477ac0190ac47d133d0e1eb3cc333fcf9de0a/56-year-old-man-missing-last-seen-in-pasir-ris-3387401">56岁男子下落不明 最后现身巴西立一带</a></h4>
-
-* 新加坡
-
-01/01/2027 08:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Funtitled_design_7.jpg%3Fitok%3DDQWHqfFZ&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f27169adcbfa582729ddbab1a2d70a490a85894f3b0a707a8bab275b39dc859774b32e124e8084a3014395669fe600ca19bd102bad64986db465d3970dd2d348a337bbb6ef0a6a1b68dde14e3078ef0f75243112d0fb59130911040ebfcaefe905725be4ae640bbfba62c7e12ee0f3efb64e9f8e7d925f3b2ef3410ac6eb23151f1aad1148a6eb43bb7e08ab6eeb6d7b7ab8f727cc7960e1ef21d40e0273af047c72726154edcce99691998e8a02cdc33975a868abfee061a7f0a52279a2f4a18c6e7c3134d75d9cf50d3724dc37c66ab497002e740b0d51b080bc7581a452d71efe5e089e1ffe61fe1996dabb075acafe8a7b4e769a3b8e380c5995844a0222ccf6c4ed1b649f2d449c5fc2f2394e3365a57a9af788524624208740f5ee1d9974c78d7d9e1e4d9c4f7628b3914cc6da8a218aa2a4f482a096fa0f4bf9da9ecaa84f978fdd36d8f212075fedb198ed185362f1f6ee8b2184e6e08e9cc8d3390244ad3b3f23ea246867054848fe22d3bcc212fb8bcc0ba2d6174fe5b1c884a423601ddfbd2b01025d83e5661ce99b3638d6fab65c863dc0185692bfa073aee71b9906f265746ec172a91657d39e12b8c0c3ffd195274397f25ae190d92f765fffd1cc9861db63e6a7a53f005254a94bea5c51365c600d7ccb0327b00da030751d4a83fe539fba1d86ea22c2c161ae4049ed8df9a571145df62341389eeb062ee4acd7fce1142c594fe91aa33a249416aeee647b156815053bc2c33c85468d62faa55bc7c256f672eaeb5b865d96308a1950b5de6d0c94764485bca6038a8472180ba2a674556886d9a1ad4aed076056af152e0c73ab5d1caea96a278cb1177e83587ba91e678fef5ee7fd7210b011361d4018c26b5e3bc2e1db9dfdeddf3e89ac7f7c82fe9d7cc755fa90b6f41132c1c2c7fdc91645ffe9d7e1d6057b3ce1f64a04466f5396212d5507c4678b9a28e8aab4a657b6417c32970329a66b884f0631d/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
-
-01/01/2027 18:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
-
-<h3>头条新闻</h3>
-
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
-
-02/01/2027 07:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
-
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
-
-02/01/2027 07:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
-
-02/01/2027 11:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
-
-01/01/2027 21:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
-
-02/01/2027 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
-
-01/01/2027 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
-
-<h4>订阅电邮简报</h4>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
-
-<h4>下载 8world 应用程序</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
-
-Mediacorp News Group © 2027
-
-✓
+標籤：伊拉克、阿拉伯联合酋长国、Iraq、United Arab Emirates
 
 
 ---
@@ -1166,123 +432,61 @@ Mediacorp News Group © 2027
 
 
 ---
-### 机不离手对年长者健康有害？专家：怎么用比用多久更重要
+### 以总理：以美联手旨在削弱伊朗核能力和军力
 
-*2027-01-02 08:50*
+*2027-01-02 09:00｜8world*
 
-摘要：[x] 简体 繁体
+摘要：以色列总理艾森科特称，以色列联同美国袭击伊朗，旨在削弱伊朗核能力和其他军事能力。
+
+艾森科特说，美国认定外交途径已走到尽头，因此他与美国总统特朗普就袭击达成共识。
+
+他强调以色列将同美国合作，把军事成果转化为长期战略和外交成果；伊朗一直否认寻求发展核武器。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5GXdKoNQ--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3D4r9puHpZ&q=75"></div>
 
-8world
+以色列总理艾森科特。（图：Ynet Global）
 
-- [x] 简体 繁体
+以色列总理艾森科特表示，以色列联同美国对伊朗发动袭击，以削弱伊朗的核能力和其他军事能力，同时也希望取得长期战略成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+上任不到一个月的艾森科特在视频声明中表示，美国认定通过外交途径解决伊朗问题的努力已走到尽头，因此他同美国总统特朗普就发动袭击达成共识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+他说，现在是时候重塑中东格局，让以色列不再受到伊朗政权的核武器，以及非常规武器威胁。
 
-- [x]
+艾森科特强调，以色列将同美国密切合作，把军事成果转化为长期的战略和外交成果。他也坦言，这可能是一项长期任务，但以色列已下定决心消除有关威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
+伊朗一直否认寻求发展核武器，而特朗普和以色列前总理内坦亚胡之前都曾多次声称，已消除伊朗的核威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列、艾森科特
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+---
+### 机不离手对年长者健康有害？专家：怎么用比用多久更重要
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+*2027-01-02 08:50｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+摘要：受访专家指出，年长者使用电子设备并没有统一的时限标准，关键在于使用方式，以及有没有影响运动、社交活动和日常生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+数码发展及新闻部的调查显示，38%的受访年长者每天花三到五个小时在电子设备上进行休闲活动，45%表示使用电子设备对身心健康造成负面影响。
 
-可以玩游戏啦
+专家指出，使用电子设备的时间增加也可能反映孤独、情绪低落等问题，家人应了解年长者的需求，而不是一味限制使用时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+---
 
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 新加坡
-
-* 发布: 02 Jan 2027 09:03 * 更新: 2小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Felderly_looking_at_phone_istock.jpg%3Fitok%3DVVE-chIR&q=75"></div>
-
-示意图。（图：iStock）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Felderly_looking_at_phone_istock.jpg%3Fitok%3DVVE-chIR&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 年长者整天机不离手，会不会影响身心健康？受访专家指出，比起使用时间的长短，更重要的是年长者用电子设备做些什么，以及有没有因此减少运动和社交活动，并影响日常生活。
 
 新传媒亚洲新闻台CNA访问了四名年龄介于70岁到87岁的年长者，其中三人每天使用移动设备的平均时间达七个小时或以上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
-
 数码发展及新闻部的一项调查也发现，本地60岁及以上的年长者中，38%每天花三到五个小时在电子设备上进行休闲活动。
 
 尽管79%的受访者认为使用时间恰当，但有45%表示，使用电子设备对身心健康造成负面影响。
-
-<h4>年长者使用时间比预想中长</h4>
 
 79岁的Dick Yip每天使用手机同他人保持联系、查找尤克里里琴谱，以及浏览体育新闻等。
 
@@ -1290,15 +494,9 @@ UH-OH! 难免有故障。请稍后再试。
 
 他也发现，一些一同练习尤克里里的伙伴会顾着看手机，而不是弹奏乐器。
 
-他说：“一看手机，注意力就被分散了。”
-
 另一名不愿具名的87岁老妇每天平均使用平板电脑约11个小时，远超自己估计的至少四到五个小时，当中大部分时间都在利用电子设备玩填色、麻将和数独等游戏。
 
-她说：“我一有空就会玩游戏。”
-
 老妇过去经常同丈夫在住家附近散步，如今较少出门。
-
-<h4>长时间使用电子设备未必有害</h4>
 
 受访专家指出，年长者使用电子设备多久才算过量，并没有统一标准，关键在于用来做什么。
 
@@ -1314,155 +512,11 @@ UH-OH! 难免有故障。请稍后再试。
 
 年长者越来越依赖电子设备，也可能反映孤独、情绪低落等问题，甚至是失智症的警讯。
 
-<h4>家人不应一味限制使用时间</h4>
-
 Chris Tan建议，家人应留意年长者有没有因为使用电子设备而忽略日常生活，并了解他们的需求，而不是一味限制使用时间。
 
 家人也应尊重年长者的自主权，让他们参与决定如何管理使用时间，必要时鼓励他们寻求专业医疗协助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-<h3>下载《8视界》应用程序</h3>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-<h3>加入Telegram群组</h3>
-
-天天送上精选好内容！
-
-<h4>视频精选</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
-
-2m 18s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
-
-35s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
-
-1m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
-
-37s
-
-<h3>热门 Popular</h3>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a820529779e6e07271d38d5023328ed8047cd1fa7bacd870ab0ba045f2fcbafbebcde198eb6cdc4452fd7e52ffc97635f8c7a3efbdc6da8ae03550786d3701f1ef8bedc4d2650c5c66a22f2f72d99360a7260d969ea5e57afc7592e516dfa0b23fb782b0e09d4555ee1d697156aaa3b104aa22b128443fdc07a68054c5af7c88f90b0950aceb27dddf83f8b981613cb22468e6c9063236891dea043e8fd2b2c271f372146c26d3935d2c58156a49e8d0cf3b95d77dd593e0bc73fc83b7daca4548791ee9f6b54ea0f0a6d35d986eb87e5bab275ff76e77f733296bfa5e051952a8d417325ee41beb4c5f9931e4c8356348d610b89a5c300523af723aad035ba7e6f6e6714e8b27af23bd78259595309f45913951f24f05e670ae690acc9e15adf1ca0c8c0404f2204fa62b758d549fd61dabf28222083a7748006a266735e117258f234d98d7f1ac0c0ee4a8fd32dfa04f323ee5baa6f271c61272ede232a596eede065097de0f1e4776d4ad1c0397eca4463f1e49042550e2156111ec72228717a5f71c10d1ec8dbe2ebc931db01810f29cc5db52bb69fdc5d70ce0e30666f188e4aecb5e32f8f3adff7060d80a6ca69f37d16aea5e8a28b9f22a6b28d598f99fafabfff1a42ed488e2f9246cee4df8037404ed9daf27e7974393181e8916d1c4966abf700ca0471747754c9c047004b8fa7a73eb24ebee1535465ca431c29386ae9d952e5a733f11b8258daaa031683edc412c91c4b19ae176485604bf8ed660055b1a60c4063350aeb478c832de34e8ce3f4a9570ed112e784e4e7e1d10afa1c6cf08826c275608bd081c149e1ce009503879173933742c09f606e57189817d766d9c1c43e7f3096160fc416992f8baa53b53b8689a4e5f126a2378404238ab0ee7aac9fe4dc827f3c9a33ad037af8ddf7d41c478514dad62d9befe602c10adb2fc74a67b2ac6ff4ae196407ecab9922e59716a08a0fbe33aa10f6a2f01eb7f1838d733684dcc59b4f673d58ea170d255c714385b44d00cd939f48fb960a891fe672dc16b1671888ffb89686db47a1fb9b/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b753d3e0ddccd98cbbaf6159922cbb6272d98fee04c1f65f0ef33058691c9adcff8a2580fbace1281c71e967a67b213879515484cde75b05efccdf5caf751be5d25303cc20d23701911ae0adf659b9623/my-genting-accident-follow-up-3387341">云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同</a></h4>
-
-* 东南亚
-
-01/01/2027 07:42
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3DpjsinZKS&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a82056b90b98ff6a6b12f9463a12120b71bbbf2ccc8ba6dac8184e557588135aac691212d47ea6b99dc1d370d9a8968d45d9d4600130ef3e73ef8d38367aefaec017221efe35481730ef1e25527e6b577cfd2aa4a43324a23b6a7a017dbf0c36cace63a5754d26106a7eec998f8720d26bf29b779fff4a2048855e59fa611ac2c0f85379259b2efb2f5ddb0296e276ee93920bb308abf22e876fabfe28b2ded77fb6ab01f0728293af064e56d5f21f97d9b204264c9cf3d8332c892d2b86c721a64df923ee110a8736b9e2ced665c7833a80d1a9d5852c1d376c6aa1adcc7f29d2e84e11636a93bf648f36df5418af9dadaee7530e3cdffb39086cda488fbf4dfc6c004e2cca8842a54d71dcc6fdf4774c6d2ec7b692375eea394345a730e976c605bc9c2524f09658d0702d138ae1ba09d727a62c8146c367c897986e411760cff7be527ce06f5a0079ae3c0f697f80e77211ad5265de7a35a218af1a695135480a49302a4289619975ce937aef4f16628b65d45ad4f7a5e3b334363259841d5c7f96ecfed5cf93800b92326ca0c6b006c2ba9c980fbc91007896d7dff3bb8067a7c19beca0151588db543861944281b82c5b5f6db19acd96fc2ad7fc85829494ef1a7f14826581b123dd71313583bc4ef9e9ac56d8c92e776694b8932b25849f356d715017341160d3295a652497e9dfba4c0e9e323c94efcdcbf9745fa4f1426b26201b2471fd8adc8a80833675875162297ccdd1743c0248af02dbcf729f6c71838843669507d9d3f082235bc28be1acf66a1c8471ba72cfe81c444939fa8c4008b3b2fe56409f40d28a712d0616fbff0c6fb2cbf76e7a3278598320104d3791351622d8d5a8560c7d7b6b1ade8b5090f2c578344b06ddb5e7edb8bc67127a3a8f4a8aee71a6947f44a045af7c7d3f2987e6d76bfdf3b2e76a9b6bf03c73ff0437fe1b22a1a75ba1c41917b4639bc036f809e72da5173a9f5f72a2d736d17427e357df3039bb703232443231a8edefc34c6589770f1d98e171c597a0d04a3f105e86dc96536fe9b74911d7aafcce10bc8/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
-
-01/01/2027 03:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a820522d65019e6804b2181eb205bc22f12b057c11886588939e28baf21f1468874f5cd04130067874978325c52192af51939bc4a7b64e6bc224e07a28e3fc2096c7f466a5c8f4889289e3445cd1bdc2b253be7c0832ddccf4db45dc55d4bd0ca247a8263b7fa02e27fee4ff014faf844b62ce18a7d3a09295a722b925ea26ea8446369d97d99a62c6b210ff479e64bfa7c3d8143898918230df655af99bc6074a40d04f72fef748db72c24d0c03e77d7ab8babcbda72503e2ef680a5906016ddbea69a2b6d223a233e20f911b1452faf56cf046cdc91e61463c40f254d59b86a55eefd1d4b08a4cdd38385f7d9aaf19fd768601f39dae4d348e7429838a4e26268afc9b45e58750c5e96bce95df8a72a1c5747f83fc0769692e3c0c7fb54f5c1ab1813b5f17d2ec4b73db9b2c6efd8a0abb5287166ff15e8010260a08b406759c0707bb78b11efe0f44f7110c88c5a9b1ad2c8531b0303219f30e61e3e53c20e27aa4f9d21c03a598032979bc14580042370d44ca5a2c92489caa49702b3e68d26cbc6c8a639beee0cbab527c4955483cf0bee61f55209a903918aff3b8f2fe6877572a1f7c7c7d557ee75dd678def87429bbd714563375465bef2ddd1fb908c39fa66d16c7af5c408d8f0381f20ae841b87b88904467af51584170fb1760b4f622798fdbb3516466fa0832c54c2dc8182eeb7a0cce3dca86c2db3f082cf97e8b0063e286c05703d411bf4551f4eb05d048306ccfbb222a11e04c7df09085b693bb617d8f8d54266416bc14d9d7ad913f34d16eb78495710db714460dda7ab22e7761a9798707b3aff7d8fdc8b3f836c0f8c2a904870b7614eb6f0528b9aee517495adb3dad092848b67bfc7ad3828d87db4b66c60e5632164e8d4dd68b9d080e12ec7b3916536ef0e2b98d99869605d0b315bf7b4ab7975d278b2dd7265ae5e656f38fd26a232fb080baf9f39d1f87d5c877b973280c3fe5b84f0389e75b1c617282d354c447f459a6086b04c7c126efdbcb63cc09137f2eb33197e3459f5ce04a03257b611d84bd524665f16f3acbae0de845a76665b8363388230ffa45c92d0b6/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
-
-01/01/2027 04:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a8205608bd61f90e3b66e8d24c0a560a142c42e864496cd8ff46c44b395c020854bb8336030eecdd52ebd5a87625ff787615944403935f8bd8dd2fa163b09b1b0b0d12fceeab43530cd8e940f2c15c405dea128a38bb83fd7c71860d5627bfb0579f69a49a52c645d7376f0cf75eaa77cd9fb77abe1a4095bfab4c9c497731367c24bf7cd53f61a31fb7ca0251cad956dc23c9403fd2464d60ebc82b623d4d7a909b8b4534bd6f51d2266f18781e3a56197de39039589eebbbdfe65139cb606c50252959719955d5ea3dbcedf68562060b4cb395463ec0b38948d230b59aae8d6d848172b495112735825aba0362b1df63e773bd05152606ee8359f94542f6c8168f90f04569822c0296b8e83b248022ac846352378d91f1797bb17b853be3db619f47a64b7f2727ced067e9bb956ba2a6bc49ed6cf51165c88979aeb975990b070274bd941b299042e54c90b00d4306fbf92579002b771dc1657ee233c2578ed78090471cbca9ce360767009a6f6e833bfed29d4776953ab32cfd0d279151a693f3a9a616590bf1ea509a924624854ef8f6e8b0d78056324f21589ede740f653a7f2781383143808cd1c0181a4df9058fea752bb4654460bff6ca4b48941fd4a9cc1a2ca0a471e61df3dbfa09023afa7a244882ae573a2be0588215a8618f834bf78ef3b64b2ecdefef1dfdd4e4fb8e1ed3557541ad31799d0571b0456447040d4b11252d9a46421f6ed27e4f8af3c65a533937646f8388b2aabe58b1a64df78fcf85cd989493b13f517e9a3a738f5dc26221ff765cc871fc46e4b2c60cc2ded14729eedb9509bbbb766c150c75c5bf373a95a1d738402d776fddfba7034e436a1ff59762ed5920d6142622f4fecfb83003b76d434cbc6179f97a61855795ac6638ea10e87ad44251c164dfce37e741fbd8c81e507084b274579945c49b35bccfcdafac566bf05dfe5ba884ab13ec1f491df7026cce8e78de7920907a21314d06ede16a399bf0b88a1f73a63c2c9c9adf8904ee0b6212e38b44d73d0081b170d6ca93dc95a408b5f643068dc4d27d0272bf3a839ea6c5c2e774ee8fca323a0508d08/5720ffe6dd8cd7490ac606371e1d1e09286944aa6d16ecc51859672e039f290404e084439a05506442e05342b45e646f8900c51a3c84f6ee59a50e90750911731663d7ae5c91465737a91a1f3dff2c8948953e7d674abcd40e75ddd5c91a827959bcdd76255a2535f564bd249f23dfb4/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
-
-* 国际
-
-01/01/2027 17:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DKGjgAnIH&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fe03b3cdb047894dafb131aada05515c1693c08476daf044a9258de6f25243740031cbfe82512631fb44906dfff77ddea38ce4e0a0058b34cf5ec7b62a10c183ffb499c7dc7f7c650e0ab530f3abe0457a88b607c35ac385a1357de965f149bd5446a240bea1837d457d3beca4fe4085e4509cd68ce0f4f04342e143fb76635189ee551ce7ad787c4f1cfc756282ab0c0004407b061ddab78479b0865ac3bba443b751f2b05f495b06692327c73853c9ddb95a2bb48a9291b89fe004ad0d16bda3a3b0cfb3f5ced67b2c4a1df277c91d5d3d76e87b5782c290a4da8a3455adcc31cc8c9589f16f7cf56af29cab9e567fa5bd1db08acde74c62ccd97bf4a7dbca11aa4915dd2be15d5e7445ff9c3ebe6268c90443e1017a78e75c320a9b45894875edd65f4b3f6c46216fe5b92bbb0b424d881a8d012ec8f9657aa87ea3636a4b29e61b05e6abd7cc77d1003c0d55b41712ab85b31762b477335954c50d1a91b3d72854aaa31ef43827091eaf8edfde8c9a4453f49b719d64477dd9fc038078cfd160584018dc5fdff103677df4cd2fbc4518fc708e86124067188d5d90a3b7b672bf317bab5d2d96f3c56744a0fa77b4d62f3264f70c29bb12b1efd20ab1bb285e79dda86326c79100cfbf1890a67a013e598166d3b7b0791db604f484a6b688b4ec47d3d143104c72561f03cede462645b7b7bfabef3bf12c738b64bc797ce6be0c3db729411e0c52556141ce20186ecd16b059d4a835c4115292e4b2d487c0cdeaf0c74953aa415639366bf7c87babf22d596cee28ac71d984d2a48ac778dc11666e012870e4552cc9debd692a48ca61af06cd808c8a9be4ecc6168ce84c6b031702b9883e1e220921cf267a67d1d6e874806539f8aa76ff1e41f0456a658c442b5b8e4b7bbf5b85e8332f59e4e8c6726658578a83c2b85751d1805e7002a9968a57036856d5df21eca7c00271a799d89994856c2ee41030ab62ff20c73ab44922447d1b8f03c2698901022f4bf769afe1cc6125dd7902641ad86ed83ac1eb50cd80c62d0755ee1ebf43959dfd3793770bf065b70b584f1ec7f2503cca4d5a0/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0c9f27585d467009d5c6d8a5fdada189ff655d2176e513278d61676d35556f3afadbe3314768a03d4c2a9321a5b61968155909ad2924cc9756f1f430ef5a3990">产房内倒数迎新年 男婴零时零分准时报到</a></h4>
-
-01/01/2027 03:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fwhatsapp_image_2027-01-01_at_4.50.51_pm.jpeg%3Fitok%3DydFctCMS&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a82051327149feb201a6b5e033f634735f18ac3c57fae3ba20ea69b2462a21c1bbc2f3f12523be40b4296bb648282954f85f193ee609eb6a0a348ee2ba902d6b268bcfde803040dd9c29c230d8ef5d7027693f899c17a7c1444f62c643a6bec84413687c0d1893f4e846b18e6fd9e21aa58c877b25432b8f898c62758299b3a6b4daeb3799c98321005afe0fe7d4191dcda63911d82aa90b244557f23a3a03b5168b0f14141ca5c0b8fea746c3d488bc586f1a2d6e4772a2acfd6135b02401d73c88d6c5b321e40d29819a36c4ce6d03ef6d01a91f7abee5e9a293f80fd090eb65d81e5551718ea64954edca236ae61b8d72942eb1a0b0ab9438187e4c5d972fc6b43cca41ba5fd36c8f60a65a764d24b2468bf620bc525b457e24d9d12f9a40c74b7229b2e3922e9aa62d596fcc37738480b11e460479adaa74755f643d4452b0c748996830c09e3ae4c5535acb6663217c29916a6ab3c58800649452bec81de711f09834f37f604184a97c54db23508ada982cb3d35aed829f28ecc9aa8f6efa51fbbb4eacc4362728fe394e98b9acddd9eb56a7b2f41424f640666a212e8e208e8a05a2e56d4884bbd7b6fbacd73793a6a1f0f7cb7753b12796a15a7408559e9bf67e5f93e70cd7c0333c3fe83749296d92212bfea8712a734abe1366361f3c8263d38c3674f8239402bd9b377462f27100e0a478fdeb355c89888cd667feedc37c564e896071d26d3b9f406a523471bf3912cc81f48e368dca95767a98547641630b580efe26bb0d1ae3a5c6d8fd7f8527ef2960755a6a55cd1762e38651a4a71e185538b14681d5b3a62b94f2994d7776e67611e279007040c60b42db038eea98dbc9f454b86e6eaced4dd9620f742ea13eecd7308d2a68cc98a5fd7b1e7b30851499c20161a1a72d9fa6be6c72351040ecc0690eba4a3031320078057a3971b227c15c5818cfa24bc3adb9e47010ccd73afe03b2c9e4469a2974a9a25adab68054d6968456fa232048e5c375bfcb4c3eb6227f0c9383ac2905186d2b6ee6ebde555eef4a36e2203cb68990c7fc7ee8a44475a0003e33ead05174f5a59da314e/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e01f173022574bd67089a17deeb3e0917b25b015dfdba4ff0fbbdf7173b14545bce39056eb3d93f6c9c8d42374c319bc6693d97312b6d6c7278459e4a656255f49c898897161b3117168274f798b6ece40e873f4e025686a39de79d4a020f4f399/msia-selangor-uniform-twenty-years-debt-3387236">马国男子20年后替亡父还校服欠款 店主只收1令吉</a></h4>
-
-01/01/2027 04:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fselangor_uniform_shop.jpg%3Fitok%3DsqX_7oqW&q=75"></div>
-
-<h3>头条新闻</h3>
-
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
-
-02/01/2027 07:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
-
-02/01/2027 07:36
-
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
-
-02/01/2027 11:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
-
-01/01/2027 21:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
-
-02/01/2027 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
-
-01/01/2027 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
-
-<h4>订阅电邮简报</h4>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
-
-<h4>下载 8world 应用程序</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
-
-Mediacorp News Group © 2027
-
-✓
+標籤：屏幕时间、screen time
 
 
 ---
@@ -1693,70 +747,6 @@ Mediacorp News Group © 2027
 银行并未在通告中说明暂时停止有关服务的具体原因，也未透露预计恢复服务的时间。
 
 標籤：大华银行、UOB
-
-
----
-### MHC网安事故再波及保诚、MSIG和友邦 部分会员资料外泄
-
-*2027-01-01 18:34｜8world*
-
-摘要：MHC网络安全事故已知波及四家保险公司，继英康保险之后，友邦、保诚和MSIG也证实受到影响。
-
-友邦和MSIG部分会员的个人资料可能受到影响，保诚则确认企业客户的会员资料外泄。
-
-友邦和保诚强调自身系统依然安全，友邦已进一步加强监控措施，MSIG的医疗索赔处理和报销则照常进行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-第三方医疗服务管理供应商MHC Medical Network（简称MHC）发生网络安全事故，继英康保险之后，友邦保险（AIA）、保诚保险（Prudential）、MSIG和Singlife保险公司也证实受到影响。
-
-友邦和MSIG表示，根据MHC的初步调查结果，部分会员的个人资料可能受到影响，保诚则确认企业客户的会员资料外泄。
-
-三家保险公司分别在网站发布通告，但都没有透露涉及的资料种类及受影响的会员人数。
-
-友邦保险在通告中说，公司接获MHC的通知，指部分用于管理会员医疗福利的应用程序遭未经授权访问，部分会员的个人资料可能受到影响。调查仍在进行中。
-
-友邦表示，据公司了解，MHC已立即采取措施控制事态、加强安全防护，并通报个人资料保护委员会。
-
-友邦强调，公司在新加坡的资讯科技系统依然安全，并未因这起事故受到侵害。
-
-公司正密切关注事态发展，并同MHC保持联系，同时也进一步加强监控措施，以保障客户的资料安全。
-
-友邦提醒客户慎防可疑来电、电邮或信息，不要向他人透露密码、银行登录资料或一次性密码，也不要点击可疑链接或打开来历不明的附件。客户接到索取个人或财务资料的异常请求时，应通过有关机构的官方渠道核实。
-
-保诚昨天（12月31日）在通告中说，公司接获第三方医疗服务合作伙伴MHC的通知，确认企业客户的会员资料外泄。
-
-保诚表示，调查仍在进行中，但公司自身的系统依然安全。
-
-客户接到任何声称来自保诚的来电、电邮或信息时，应通过官方客服渠道核实，也可拨打客服热线1800 333 0333寻求协助。
-
-MSIG昨天也发布通告说，根据MHC的初步调查结果，部分会员的个人资料可能受到影响。
-
-公司将直接联系受影响的会员，告知他们可能涉及的资料、可采取的防范措施，以及可获得的支援。公司也将继续同MHC合作，评估事故对受保会员造成的影响，并协调后续行动。
-
-MSIG表示，包括医疗索赔处理和报销在内的医疗服务仍照常进行，会员无需采取任何行动，就能继续享有医疗福利。
-
-MSIG和MHC已通报个人资料保护委员会及有关当局。
-
-MSIG也提醒会员提高警惕，防范诈骗。客户如有疑问，可联系平时负责其账户的人员，或发电邮至service@sg.msig-asia.com。
-
-Singlife今天（1日）傍晚更新网站通告说，目前没有证据显示公司自身的系统或网络因这起事故受到侵害。
-
-事故已受到控制，MHC也已采取额外的安全防范措施。会员仍可按照现有的医疗福利安排，继续使用医疗服务。
-
-Singlife也提醒会员提高警惕，慎防涉及医疗服务、保险保单、索赔或报销的可疑来电、电邮或信息，并留意银行账户的交易记录，一旦发现不明交易，应立即向银行通报。
-
-公司表示，将继续密切关注事态发展，采取适当措施保障客户利益，并在掌握更多信息后提供进一步消息。
-
-《8视界新闻网》早前报道，MHC在去年12月24日发现部分用于管理会员医疗福利的应用程序遭未经授权访问，并在当天控制事态。英康保险（Income Insurance）部分客户的个人资料可能外泄，包括身份证号码、银行账户号码和医疗索赔资料等。
-
-MHC至今未发现相关资料在暗网或公开网站流传的证据。公司已通报个人资料保护委员会，并委托独立网络安全公司协助调查。MHC和合作伙伴正通过电邮通知可能受影响的会员。
-
-针对这起事故，会员也可拨打MHC咨询热线6305 8640，或发电邮至dpo.mhc@hmimanagedhealthcare.com。
-
-標籤：保诚保险、Prudential、MSIG保险公司、MSIG Insurance、英康保险、Income Insurance、MHC Medical Network、网络安全、cybersecurity incident
 
 
 ---
@@ -2270,113 +1260,25 @@ Axios记者引述消息人士报道，美国和以色列袭击伊朗马什哈德
 ---
 ### 特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施
 
-*2027-01-02 07:34*
+*2027-01-02 07:34｜8world*
 
-摘要：[x] 简体 繁体
+摘要：特朗普证实，美军以导弹、战机和无人机对伊朗发动大规模军事打击。
+
+特朗普指伊朗策划袭击、发展化武和核武等，并称已解密部分情报供国会和国际社会查阅。
+
+特朗普警告，若伊朗袭击区域能源设施，美国将摧毁伊朗能源设施、基础设施和经济命脉。
+
+以色列军方称，已同美国展开对伊朗联合军事行动，以削弱伊朗核计划。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 发布: 02 Jan 2027 07:36 * 更新: 2小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DJsIuYuYw&q=75"></div>
-
-美国总统特朗普。（图：路透社）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DJsIuYuYw&q=75"></div><p align="center"><em>美国总统特朗普。（图：路透社）</em></p>
 
 美国总统特朗普证实，美军已对伊朗发动大规模军事打击，并警告伊朗，如果袭击区域能源设施，美国将摧毁伊朗的能源设施和其他基础设施。
 
 特朗普在自家社交网站Truth Social发文说，美军出动导弹、战机和无人机对伊朗发动袭击，行动规模在现代军事史上实属罕见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 特朗普指责伊朗过去47年来持续对美国和其他国家发动袭击，近几个月来的行为更是日益肆无忌惮，包括策划暗杀美国政府高官和军人、研发化学武器、加剧对国际航运的袭击，以及再次寻求发展核武器。
 
@@ -2388,255 +1290,31 @@ UH-OH! 难免有故障。请稍后再试。
 
 以色列军方另外发表声明说，以军已同美国展开针对伊朗的联合军事行动，恢复对伊朗的打击，以削弱伊朗的核计划，并阻止伊朗重建核能力。
 
-_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
+更多相关报道，请浏览 《美以空袭伊朗》 专页。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-
----
-### 伊朗局势升温 英国已撤离驻伊外交人员
-
-*2027-01-02 07:29*
-
-摘要：[x] 简体 繁体
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 发布: 02 Jan 2027 07:33 * 更新: 3小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_072931.png%3Fitok%3DHpa-Q-e4&q=75"></div>
-
-位于伦敦的英国外交、联邦及发展部。（图：路透社/Toby Melville）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
-鉴于对伊朗安全局势的担忧，作为预防措施，英国已撤离驻伊朗外交人员。
-
-《纽约时报》、美国新闻网站Axios和《华尔街日报》等多家美国媒体早前报道，美国总统特朗普正在考虑再次对伊朗发动军事打击的可能性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
-
-英国外交部发言人说，鉴于目前的安全局势，当局已采取预防措施，暂时撤离驻伊朗的英国工作人员。
-
-发言人也表示，英国驻伊朗大使馆将继续以远程方式运作。
-
-英国之前也曾两度采取类似措施，分别是在美国和以色列在去年2月对伊朗发动袭击前，以及7月战事重启时。
-
-_ 更多相关报道，请浏览 _ _ 《美以空袭伊朗》 _ _ 专页。 _
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
+標籤：伊朗遇袭、Attack on Iran、伊朗、美国、以色列
 
 
 ---
 ### 赖清德反驳特朗普涉台半导体言论 指不符合事实并吁强化防卫
 
-*2027-01-01 21:45*
+*2027-01-01 21:45｜8world*
 
-摘要：[x] 简体 繁体
+摘要：赖清德反驳特朗普将台湾半导体产业归为中国大陆的说法，指有关言论不符合事实。
+
+他以台湾半导体40年发展和台积电赴美投资为例，强调“台湾就是台湾，中国就是中国”。
+
+赖清德称台美关系仍稳固，并重申愿在对等、尊严和尊重民意基础上同大陆交流。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 中港台
-
-* 发布: 01 Jan 2027 21:47 * 更新: 13小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-/
-
-Error Code: VIDEO_CLOUD_ERR_UNKNOWN
-
-Session ID: 2027-01-02:4203302e808c5c71263534eb Player Element ID: vjs_video_6410377786112
-
-OK
-
-Close Modal Dialog This is a modal window. This modal can be closed by pressing the Escape key or activating the close button.
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 台湾总统赖清德反驳美国总统特朗普将台湾半导体产业归为中国大陆的说法，指有关言论不符合事实。他也呼吁台湾加强防卫能力和经济韧性，并深化与民主国家的合作，以应对中国大陆日益加剧的威胁。
 
-特朗普上周末在社交媒体发文，将台湾称为中国大陆的一部分 ，并声称几乎所有晶片都在中国制造，引发台湾对美国可能改变对台政策的担忧。赖清德今天强调，台湾半导体产业是当地政府，企业和学术研究机构40年来共同努力的成果，并以台积电赴美投资为例，反驳特朗普的说法。
+，并声称几乎所有晶片都在中国制造，引发台湾对美国可能改变对台政策的担忧。赖清德今天强调，台湾半导体产业是当地政府，企业和学术研究机构40年来共同努力的成果，并以台积电赴美投资为例，反驳特朗普的说法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
+特朗普上周末在社交媒体发文，将台湾称为中国大陆的一部分
 
 台湾总统赖清德说：“台积电到美国去投资，正足以证明台湾就是台湾，中国就是中国，否则的话，中国是不可能让台积电去美国投资的。”
 
@@ -2644,287 +1322,35 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 而针对两岸关系，赖清德也重申，台湾致力于维持台海现状，并愿在对等、尊严及尊重台湾民意的基础上，同中国大陆展开交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-<h3>下载《8视界》应用程序</h3>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-<h3>加入Telegram群组</h3>
-
-天天送上精选好内容！
-
-<h4>视频精选</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
-
-2m 18s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
-
-35s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
-
-1m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
-
-37s
-
-<h3>热门 Popular</h3>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f9b6ee548375fedd7d6954ca11984b1441211c05df5d011efbab4e5b656577ee3cefdcd32371137f2c2757c7c2b9ff83d7a40031e176a3f6a25737fe60ea9e82e136b0277b692493ca4a5fbcdc4e97b635a590f4137fe8f22da78e70ffc258b92da1b0064c755e898406218da06673551e7c901e353fbf0bac7c610a685a0a8b7123272e917994ab753a8018a4e9471ee64272904561d638b7809fecbcd383891b5354bdae3fbcc108efaec5cd6c0e26005d96b85358bc67ebc422a7604e4c3007899785cb8d393a3b4a08c657a38987a204a48bd6424cc89f25ff69f443fcd97898a3e2d8fefdec10787b4c9e66fa0b5555b22d8bacba6fdc048eb4c0a975b3ff2b3204cd5ed9ac15567716fe56ccf10225eed4e53639323279de3a6f2f43d02c892de5ee4a95fe3000cbc28d4ce4844390b563a27a6075956c9c9ce0e7e65aaf85251ce6a6dad0c550cfe944e22ea972c13f271be22e20aa2b1741b8713e737101578eb710f3f53b11c20f66959c1ae69bb76d9f8274dffad28775973689a1a844647053bbc682c134d231b12889920c5c87cd41ac44700dd9acfc4e195d1ac26423d2ec82905e6ade5cdd00543b7c67a77e0d9358c87aeb07e2b24d6f89d3046d7b2d68506e4fe284509df593fbdb1e4687064b92ddd68647d7229a601a803336ff4064971a146b21310ee142c453644a5aea370563e1a85f5fda781be2e8c2ef2d69d70f572491f9fff29ef957be4eda5fba18932ec9a81b1973806a42abcefbea88539742c56baa94aaa5129ffe262b24a4d562d96dac640cf315039285baf1b2acaad65c64dd7be2f3f87b1d59784d17d50fa182f7d5ceb1b841d2e81f45312a8f02def87928dfbad5b51c86450b1155bed28ea71f00e01e84158b2bf6d2756e6f167f7f1681332433168275c07c33dc9de7fd2b6cd4ef1e3e3e2c7f2ad/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b753d3e0ddccd98cbbaf6159922cbb6272d98fee04c1f65f0ef33058691c9adcff8a2580fbace1281c71e967a67b213879515484cde75b05efccdf5caf751be5d25303cc20d23701911ae0adf659b9623/my-genting-accident-follow-up-3387341">云顶同路段九年两起致命意外 两辆翻覆旅巴车牌竟相同</a></h4>
-
-* 东南亚
-
-01/01/2027 07:42
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_4.png%3Fitok%3DpjsinZKS&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8cccec674ca0712f638913c4275c31b3f0f8d3d99cd207f4814d15dba7f7fc14e7828eb78cf63752736c7a63099e8d87a896044e1c2a2dcc458028951414d0e3ddf82f9185ee7bc0de41071d65338e723e49a9f3e97a6ab8da1ff7847754ba9c16555ad197d06f181cc06b1099949ad37dfc443461eb8fc064568c3f6c3c6ca42d0ac63ff046f45812bead549a4066065252478a4f5b72f8e1105cf79d08d675275be6ed2b46eb30edb48ae9e0de2b923f0326b457846d5e18794af1740c549cb04fa7fac9f95c133dd6bd371fccbd90d84dc7ccf193189af3f4c36adaec6dc7241be5d1382d668d252d24a49e2f6ed61acef6977b045339f8cafb62a0b02dea70cee171c5b3c687911ba2445e8c6e8be8064e8f27cde085efb5a819c6377883c4a179b39a082191e4ed982a06f08fecd572caa1595268f58a1ee98368775b9ba3ca88fffc227e755fee0c0329615729bd2f3e022405dc84375e170f73a9cf955b531cea0ea8b038a48c253b4c42f1a7a7b8d2b0c06afec169edc8cabfb747511c06e1920b7530c2bac2d8651e048b11e8e76c78b8193f4d2910e3cac37b58ce64c5aa2c40e9d155d5dcdc6b50b440350aa330eaf9ac465c224496de92c3610c2d4a7a793d9e00ded2bbfc3d64d15960fc20e4b4efcce9d73ac235e33eacfdf27c56462e02531c05e5889438ae20c13bf7d99ba7ca1179cb02db5df99703fc9deae769bf836e945f6ad50bdc18a1145df5bcc451c5a981613e5dbe591e9d0dcb4a3cae2284e9fab10cd1162bec60ed5953b07ca280ec591c5dc7de7316896a51d91140c5527ee43e6c98bdebfa46eed6f02507acbf58866dfc8dad7f45f94d93b2e159e95b0f4ef9eb3eefb00f51b8b0d5fb403245db86b9d4fd51dfe3bfcb94f393a0bdd0d973583f478b46e6ad0af87b1f5/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed21493cc225edaf8055f84f615f47e776ab6958c9311d320cd6fadbbdd5a9dea918ec6f92d40edaacbb99e3e0c539b01a9691fae7ab1b95f37e8d7aea86dd0eed6fbe0a7c6d9bb1bb507d4a1bb484bff3da0729f155fc0d605b465db4ec3e8ffc01defbabc67cd956bbd06c8b1fc05d2ca61/israel-eisenkot-said-iran-strikes-target-nuclear-capacity-3387556">以总理：以美联手旨在削弱伊朗核能力和军力</a></h4>
-
-* 国际
-
-01/01/2027 19:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--XthitHy8--%2Fc_fill%2Cg_auto%2Ch_468%2Cw_830%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F02%2Fw_0.jpg%3Fitok%3DBRE2zlYY&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8ccce367fc214531adf96db1c1f37a5a693e0c3738aee7dc7a5dc657aecf6d35005e60899ea2e207bb54423da2dc557486055a0a4ee6761ecbd70b71b9a145ed0926ad49c02650823a281ef0cf127eb3d807c02a9cbd5ef899ab3cfa48066e992434e97caf9cf941b8491b23c66f4156431056d448b93673c82da022474db169480e3b56bb43f7bbc1e1df71c79176d10974c854b3236adbe54732be288413b9e910adbd53f55422ef163c2c23ca89351f0ae9ba24688cb0a5f6c764d873669f2b41e9298eaafe1732ed0c2485dced5b9edb65e3a6f72e055faeeee764a46f070467d88091f8e9ebd85d31956773224a6078204a6b637904d3b5c512165fff1193888246c56e6b4a2081e0ecaafbf28be4c7723d90b9059072e70c849bd76a6a322b38d26b7a5d521eacd1d05828a18faa06d16d5fade94685e4b04190a84160cbd70fa74c1d3ecd1dd2bbce97005602eca85a80b87574708225952c9ab15272399305d4393738b44ef88b9680140f545963eda7368ecfa76ad4b125ead7ec57483bddb7e2dde2d1690ec06ef4813f9447039097d6e5f939d1e0bfa613309257cd53385d7ad7b03aa5cb2d0c906ccf0da76638eeb6e5caf632d0760dc4128affadf1840aa8b8a4013afc3981abe6af7aceda7db0801b8fc4264339538739c1921d00a95606df3ee7aa204fd4c32fcbd391da38ff39e149d396c9f9dee559f6c3ded6a168f5d8bb98a7d6ab2b60fa3969d40f77a32c7d5f1a517935d41885e1813541e68d5d604257f17f818e9a54f6a20ed9fce9e3f5cbee8242f7692f0b9ac39c00889ff964316153585da3ad65b5fcc2b6f29e25275bae498d5c3e223d4219a863281616328fbe24f11a172ada2da0d139904398fb114d882657c4c11fa4bee64b2544dc313ebcb927eecfe49d843867e1208d9793896662c247a73690e4c68df13/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0a6afc6d9b8b3a68a91df2af93579343b3ec350675675b4d8673862f4a6366b1e57eddd3a623c4bea8cbb49e1e872c48b02d4cb1fc6419a57f40c0cd71f2fd03e58b9e730616c587b7901d7d224cbdb3a">云顶下山旅巴失控翻覆 女乘客被抛出车外身亡</a></h4>
-
-01/01/2027 03:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fweb_1.png%3Fitok%3DcvwHjWHW&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8ccce367fc214531adf96db1c1f37a5a693e0c3738aee7dc7a5dc657aecf6d35005e6afebfe5079b14dfc9de4590299b158c919f681e82228d38e7857830f29e52be17a8942003f917eb652b3819037177d22230bd2635671a7b23fda2f9c903f5829ea74379dba2cd35e9b4f78669b663724f9ef379f25faf6de38a3767d2c4bc056c8a380d7bd2e3e067f23140698ac57fb1a85d23a7b8d46b91d39c638468958b8fd7d059427862a8f2f7983187d746be99be3245a19b7df9c2ca07b856df9710a920b43994136ece870d8b65b6a9d79591421fcd50e71f012071ec9336f7e6906f767f91d78100f8d0017f02c2a8fda639f144d813ef1b65052645af2f470df4eaea4b1c10e655398b93885433c43f4f3a1fe8f413e27f8875d35dd54082f4dec81c2f2acdbdeacab1686e2397c493226c2c13e13578deed57447c212a256965af5053af3eecc078c6e98573ae480d6a98327ade4091295a0e39130da9137996f97cd729fc90de7329c9ca6c57287f14b5737f3bccee9049f452e7db839b40769262126b3919ec4481e0ac2f036d2bdbbf197bd079718325183f5fc0cf44353e2c7b45f1b3df5614d9beaf1760841e522b84312b94522f2ef8c27283593f79f8c87a5cfc679cc69a612bb01472261cfa6cadf64fb2f380b8a513d74922ef9a08a4b777acca71a6c9f56e583cd9203a7e1982e21145cf0d47a21d99bf4aa273909e275891820aa4dec11c27939c7b095c91cdfbfabfc44e6339760577f72c0910348acb14e2b95305c286d851d358f2ef31a5d7714f9f6ee2278c69e92d091e8509fe343b36295ff6c5984989f7b90cb49883d6c65bc81bbb2a4cd80b4223d4cebe9f5a161bbb5b78f5d7ff2ff43ac8e48722b0427981ec2a552b5c987ee0549d062f65d31da1a4e47a80fd5e7d69417de8a64a963009ec6563a1dbb2f7017232b/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0317ac68e8c94d5167c2b82878a93f64d9748d6664fca06e36a2a2f2ac7e459edc29899dba56605f6f87477b14ec4c1a8ac11d8ca3e9ee22c1498914a63e5380bfdbc6d83d0cc8e9074c071bd59477ac0190ac47d133d0e1eb3cc333fcf9de0a/56-year-old-man-missing-last-seen-in-pasir-ris-3387401">56岁男子下落不明 最后现身巴西立一带</a></h4>
-
-* 新加坡
-
-01/01/2027 08:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Funtitled_design_7.jpg%3Fitok%3DDQWHqfFZ&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8cccec674ca0712f638913c4275c31b3f0f8defc6cfd6fc9726c6a018ed0860355e04c10fec4aa962ae32c59663eab052c8ff07c636300daa52352e5b364f881bb8536d008162060cfab5b04f3f3aa1d1bfd91d06fc0b75f2dce8a345b9057a303be21af04f7437a50cefe6377155044ef4318a766a24223674646a73d8e7c1deb80e2b2799939eb9aa7f7476c4e961684afc97a7e6bc15fc188aff4b785030e4aaa88a0f23aa484a88d91ecbeef895f8541efc7c344cd4f299cc6ff774660fd4cc060f7d17b9a8e5e2711c52e59030a37a3d55be17dcdd4f9e57213ddc0931fdd08ab96977da080bda7fe46783325170d49acdb52d4ef14fcf9cd5a495009797cd793f48c16d899911b24727a675d31b7b95a30e53ecda9f327d9aaad9fff5de34d08e38097e7e655e80eaca7beeb68756ad7dab5943cb8e04d157b03b0381ca0e453ad32a5da4b739b538f6d0d3f59fa51780c1c341354f413872355718f0aded9c193fecd87c07b0d93227d2dd2ba001e684d2d33b07feba1892eb61457c9e563907326f73e2dfb7d8183960c5035e07b282a11aabd5297d3c02284f5e04bca4715115a91e01abe9ba41d9c6c58e3de94109dc10ede4fc2525a1ad88b9f604c7364ef1035ee955dd3bb462c5297528858fb20fcca5993c45a4014add2a8dfda6a1f3e55e5ebfa68e04907fee22883d08f35ec5b1f3a22b2f30346cf195fa0fa5efee066ed766944536cc9987f1de838c6d140eb2916dfbbbacf85cf1bb59a29c397b50b75724c7113ddfa3c46ccf01aab16fa255c58656ef179e887ffd35b967476d55deaed838964f544eb9d4041326ceead3f25ebd91d78eddf093f828d200d4589180e9f7123233d6e6edd4f1aa1f4e288cc0c933755faa6f6867bf8799c8e9fc75ae1c25f64bbdef1c09ac3923516945e5c3b638c34dc8bfa2699eb7caa8b7/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb30294c213be54440245027db99381d9ae4fb85a64685939147742eead873b7c9edd698fbf2131b497da32855fc53c69d5190d22f586e3c1b59d95312e3f58e23477433914dcccb896e76975699a26c2545e90bcca09586da7a6449bbfd8bdbb40b947daacec98415f003245c93bcac84/man-to-be-charged-for-fraud-by-false-representation-3387336">涉嫌擅自从客户银行户头扣款 学生托管中心董事将被控</a></h4>
-
-01/01/2027 08:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F22%2Flittle_professors_cna.png%3Fitok%3D4FASeljP&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fba8d1f46d36aaed7cecf977c3bd8cccec674ca0712f638913c4275c31b3f0f8defc6cfd6fc9726c6a018ed0860355e0432dce8e9359d206d1ad220912f3be247b503d552a712cf016970233a75877c06c11d32bf9b21cce0f73377b3f5b066d3bb324b8990e152fd50076ce743f4e194bdddc439de523cdb26124bacb3ad05d193a9d866d246d2849f83699d0b43a212f80851dc30fb6bf75a45e5ba30c80e15238d7aa0820a7944e13376c0e621ddd0a65c5a25a9c177e3f5f2390c26f8a25de53e67c1bfca50d220bdc1d8dc2674ed060d8e1d5739110d83dd8c968f1e352af0ce01683e2e05363ae0914115693cd3803e9225375e9770bea0f39aff64f93ecf31e74dd9d0f77122e350bb1a77a7494061ddf7e803074e85b6e1ca5491f37b4756c16fffa74fdeb4e109499de94a8950191192905583dddcfff4f1c45a88fd64c94c268b8c89fd3aebaf652b7b6c3f4c7c6680579e108b3fd2fbe5c61c91562dfbbe401a5c88dd1d14647f8bbae96c14e74bb7d0f7a79430fcc659519eb55ce6a5a0878d135e2cfa5c290f5e7ef453c216b4b626568f6e74a8eebd27a575399b611e1b6123338c095ec2037e0bd37c0a597740eb86a49f18c8261b06c3ae705db2f15bd51c56e85422571712f3c5f1f2aed34e118fd343d77e74c4a09a02e8e4e77930e8434ab505c082ef7da6cf6b700fa35679382388798e44ddb8311181849e3bd8ad818517c2013ff79fa50ae12f853cdd4fb2cc55876777b6a0804ba1945c73d39b1d1b01ec8312e292f6e7efb0aed758796840799449fb14a8a048a52e917b12596e5929658354486ffa7bd84dec816a07dd339f14ddf5c367d7ec5ae177ae9eb2004dbcaea4cbcf289e41c8f03f346de411c4f7e89fa386bcd0f310d2f8050e521f6b6c1daacd3295acce61c0e36037303787960f2ad48528eee3fd/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
-
-01/01/2027 18:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
-
-<h3>头条新闻</h3>
-
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
-
-02/01/2027 07:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
-
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
-
-02/01/2027 07:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
-
-02/01/2027 11:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
-
-01/01/2027 21:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
-
-02/01/2027 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
-
-01/01/2027 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
-
-<h4>订阅电邮简报</h4>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
-
-<h4>下载 8world 应用程序</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
-
-Mediacorp News Group © 2027
-
-✓
+標籤：特朗普、赖清德、中国制造、Donald Trump
 
 
 ---
 ### 中国将反制美汽车禁令 批美方做法“性质极其恶劣”
 
-*2027-01-01 20:13*
+*2027-01-01 20:13｜8world*
 
-摘要：[x] 简体 繁体
+摘要：中国批评美国禁止中国汽车在美销售是单边主义和保护主义，将采取坚决反制措施。
+
+美国总统特朗普30日签署《2026年网联汽车安全法案》，禁令至少持续至2042年。
+
+法案禁止进口、制造和销售与中国有关联的汽车，也禁止使用相关汽车技术。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+针对美国禁止中国汽车在美销售，中国表示将采取坚决反制措施，并批评美方此举是典型的单边主义和保护主义措施， “ 性质极其恶劣 “ 。
 
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-知道了 * Search
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏分享
-
-8world Whatsapp
-
-8world Facebook
-
-8world Telegram
-
-8world Wechat
-
-8world Twitter
-
-8world Weibo
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 中港台
-
-* 发布: 01 Jan 2027 20:16 * 更新: 12小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
-针对美国禁止中国汽车在美销售，中国表示将采取坚决反制措施，并批评美方此举是典型的单边主义和保护主义措施，“性质极其恶劣“。
-
-综合法新社和新华社报道，中国商务部发言人今天（1 日）就美国总统特朗普签署《2026 年网联汽车安全法案》作出回应，表示中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，切实保护中国企业的正当权益。
+综合法新社和新华社报道，中国商务部发言人今天（ 1 日）就美国总统特朗普签署《 2026 年网联汽车安全法案》作出回应，表示中方将坚决采取反制措施，坚定维护国家主权、安全和发展利益，切实保护中国企业的正当权益。
 
 发言人没有透露反制措施的具体内容，仅表示中方将适时公布有关措施。
 
-发言人指出，中方坚决反对美国国会执意推动出台有关法案，并重申美方做法严重违反世贸组织最惠国待遇、国民待遇等基本原则，“性质极其恶劣“。
+发言人指出，中方坚决反对美国国会执意推动出台有关法案，并重申美方做法严重违反世贸组织最惠国待遇、国民待遇等基本原则， “ 性质极其恶劣 “ 。
 
-中国外交部发言人毛宁昨天（31 日）也表示，中方将坚定维护自身合法权益，但并未明确提及反制措施。
+中国外交部发言人毛宁昨天（ 31 日）也表示，中方将坚定维护自身合法权益，但并未明确提及反制措施。
 
-<h4>美国对华汽车禁令至少持续至 2042 年</h4>
-
-据早前报道，美国总统特朗普星期三（30 日）签署法案，禁止中国汽车在美国市场销售，有关禁令将至少持续至 2042 年。
+据早前报道，美国总统特朗普星期三（ 30 日）签署法案，禁止中国汽车在美国市场销售，有关禁令将至少持续至 2042 年。
 
 该法案禁止进口、制造和销售与中国有关联的汽车，也禁止使用与中国有关联的汽车技术。
 
@@ -2934,209 +1360,103 @@ UH-OH! 难免有故障。请稍后再试。
 
 尽管高额关税实际上已使中国进口汽车难以进入美国市场，但来自密歇根州等汽车工业重镇的国会议员仍认为，中国汽车一旦进入美国市场，将对当地汽车产业的生存构成威胁。
 
-此外，美国近期也公布一系列措施，旨在限制中国获取先进人工智能（AI）晶片及晶片制造设备。
+此外，美国近期也公布一系列措施，旨在限制中国获取先进人工智能（ AI ）晶片及晶片制造设备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-<h3>下载《8视界》应用程序</h3>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-<h3>加入Telegram群组</h3>
-
-天天送上精选好内容！
-
-<h4>视频精选</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
-
-2m 18s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
-
-35s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
-
-1m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
-
-37s
-
-<h3>热门 Popular</h3>
-
-<h3>头条新闻</h3>
-
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
-
-02/01/2027 07:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
-
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
-
-02/01/2027 07:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
-
-* 新加坡
-
-02/01/2027 11:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
-
-01/01/2027 21:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
-
-02/01/2027 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
-
-01/01/2027 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
-
-<h4>订阅电邮简报</h4>
-
-精选内容速递，时时刻刻掌握最新动态。
+標籤：美国、United States、china 中国、汽车
 
 
 ---
-### 男子身藏12条活蟒蛇入境深圳 动作僵硬露馅
+### 澳门去年博彩毛收入仅增0.1% 创疫后重开以来最低增幅
 
-*2027-01-01 16:35*
+*2027-01-01 17:24｜8world*
 
-摘要：[x] 简体 繁体
+摘要：澳门去年博彩毛收入微增0.1%，是疫情后重开边境以来最低年度增幅。
+
+博彩毛收入达2476亿澳门元，略高于前年的2474亿澳门元。
+
+分析指，中国大陆消费意愿疲弱及北京收紧税务、跨境资金监管，拖累澳门博彩业表现。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_172438.png%3Fitok%3DqxWys-0-&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
-8world
+全球博彩收入最高的博彩中心澳门，去年未扣除税务和运营成本的毛收入只增长0.1%，是自冠病疫情后重新开放边境以来最低的年度增幅。
 
-- [x] 简体 繁体
+根据澳门博彩监察协调局今天公布的数据，澳门去年的博彩毛收入达2476亿澳门元，约等于400亿新元，略高于前年的2474亿澳门元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+澳门博彩业在疫情期间受到严重冲击，2022年博彩收入下跌到422亿澳门元。随着边境重新开放，博彩业在2023年强劲反弹，但过去三年的增长势头持续放缓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+分析人士指出，中国大陆消费者消费意愿疲弱，加上北京收紧税务和跨境资金流动监管，影响澳门博彩业的表现。
 
-- [x]
+標籤：博彩、gambling
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+---
+### 中国恒大地产资不抵债破产 申报债权达2200亿新元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+*2027-01-01 16:09｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+摘要：广州中级法院12月31日裁定恒大地产破产，指公司无法清偿到期债务且资产不足以清偿全部债务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+恒大地产债权申报总额约1.2万亿元人民币，持有货币资金仅3亿8000万元人民币。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+恒大创办人许家印去年8月因欺诈、行贿及挪用资金等罪名被判无期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+本摘要由AI辅助生成，仅供参考
 
-可以玩游戏啦
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fchina.jpg%3Fitok%3DQjhqv5IE&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+中国恒大地产资不抵债，被法院正式裁定破产。图为恒大旗下房地产项目。（图：路透社）
 
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+中国房地产巨头恒大集团旗下主要房地产开发子公司恒大地产被法院裁定破产 ，公司债权申报总额高达约1.2万亿元人民币（约2200亿新元），但持有的货币资金仅剩3亿8000万元人民币（约6970万新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+综合路透社和中国房地产媒体《观点网》报道，广州市中级人民法院昨天（12月31日）发布公告，指恒大地产集团有限公司无法清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请，因此依法裁定公司破产。、
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
+广州农村商业银行华夏支行早前以恒大地产资不抵债为由，向法院申请对公司进行破产清算。法院于去年8月21日受理申请，并指定清算组担任管理人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+恒大地产去年12月8日召开首次债权人会议，管理人在会上确认公司已资不抵债，并提请法院宣告破产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+会议文件显示，恒大地产对外债权总额达3707亿6000万元人民币（约680亿新元），绝大部分涉及关联方，非关联方债权仅为67亿2000万元人民币（约12亿3000万新元）。
 
-听新闻
+恒大地产共有5044户机构债权人、2265户个人债权人及163户个体工商户债权人。
 
-我要听
+公司目前持有5350项不动产，包括住宅、商铺、停车位及商业办公楼等，另持有179家公司的股权。
 
-正在听
+恒大曾是中国最大的房地产开发商，2021年爆发债务违约危机，负债约3000亿美元（约3900亿新元）。
 
-暂停
+曾是亚洲首富的恒大创办人许家印去年8月承认欺诈、行贿及挪用资金等八项罪名，被判无期徒刑，另有五名高管被判监六年至18年。
 
-分钟
+深圳法院也分别对恒大集团及恒大地产分别被罚88亿2000万元人民币（约16亿2000万新元）及70亿元人民币（约12亿8000万新元）。
 
-此音频由AI生成
+標籤：China、china 中国、恒大地产、破产、资产
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
 
-词典
+---
+### 男子身藏12条活蟒蛇入境深圳 动作僵硬露馅
 
-字号
+*2027-01-01 16:35｜8world*
 
-* 极小 * 小 * 中 * 大 * 特大
+摘要：一名男子从香港入境深圳时，因动作僵硬被深圳湾海关拦查，身上查获12条活蛇。
 
-收藏 分享
+海关人员在男子腰背部和工装裤口袋内各发现6条蛇，均以黑色弹力织物缠绑藏匿。
 
-UH-OH! 难免有故障。请稍后再试。
+经鉴定，12条蛇均为受CITES管制的球蟒；中国海关提醒，违规携带濒危物种进出境或面临刑事起诉。
 
-* 中港台
+本摘要由AI辅助生成，仅供参考
 
-* 发布: 01 Jan 2027 16:51 * 更新: 18小时前
-
-点选设定，提升 Google搜索功能。知道了
+---
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--oW9uI5n8--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2027%2F01%2F01%2Fw_0.jpg%3Fitok%3DAY8XN4Sf&q=75"></div>
 
 一名男子身上暗藏12条活蛇，企图入境深圳。（视频截图：微信/海关发布）
 
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
 一名男子从香港入境深圳，身上暗藏12条活蛇，因走路时动作异常僵硬，被海关人员拦截搜身，人赃并获。
 
 《香港01》引述中国海关的微信公众号“海关发布”报道，深圳湾海关人员在监管入境旅客时， 发现这名男子经过海关监管区域时没有主动申报，且行李简便，动作僵硬，于是上前拦截检查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 据报道，男子当时穿着黑色宽松T恤和外套，搭配多口袋工装裤。海关人员在他的腰背部发现六条活蛇，用黑色弹力薄织物、多道横向缠绕捆绑；工装裤口袋里另有六条，以同样方式包裹，共12条。
 
@@ -3144,425 +1464,221 @@ UH-OH! 难免有故障。请稍后再试。
 
 球蟒属于《濒危野生动植物种国际贸易公约》的受保护物种。（视频截图：微信/海关发布）
 
-深圳海关经鉴定，证实这12条活蛇均为球蟒（ball python），属于《濒危野生动植物种国际贸易公约》（CITES）附录Ⅱ所列的受保护物种，国际贸易受到管制。
+深圳海关经鉴定，证实这12条活蛇均为球蟒（ball python），属于《濒危野生动植物种国际贸易公约》（CITES）附录Ⅱ所列的受保护物种，国际贸易受到管制。 中国海关提醒，根据公约和中国相关法规，除持有合法的野生动植物进出口证书外，禁止贸易、携带或邮寄濒危物种及其制品进出境，严重违规者可能面临刑事起诉。
 
-中国海关提醒，根据公约和中国相关法规，除持有合法的野生动植物进出口证书外，禁止贸易、携带或邮寄濒危物种及其制品进出境，严重违规者可能面临刑事起诉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-<h3>订阅电邮简报</h3>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-<h3>下载《8视界》应用程序</h3>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-<h3>加入Telegram群组</h3>
-
-天天送上精选好内容！
-
-<h4>视频精选</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
-
-2m 18s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
-
-35s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
-
-1m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
-
-37s
-
-<h3>热门 Popular</h3>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f02136ce9900fd62e6d4b9a768e37a0553eb1aa0018919bd11043ee8206752bac6fb77765517195d2ce103145f891720d3305f47d4d5b5f6cb4a8c168f2a6466d4fb6d4eebcf847ac4f31a52a633b73ab06975d55f16fba60be18d78ceecc83ac570fc2f858f8c729facecef890e6bad749fbd1ed45ebf18c8cb26f388d156ce19ce673785cacd3b7668a2d4afbe57e3417e7e164b999b6ab87b2b437e1c65eae957dd3d83a1e3311f2db048066b59a00772055736eab8c61efee47f75a47a000f04376f151633fcef94b3af1f868baa1eb924b1924ba59e726e7b59ae196ecfba4de20f3e00606c0cf08515a083841df5941eac67c60373defa2ea6c2e6b27bd519bf7bb94a715c70301cbefc7f3245a7714119523d05740411db8dc4e352ff652aeaf99889a4461060f01b332f05067047541a512ba6e31a9217f730c7556c578bf385f8cda16c303bcf7f2adf2400b6e328b80e0981e2fc10b90794a65dc6a7cb8ed5ce8cd9992c3d8963b7968957826b3508ce5ef9bcc34b0ac6f0928150951b408e1fed1585351679751556f004bf6821a5f80e2cf2e06eae13a436d06794c38ff253071fe40e3ad5abe9797fd011a2f55f932524360d6586cf333835dd224ebe0fcf72f7884be371ea4755a8b2adf50c17e5168aa33dae1a2be1f6ef8023f3bdf5dfa6373efd34de29440b5c2be180c2868ef10a8f47e4821df404672e62c273abb84f67f76f8af4accbb47944ca04f936c0778d5d7537e5782cdcd45e4f144943305c6a3d2cb6187d53a2ac7ba399576c5d331eaaf1c4775c0b0a5926b5dcd9fe8429fd088ae692e1541e22d903dfd79c9b5fa113047b4440d9180bdf51cc65623d0988b345d8a27b2e06606362956428b5ac9d69fc97fe76825d79a4e6dcc60a7ae316ad1b58903fcc256b5750b0c9fbfc4a60520bc71cea01379a6fd814e43cf59fc33c23d435b50f4d0ea3e/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
-
-* 国际
-
-01/01/2027 16:47
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f68a2f254ab2ebd20defa03c3874bfc758d247eec9dc8ab2c2572edf8527957f5187f64dc7a7dc2f12096a6f1a2ea6d265150762c4a8c46a2a9a6dd3cd7fe939e1c19e80b8f3a740cc2743b4d77dfc1977cbf7b133295e182333e6aabc30282610ddd663a22171c089b810eb70aba4e207ef276fcdd5eacf2821188fa0a24641a4ee5c93162202f4aa4d4c5a87ddd2d1bdae041552b6681a73b369c61e3b6c9ca5f9af33f676ca80505defc03956813fb349674e99d8fa52c7f978c9d64f787819737535850093ba06dad514ed70df6ca8f1f252fdb354e138a11fec9a14a1e838f0c6b70d28fa926916d72a44245f231f1b77238bb2dd971035858c4f7ce44cfddc9ebdd3095801321722c13e02522d15fae705692f1f8d09825656b2b46fad79dc7b95c1f987d194e64361b045b9ea8f532bce72ca4714047ff70d852372b2d9510ab5a21d387756b9a804e5cb37497d9a340d780352ce299bb03147c2195b0deef7c8ae24e150c8b20f9550d49aec848737d861169526a317fcf7c1198737eb298121c86b5104b0eead55af886c3267f8654dab260f2a224d4a065106f1bdcf59ac97d564490e0abf560197d74f966058f9d536289c42c7d157f37bc45da4782236ad5ab2fac9cf06d7ff8315617ee7ef8fe045b39c598645e9a86f4c31778c663270f3916f3ab234098cf37960c14d59e9643277081427eea77c4b02c25e266d991190557451d771d830b07fb3259d1e0f00636da28bbf7090fff449388a949326bf5586312e55e7976eaf09c4ad526fce5ce277f0887785d29ed098c1e81af614fd3c63a6a27f20e7253d8304efc32986ba7e622d809a889e1798e7de893cb32889663be70bf72dda15a7751687d49318aba8ae3d363a8c6faab0b1a367b47d35e5d534e577bb8f462e8ab5157876cc09ee7ea80072d26049fe375520a608599c13f8015f0c159d1c22fd28e81ac2cd0704e4095941e1a27274cc8cae4c5/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0317ac68e8c94d5167c2b82878a93f64d9748d6664fca06e36a2a2f2ac7e459edc29899dba56605f6f87477b14ec4c1a8ac11d8ca3e9ee22c1498914a63e5380bfdbc6d83d0cc8e9074c071bd59477ac0190ac47d133d0e1eb3cc333fcf9de0a/56-year-old-man-missing-last-seen-in-pasir-ris-3387401">56岁男子下落不明 最后现身巴西立一带</a></h4>
-
-* 新加坡
-
-01/01/2027 08:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Funtitled_design_7.jpg%3Fitok%3DDQWHqfFZ&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/6fd641574a11dc89f9b7420e8b0a82050dfee82ab0cec355f75ce66039154b7c65580620098acf9b74aaaf55c564897c328589c3dd81c0179ec6e38930b05404688054410aef8f0c7ce130ad306fccd79448b87ac568b13c8dfecf6993f812a97a8da4a95a803a5b78eeaafbcfdb8f7eb077a304040343252eefde79c1aa80ca1c9c7ececdee052f3b13939d77a3caeec8cf63f52ace09a70992e5df5cb563c9c332a1887488f77e16435b33d1eb2293b84d48656f6256511a479001e615fd222e92abb54d89d9498589adbf3446a0f12327e2a09319add536d49484f750ee2d26a3953b1ba6c921a53d7aca26a70a4130ad004cc11625d3fdb7ce6349e56c5e9ce51410e589030356bc47879cdabde24be82a07914b64eb9beb69106d5ad904260f195ab51e90e7e2cdbb9b05ceef70b27decf5d9129fb0c2b66f71c247d1c4eb4132d89d04d6ef78e3221fd8d36aee4a5b75c67ad06944a165ba26b30fd87ab2dfc6da651d6632668380f8b844e04166141f437adbc4cf9660f909f4d848a228d317a7e0bfda008aca3fc8c90294af25bd7c9a98f5009e71398a01d50ca08845e93f6d346793373cf1c7c38589162aeeefb671360ad74ebd915f084d40f0ad993a8ae9319b70c7120881c2683c83d52f6f8e33c85962f7daca6fdcd7e0324fb94d6828546775a437330845ef9023c21ddb6496d0b459d4bda0a702c734a67906ba53519d17a9b9621eae812183257231d1426c920cea0d4f2767991f19d4b61a33e37a21c4f9f5391363d58d4773097681d0a93df4e7dad4c2abdccfa9bde1c0f3421988d8845d30a2e3dbb688cd5cee17d1c5f9007024daf5be7c04c83eccc3920f66ca53dc44ccd647732139adf69ee50b993cf5f86409f34947c8497e3697b172da47767d3ec62f744c573995a6239c83e4ddaaadd95067ef7a324c69908266e50b5191337d35733fedbe0efea8b4f7318300267f034483d450936e912850154866f072a9c1db8807a72553dab2/5720ffe6dd8cd7490ac606371e1d1e0973f50fb692f3afcaac293c21d697e92d0afcadee092472f1bf2027baa176c522d8d1d7de9c4f31e05b8c7717248c7d9525a302195299913ab9bd287f5096d6a71afdf1a348cfef137ff604fb3d7ffa11214b3bf9ade1666dc21127b224281849/hacker-weaponize-ios-vulnerabilities-3387116">不点击链接也可能中招 全球3.5亿部苹果手机恐遭入侵</a></h4>
-
-01/01/2027 02:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3DvvT5msxt&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f68a2f254ab2ebd20defa03c3874bfc757dcc38a06433599453eae020d1ec473cb04acba60368926ddf7626850ad58f103d8770a7f2ea8ace7db9d05b5e60aed1911a08128b1d4357c64ff2ef5af671b03c1a8b5f2a871aa8ea4823eb6c174370356c669a75079e0fd819aadec77a50aacaebcc9ea5f35345e8ff422cf324959e8c1d80d3c5b1a9606c7a7ff9b61687c366e3f5f54d44f6c06b66ecd26bb4b44f7b79d5e36f6fa7188aba9a362f336059bdaa0477c0f3b5902eda6ae940e3e52127a7429c45741c55d43a0ca9c1e7647d212021762fb171a7678cd844f36405b6c9b7248c9c2d7296dafce02688fed3082cc733263ccd76c2cb46521a3185f6aca65954a5d3d7f325fefd689115c6523bb5310d6150b3b1d4229a30cfd7822f4c24210c6d5ab3f48a7de41fa006f3988aed4b00521cd519df2bc342be7c780dff3d5b79776369d4959770728d29dcb841935d8974829e6fad8e4ed19d7919452b73300639e8192d9996e67f922167290134f2b7ec1be121853b9b3cf61baf19f1bfabeffa720dce89bfa0e0b712a1c438500a4b5bad0de8e66d51ae90517ba193f469cb12749c640fcadbbafecf2ba9c3ca5d3e5fee9c79f7ceacc8eb0bcfeb3325235eef17241003f8f8fcbd2e88b33fac3e12cfb8b53326b829e25e0da64133a77c501c7526105290d81c63f08a8da5d4b6c771ab42b21ec08b30a1d1a7e5402302ce7aba21758c614348aa5afc6a1528fa0b2fcdf7af41f23c022e98b7822f4abcc9b1f7b8e2b5795e5933215a96a50ef07a80b049c66bbe2f7c80ddc37f57f7ae71c7a6a4898ef9d65764ff1ac2ccd8ce896704c8a049e9fe4db68e9ef5f7afc434f3a1024067fe4de76298f41ea3db58469a686a5866e58326664c7d31878159f95a00cc43c2ef974d5ef1daeec6383a8d498b3543f1a29c1f87870a58c2b74f57a191a7c7bbe27ffae13e9705b1ee61c4d3fa119b6b55a8556b027093d2/5720ffe6dd8cd7490ac606371e1d1e097c6b884f89a73e4c28a59136c9a0642c702872ba7d328ba98d3978005279c767b660e5f3c8e6b00dca2fe8e55273897288264c232376becf7ca01208f6993e1f11e93ab4d133320cda5a96d39d208cce66c11e58664b560f0ef05566834b5a411d5c152e87febc48e23796ed23f22f03/tw-man-stabbed-and-abandon-in-mountain-3386536">台湾嘉义传掳人弃尸命案 三人涉案包括两名少年</a></h4>
-
-31/12/2026 06:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3Dbo_A3UKF&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f68a2f254ab2ebd20defa03c3874bfc757dcc38a06433599453eae020d1ec473cb04acba60368926ddf7626850ad58f103d8770a7f2ea8ace7db9d05b5e60aed1911a08128b1d4357c64ff2ef5af671b03c1a8b5f2a871aa8ea4823eb6c174370356c669a75079e0fd819aadec77a50aacaebcc9ea5f35345e8ff422cf324959e8c1d80d3c5b1a9606c7a7ff9b61687c366e3f5f54d44f6c06b66ecd26bb4b44f7b79d5e36f6fa7188aba9a362f336059bdaa0477c0f3b5902eda6ae940e3e52127a7429c45741c55d43a0ca9c1e7647d212021762fb171a7678cd844f36405b6c9b7248c9c2d7296dafce02688fed3082cc733263ccd76c2cb46521a3185f6aca65954a5d3d7f325fefd689115c6523bb5310d6150b3b1d4229a30cfd7822f4c24210c6d5ab3f48a7de41fa006f3988aed4b00521cd519df2bc342be7c780dff3d5b79776369d4959770728d29dcb841935d8974829e6fad8e4ed19d7919452b73300639e8192d9996e67f922167290134f2b7ec1be121853b9b3cf61baf19f1bfabeffa720dce89bfa0e0b712a1c438500a4b5bad0de8e66d51ae90517ba193f469cb12749c640fcadbbafecf2ba9c3ca5d3e5fee9c79f7ceacc8eb0bcfeb3325235eef17241003f8f8fcbd2e88b33fac3e12cfb8b53326b829e25e0da64133a77c501c7526105290d81c63f08a8da5d4b6c771ab42b21ec08b30a1d1a7e5402302ce7aba21758c614348aa5afc6a1528fa0b2fcdf7af41f23c022e98b7822ffcf9e3b8062c41309ccb8e7314c133f0ec297edd693ed3a032773fddd00ca612462a31c0c0c113cd60070a88bab2181e83be01e7ba68cc5cc5d686a4b0440b133df53156d17f5c468e2501a4f76c70645603f6048113dc3a3911ef6fa8282a67bf2676effcf8ded637309d8702d791a4f92308c0a45080a4f4bd9343b94ec94dc77c1c67291b9c572303cd4b3846c0a4ddd5229a858a14b004a253ee7dcc4b67/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb98012fcb7f1e7830f0a5f16b1d7e04b11aaf0eeca123bdc4a97307dd7fb35af85720a7be0e28c1c321114bf5359d2ef0d29ddd17a4dcf518080182a0191009dc5955f6d9e20506a7b86539ee2bcc9a76/19-year-old-missing-man-3386136">19岁青少年下落不明 最后现身兀兰53通道一带</a></h4>
-
-30/12/2026 22:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fmissing_boy.jpeg%3Fitok%3D_ycLDttJ&q=75"></div>
-
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f070e240e2d34b9a6a7d32d44f8323800f82981d230409d7c24eb9712922cd4361449d96a0b30b5a926fa427b6b9307a5c898593922d123da5d3f2f68d8fadfb7d650772552c6c136fa90334dac877077df15b40667ad57b36a88119b6a2ec13e3ea3545a7f0298ccefd1e322b6a7d2019d80d9cef65cd63cab3259765395d3bbef5b026e8b6104ccd1c3dd5776ea0c8e1e2d955b8f9fd8b3a055e5926257f57b3005293620ec620a76da9e3b4bfaa99fa85d56b831876494f5ea20f8a605e52d59029fd8df4ba45fd6602d61436fe1ad4fb006f946610de6657c04fb4fe5e48c3e9d93747409cdbbbfb18661a95bc4f907a921a39cce73bd4bbc7a9aa71ac61d1c18133f521055be0c16017a23c671c48425853102dc28cb251ae8b4b5cdc74840f0916fda0a842a12908bf3156ac21dc6eef35c35a5ad27009a67bbd8fdb651dbf47ed7bed62a173372f79834066b84c407083fe606bd05f4b2bcdc10826cff504311b20f7e16da3daa10b99b173edaf47f6d9649c3c73a65919adbdfcfb035db9f04bc461a6fbfdf5bbaba3b0774df3fc994ab98e28750d3ac115deff1d896ae8f7e4a2bf1d9d1e715a0c92470410af046f30ab7a03cf475eb14e624b4aba49c9a37608e7210aacd058eafe7c0807a0586384f96eb9a31d8a2d8f64b8002222201f75574a1ac86132bee16a7c46069a80240da107f74437aa5bb9e3e8546b6d5c43d9be6af3d9c05f5ee192d7d34e0c1c725918bc942eda606912036d70414b2a68af703426d663222e1a6cca546a77cef940ba9540d573040a2c2eb96d1b087c1a1a2d84de5405e3ff33eb66eb93837b803c3efda66e57ac24e8ba6f42598dcee78f12a5fedb6ead355a725d7545cc544068dec333f1325653a8aa821c335db7e2b84d68236d56f86191c80d0c54d997f2c6b03779b5fdc7bf53cfbdd6b03111d5d6fc3a4307b6e75023deefae15f8a7ea499f6d584412f0e9dba1b54b568/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac5d6bb19238687933bcc9c53e37058e7b5f29f38620a8462eda682f0448ceead69d40a67f68e41e45cb49e3336c4fccb981da4d08c06fb7209d64bb51bc8bed74a7f7edf82f920ff1a6797d6032e2f8a0/us-new-year-gun-shooting-3387521">美国多地跨年夜发生枪击 多人死伤包括八岁童情况危急</a></h4>
-
-01/01/2027 17:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-900894072.jpg%3Fitok%3DUPW9M_3E&q=75"></div>
-
-<h3>头条新闻</h3>
-
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
-
-02/01/2027 07:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
-
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
-
-02/01/2027 07:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
-
-02/01/2027 11:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
-
-31/12/2026 20:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
-
-01/01/2027 21:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
-
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
-
-02/01/2027 07:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
-
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
-
-01/01/2027 22:37
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
-
-<h4>订阅电邮简报</h4>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
-
-<h4>下载 8world 应用程序</h4>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
-
-Mediacorp News Group © 2027
-
-✓
+標籤：中国、深圳、走私、球蟒、China、ball pythons、濒危野生动植物种国际贸易公约
 
 
 ---
 ### 中国恒大地产集团被裁定破产
 
-*2027-01-01 12:37*
+*2027-01-01 12:37｜8world*
 
-摘要：[x] 简体 繁体
+摘要：广州人民法院昨天（31日）裁定恒大地产集团破产。
+
+公告指恒大地产无法清偿到期债务，资产也不足以清偿全部债务。
+
+无人提出重整或和解申请；广州法院此前受理当地银行的破产清算申请。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-词典
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 中港台
-
-* 发布: 01 Jan 2027 12:41 * 更新: 22小时前
-
-点选设定，提升 Google搜索功能。知道了
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_123915.png%3Fitok%3DfmN1gFVW&q=75"></div>
 
 恒大地产集团被裁定破产。（图：香港01）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
 
 中国昔日房地产业巨头恒大地产集团（Evergrande Group）被中国广州人民法院裁定破产。
 
 《香港电台》网站报道，根据中国最高人民法院设立的全国企业破产重整案件信息网公布的公告，法院是在昨天（31日）做出这项裁决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
-
 公告指出，根据专项审计及管理人员的实际清查情况，恒大地产无法清偿到期债务，而且资产不足以清偿全部债务，同时也无人提出重整或和解申请。
 
 中国法院去年8月判处恒大创始人许家印无期徒刑，广州法院随后受理当地银行对恒大地产的破产清算申请。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+標籤：China Evergrande Group、恒大地产、破产、bankrupt、中国 广州
 
-<h3>订阅电邮简报</h3>
 
-每日接收头条新闻内容
+---
+### 前上海市委书记陈吉宁涉严重违纪违法 被罢免人大代表职务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+*2027-01-01 07:19｜8world*
 
-<h3>下载《8视界》应用程序</h3>
+摘要：中国前上海市委书记陈吉宁等6人被罢免全国人大代表职务。
 
-一机在手，掌握天下事
+全国人大常委会昨天（31日）公告，其他被终止资格者包括前湖北省委书记王忠林、北京市前副市长夏林茂、深圳市前市长覃伟中等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+陈吉宁去年11月24日因涉嫌严重违纪违法受查；其落马被外界视为中共高层人事震荡。
 
-<h3>加入Telegram群组</h3>
+本摘要由AI辅助生成，仅供参考
 
-天天送上精选好内容！
+---
 
-<h4>视频精选</h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_071812.png%3Fitok%3DwDqepZit&q=75"></div><p align="center"><em>前上海市委书记陈吉宁。（图：新华社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+因涉嫌严重违纪违法受调查的中国前上海市委书记陈吉宁等六人被罢免全国人大代表职务。
 
-2m 18s
+中国十四届全国人大常委会第二十六次会议昨天（31日）在北京闭幕。当天发布的公告显示，除了陈吉宁，另外五名被终止人大代表资格的高官包括：前湖北省委书记王忠林、北京市前副市长夏林茂、深圳市前市长覃伟中等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+中国当局是在去年11月24日宣布，陈吉宁因涉嫌严重违纪违法，正在接受调查。
 
-35s
+由于陈吉宁原本是政坛的明日之星，他的落马被外界视为中共高层的人事大震荡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+標籤：全国人大代表、chen jining、陈吉宁、上海、罢免、中国
 
-1m 17s
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+---
+### 新疆MERS病患同住者检测呈阳 世卫调查人传人可能性
 
-37s
+*2027-01-01 00:08｜8world*
 
-<h3>热门 Popular</h3>
+摘要：世卫通报，新疆乌鲁木齐一名MERS确诊患者的同住者检测呈阳性。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fe2dd54312f2cca1b1b7498079cb925b1792a5e350e8e5a47e2b397f2585d4a7619cddd9dae8393ca054f74668dec0af6c66864084202b5a752a470f1463046e26cb2d3d627de46723a3047c24882723dfa616bb21e09bd962f7b8568f311032d5e7514fe75f4570399939149d837345e31e2a900672037e85cc6dd0110afe2d7b8a2a81285f28a7dc205051cfea63623aef4559d479adb7af232c077aedba5924fd420835e95265debb60d2ab68755a7af10e0a1cf513ebbedb6ca66d8424d81e75b6d739f37264b72ae42b7e217958475abb0ee35428f070241ca3b754fc8bd85868796d21e09334576da24b402f4231b3922f642af4da77f9c1fee33f4f53f36fd89f9f074bfffedef705f25bf46a2a900fee946fe052ac3511bffdba8317a5da7db543efa0f75cd96e6d76ae830a652d136bf36db327d7c655756c6293a32f47c2c034e1e3a343568300455666a8d07897f93cff0893cb8ea8d208cada2c89801e00981bcbe1a8cc80127f91672f438eeb6c6b8bb126526ea3fd104b876674ffecf526951b30e8648d6563434e6403e4f83c69283faa1e1dba026eb014e7c9db83120cc0a4296752b9e144f7878a7531b93e5dd6fc9dd97318e3c3b8d39231bed2a88a911ecbc8da51b3b3072763d82a93419ed864eeec201399b9734cf0a9fd9a69bdf4c45d729e86e882a0e4685030d5333448ba62d770c51ebe02cd1c280d6b90db40d83c803c3734b70e182e53415d280a5971f4b3e023db36eba24901437d7760708c622c2165ab6ac2ca3a79bf8fc00109656eb1c738107b8338ed4de315bca25867ad3f9ba79278074d7d7543448e08f38bcd1cdf4edb5cd2e3c288bae5567009d2d0a2400032506e00c354616455d1f3eb206860347f7dac4643012a2ba041406bc86251add1a60e964d1fad4d4b244609a88feb590d153006505/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb30294c213be54440245027db99381d9ae4fb85a64685939147742eead873b7c9edd698fbf2131b497da32855fc53c69d5190d22f586e3c1b59d95312e3f58e23477433914dcccb896e76975699a26c2545e90bcca09586da7a6449bbfd8bdbb40b947daacec98415f003245c93bcac84/man-to-be-charged-for-fraud-by-false-representation-3387336">涉嫌擅自从客户银行户头扣款 学生托管中心董事将被控</a></h4>
+这名家庭成员无症状，也没有动物接触史或外出旅行史；相关情况仍在调查。
 
-* 新加坡
+世卫表示，需进一步调查，以确认是否为新增感染病例，并评估人传人可能性。
 
-01/01/2027 08:02
+本摘要由AI辅助生成，仅供参考
 
-5
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F22%2Flittle_professors_cna.png%3Fitok%3D4FASeljP&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fmerschina.jpg%3Fitok%3DXwknylcJ&q=75"></div>
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f17aece58b5788c627e8daa00e53fd9cce33e4981fb8710ff7f90b2ef1bade1273f3404f66b748836331d1de35e5622038f799d1cc5b0dfdcc3b068ad38c3975848d7f4eb43f27d379d340fb66fec033f628c52e0d9957db14bdf6e09aef29488b82878869f136bd1a592dea570fc535324927fff36fbf27bfa646681002810b86442fe0e6516ca5c0e944280350d8de53e223bf025bd135197f5b114ae4a403f19e9a9aa2e999d7df0dc6ffe91b89f0f9a60cceeb8707e22528b904939a321b3ea0b890e3e1cac4d5468bd9739f7b04c9e71cfc5c2f2473c4b0172591554b63e4cee3fb5f6d4789db51833f8f872b4f733d0e209d4686e3066c3e04afa5d2318dbed84f7b37c5957c07360daec262127fc42d842a51ce7bfb27529903df9cc3895518d27092d6158d97bc8892b0efa783c740ab17b9b0f84339d017c0cf62d66daa2bbae0ac82807171c474dc0e810fc05d74a2c4654d006a2c3536bcae9ce95edac427f4017a31ea325c5c96b7e678dd0f5c84843cc8379d92df92023133385aba1bcacb27a0fe9ba38a429b524aedca7a735963244180d997a894deac8864d1daf448b2b3d153b2554ef0d680c0697ddb4d8236747e966cdf32a3896f05286191955f01d7160f630e5cf89b82d88fad0d1d2a0b9c295b02f57d5a169b6119700855ee5dd965667bbf8825091557d3e39df217bed889d7754c94a7aaed7991b01ad6c23da083004f14456ad4922c33c721932d2a177820775e8241a1da8c7f42840c2307a60e99d12572d4fbe135f704fce64ed8a334e39cd7a937ece1250687a3fe80eff9fbe0aec397659cd03b0505ae53a36d94d4b6a1e1dd98d3612ce52c3c8034093930302576ce8a8333bdbe7993d923dc4f67727c91b1b7e7c7c37ad229b3d0646b900c0ec244bf2b6a45a7890fb75281ea1f924a67a184cc6146c11/5720ffe6dd8cd7490ac606371e1d1e09e0606e1ee86db8b813772e48fa3dcfac2d15cd793a778f19e487624ec6c32168e966c10516a62674e5c48037d947c46d433058799e349793c5c6162ed39f78d3b1613cb3a0047d087f907e03aece4e6dffa2ae70b5084411566e66de45ebb4bf/us-small-truck-explosion-3387486">美国纽约元旦发生卡车爆炸酿八伤 其中两人伤势严重</a></h4>
+电子显微镜图像显示中东呼吸综合征（MERS）病毒。（图：路透社）
 
-* 国际
+世界卫生组织通报，中国新疆乌鲁木齐一名确诊中东呼吸综合征（MERS）患者的同住者，检测结果呈阳性。路透社报道，这名家庭成员并无症状，也没有与动物接触史或外出旅行史，相关情况仍在调查当中。世卫表示，需要进一步进行流行病学和实验室调查，以确定这是否属于新增感染病例，并评估人传人的可能性。，中国在这个月18日向世卫通报乌鲁木齐出现三起中东呼吸综合征病例，其中一名老妇已经死亡。根据中国国家疾病预防控制局提供的信息，三起确诊病例在症状出现前的14天内均没有国际旅行或乌鲁木齐以外的旅行史。中东呼吸综合征是由冠状病毒引起的呼吸道疾病，罕见但危险性高，主要通过受感染的单峰骆驼传播给人类，也可在人与人之间传播。
 
-01/01/2027 16:47
+標籤：世界卫生组织、WHO、中国新疆、China、Xinjiang、中东呼吸综合征、MERS
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_063652.png%3Fitok%3DgXNOcprh&q=75"></div>
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f17aece58b5788c627e8daa00e53fd9ccfe44bbc5a0139698c7ea62e40379a63f403cc7dddd70b90f8a0712f73339c733160f62163c97874ffad14705ab1ccb5885c203b7eb19a9a41bb55f2d9eb580cee1f8ca80fa582172be4e3c0bbd8cb1ad148b56d04cee75a5308ed5c965366aca6d0e4dedf4a36ae89a96c25c39c85e20b39fff1f3a9692e227bfaf1887f1715f0414b2e7c123ce83fdb3276da2636cfe4fa09190ee54dcf73b360dc898e4ff5b4f37c2c1ba057cb6c75acd15d535b8bc5a51ad80d10b8eec0f0f658669412ff4562c0cd9750d1192610357aff40b6518b94f23d373db695885bb157bf1d8a3612a5864760f8d04bf1352deeca4ed8eee4607a1f3fc10d69ec31e8d1effe103bf085b0cd4f578baec334bbf7858d1f18254f35137f9cda2a244e9e1e81da4b896aa439a5b950534a935f389d10c9a696b6cde4b2b60d87c3267feb6a458b288ebebc738ac4bdfee65fdd2381fcd267995ffb9be8643bcc34c3502f22636e8ee409f6de704fafa54d78a83c982ddfaf4b788258398469893555dfd087af4f58ac9a6c71488172280327f479d5f45b6ab75afb74d7a13a77b49fb6cfb279d57f0442ebcdac1cc42973e4706cde90a95127abd2ef540c1eb2d59706991b6d626acc792b12e732497132ebbbe6c546cb872f710e4062e54945e0441d99a693d580c2e9cb3a3171b7eb3fd5499c7f347dbb454bc2abcd7279d2e27e9b55369c671445efa311af8cbcd1e872fc0494bcc313f45ce0116c55dadacab0a823f1aad1dfa09afc69575beefbfdf3b36e185b7d72169984f0781c2e7df055f6a14664d3b51bb3c174bc31d20c4fa68cae86edbfa7609b8ba907b959f346dc87fecd26a7cf3b8057c7f5bd2684356d1411f9b177ddca02bfa465e015c15107e19ea861adfef9d4f38bfa8b7b91d97ce942adb20f1f571/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
+---
+### 中国宣布召回逾90万辆汽车 涉宝马丰田和马赛地－奔驰等
 
-* 东南亚
+*2026-12-31 22:14｜8world*
 
-01/01/2027 04:00
+摘要：中国市场监管总局宣布召回逾90万辆汽车，涉及宝马、丰田和马赛地-奔驰，原因包括起火、失去动力和制动隐患。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
+宝马召回规模最大，明年6月30日起召回近68万8000辆国产及进口车，这些车辆的电子冷却液泵连接器可能因水份渗入而发生短路，增加车辆起火的风险。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7b57154d8643e4978ba5f8b16e24cba7a1513926ba5cc7b4ae20468c1b09b633491a1578436fe728cf2636c4f43000015b4ad48c1bd8046625e1f5a3a48f945c37ff641327d43ef6b34abf4739b54aafdf469fc26824e5f6d1365f6824112e34b699ea6182f346276b4861b33ca61e73f4f51a7a4bb7a43d38476c78bec68009d6470e5e3a0e28a41a01e2e2927a7d229784d96b5ea38177790d937fb3ba517a967cf5c91d365e3bb9a603ca91686cef61f5de24ddd0ebda80791ee0c25ff1157155232805c3c0355ae1189e123c320082340b55c37fbd9e297627c8073fa591a32030be4fc244943f936da1d8751dc4ec3475d6d9a9493c3b3892db99e971778f30a14d597e042342e3c58ddfd44f73359a1783b1a286f26268d100c5b142d6222ffd6edcc32863b1af7fcb4ecd3ee474c49629284960ec2ab7600134de33123e00f0bc7d067263e81d9a6a7f927bf03d9a76d1166f4659e9f767a07b23900387d747828c959e55f987c78a9dc771e7c310053861a7b4cb6d2ae7bbf8b40e7309015e20130a6a7cd88b301787ed754d7a64a9ca44c40aad9a3ca0082f5bd623aec093ebe5decae081dfc990f981fca9a2d29a0085575889ca64b2b2a23401e22bca26071fa49d31c70ec6c522f1e581515456425fccd173dded08fe72046db23443808648279bf56e75e55d1cbbe3afc0f32d54f9e9e638f67c5de77b0b138dd65745c66885ca975da85a441d0738f51a32a1736ed737fd7d928a62fe147ad761cffc9ebd5a5c44d035902874890b813804dc3bc6b01d7e4ec39c24e7379ec8abe357beb22a51f4c44fa8b56bb10afa18b691e2090eb7e332206f77964359171c9d7d639812e25bacab17a6b1d36316efcef7c8784c2a034c44c6575cd3ad56108ed7e79c58f879aa68a1efa9014d8c031a1d56b6ed549a30de260b55cde971/5720ffe6dd8cd7490ac606371e1d1e0973f50fb692f3afcaac293c21d697e92d0afcadee092472f1bf2027baa176c522d8d1d7de9c4f31e05b8c7717248c7d9525a302195299913ab9bd287f5096d6a71afdf1a348cfef137ff604fb3d7ffa11214b3bf9ade1666dc21127b224281849/hacker-weaponize-ios-vulnerabilities-3387116">不点击链接也可能中招 全球3.5亿部苹果手机恐遭入侵</a></h4>
+丰田即日起召回14万6855辆bZ3纯电动车；马赛地-奔驰明年2月24日起召回逾8万辆进口S级车。
 
-01/01/2027 02:22
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2Fapple.png%3Fitok%3DvvT5msxt&q=75"></div>
+---
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f7b57154d8643e4978ba5f8b16e24cba7a1513926ba5cc7b4ae20468c1b09b633b7f94f1da9451a614f32c8480c7ec8a0869d389837894d3a2f8a80114bce6ccf95f01c50ebcd4ea23d6ebc3bf980906ddc3f064560db9ce24508071d544563a649f49be7e706a6e2655eb598ec1029340b0c0105e3c61b8a6786c6c1fb65d4747a7bbbf1efd1e0abbf38f8086b0aa7a618933ec4644393876d18c3319f26aa0961374c0934028b400849a0c911b493b7efffcc863d67b614b4c129c7ca9be90d747784436a8167b7db693e277ebe9c88c08e38d44b4581b6d87c9ff7f96f7a59a012f821e41741c61b7fa568828504fbcf4add34cc6560934b4094d1bd164deb1bcd888e62d12bdc2431cc701fdf41b0612862d85763fbeda1f59c8fcfbac60cf2fbf9429817b03f708b8906bf32b97350d8f823716b5ef1722bd8701aaecfe32dbc5e8fd8b5985c91ad4b04dd83bc137ebe70288b400029a31af2ffce63b5b4444cbbea2edd5dfb0db7337d3ef3e49dbf896ceb75bd53004a6fdb11d2668ee3c855bd1e01a979e423ded581930d6af1bbea893f181ed106ca5cbf01b594f530dfda7acf2f502cac34ccdc7521dc74051cc6a839e5f73ce0b142ccf739b3e1021098856f3974a66b08767f17a6e65603febce3b0f644a19d65766de8313eaeeceb87f1848ddce9d42a0fceadaf35643061a7d009af4735c14cde418f770141885d5dddecd0dbb0d4eeac8422c05da6bbc1402656859a7ec32b52996ac354af5a5db329bd5f0de12e489e2adbf55176e7c30b4197b9d7fadc32e799142d6d9fba088fdeff42b5401f1949327291774b0d7258407941080901bca063307417385e0f6063ecbb15cc02cec6f399ee40b20e075b96f050049e0a59ef61ff87e9ee7cc8bbdd4bf461e43abab6f5077cf010bc72f6780d7e83bb7f43f7eeb5b62124bde49a920d2adf8685daab1ce09c5c5c75/5720ffe6dd8cd7490ac606371e1d1e09f24d7faf2f8b451876a053eb2e3ed214a4216c2c2a0b25b976b189496adbfd890736be406b622ed1de9430b2e0b1c014b23fcf2a53f348e50e10b298a517fbe23afa654e3e40ceaed431af74091c6d940c63349d9495a64d5d524871484d7ab43c73dd9aac5a482b5e97bfd8891fdd9b415df3e4dcd59464c09c6f9f8cb9febd142b0eb68ec076fd3978b513c0f70796/israel-closes-airspace-and-shuts-down-airport-following-strikes-on-iran-3387541">伊朗向以色列发射导弹 以拦截并宣布暂停全国民航</a></h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F02%2F6136571061630340890.jpg%3Fitok%3DqnAE4rjv&q=75"></div>
 
-01/01/2027 18:28
+宝马汽车。（图：路透社/Bob Strong）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fscreenshot_2027-01-02_082342.png%3Fitok%3DA4DM_nGm&q=75"></div>
+中国国家市场监督管理总局宣布召回超过90万辆汽车，涉及宝马（BMW）、丰田（Toyota）以及马赛地－奔驰（Mercedes-Benz）等车型。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fe2dd54312f2cca1b1b7498079cb925b18d6a23bcdf79bc014d4da9f692e7ad5513e8f638bf8b5286a026c5b2bc8cc1927c443a2678354e7307803c035eda1051f72ade17146cd8bb649194f816689fd9621843682370f86f6192258751778bc92e45f298d462bde886f768da5be3564814d4e7b291ad9d29f4eea41b9d5ed8e369450d946a330fa14e4aaeefadfad2c584cff69bb7225cc7c690855ccccd31ab6699573dcb43038db8c35290aeffba27ce6511f1032437e2dd6fd1f87694c89da111c5c69db03b3677e3b866f2626fb6b6a5c8b50de9cea46c8831f55600d1102a9747f586a88c63989670ddb24d660f7a13f3acbb9fc6084125543647824959988350555a4bdb2d1a22277c60f723ac04e5a9cfbb57629a69c76734b3b4c0abbf1a4fd58ef91946f0fa730220ec465b0a49c7ce806486fbcaa9c4d8fb2635b2fbbcf6cc2f284202fbbc59d42dbc90ae15be58e056c2bdafd0a287b5e8caa487a2c6e7ffa0f136a75b4bd93fe319e7bbbfa89accc92598f2f15c7bcd9cf25b3d75cc767d8a69ce3834387380f9b09f8175d5682a8a28d552e361f04440030c595ef131ef2fa504dd2aed481aec053d53f7b59462942eb579f0f1a271b351f8a3ae92bebb39162e02919b129c1ad3c53e40ac77022969ff14113b512d008f87715971c24e1c3e27c8ce12e1de64c228c63eddf9e535d3e749a356f490efbd4bb370effca80882ea05e422cd5c2f2feb538012d3c1de210f88cfbb5e7e2dba3d0c6b643ef7d195ea6c5def2459a6735301aac43b9391b774482c97216e8462a4615562bee04172d5b673593258b924d1680dcc73bbff86b8980aa643b9726830d54b1d6bcd24cf744dfc82308ca6ec6f088d4bbfb15b1e3d583450b4709dd316b5b112d16e7b99b4d71cc5a60a4f5ae6d565d02eef557db93aade10ac216617bb3/5720ffe6dd8cd7490ac606371e1d1e097c6b884f89a73e4c28a59136c9a0642c339839c3e36d9c94cbc87fbf6b9e6fb48e43b72e5c8c0b66b21456cadea78f4196617d9802ce932ddce301fb94733b9e682bd8d1d6115373cc3cbf663789e22f6a0fcb88cfafecc7ca6d777116cf9962f9ecb4ff8703807ddd422b2e9d7f4ad1/chinas-hengda-real-estate-declared-bankrupt-3387151">中国恒大地产资不抵债破产 申报债权达2200亿新元</a></h4>
+有关车辆存在多项潜在安全缺陷，可能导致车辆起火、行驶期间失去动力或制动性能下降。
 
-01/01/2027 02:59
+其中，宝马召回规模最大，旗下中国合资企业华晨宝马及进口汽车业务部门，将在明年总共召回将近68万8000辆汽车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fchina.jpg%3Fitok%3D8RpU0aro&q=75"></div>
+召回涉及2011年1月到2019年5月期间生产的部分国产及进口车型，包括宝马3系、5系及X系列汽车。
 
-<h3>头条新闻</h3>
+这些车辆的电子冷却液泵连接器可能因水份渗入而发生短路，增加车辆起火的风险。
 
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+另外，丰田宣布对旗下bZ3纯电动汽车展开两项召回行动，涉及喇叭和动力系统缺陷，总共召回14万6855辆。
 
-02/01/2027 07:18
+其中8万8896辆涉及2023年2月到2025年6月期间生产的车辆，相关缺陷可能导致汽车喇叭无法正常鸣响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+5万7959辆则涉及2023年2月到2024年7月期间生产的车辆，电机线路可能因进水而腐蚀，导致车辆在行驶过程中失去动力。
 
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+马赛地-奔驰则将从明年2月24日起召回超过8万辆进口S级汽车，这些汽车的制动系统存在隐患。
 
-02/01/2027 07:36
+標籤：中国国家市场监督管理总局、召回汽车、宝马、丰田、马赛地－奔驰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
 
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+---
+### 习近平：中国愿携手各国 推动全球和平与发展
 
-02/01/2027 11:08
+*2026-12-31 21:09｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+摘要：中国国家主席习近平31日发表2027年新年贺词，称中俄美元首今年历史性会晤并发表和平宣言，有助全球稳定、安全与发展。
 
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+习近平说，中国今年举办上合组织、金砖国家、G20、APEC等会议，愿同各国推动构建人类命运共同体。
 
-31/12/2026 20:48
+他表示中国经济顶压前行，国内生产总值预计约148万亿元；贺词也提及AI、港澳和两岸议题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+本摘要由AI辅助生成，仅供参考
 
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+---
 
-01/01/2027 21:15
+中国国家主席习近平表示，当今世界变乱交织，中国、俄罗斯和美国三国元首今年实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+《央视新闻网》报道，习近平今天（31日）发表2027年新年贺词时表示，中国今年举办了上海合作组织、金砖国家、20国集团、亚太经合组织等会议。中国愿同各国一起，推动构建人类命运共同体。
 
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+习近平也说，中国经济今年在风浪中顶压前行，彰显出强大活力和韧性，国内生产总值预计达到人民币大约148万亿元。
 
-02/01/2027 07:19
+习近平也在贺词中，谈到人工智能发展、香港和澳门长期繁荣稳定，以及两岸和平发展与统一等课题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+標籤：习近平、新年贺词、中国
 
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
 
-01/01/2027 22:37
+---
+### 习近平：中国今年经济料增长4.6% 顺利完成主要发展目标
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+*2026-12-31 20:54｜8world*
 
-<h4>订阅电邮简报</h4>
+摘要：中国国家主席习近平表示，中国今年顺利完成经济和社会发展主要目标，全年经济预计增长约4.6%，中国经济总量预计达约人民币148万亿元。
 
-精选内容速递，时时刻刻掌握最新动态。
+习近平称，新的增长动力不断增强，经济结构持续改善，民生保障也有所加强。
 
-- [x] 8world
+习近平称，明年中共将召开二十一次全国代表大会，并将坚持稳中求进、维护社会稳定。
 
-- [x] vibes by 8world
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+---
 
-<h4>下载 8world 应用程序</h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2Fscreenshot_2026-12-31_205542.png%3Fitok%3Dw4ak_pZA&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+中国国家主席习近平今天（31日）在全国政协新年茶话会上发表讲话。（图：新华网）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+中国国家主席习近平表示，中国今年顺利完成经济和社会发展的主要目标，预计全年经济增长4.6%左右，经济总量达到人民币约148万亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+《新华社》报道，习近平今天（31日）在全国政协新年茶话会上发表讲话时指出，过去一年，中国经济稳健发展，新的增长动力不断增强，经济结构持续改善，民生保障也有所加强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
+展望明年，习近平指出，中国共产党将召开第二十一次全国代表大会，这是中国政治生活中的一件大事。
 
-Mediacorp News Group © 2027
+他强调，中国将继续坚持稳中求进的方针，推动经济持续向好发展，同时维护社会和谐稳定。
 
-✓
+標籤：习近平、全国政协新年茶话会、中国经济
+
+
+---
+### 台湾嘉义传掳人弃尸命案 三人涉案包括两名少年
+
+*2026-12-31 20:28｜8world*
+
+摘要：台湾嘉义发生命案，一名男子疑被强行掳走后持刀杀害，遗体被弃置高雄小港深山山沟。
+
+警方已查获3名涉案者；2名少年移送少年法院，1名成年被告因涉伤害致死被羁押禁见。
+
+据报道，嫌犯拍下犯案过程并在网上流传；警方19日接报调查，遗体20日寻获。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F08%2Fistock-523699180.jpg%3Fitok%3DPI5_ddE9&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+台湾嘉义传出命案。受害者据悉从台中南下嘉义与友人相约唱歌后失联，疑似遭人强行掳走并持刀杀害，遗体被弃置在一处深山的山沟。
+
+台湾新闻网报道，当地警方表示已查获涉案的三人，其中包括两名依少年事件处理法移至管辖法院处理的少年，另一名成年被告则因涉及伤害致死罪被羁押禁见。
+
+死者家属称，受害者在日遭人强行掳走，并于隔天（日）清晨遭人持刀杀害，其遗体之后被载往高雄小港并丢弃在山沟里。
+
+据报道，嫌犯还将犯案过程拍下，相关影片之后在网络上流传。
+
+影片画面显示，受害者倒卧在柏油路上、浑身是血，仅剩微弱呼吸，并已无法抵抗，但凶嫌仍继续行刺。
+
+死者家属表示，只盼所有真相都能被查清，所有真正涉案的人都能依法惩处，并强调人可以走了，但公道不能就这样没了。
+
+报道也指，当地警方于日接获通报后，随即派遣警务人员前往调查。检方指出，逝者遗体最终于日被寻获。
+
+標籤：台湾、Taiwan、嘉义、命案、murder
 
 
 ---
@@ -3638,119 +1754,83 @@ Crypto.com强调，客户资金安全，从未面临风险，公司正积极处�
 
 
 ---
-### 日元兑新元料明年升值 何时兑换日元较划算？
+### 2026年最后一个交易日 美股全面下滑
 
-*2026-12-27 23:18*
+*2027-01-01 08:05｜8world*
 
-摘要：[x] 简体 繁体
+股市动态：美国华尔街股市在2026年最后一个交易日全面下滑。道琼斯工商指数下跌441点，报4万9520点；标准与普尔500指数退低65点，报7265点；反映科技股走势的纳斯达克指数下滑236点，报2万4493点。这三大指数去年全年的涨幅都是2022年以来最小的。其中，标普500指数去年最后四个月都是下跌的，这是1941年来首次出现的情况。
+
+摘要：美国华尔街股市在2026年最后一个交易日全面下滑。
+
+道指跌441点，标普500指数跌65点，纳斯达克指数跌236点。
+
+三大指数全年涨幅为2022年以来最小；标普500指数连续4个月下跌，为1941年来首次。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fap26358557084229.jpg%3Fitok%3DgIEL9b8w&q=75"></div>
 
-8world
+美国华尔街股市在2026年最后一个交易日全面下滑。（图：美联社）
 
-- [x] 简体 繁体
+美国华尔街股市在2026年最后一个交易日全面下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
+道琼斯工商指数下跌441点，报4万9520点；标准与普尔500指数退低65点，报7265点；反映科技股走势的纳斯达克指数下滑236点，报2万4493点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
+这三大指数去年全年的涨幅都是2022年以来最小的。其中，标普500指数去年最后四个月都是下跌的，这是1941年来首次出现的情况。
 
-- [x]
+標籤：华尔街股市、America wall street stock、US 股市、美国
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
+---
+### 人工智能投资热潮引发市场忧虑 美股三大指数继续走低
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
+*2026-12-31 07:13｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
+美国华尔街股市继续走低。道琼斯工商指数下跌493点，报4万9963点；标准与普尔500指数退低62点，报7331点；反映科技股走势的纳斯达克指数下滑207点，报2万4730点。交易员说，美国太空探索科技公司SpaceX的工程师据报秘密使用Anthropic的人工智能模型，引发市场忧虑人工智能投资热潮能否持续。与此同时，投资者也在消化美国联邦储备局最新公布的会议记录，影响股市表现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
+道琼斯工商指数下跌493点，报4万9963点；标准与普尔500指数退低62点，报7331点；反映科技股走势的纳斯达克指数下滑207点，报2万4730点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
+交易员说，美国太空探索科技公司SpaceX的工程师据报秘密使用Anthropic的人工智能模型，引发市场忧虑人工智能投资热潮能否持续。与此同时，投资者也在消化美国联邦储备局最新公布的会议记录，影响股市表现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
+標籤：美股
 
-可以玩游戏啦
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
+---
+### 美国华尔街股市收低
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvibes.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
+*2026-12-30 06:39｜8world*
 
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
+美国华尔街股市收低。道琼斯工商指数下跌26点，报5万零456点；标准与普尔500指数退低26点，报7393点；反映科技股走势的纳斯达克指数下滑154点，报2万4936点。交易员说，市场对人工智能投资热潮的担忧，拖累大型科技股表现，加上美国国债收益率上升，以及美军近期对古巴发动军事打击，也使股市承压。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
+標籤：美国、华尔街股市、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
+---
+### 日元兑新元料明年升值 何时兑换日元较划算？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
+*2026-12-27 23:18｜朱静盈*
 
-听新闻
+摘要：1新元目前约兑124日元，受访银行预测明年汇率介于118至130。
 
-我要听
+华侨银行和马来亚银行建议赴日旅客分批兑换日元，以降低汇率波动风险。
 
-正在听
+星展银行认为不必急于兑换，因今年新元兑日元主要区间波动、走势相对平稳。
 
-暂停
+本摘要由AI辅助生成，仅供参考
 
-分钟
+---
 
-此音频由AI生成
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680903226.jpg%3Fitok%3D_8y0NAhF&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
+日本是新加坡人最喜爱的旅游目的地之一。目前，1新元兑日元在124左右的水平。随着受访银行对明年中旬
 
-词典
+新元兑日元汇率的预测介于118至130之间
 
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 财经
-
-* 文: 朱静盈
-
-* 发布: 29 Dec 2026 10:28 * 更新: 29 Dec 2026 10:53
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680903226.jpg%3Fitok%3D_8y0NAhF&q=75"></div>
-
-示意图。（图：iStock）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
-
-日本是新加坡人最喜爱的旅游目的地之一。目前，1新元兑日元在124左右的水平。随着受访银行对明年中旬 新元兑日元汇率的预测介于118至130之间 ，计划明年赴日旅游的国人，应该现在兑换日元，还是等到临近出发时再换？
+，计划明年赴日旅游的国人，应该现在兑换日元，还是等到临近出发时再换？
 
 尽管各银行对日元走势的看法不一，华侨银行和马来亚银行分析师都建议旅客分批兑换日元，以降低汇率波动带来的风险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 华侨银行外汇策略师沈茂雄指出，目前日元汇率仍处于相对低位，但预计接下来会逐步回升。计划明年上半年赴日旅游的国人，可考虑现在先兑换部分日元，其余则在出发前陆续兑换。
 
@@ -3758,153 +1838,191 @@ UH-OH! 难免有故障。请稍后再试。
 
 星展银行则认为，旅客不必急于兑换日元。与去年新元兑日元汇率大幅攀升不同，今年汇率主要在一定区间内徘徊，走势相对平稳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
+標籤：新元、日元、加息、汇率
 
-<h3>订阅电邮简报</h3>
 
-每日接收头条新闻内容
+---
+### 日元明年会转强吗？分析师：日本央行加息是关键
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
+*2026-12-27 23:37｜朱静盈*
 
-<h3>下载《8视界》应用程序</h3>
+摘要：日元兑新元今年持续疲弱，1新元徘徊在120日元以上；受访银行预测明年中新元兑日元介于118至130。
 
-一机在手，掌握天下事
+日本央行今年三度加息至1.50%，但日元未明显回升；明年若加快加息、收窄利差，日元有望走强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
+分析师分歧在于美国利率政策、AI投资热潮和全球资金流向；部分银行看回落至120以下，马来亚银行则料明年上半年仍有贬值压力。
 
-<h3>加入Telegram群组</h3>
+本摘要由AI辅助生成，仅供参考
 
-天天送上精选好内容！
+---
 
-<h4>视频精选</h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fcopy_of_w.e.f_24_oct_2024_yt_template_15.jpg%3Fitok%3D3d1JIYBp&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798737312-image.jpg%3Fitok%3DJzlWZUCH&q=75"></div>
+日元兑新元汇率今年持续疲软，尽管日本央行年内三度加息，1新元依然徘徊在120日元的水平。分析师指出，如果日本央行明年加快加息步伐，日元有望走强，带动新元兑日元汇率回落。受访银行对明年中 新元兑日元汇率的预测介于118至130之间 。
 
-2m 18s
+日本央行今年6月、9月和12月三度加息，每次加息25个基点，累计将政策利率从0.75%调高至1.50%，但依然没能助力日元明显回升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798816827-image.jpg%3Fitok%3DofXTkBzU&q=75"></div>
+分析师指出，日本央行进一步加息，有助收窄日本与其他主要经济体之间的利差，降低日元套息交易的吸引力，为日元提供支撑。不过，美国货币政策走向、人工智能（AI）投资热潮能否持续，以及全球资金流向，依然是左右日元走势的关键因素。
 
-35s
+华侨银行外汇策略师沈茂雄接受《8视界新闻网》采访时表示，随着日本央行进一步加息，加上新加坡金融管理局进一步收紧货币政策的空间有限，日元预计将逐步回升，大约在明年中旬，1新元可兑换的日元会从目前的124.20降至120。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798802156-image.jpg%3Fitok%3DwCE-yi5K&q=75"></div>
+他认为，新元兑日元汇率跌破120的可能性，比升至130来得高。如果日本央行加快加息步伐，日元有望进一步走强；反之，如果加息步伐放缓，日元将继续偏弱。
 
-1m 17s
+与华侨银行的预测不同，马来亚银行预计，日元兑新元汇率明年上半年仍将面对一定的贬值压力，但跌幅料相对温和。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F1798800619-image.jpg%3Fitok%3D72zV-lpr&q=75"></div>
+马来亚银行外汇研究与策略主管安迪（Saktiandi Supaat）指出，即使日本央行继续加息，日本的利率仍低于其他主要经济体，投资者仍可利用日本较低的借贷成本，投资回报较高的海外资产。这将使日元继续面对贬值压力。
 
-37s
+此外，AI投资热潮及稳健的企业盈利表现，有望维持全球投资者的风险偏好，限制市场对日元的避险需求。日本高度依赖能源进口，也对日元构成压力。
 
-<h3>热门 Popular</h3>
+马来亚银行也预计，日本央行明年将再加息四次，每次25个基点，将政策利率调高至2.50%，但也不排除央行在利率升至2.00%后暂停加息。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fee66f3a8a69ab4dbe1046d5385d522cfb276da489e541b4a9d684533a52df64174d94fd641c078c8ab24df32bfd5e1a4e31cd4d5b019d915e01b1e88be1acab1d075161a5d32329b7cd72a839ba2c5fc123aad615aa085ecc567d468c82da535e7692255e2ccc25c1c9507b413c418cfb7102f27a0dd58ff9b0614d57d6f2543965caddff2b324d57d88fde072fa97a40c5542283b7c0cf4fd26d5cce30969e422c5170171cf21351872dafe7dc78f5a988c4d3fe9f3363d27e7db3e52e6e6caaf62d11f88aee1d7e66228b013f40e5909ca2651fcb3ac5c252e8deef679c9636257bd20c3a5c2b42a9b9ddf01486a7610b8c56b0919a8fd0e3d41dc3e4ac424e4eb2741d0b8b16bf2caf306932ed250cf652c0240fa5998beb9b31de5c8ae646cebac77096d0a74c3769858dc3ec6d7828d522f772d6db9bc837176715eb519364c0b01aa559a8954ee98e833e8fd5a8c99482502de54bb74c3b09851a6d053aaed6a5287aae518c4fbc722b89767013d0f48745a88f995eabf1773a07be208700b11318d7b4f6d741d8195f49ef5cdc06bfe3852d37d3d547523f63749e260d8d36e46398aa58c863fd382f5c35bc15bd3f17b354bb9e1869ba975b426b31b8403ef032eabe222be28dd47698ccf63f1fc232946f938f59f064f8435cd81a8d6ccadcc3363e03220988c7e8df1589cb69ef88ea6042337956b88bd9ead27ce41a9518ea803d00f0f81f91df2a3df2a422a54770a11fc31d41dfe9cc08d73081d5bc63469284f814f3c4291174dcc05b7246c5369bafd8dae42b778fc98de271a2bc43b936722f9d0973defd83fbb9e03deeb0412ff3b68d125f212797fcf00cf19b2f54a8a9260322f6d28a1249c0f1decd1f0b0240f4c2c98f9979b3130185999f7d1c6286f2483000cfa8e36e7507095eef73049e1e9798b9b39628f5a66/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0fded3e0eee9b39a9b30293b5af1f27c34812f333cebdab6c23b0d19ed7d3a78171559c1c3229907ed4beff634f97d96010203a7619e26b29fd8ae1e9f8b77335519c0f4cab4fa17e830998e220799d80d0203b82d3841ce02b0bc4d697cd702f/reax-electronic-arrival-card-malaysia-3387051">马国数码入境卡新规首日 部分国人申报遇阻 有人未填仍通关</a></h4>
+该行预测，明年3月底，1新元可兑换约125日元，6月底则进一步增至127日元。
 
-* 东南亚
+渣打银行同样看好人工智能投资热潮带来的经济效益，认为全球在人工智能方面的投资将持续带动日本出口及国内投资，因此将日本今年和明年的经济增长预测，分别从0.6%和0.8%上调至0.9%和1.0%。
 
-01/01/2027 00:08
+渣打银行韩国及日本经济研究主管朴钟勋，以及外汇与宏观策略师谢炜翔指出，工资持续上涨、日元疲弱，加上政府扩大财政支出，都为日本央行进一步加息创造条件。
 
-5
+渣打预计，日本央行将在明年第二季再加息25个基点，将政策利率调高至1.75%，之后停止加息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2FIMG_6773.jpg%3Fitok%3DbGPPqBqL&q=75"></div>
+此外，随着日本国债收益率上升，日本投资者可能将部分海外资金转回国内，加上央行进一步加息，有望推动日元逐步走强。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fda25087f3efb6bc6245d233bf233ad7f3f72207978a559d7032b944390c7f03be3f41631e8e27fc67b253e47245fbd052334a4fda6610b3503817ecb4a286df5993aaff0b6bf28f159a2aa5c3b1039ad83f43dec6e023e0772235ebe7394296768042d44299b4e140d7334b49acccf1cdbddc66f62c463f9e41027afd598c9539d60e872add7e7ac9b097b757e8bae811eb01967ccad672bcdbd202d2809d5d2834028717a1969fd374bfd0347d24a7e6967dc2bbd494952fd3f137b1afaaf0bad02eebbd28790801294a9c2d546708c8da0a201e962c227e0680c3108dc7b96cd0aaf76f4540bd28b1f2ccc6f794c769fa063fa17a21cbf529ea3c4fc064d9611fc23692bda5b0ac1fa535c253b6a01443daf0620b7af9fee2a6991079dac338db0ea4e4da6398b4be3dd5a65bc5547f01bd0c49031eebd02cbb6d52957b7999d5bb6bb3b38dc246b0c99b8add869c8c0435c0bce34d6bcd477276cb1cdf6d11d29057dd10116bb4efbd61cd897319eeebc63ce3dceb057d40326ae4390f278e7128b31bf6091c7cd74e897e2ab18621d5f1005ff16a2d5fde413e1204c8fae0d65ad160ea384119ca60e193436803645c119204fa0dc86eae31527c73ca63e06f42aa2fe2738f9160784ba64684364d794cf08d274b3ffc2c3b122d8ada3ebd37a1720d441fbac2dd192ba2b0549b471aae554ae5a40019ceef1a0e380047037316f94b624f9fd4d3533d75fd23ddcf01376476e41d36781144b32b24b5f6ab567a964c84bea23be75c59c0b6668ddf3c04da1b120bbf3b91af3de06ce61b5a08724629236a1f26ea7b2f6a44831b10965917e51df21f55adec4c3ac46e78236778d7e33b5c4558bdc57ef4b7d8fccf44fad221387d5e481e27277ec9b235b9d451360d1798cda44e0364f70952fde40c914cfbad50caa4eab202c142a4135/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0609b2215010c134b8081eedf7f8df5b094452cd7be7b42195e7a2c638583a484eaf03b7aa389d04f255cde3efb5188c13094497998019e12af1da6caa83edaaec65b21e8510d83f3e0deac601ccfabc9">马国数码入境卡申报遇阻 旅客仍可通过其他渠道申报</a></h4>
+渣打预测，新元兑日元汇率将从今年第四季的122，回落至明年第一季的120，第二季进一步降至118。
 
-01/01/2027 04:00
+星展银行高级外汇策略师黄鲳诚指出，新元兑日元汇率在今年7月24日升至127的历史新高，今年主要在121至127之间徘徊，相较去年4月至12月从108一路升至122，涨势已明显放缓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fniise_reponse_to_mdac.jpg%3Fitok%3DLpFNc5E7&q=75"></div>
+他说，美国与日本在7月底联手干预汇市、科技股遭抛售促使部分投资者买回日元，以及新加坡金管局在4月和7月收紧货币政策后暂停进一步收紧，都限制了新元兑日元汇率的升势。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f4e53ec5bae97bbcf30b9dd9ad6af7199a8868259ddbc85eb835e40464fce9b2bcd242fc8300c5e83db0d80e9c134d0106f8a98a8f644dcd9bd8bdf59530564cde433584b31cc9e4ccab666281865f13daf1a28725d04357c3b2ca630252279dab12fcbd2e6efc8ad7e1efd923aafe4f8fc9cb00288517281c64dd602fd4910075006b8f9e51ec44c5866ce29de28c49f88406697afc31924b76dca25e6929f1adf5c2f755270f4ddc5406c537d6d78a9d3c64511f0364488f7d00b7525fadb8542ed31ce9c700c973d428a5dee3f594f7df219ba1c29979b15f5d0d6e3b73520a7eff0bf105a7e23c31fe52775e5ce9c658bc80ec37d080b65fe51504141490f0b7dd3177f38c7560d9486d131f9bd6d3779f4eb025eafce833b0f8a493528e7b70583c4d899aaedc48128b7582f0ff1f2a44add5c8182e1352fe1f0464eb5ab99da8cb1f01cda43c55cab3531b19642049c453caf2bd0bcd0f877bcd1ea9051a1bfd652ed813259fbe61f9415f2be27645c40ddc7dfe5f1cc845215c42767a17f2dba1cd8bdbcd6fd10eeba18a35ee234a0e2b8895a22357c14c4b4e8a752ef1fe2faeb110e85c9966138c6977a0cc23c0d5e046805805118770763eb9c2a6cc9b83e7f577b5724cff84bbf90833340a44508a69b96c87f5191892629e1f99246df61b4702a8e5d352285a0b84a91e79a914406cbfc6c777323da701eb4188fbe81c06d138b051c87a4bd22764d057fac0b77c48e9c048aef7c50f7c67195283279ede9398b12beb13fea408b1f109a15d5d8c0105a3ce031a23b5a34625a4ed32985096a10b1c26882215b908adcce3b6dc4ba1f2cef1a5c4e3216c6d11f65de086a5dbc4d06539da85f92d83ab121099418b80daa82497e734c9c19930e2c7a2a2b587a8e7b8d8d14dc2ab582a9b50d6acbcbbf3743a4d8d2d7beff681f77f2e938cc442dd5a726da58b65c0c534d/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb0cb14432c4e78e4897fae3ab19e65ecfe93fec27de1eb631834f5e63fff671eee2962853641935e5c2b4ca28d3346b51529fe4da71a839dca10734d1c3c941918aea1a9a872c3b7ea43fba5860915fb848beb275ff6332d4c1f073bec779be16/posb-150th-anniversary-new-year-babies-gold-bars-3387111">储蓄银行迎150周年推800万元回馈 佘林发：人民的银行</a></h4>
+日本央行今年6月和9月两次加息，却没能带动日元回升，主要是因为日本央行对进一步加息的态度较为谨慎，在稳定物价方面，也没有展现出美国联储局那样坚定的决心。
 
-* 新加坡
+他认为，明年日元走势仍取决于美国联储局的利率政策。如果联储局释放进一步加息的信号，新元兑日元汇率可能升至130；如果联储局转向暂停加息，汇率则可能回落至120。
 
-01/01/2027 02:58
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）预计，随着日本央行继续加息，将政策利率逐步调高至2%，日元有望在明年反弹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fscreenshot_2027-01-01_162829.png%3Fitok%3D-mQqrTxU&q=75"></div>
+他说，如果日本央行加快加息步伐，或日本政府养老投资基金（GPIF）进一步释放调整投资组合的信号，都将有利于日元升值。
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fda25087f3efb6bc6245d233bf233ad7f3f72207978a559d7032b944390c7f03b2260f89a133e33afcfb6073080cd781c360179b50cc1da87574d198b74524f3bc2126059a8f769fb6f27f27429d1f58faa0394541bb98681f9bbc456bda955734f0e2dde0557113f3dc37ff2f3a1f16b1c8ad8e8074634df38a946f01261e63541eae8f621467e05f5e143c260c001650f90f05356d1ea17132b45125d5497b0128108374304704ac994bec4e1bfec4450c46a1a0ebc7c8c844ae74104cb5b855d39b87ed668db582b55fcb047b9886108a063ebfdf69937ab5e44c62c90a878a11a91c74ef9c199f6e6920a7d834180bb75989ee3ea8e80ad728da7fcbeaae3cb33666565b79ac017437e14a36727e3be7957a272c5dc93ba07259b350f16caf90267771d4840630ab180e365ae0881de47cfd9ed3569b20b1fea5f7d878e26d82f35ead9af0e94a80d5388524226d1e5bfb4bfb4762c3580fc4134fd03cf765fe2025e1278b040b5945b98a82e993e8748f3242daf31532186e928d8b217b43517a016e0fe43cdd2f82e125ef5b8d6e27c2e80d0aba585731d9abc94b31ea25986044441f03ee0f43a5f361cd084e4a0f7e5b762be5685079d1b3ce50911204273a08b6f5eed02b17dc3ce5e839464f819562652266e3c3f85db38fd5d610297e8025ec5e13a4255d26729980e6bc729426d3526bf9967f34113a3df6a790a4377246a17c7881fbcab55b73171fffd01c4bef2e4f6107f5cf4bb1dd93565e498fabec644be3e1036a22e52a01821b1da299bbf5658dd6de00c054f9e0518798744ed8ebcfda9c4a498d75121f9a190fa9030e6e5a36fc51079a39ebf07dbd82f600469325f46fc659e4a7dd4ca0d7d222b1cbe0aa2ba82f27ddf542aca90e8fca318a1cbc5eb904dff4b07747762be77ad11a3248f97be1d450a23c4c5b2d058b38276671448f682b9888d0f503602/5720ffe6dd8cd7490ac606371e1d1e09c10ea1cb2e93815dd5bde2e0330e00fb48b350289cbcb85162cee5049fcbb98d5ad7cb89ad348227932e5e7a68b5fcc84d2c94b8fa445de856176b0ad2a212ddb0e2efb0a5a18f1bf46e399ed154ec90eaebfc3935ed73d425e2c524f2510ae52d188d22003978e388b8b18b5076d21b4f4104b4cfcffedfe05911832f8ed9d7/uob-temporary-suspension-of-online-form-submissions-3387241">大华银行暂停网上表格提交服务 其他网上银行服务不受影响</a></h4>
+随着日本央行持续加息，日本与其他主要经济体之间的利差将逐步收窄，有助于提高日元对投资者的吸引力。
 
-01/01/2027 05:10
+他预计，在日元走强的带动下，新元兑日元汇率有望回落至120左右。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F07%2Fezgif.com-webp-to-jpg-converter_2_0.jpg%3Fitok%3Dv7cEE7DG&q=75"></div>
+標籤：新元、日元、汇率、加息
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062f4e53ec5bae97bbcf30b9dd9ad6af7199a8868259ddbc85eb835e40464fce9b2bcd242fc8300c5e83db0d80e9c134d0106f8a98a8f644dcd9bd8bdf59530564cd694cf88b7d81f567fcdbab55fb1ec2d68d37dd21d1d35a45d46cc70f478581325ab959336e5122ba504b8911b2d16b43beb82af13fbafa79513fe38421f92e2b1191be5d505eea748d346ab753232b241b4c0f28f6eeb76bea948f33b08d0c9438d6fb6cdb8d9c981e8cac727947e8566ef68b932665c7b1f75f47a7d6fd693280f7393d89f860aecfcb5aaabe96f6cd1c367bacf541d8e1b1d162ec8f8a5d853d489ea1930e698da771076ef64d03ed00849ef9d871135ff105862c4c7b8f06b8bd73e4f6e983e4cee4e6b5702cbaf8e7535167f0676633c1415cc3ad9d6799c1c195907a7bdd0888ce0703d1afd4621d45c1a94757cf496269232652cfb920e0ca1ba15467efff532b9f3b68b7395435a76ffcd45cbe56b23e3532d279dac45ce53fca3fe408354d1bcf521535b5c5203efcaf267be61f390872cf82e824de02a4a7617e10d965ebd17ca56966b64860658fc289e3786464ff0bbcce14aa5bbff76874cb268458e9a41d6ac7f25b21ed5d716cb33bdfed2c4abee30dc4b145e1ba1c27d7fb509df00ce65a99a93dec2a521b97adf944540b330860b5a2a54c0253131f647336e248429ff1c5e697451a38263b04ee7d7520a9b5e4224cb140d699856e86d36c703bdf2f6932ad64ad43afced5b4fbd9b3697f9d552f95785a068a1dd37359164e2c0bc6c34a3ec4008c8d6d83563e8fb1311d0afb826f2c49b204d75703ea5cc1a19b8aef456a73c22acce6ba3b1dd7f5b48e4dc1f6b0918e2767bc83e78e34c217324dfd63b581fc20a31e53112ebeaa5bc43166124c08089810dd173b2edf1b627d951de1fd4279c74dc0c39a7e03d4d9a548d29c6d74adace2eae5013a0cca59eb472b6cbd73e6/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e0e910ba9936d3db7cbdb330b64fa7da02bdd54cc4ee09d56525ff6a9847640ae01d61e2b0a84ac800123e136d040db7b6122c6e0a644acd2f7babdc72d1090eae2ef6b95377f966f6bbe3f505af315c1b/jb-transtar-cross-border-bus-3387171">蔡厝港经克兰芝往返新山 新跨境巴士服务今天启用</a></h4>
 
-01/01/2027 03:16
+---
+### 美国对古巴动武加剧地缘政治不确定性 华尔街股市走低
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Ftranstar_cross_border_bus_2.jpg%3Fitok%3D2Ci8K0dc&q=75"></div>
+*2026-12-29 06:38｜8world*
 
-<h4><a href="https://boost-recommend.mediacorp.sg/click/4a722c6e96c62dd3f869572a440f062fda25087f3efb6bc6245d233bf233ad7f3f72207978a559d7032b944390c7f03bffd9d576e93d06e3b2e430c91075792ad5bcd05bad72ca553d029f2e295f369583ce193dbea8362590941518ce99c73f7375b7a65497d503f89a7c7e1eed1a5926e3455f5f1d56d99d2aeab0be63edb6826984b73d0f04cdede4284266922f79f6da202d5bac4daf463cbe425a0b7fc8896151b819da37e1ff92da37bd96203e06b309d89155716fd588954283bfaa942372b5921da2fcb035adc5be13c8b79e8aa2a3c82aac2696d17cddd069afe4a995797304e6325c73c7de555bc03218ad7e231869d2c43dff4c4184ba1fde8222416a90a2611b6f42f618d7fbc5a2644507e26509a36c6b5dfd87955450ca06917f29312a11068eb0dd175925b1a4660eba2f3581bf1eb74868ed8eb7f1ec1b9fe6f3fbff69d67a2ad6f291d0c77cefabf090bedc790af7aed452cda24f6f3d9c0d040fa188124e5196c90226d352e0b92bf63e686dc5e6709feacda4871afedf13974bbe7fb83aaeb42a4d258951696cb53dc1f3137b2eec617d523d1efcc5541738d0b130f6d675762b9f28f0f36563bbc63ea86451569b24bff42995a7654e56a714c67cb1176dc32297f04cf1274a27a282a32f398790b714e29024894661bf6de30b9bfe4e09e2731f2825a7578a609baeacaac1a27d4df4c6590751d68689dd3dda1b9af58f3d59419a6a35d93e06c7fe7499a04f270f995e57ed0893dce47441014fde24544d6b104026a19ed04e92537508bce45055688864ee45c884bbf2fdf5d15ac444a25c19c88acd074fb11a0430e51b9866fc09e1bb9f26bd979556b949709b97db80ca76c3ce53596c74ddc3a39aa27512d79d1fa4840a17459ecefc03eb077962973cdb46ae27ce9ca4c102422b986ff4466ba2bb4707406f6f97a728c3f2d1618cb76c50408ca421/5720ffe6dd8cd7490ac606371e1d1e09cd3b42160206e6a136f0283fd87b67e01fc85470cf446566de3a865a9d1c2e5302ff02b7fbc09f1a52a8f97b1ae84ef1281680dec9604bf0bedf2a828e61de924920486b0be3c8e2cea6e7574e110ab6f379c5cebc02b1756cad71d5e077dae449c27213df600d3c4566a80a79e386de/jb-sentral-shifted-to-new-location-3387106">新山中央车站巴士上车地点今起迁移 乘客赞更有序但嫌不便</a></h4>
+股市动态：美国华尔街股市走低。道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。交易员说，美国对古巴发动军事打击，加剧了地缘政治的不确定性。此外，美国总统特朗普表示不会签署国会通过的晶片出口管制法案，但也不会否决法案，而是让法案自动生效，拖累科技股下跌。
 
-01/01/2027 02:11
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fistock-1220666187.jpg%3Fitok%3Dd873YWed&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2Fimg_6745.jpg%3Fitok%3DJvS_4Rfr&q=75"></div>
+道琼斯工商指数下跌57点，报5万零482点；标准与普尔500指数退低12点，报7419点；反映科技股走势的纳斯达克指数下滑97点，报2万5091点。
 
-<h3>头条新闻</h3>
+交易员说，美国对古巴发动军事打击，加剧了地缘政治的不确定性。此外，美国总统特朗普表示不会签署国会通过的晶片出口管制法案，但也不会否决法案，而是让法案自动生效，拖累科技股下跌。
 
-<h4><a href="https://www.8world.com/world/iranian-state-media-reports-explosions-in-tehran-3387506">美以据报发动联合空袭 伊朗多座城市接连传爆炸声</a></h4>
+標籤：美国股市、us stock
 
-02/01/2027 07:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2Fw.jpg%3Fitok%3D810Cnl_L&q=75"></div>
+---
+### 新柔地铁通车或提振令吉 分析：跨境消费对汇率影响有限
 
-<h4><a href="https://www.8world.com/world/trump-launches-new-strikes-on-iran-3387516">特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施</a></h4>
+*2026-12-27 20:53｜朱静盈*
 
-02/01/2027 07:36
+摘要：分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DOtnI4Lkw&q=75"></div>
+农历新年跨境消费和新柔地铁明年通车料为令吉带来温和支撑，但影响有限。
 
-<h4><a href="https://www.8world.com/singapore/sg-bulit-electric-cargo-vessel-sinks-in-local-waters-3387611">全电动货船在我国水域沉没 船员安全脱险无人受伤</a></h4>
+令吉主要走势仍取决于宏观经济、外来投资、美元与人民币走势，以及马美货币政策。
 
-02/01/2027 11:08
+本摘要由AI辅助生成，仅供参考
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2Fvessel_sink.jpg%3Fitok%3DwFF3cW7c&q=75"></div>
+---
 
-<h4><a href="https://www.8world.com/in-depth/focus/analysis-cyber-security-personal-data-3386551">焦点分析 | 个资外泄事件连环爆！AI让黑客无孔不入</a></h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-680961888.jpg%3Fitok%3DmdQoH5uq&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-31/12/2026 20:48
+新柔地铁明年通车及农历新年跨境消费将对令吉带来温和的正面影响，主要驱动因素仍是宏观经济、外来投资与货币政策。受访的汇率分析员预计，2027年上半年新元兑令吉将在3.15至3.23区间波动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F1798715111-image.jpg%3Fitok%3D9LjlwEje&q=75"></div>
+农历新年将至，跨境购物及汇款活动预计增加，但分析师认为，相关季节性需求对令吉汇率的支撑有限。
 
-<h4><a href="https://www.8world.com/singapore/guangxi-pyramid-scheme-arrested-sporean-released-3387321">外交部：广西涉传销活动被扣留 19名新加坡人获释</a></h4>
+马来亚银行外汇研究与策略主管安迪（Saktiandi Supaat）接受《8视界新闻网》访问时指出，这段期间可能增加令吉需求，为汇率提供短暂支撑，但这并不意味着令吉每年都会在佳节前升值。
 
-01/01/2027 21:15
+华侨银行外汇策略师沈茂雄（Sim Moh Siong）认为，相比农历新年前的跨境消费和汇款，美国联邦储备局的货币政策，以及美元和人民币走势，对令吉汇率的影响更大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F05%2Fistock-915806412.jpg%3Fitok%3DvAa6BB7m&q=75"></div>
+此外，备受关注的新柔地铁系统（RTS Link）预计明年通车，将促进新马跨境往来和消费，增加市场对令吉的需求。
 
-<h4><a href="https://www.8world.com/singapore/new-year-toto-3387501">元旦多多首奖逾539万元 三注各得近180万元</a></h4>
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）表示，新柔地铁通车有望刺激消费，并对令吉带来正面影响。
 
-02/01/2027 07:19
+安迪也指出，新柔地铁配合柔新经济特区的发展，有望加强两国经济联系，吸引更多企业投资、创造就业机会，并增加服务业收入，为令吉提供更持久的支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fsg_7.jpg%3Fitok%3DK-SzGWTG&q=75"></div>
+沈茂雄则认为，跨境消费增加将为令吉带来温和的正面影响，但资金流动的规模可能不足以成为影响汇率的因素。
 
-<h4><a href="https://www.8world.com/in-depth/hello-singapore/tott-how-to-manage-finances-in-2027-3387376">狮城有约 | 2027年钱该怎么放？理财专家：炸鸡理论</a></h4>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fistock-179671898.jpg%3Fitok%3DQKA0DA9M&q=75"></div>
 
-01/01/2027 22:37
+马来亚银行外汇研究与策略主管安迪表示，近期令吉兑新元走弱，部分原因是新元表现异常强劲，但这不一定意味着马国经济基本面恶化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_hs_tott_thumb_0.jpg%3Fitok%3DE1W2aJwm&q=75"></div>
+根据马来亚银行预测，马国经济明年将增长4.8%，国内需求会逐渐成为主要的增长动力，加上该行预计，马国国家银行将在2027年加息25个基点，把政策利率（policy rate）提高至3%，也有助提升令吉资产的吸引力。
 
-<h4>订阅电邮简报</h4>
+他也指出，马国将继续受惠于人工智能相关投资、半导体需求、数据中心发展，以及柔佛-新加坡经济特区（JS-SEZ）带来的投资机会。随着各项投资承诺逐步转化为实际投资、生产能力及出口收入，将为令吉提供更持久的支撑。
 
-精选内容速递，时时刻刻掌握最新动态。
+安迪预计，2027年上半年新元兑令吉汇率将大致维持在3.23左右，期间可能出现短暂波动。
 
-- [x] 8world
+华侨银行外汇策略师沈茂雄（Sim Moh Siong）受访时表示，令吉短期内或会走弱，但之后有望逐步回升。该行预期，到了2027年年中，1新元可兑换约3.17令吉。
 
-- [x] vibes by 8world
+他指出，美国联邦储备局维持鹰派货币政策立场，以及美国收紧晶片出口管制，将是短期影响令吉走势的不利因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
+不过，马国国家银行可能加息、当地经济保持稳健增长，以及人民币逐步升值，预计为令吉提供支撑。
 
-<h4>下载 8world 应用程序</h4>
+渣打银行东南亚经济学家兼外汇分析师许添威（Jonathan Koh）预计，明年上半年1新元可兑换约3.15令吉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
+他指出，马国持续吸引外国投资，有助支撑令吉，但两国利率差距可能限制令吉短期升值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
+此外，渣打银行预计，未来几个月美元将走强，新元可能承受贬值压力。不过，新加坡经济基础稳健，预计可减缓新元的跌幅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fsd-ringgit-v2.png%3Fitok%3DkXV86iX2&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
+花旗银行亚洲新兴市场利率及外汇策略主管罗希特·加格（Rohit Garg）指出，新元兑一篮子货币的汇率预计保持稳定，而令吉整体走势也相对平稳。
 
-Mediacorp News Group © 2027
+该行预计，1新元可兑换约3.20至3.23令吉。
 
-✓
+不过，随着美元在2027年下半年预计普遍走弱，新元兑令吉汇率有望进一步下降，意味着令吉兑新元走强。
+
+综合四家银行观点，2027年上半年新元兑令吉预计将在3.15至3.23区间波动。新柔地铁通车和农历新年跨境消费虽为令吉带来一定支撑，但主要影响仍来自宏观经济、外来投资与货币政策等中长期因素。
+
+標籤：新元、令吉、RTS、新柔地铁、跨境
+
+
+---
+### 美国华尔街股市圣诞前夕全面上扬
+
+*2026-12-25 06:35｜8world*
+
+美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
+
+標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
+
+
+---
+### 晶片股走强带动 华尔街股市震荡回升
+
+*2026-12-24 09:18｜8world*
+
+股市动态：美国华尔街股市在反复震荡中回弹。道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
+
+摘要：美国华尔街股市震荡回弹，道指起325点，标普500和纳指也上扬。
+
+晶片类股走高带动大市，英伟达股价上扬4.4%。
+
+最新通胀数据强化市场对联储局明年进一步收紧货币政策的预期，令股市走势反复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。
+
+交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
+
+標籤：全球股市、华尔街股市、stock market、America wall street stock
 
 
 ---
@@ -4178,284 +2296,6 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 
 ---
-### 本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功
-
-*2027-01-01 22:10｜吴淑慧*
-
-摘要：芳榕今天（2027年1月1日）在IG晒出巴厘岛求婚照和视频，宣布订婚，并以“sharing a piece of 2026”分享这份延续到2027的喜讯。
-
-画面显示求婚现场设于海景场地，布置温馨浪漫，芳榕戴上戒指出镜，圈中好友与粉丝随后留言送上祝福。
-
-芳榕7岁入行，演戏22年；她曾于2025年9月5日宣布暂别演艺圈，结合心理学背景，转向心理健康、正念与社会关怀领域。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
-
-1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-本地艺人芳榕今天（2027年1月1日）在IG晒出在巴厘岛被求婚成功的图集和视频，正式宣布订婚！她在文案中写着“to 2027 — 🤍 filled with love and intention sharing a piece of 2026 that was of great joy ☺️”，把2026年的一份大喜事，带到2027年跟大家分享。
-
-从图集可以看到，求婚场景设在巴厘岛，有蓝天、海景和精心布置的浪漫氛围，芳榕在镜头前又惊又喜，手上戴着戒指，脸上藏不住笑意。贴文一出，圈中好友和粉丝纷纷留言恭喜，祝福她和未婚夫接下来一起展开更多人生冒险。
-
-芳榕是本地观众熟悉的艺人，7岁就入行演戏，一演就是22年。她在 2025年9月5日发文表示决定，结合心理学背景转向心理健康、正念与社会关怀方向。这次在巴厘岛被求婚成功，也让2027年一开始就喜事连连。
-
-標籤：芳榕、Fang Rong
-
-
----
-### 包勋评求婚成功 易佳憓点头嫁
-
-*2027-01-01 21:13｜吴淑慧*
-
-摘要：36岁包勋评今天（2027年1月1日）在IG分享求婚视频，宣布向27岁易佳憓求婚成功，两人正式订婚。
-
-视频显示，包勋评在湖畔、富士山景前精心安排求婚，单膝下跪递上戒指，易佳憓惊喜点头，两人随后拥抱亲吻。
-
-贴文公开后，圈中好友和粉丝纷纷留言祝贺；婚礼日期及更多安排，目前双方仍未透露。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div>
-
-1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-36岁本地艺人包勋评今天（2027年1月1日）在IG晒出向27岁易佳憓求婚成功的视频，正式宣布两人订婚！视频里记录了求婚的甜蜜瞬间，包勋评在文案中写着：“To many more adventures together 💍”，简单一句话，藏不住喜悦。
-
-从视频可以看到，包勋评用心安排了求婚场面，两人背对镜头站在一处宁静的湖畔，远方背景是云雾缭绕的富士山。包勋评随后转身牵起易佳憓的手并单膝下跪，打开戒指盒求婚。易佳憓在镜头前又惊又喜，最后点头答应，两人拥抱并亲吻庆祝。贴文一出，不少圈中好友和粉丝纷纷留言恭喜，祝福这对新人接下来一起展开更多人生冒险。
-
-至于婚礼日期和细节，两人目前还没有进一步透露，大家就先送上祝福，等他们慢慢分享吧。
-
-標籤：包勋评、Shane Pow、易佳憓、Valnice Yek
-
-
----
-### 1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命
-
-*2026-12-31 15:38｜陈宝珠*
-
-摘要：2027年1月韩剧新作密集开播，题材横跨特工、乡村爱情、奇幻悬疑、政治喜剧与熟龄恋爱，tvN、Disney+、Netflix等平台陆续上线。
-
-《R.P.M特务重启》、《乡村恋曲》分别主打跨世代特工搭档与乡村市井爱情，车胜元、金度勋、金志勋、朴柱炫带出轻喜剧与人情味。
-
-奇幻线有Suzy、金宣虎主演《魅惑》，李浚赫领衔《觉醒》，加上《议员保佑》与“Touch Me Not”，聚焦吸血鬼、驱魔、幽灵与宿命设定。
-
-爱情题材方面，《金真情迷》讲离婚女强人与年轻设计师的关系疑云，《不惑的罗曼史》则描写主播与编剧在职场中发展熟龄恋情。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DW13eBVbf&q=75"></div>
-
-2027年韩剧开局就上演神鬼大对决！Suzy化身绝美吸血鬼，李浚赫变身禁欲系驱魔神父，金宣虎前脚被吸血鬼迷倒，后脚又撞鬼。还有跨世代特工bromance及更年期罗曼史，新年追剧清单已爆满。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_retired.jpg%3Fitok%3DODjyVfRJ&q=75"></div>
-
-播出日期：1月4日(tvN) 主演：车胜元、金度勋 HBO Max于1月4日上线，星期一及二更新
-
-才在《梦响年代》当完鬼才作曲家，车胜元转眼就变成了洗车场老板。他饰演昔日叱咤风云的国家情报院秘密特工，退休后过着平凡大叔的生活。金度勋则饰演能力超群却不讨上司欢心的王牌特工，惨遭降职被发配到退休要员管理组。两人联手追查潜伏长达25年的神秘内鬼。这对X世代与Z世代的特工bromance，光看两人相爱相杀就够有戏了。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_hometown.jpg%3Fitok%3DS-PuwJZC&q=75"></div>
-
-播出日期：1月 4日(TV朝鲜） 主演：金志勋、朴柱炫 Viu于1月4日上线，星期一及二更新
-
-演惯狠角色的金志勋，这回要下乡谈恋爱了。他饰演凡事向钱看的追债律师，因继承乡下一栋破旧建筑，阴差阳错当上传统市场的商家协会会长。昔日专帮人讨债，如今却要为街坊排忧解难，还跟朴柱炫饰演的肉贩斗嘴斗出感情。想念《海岸村恰恰恰》那股乡村人情味的剧迷，可以锁定这部。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_portrait.jpg%3Fitok%3DxMChKHgQ&q=75"></div>
-
-播出日期：1月6日(Disney+) 主演：Suzy秀智、金宣虎 Disney+于1月6日上线，星期三更新
-
-当年看“Start-Up”意难平的剧迷，终于等到Suzy与金宣虎二搭了。该剧改编自同名人气网漫，故事设定在1935年的京城。金宣虎饰演穷画家，受托为一名年逾70岁的神秘女子绘制肖像，没想到对方竟拥有不老容颜。Suzy这次以俐落短发亮相，露出獠牙的吸血鬼扮相更是美得摄魂。老戏骨许峻豪则化身吸血鬼猎人。当年没能修成正果的CP，这回谈起禁忌之恋反而更让人期待。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_touch.jpeg%3Fitok%3D_g5Pl_fc&q=75"></div>
-
-播出日期：1月7日(Channel A) 主演：安宰贤、徐河正
-
-近年忙着上综艺的安宰贤，时隔4年回归韩剧，挑战一段越靠近越危险的奇幻罗曼史。他饰演建筑公司的王牌员工，相信缘分却不相信命运，偏偏遇上徐河正饰演的命定冤家。两人因纠缠了500年的孽缘而不能轻易有身体接触。别的CP忙着撒糖，这对CP却连牵个手都可能出事。就看两人如何逆天改命，把孽缘变良缘。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_excitatio.jpg%3Fitok%3DCeWrtcVG&q=75"></div>
-
-播出日期：1月15日(SBS) 主演：李浚赫、吴礼珠、尹世雅
-
-《我的完美秘书》里的暖男欧巴李浚赫，这回化身禁欲系神父帅到犯规！剧中一群学生为了提高成绩服用神秘觉醒剂，没想到成绩还没起飞，竟先解锁了听见亡灵声音的恐怖能力。眼看校园沦为恶灵的游乐场，李浚赫饰演的驱魔神父奉命到校调查，不惜赌上自己的灵魂拯救学生。该剧将韩国畸形的升学文化融入驱魔题材，把升学地狱拍成了真正的地狱。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_ghost.jpg%3Fitok%3Dbds7EXPB&q=75"></div>
-
-播出日期：1月16日(tvN) 主演：金伦奭、金宣虎 Netflix于1月16日上线，星期六及日更新
-
-金宣虎1月有点忙，前脚遇上吸血鬼，后脚又撞鬼了。该剧改编自同名人气网络小说，青龙奖影帝金伦奭饰演当过6届国会议员的政坛大佬，离奇身亡后化为幽灵回到10年前。金宣虎饰演对政治一窍不通的菜鸟公务员，也是唯一能看见鬼议员的人。政治老狐狸就这样找上政治小白。有鬼当军师，这场政坛逆袭战恐怕比宫斗剧还精彩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_gold.jpg%3Fitok%3DGZklqxE4&q=75"></div>
-
-播出日期：1月23日(JTBC) 主演：金喜爱、鲁尚炫
-
-当年在《夫妻的世界》惨遭老公背叛，金喜爱这回谈起姐弟恋又可能遇上爱情骗子？该剧翻拍自同名英剧，金喜爱饰演气场全开的女强人，离婚后与鲁尚炫饰演的型男设计师坠入爱河。她的3名成年子女怀疑这个突然冒出来的年轻男人另有所图，暗中调查他的背景。究竟是看上她的人，还是看上她的钱？上次斗小三，这次防爱情骗子，金喜爱又拿到了地狱级恋爱剧本。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_romance.png%3Fitok%3D1TgbsKY2&q=75"></div>
-
-播出日期：1月25日(ENA) 主演：郑敬淏、全余赟
-
-更年期也能迎来恋爱脑？郑敬淏饰演电视台的招牌主播，因提早进入更年期而频频情绪失控。全余赟则饰演为了冲收视率什么猛料都敢挖的节目编剧。这对职场冤家为了抢救收视率垫底的节目《主播出动24小时》被迫联手。没想到收视率还没回春，两人沉睡已久的恋爱细胞倒先苏醒了。谁说撒糖是年轻人的专利？熟男熟女谈起恋爱也能甜度超标。
-
-標籤：金喜爱、郑敬淏、Synaptic Romance、Gold Digger、金宣虎、My Ghostly Running Mate、李浚赫、Excitatio、安宰贤、Touch Me Not
-
-
----
-### “不会因此离开TWICE” 周子瑜亲笔信宣布“单飞”，定心丸一起给
-
-*2027-01-01 07:48｜vibes by 8world*
-
-摘要：周子瑜2027年1月1日在IG公开亲笔信，宣布将展开个人演艺活动；她强调这是深思后的决定，但不会离开TWICE。
-
-周子瑜表示未来会继续参与TWICE活动，与队友互相支持，并通过solo挑战新方向，展现较少曝光的不同面貌。
-
-周子瑜也回顾自2012年赴韩受训、2015年出道至今的成长历程，感谢JYP娱乐、团员与幕后团队，并盼粉丝继续陪伴。
-
-文章也指出，TWICE近年成员陆续拓展个人事业，彩瑛、志效之后，周子瑜也正式接棒开启个人发展。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div><p align="center"><em>本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div><p align="center"><em>1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_twices-tzuyu-1.jpg%3Fitok%3DCXfXCdbh&q=75"></div>
-
-（综合讯）2027年元旦，周子瑜用一封亲笔手写信，给粉丝丢了一颗震撼弹。她今天（2027年1月1日）在IG无预警宣布将展开个人演艺活动，消息一出掀起热议。
-
-她表示这是经过深思熟虑后做出的艰难决定，未来不会因此离开TWICE，仍会持续参与团体活动，同时也将跨出舒适圈，挑战更多不同可能。单飞，但不解散，这封信把两件事一起说清楚了。
-
-从2012年远赴韩国展开练习生生活，到2015年随TWICE正式出道，周子瑜一路走来已超过10年。回顾这段历程，她感性提到，当年还是小女孩的自己，如今透过舞台累积许多珍贵回忆，也在过程中逐渐成长。对于一路陪伴自己的JYP娱乐、8位团员及幕后工作人员，她也在信中特别表达感谢。
-
-外界关注周子瑜宣布展开个人活动后，是否会影响TWICE未来发展？对此，她也亲自释出定心丸，强调团体依旧是生命中非常重要的一部分，未来仍会和队友一起努力，彼此支持、互相应援，继续为粉丝带来作品与舞台。她也期待透过个人活动，让大家看见过去较少展现的不同样貌。
-
-值得一提的是，TWICE近年成员个人发展逐渐受到关注， 彩瑛 （Chaeyoung） 、 志效 （Jihyo） 先前也曾宣布拓展个人事业，如今周子瑜接棒开启solo新旅程。她坦言未来势必会遇到未知的困难与挑战，但想到粉丝始终给予的爱，就能鼓起勇气继续前进，最后更向粉丝喊话，希望大家无论在团体或个人活动时，都能继续陪伴自己走下去。
-
-標籤：周子瑜、Tzuyu、TWICE
-
-
----
-### 新年有“藕”，好运都有！海底捞推莲藕大骨汤底 点汤底抽2027幸运卡
-
-*2027-01-01 09:02｜吴淑慧*
-
-摘要：海底捞新加坡将于2027年1月4日至31日在15间门店推出“A Lotus of Luck”新年活动，主打限时“莲藕大骨汤”与多款莲藕创意菜。
-
-新汤底选用湖北洪湖莲藕和澳大利亚猪骨熬制，搭配藕片、酥炸藕盒、桂花糯米藕等，突出传统风味与新年主题。
-
-活动期间点莲藕大骨汤底可抽2027幸运签，并有机会兑换免费菜品或锅底；会员也可领取免费藕片券。
-
-顾客在IG、小红书或TikTok分享相关内容，有机会赢取$20餐券；海底捞捞鱼生也预计于2027年1月中旬推出。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-1.jpeg%3Fitok%3DFQ8Vb-FH&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
-
-新年吃火锅，海底捞也来凑“藕”气！海底捞新加坡将从2027年1月4日至31日推出“A Lotus of Luck”新年活动，在15间参与门店带来全新莲藕大骨汤底、一系列莲藕创意菜，还有幸运卡抽奖、会员免费赠菜和社交媒体送餐券，让你用一碗热汤迎接好运。
-
-新汤底“莲藕大骨汤”（Lotus Root Soup Base）是限时供应，选用湖北洪湖莲藕，先把莲藕去皮切块煮软，一部分打成泥再混回汤里，汤底用澳大利亚猪骨大火滚90分钟，再慢火熬3小时，汤色奶白，莲藕的清甜和猪骨的浓郁融在一起。海底捞建议先喝一碗汤，再涮料，感受湖北传统风味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_3.jpeg%3Fitok%3DYbU9Rv_Y&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_1.jpeg%3Fitok%3DvYqoo8Uj&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_4.jpeg%3Fitok%3DO3jvIZ8r&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_5.jpeg%3Fitok%3DkoYsmOLt&q=75"></div>
-
-配合新汤底，还有几道莲藕创意菜：切得像传统剪纸的藕片（Paper-Cut-Style Lotus Root Slices）、夹着咸香猪肉馅的酥炸藕盒（Crispy Fried Pork-Stuffed Lotus Root）、桂花糯米藕（Sweet Lotus Root with Osmanthus）、传统豆腐（Traditional Tofu）和芋泥猪肉滑（Taro Pork Paste）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-2.jpeg%3Fitok%3DcrxOKLE2&q=75"></div>
-
-活动期间，点莲藕大骨汤底就能抽一张2027幸运签，无需最低消费。每张卡有新年祝福，部分还藏有奖励，可通过海底捞会员App兑换，包括免费藕片、酥炸藕盒、桂花糯米藕，或四宫格锅底中的免费莲藕汤底。奖励券限下次堂食使用，抽卡后30天内有效，最迟须在2027年2月28日使用。
-
-会员方面，1月4日起可在海底捞会员App领取免费藕片券，共2000张，每位会员限领一张，须堂食点莲藕汤底才能兑换，每桌限用一张，仅限星期一至星期五，不可与其他优惠或套餐同时使用。
-
-社交媒体方面，1月4日至31日，在IG、小红书或TikTok分享莲藕创意菜或幸运签照片，加上新年愿望或标签用餐同伴，并附上指定标签，每星期会选出5位创意贴文得主，各送$20餐券，4星期共20位。另外，海底捞的捞鱼生预计2027年1月中旬推出，适合一家人围炉捞起。
-
-海底捞这个新年把“藕”和“有”的好意头做足。想喝一碗奶白莲藕汤、抽一张幸运签，1月4日起到海底捞试试手气吧。
-
-標籤：海底捞、Haidilao、Hai Di Lao、2027新春攻略
-
-
----
-### 梅艳芳逝世23周年，骨灰仍下落不明 梅妈灵位已安放两女儿之间
-
-*2027-01-01 08:06｜vibes by 8world*
-
-摘要：2026年12月30日是梅艳芳逝世23周年，苏笑贞、王敏慧联同数十歌迷到省善真堂拜祭，现场摆放鲜花、祭品与梅艳芳经典照片，歌迷也留言表达思念。
-
-谈及梅艳芳骨灰去向，苏笑贞坦言仍感失落，称警方暂未更新调查进展，也未接获任何索要金钱的电话。
-
-苏笑贞说，悼念晚会以播放梅艳芳生前演出、生活片段及粉丝聚会内容为主；对于演艺界人士，歌迷会往年都不会特别邀请。
-
-2026年8月去世的梅妈覃美金灵位，现安放在梅艳芳和梅爱芳之间；苏笑贞表示，现阶段最盼早日寻回梅艳芳骨灰，让大家安心。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_anita-mui-tam-mei-kam-2.jpg%3Fitok%3DdL8EORKq&q=75"></div>
-
-（综合讯）2026年12月30日，梅艳芳逝世23周年。梅艳芳国际歌迷会会长苏笑贞及前经理人王敏慧联同数十歌迷到省善真堂拜祭，现场摆满鲜花和祭品，包括多束粉紫色和黄色玫瑰，祭桌上堆满港式奶茶、可乐、蛋挞、点心、水果、糕点，甚至还有歌迷亲手折叠的整袋纸扎金元宝。有人细心展示多张梅艳芳生前的经典舞台剧照，包括她最后演唱会中身穿白色婚纱登上长梯的经典背影；也有歌迷在卡片上写着：“留下只有思念，我们的梅艳芳”、“1230 永远怀念你，我们一直都在你身边”。但提到梅艳芳的骨灰，苏笑贞坦言至今仍感失落，透露警方调查暂无新进展。
-
-根据香港媒体报道，谈及梅艳芳骨灰的去向，苏笑贞称感到失落并说：“大家心情都很不开心，挂念，不知道什么人为什么要这样做。”她表示警方 暂时没有更新进展 ： “我也试过和张学友等人联络，研究用其他方法寻回骨灰，他就说既然已经交给警方处理，就应该由警方处理。”
-
-她续称并没有收到任何索要金钱的电话。梅艳芳国际歌迷会会长苏笑贞表示，悼念晚会主要播放梅艳芳生前的演出和生活片段，以及粉丝们的聚会。被问及会否邀请演艺界人士出席，她表示：“我们年年都没有特意邀请，因为这些不需要邀请。”
-
-据悉， 2026年8月去世的梅妈覃美金 的灵位被安放在梅艳芳和梅爱芳之间，苏笑贞表示这应该是她们家人的安排，最希望早日寻回梅艳芳的骨灰，让大家可以安心。
-
-梅妈膝下育有两子两女，分别为长子梅启明、次子梅德明、三女梅爱芳及幼女歌后梅艳芳。次子与两名女儿均先后不敌癌魔病逝。2000年，身为歌手兼演员的三女梅爱芳率先因子宫颈癌病逝；仅仅3年后，红遍华人圈的传奇巨星、四女梅艳芳同样不敌子宫颈癌摧残，在40岁黄金年华香消玉殒，震撼整个演艺圈；到了2015年，次子梅德明也因喉癌撒手人寰。
-
-標籤：梅艳芳、Anita Mui、梅覃美金、覃美金、Tam Mei Kam
-
-
----
 ### 成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！
 
 *2027-01-02 11:28｜vibes by 8world*
@@ -4470,13 +2310,13 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div><p align="center"><em>本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div><p align="center"><em>1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DLIxulwcD&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_jackie-chan-julia-xiang_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）72岁影坛大哥成龙向来作风亲民，与后辈的互动却不时成为网友讨论的焦点。近日，网上流传一张他与24岁女星向涵之“面贴面”的合照，两人年龄相差48岁，亲昵的合照姿势随即在社交平台掀起热议。
 
@@ -4492,17 +2332,15 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 
 ---
-### 本地歌手黄绣惠原创歌曲《茶骨南洋》登江苏春晚！2月8日香港开唱
+### “Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明
 
-*2026-12-31 11:38｜高明*
+*2027-01-02 09:57｜vibes by 8world*
 
-摘要：本地歌手黄绣惠宣布将于春节期间登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，迎来演艺事业新进展。
+摘要：韩国媒体“Dispatch”爆料，36岁朴宝英与32岁孔明正在交往，成为2027年韩国演艺圈首对曝光绯闻情侣。
 
-黄绣惠将携手Lina Music Studio的小提琴乐队演唱原创歌曲《茶骨南洋》，借作品展现中华文化与南洋风情交融的特色。
+两人虽未合作过作品，但同属BH Entertainment，“Dispatch”称已目击至少4次约会，并指两人一起度过2026年平安夜。
 
-黄绣惠希望通过这次国际舞台，让更多海内外观众认识她的音乐创作与新加坡独有的南洋文化。
-
-结束春晚演出后，黄绣惠将于2月8日在香港沙田潮语浸信会举行个人原创音乐会，与当地观众分享《茶》背后的创作心意。
+报道指朴宝英与孔明对恋情相当低调，去年12月同场出席《借口GO》颁奖礼时，也疑似刻意避免同框。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -4510,97 +2348,47 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3DxfpH9Uyp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg%3Fitok%3Dy3HX-9PT&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+（综合讯）韩国演艺圈2027年首对绯闻情侣曝光！韩国媒体“Dispatch”爆料，36岁女星朴宝英与小4岁的男星孔明正在交往。两人过去未曾合作拍戏，也没有共同出演综艺节目的经历，恋情一直不为外界所知。不过，“Dispatch”直击两人至少4次约会，就连去年12月24日平安夜也是一起度过。
 
-本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
+朴宝英过去谈及理想型时，曾直率表示：“一定要长得帅的人！帅哥就是最好。”
 
-春节期间，她将携手Lina Music Studio的小提琴乐队，登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，演唱原创歌曲 《茶骨南洋》 。
+如今“Dispatch”爆料，她似乎找到了符合自己理想型的对象，正是32岁的同门师弟孔明。
 
-她在帖文中表示，能够获得这次演出机会深感荣幸，也希望借着原创作品，让世界各地的华人听见来自南洋的声音，感受中华文化底蕴与南洋风情交融的独特韵味。
+据报道，朴宝英与孔明虽然过去在作品上没有交集，私下却有不少共同点。
 
-《茶》以“茶”为文化意象，结合南洋地域特色的创作构思，令人期待她如何将熟悉的文化情怀转化为具有地方色彩的音乐表达。而小提琴乐队的加入，更将以悠扬细腻的音色为歌曲增添层次，碰撞出别样的舞台魅力。 对本地歌手而言，能在国际春晚舞台唱响原创作品是难得的曝光机会。黄绣惠也希望借此让更多海内外观众认识她的音乐创作，以及新加坡独有的南洋文化特色。
+两人目前同属BH Entertainment，孔明于去年10月与该公司签订专属合约，成为朴宝英的同门师弟。此外，孔明父母的住处与朴宝英的住所相距不远。
 
-而在登上春晚后，她又将马不停蹄地于2月8日（大年初三），在香港沙田潮语浸信会举办个人原创音乐会。
+孔明近期忙于拍摄电视剧《重返你的球场》，每星期至少有5天投入拍摄工作，不过只要有休息时间，便会抽空与朴宝英见面。
 
-她特别邀请身在香港的朋友到场支持，希望能亲自为当地观众献唱《茶》，分享这首原创歌曲背后的音乐心意，并表示接下来会认真练歌、做好准备，期待现场与大家见面。
+“Dispatch”称至少目击两人约会4次，两人更一起度过2026年的平安夜。
 
-標籤：黄绣惠、Joey Wee
+报道指出，两人对待恋情相当低调。去年12月12日，朴宝英与孔明皆受邀出席YouTube节目《借口GO》的颁奖典礼，却似乎刻意避免同框。
 
+有知情人士透露：“不只是外貌，就连个性都很相似，似乎是因为彼此相像而互相吸引。”
 
----
-### 王康乐助阵贺岁MV还“倒贴”老婆，张颖双甜曝夫妻已开拼“羊宝宝”！
+知情人士也形容，两人都是相当认真的人，对待感情低调又谨慎。
 
-*2026-12-29 10:07｜林家豪*
+事业方面，朴宝英目前正与孙锡久合作拍摄电影《如果和你在一起》，孔明则将凭电视剧《重》回归小荧幕。
 
-摘要：YES 933 DJ张颖双推出第4首原创羊年贺岁歌“G.O.A.T”，由许佳麟作曲，她包办填词和演唱，盼以年轻化方式推广华语音乐与中华文化。
-
-新歌制作连同MV约耗资4万5000新元，获Skechers部分赞助，丈夫王康乐也参与演出、和声及资助，夫妻还一起练舞拍摄。
-
-“G.O.A.T”结合羊年与“Greatest of All Time”双关，借家人化身佼佼者传递珍惜身边人的寓意；张颖双也透露已开始考虑生育，期待顺其自然迎接宝宝。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div><p align="center"><em>本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div><p align="center"><em>1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_01.jpg%3Fitok%3Dod3bibr2&q=75"></div><p align="center"><em>（图：张颖双提供）</em></p>
-
-继《SING A 龙 Dance A 龙》、《哎哟大过年的你 不要那么 LAZY》、《马马不虎虎》后， YES 933 DJ张颖双推出第4首原创羊年贺岁歌曲“G.O.A.T”，首次邀来马来西亚音乐创作人许佳麟作曲，自己则负责填词及演唱。她希望为传统节庆注入年轻元素，让更多年轻人感受到华语音乐及中华文化的魅力。
-
-张颖双接受vibes专访时分享新歌的创作幕后，透露许佳麟曾为她创作歌曲“I Do I Do”作为结婚礼物，也促成了这次的贺岁歌曲合作。“我跟他的缘分，还有这份友谊真的非常可贵。他有个称号叫‘新年歌曲制作机’，他写的曲子真的很棒。”
-
-连续4年亲力亲为制作贺岁歌曲，张颖双透露，这次从歌曲制作、MV拍摄到带领团队飞往马国，总费用约4万5000新元，部分费用则获得“金主爸爸” Skechers的赞助。
-
-笑称自己的贺岁歌曲至今仍未开始赚钱，张颖双今年获得老公的暖心支持，王康乐不仅参与MV演出及歌曲和声，还主动掏腰包赞助老婆。“今年他不只免费演出，他是倒贴哦！他说，‘老婆，你做新年歌太辛苦了，我转一点钱给你’。”
-
-王康乐继去年在马年贺岁歌曲《马》的MV中献出舞蹈首秀后，今年再度挑战舞蹈，张颖双更以“进步神速”4字形容老公的舞艺。夫妻俩先在家一起练习舞步，王康乐随后自行练习，正式上课时还获得舞蹈老师的肯定。
-
-新歌歌名巧妙结合羊年生肖及网络流行用语“Greatest of All Time”（史上最强）的双重含义，MV则安排家人化身各领域的佼佼者，传递珍惜身边人的寓意。“其实我们很多人都希望可以跟很优秀的人在一起，但是仔细一看，最优秀的人已经在我们身旁了，他们就是我们的家人。”
-
-歌曲也融入两首儿童歌谣“Baa Baa Black Sheep”及“Mary Had a Little Lamb”的旋律，并邀来亲友及小朋友献声，让张颖双倍感意义非凡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_02.jpg%3Fitok%3DNZgEwvnT&q=75"></div>
-
-在2026年6月结婚的张颖双，即将首次以人妻身份迎接农历新年，张颖双相当期待派红包，更放话小朋友若在街上遇见她，只要唱上两句“G.O.A.T“，就能获得红包。
-
-面对亲友可能出现的催生攻势，她不但毫不担心，反而乐于收下大家的祝福，更笑言已想好应对方式：“我就会说，我们已经在试了，有什么意见吗？把球丢回给他们！”
-
-张颖双大方透露，夫妻俩近期已开始有生育的打算，但现阶段仍抱持顺其自然的心态。她也不讳言期待在2027年升格当妈：“我其实希望我可以生个羊宝宝。”
-
-不过，比起生肖和性别，她更看重孩子的健康，“无论是什么年份、什么性别，还是希望宝宝健康平安就好了。”
-
-“G.O.A.T”在12月30日正式上线各大数码音乐平台。
-
-標籤：张颖双、Hazelle Teo、王康乐、James Wong、G.O.A.T、2027新春攻略
+標籤：朴宝英、Park Bo-young、孔明、Gong Myung
 
 
 ---
-### 周杰伦、阿密特年末送惊喜！同日推出新歌
+### 陈芳语2027年元旦报喜，点头嫁混血足球员男友！
 
-*2026-12-30 13:54｜vibes by 8world*
+*2027-01-02 09:34｜vibes by 8world*
 
-（综合讯）2026年即将结束，华语乐坛迎来两大惊喜！周杰伦今天（30日）推出全新单曲《摇滚圣徒》，将演唱会上的即兴改编化为正式作品；张惠妹则以“阿密特”（AMIT）的身份惊喜回归，时隔11年推出全新作品，更从1pm起，每隔一小时发布一首新歌，一连推出10首歌曲，让歌迷大饱耳福。周杰伦回应歌迷敲碗
+摘要：32岁歌手陈芳语1月1日在IG宣布与德越混血足球员Adriano Schmidt正式订婚，公开认爱约一年后，感情迈入新阶段。
 
-摘要：周杰伦在2026年尾推出新单曲《摇滚圣徒》，把“嘉年华II世界巡回演唱会”上的即兴摇滚改编正式录制成歌，回应歌迷期待。
+两人恋情发展迅速，去年初认爱后已见父母、晒牵手和拥吻照，男方曾甜喊陈芳语“老婆”，婚讯早有迹象。
 
-《摇滚圣徒》结合摇滚与嘻哈元素，柯有伦、杨瑞代和Hosea参与制作与改编，延续演唱会的热烈气氛。
-
-张惠妹在出道30周年之际，以阿密特（AMIT）身份回归，时隔11年带来全新作品，环球音乐也在歌曲录完后才知情。
-
-阿密特从1pm至10pm每小时发布一首新歌，共推出10首，并邀新世代音乐人合作，率先公开的是《谈日夜》。
+陈芳语经纪人澄清她并未怀孕，两人目前仍在工作中；Adriano Schmidt自2013年展开职业生涯，也曾代表越南国家队征战世界杯资格赛。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -4608,273 +2396,27 @@ Nicholas在青少年赛事中也屡获佳绩。2024年，他首次在世界乒�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_jaychou_amit_amei.jpg%3Fitok%3D3WadVqKm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3DtKmooz3v&q=75"></div><p align="center"><em>（图：陈芳语IG）</em></p>
 
-（综合讯）2026年即将结束，华语乐坛迎来两大惊喜！
+（综合讯）2027年元旦喜事再+1！32岁歌手陈芳语昨天（1日）在IG宣布与德越混血足球员男友Adriano Schmidt正式订婚！她难掩喜悦，甜喊自己如今已是未婚妻，“也是全宇宙最幸运的女孩”，大批粉丝纷纷送上祝福。
 
-周杰伦 今天（30日）推出全新单曲《摇滚圣徒》，将演唱会上的即兴改编化为正式作品；张惠妹则以“阿密特”（AMIT）的身份惊喜回归，时隔11年推出全新作品，更从1pm起，每隔一小时发布一首新歌，一连推出10首歌曲，让歌迷大饱耳福。
+回顾两人的恋爱过程，可谓爱得高调又甜蜜。陈芳语去年初大方认爱后，农历新年期间便带着男友见父母，一起吃火锅，3月又晒出两人在越南街头十指紧扣、亲密相依的放闪照，感情进展迅速。
 
-周杰伦 今年展开“嘉年华II世界巡回演唱会”，期间突发奇想，将原本专辑中的《圣徒》即兴改编成摇滚版本，融合摇滚与嘻哈元素，搭配充满力量感的舞蹈，掀起现场高潮。
+男方去年5月也曾在IG晒出两人拥吻的照片，不仅直接甜喊陈芳语“老婆”，女方当时更穿着一袭宛如婚纱的白色礼服，无名指上还戴着戒指，一度引发外界对两人婚事的猜测。
 
-没想到歌迷反应热烈，纷纷敲碗希望推出正式单曲，周杰伦也火速进入录音室，赶在年底前完成录制，将演唱会上的热血氛围保留下来，作为送给歌迷的新年惊喜。
+面对外界追问，陈芳语去年7月出席高雄啤酒节时，还曾害羞得捂住耳朵、尖叫快闪，始终不愿松口。
 
-这次推出的《摇滚圣徒》更找来演唱会老班底柯有伦、杨瑞代助阵，两人拿起吉他，与周杰伦热血互飙，为歌曲增添摇滚气息。
+如今公开认爱约一年，两人终于宣布订婚，携手迈向人生新阶段。至于是否双喜临门，陈芳语的经纪人澄清，她并没有怀孕，两人目前都还在工作中。
 
-曾与派伟俊（Patrick Brasca）合作的饶舌歌手Hosea也参与改编部分歌词，巧妙串联周杰伦多首经典歌曲，向天王致敬。
+陈芳语的未婚夫来头也不小，与她同龄的Adriano Schmidt拥有德国及越南血统，身高185cm，不仅外型帅气，球场表现也相当亮眼。他2013年踏入职业足坛，曾代表越南国家队征战 世界杯 资格赛。
 
-周杰伦也在FB分享新歌，表示希望透过摇滚与嘻哈融合的强劲曲风，让歌迷感受狂野的听觉能量，重现演唱会上的热血气氛。
+如今两人正式订婚，不少粉丝纷纷涌入社交平台留言，献上满满祝福。
 
-即将在2027年1月8日、9日和10日，一连三晚在新加坡国家体育场登场的周杰伦，到时候会不会演唱新曲呢？
-
-今年适逢张惠妹出道30周年，外界一直期待她推出全新专辑，没想到率先带来惊喜的，竟是她的音乐分身阿密特！
-
-距离2015年发行上一张专辑《AMIT 2》已过去11年，阿密特今天无预警推出全新作品，就连所属唱片公司环球音乐也是在歌曲全数录制完成后，才得知消息。
-
-对于这次突袭发歌，阿密特霸气表示：“歌录好了，没多想什么，就是想让大家听歌。”
-
-环球音乐昨天才在社媒神秘抛出一句“MAKE TIME FOR IT”，提醒歌迷为12月30日留点时间。如今谜底揭晓，原来“AMIT”4个英文字母早已藏在其中。
-
-为了让每首作品都能被好好聆听，阿密特决定从今天1pm至10pm，每逢整点推出一首新歌，让歌迷细细品味每首作品，享受“一整天的阿密特”。
-
-每首单曲也拥有专属的全新数码封面，封面上的“AMIT”标志随着歌曲陆续发布而不断变化，彼此呼应。
-
-出道30年的张惠妹依旧对新鲜的音乐元素充满好奇，这次更大胆起用多位乐坛新人，与新世代创作人碰撞出不同的音乐火花。
-
-1pm率先登场的新歌《谈日夜》，由曾担任乐团“乌鸦地板”及“草东没有派对”贝斯手、入围 第37届金曲奖 年度歌曲的创作人杨世暄（Sam Yang）包办词曲。
-
-阿密特从轻声低吟到极具穿透力的高音，展现熟悉却又多了几分岁月沉淀的嗓音，为这场年末音乐盛宴揭开序幕。
-
-標籤：周杰伦、Jay Chou、amit、阿密特、张惠妹
-
-
----
-### 顺德爆红“干蒸” VivoCity吃得到！新加坡首间商场干蒸专门店“蒸顺” 菜式$6.80起
-
-*2026-12-31 09:56｜吴淑慧*
-
-摘要：广东顺德“干蒸”料理登陆新加坡，蒸顺（Zhen Shun）进驻VivoCity，主打约300°C无水铁锅现点现蒸，号称本地首家设于商场的顺德干蒸专门店，菜价从$6.80起。
-
-餐馆超过30道菜，招牌包括豉汁黄鳝、干蒸黄花鱼配香辣黄灯笼椒、窝蛋梅菜肉饼和烤鸭伊面，突出焦香、嫩滑、多汁与镬气。
-
-蒸顺设开放式厨房，室内融入岭南风格，适合家庭聚餐；餐厅位于VivoCity，营业时间为11am – 10pm。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_5.jpg%3Fitok%3DuPdaiG7S&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-_1.jpg%3Fitok%3DDcx-jhOg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-_2.jpg%3Fitok%3DixRNAB6q&q=75"></div>
-
-广东顺德近年爆红的“干蒸”料理，终于来到新加坡啦！全新粤菜餐馆蒸顺（Zhen Shun）进驻VivoCity，标榜是本地第一间开在购物商场里的顺德干蒸专门店。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-1.jpg%3Fitok%3D3aCF9Y66&q=75"></div>
-
-所谓干蒸，不是用水蒸，而是在密封铁锅里用约300°C的高温把食材“火蒸”熟，不加水，让食材靠自身汁水煮熟，吃起来外皮带点焦香、里面嫩滑多汁，还有镬气。餐馆超过30道菜，价格从$6.80起，全部现点现蒸，上桌时铁锅还滋滋作响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-2.jpg%3Fitok%3DmKoDftWo&q=75"></div>
-
-vibes这次受邀试吃，先说结论：如果你喜欢粤菜那种“镬气+鲜味+重口味”，这间值得专程去VivoCity一趟。试吃菜单里最惊艳的是 豉汁黄鳝（Eel in Fermented Black Bean Sauce，$16.80） ，黄鳝肉弹牙，豉汁是餐馆自制的发酵豆豉酱，咸香浓郁又不会死咸，锅底那层焦脆的“锅巴”记得铲起来吃。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-3.jpg%3Fitok%3D8NuiKqIs&q=75"></div>
-
-干蒸黄花鱼配香辣黄灯笼椒（Yellow Croaker with Yellow Chilli Sauce，$36.80） 也很特别，鱼肉嫩滑，黄灯笼椒的酸辣把鲜味提得很亮，爱吃辣的人会一口接一口。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-4.jpg%3Fitok%3DRrB9z3TB&q=75"></div>
-
-窝蛋梅菜肉饼（Pork Patty with Mei Cai & Egg，$8.80） 是家常菜的升级版，肉饼蒸得松软多汁，梅菜咸香，中间那颗蛋半熟，戳破后蛋液混进肉汁里，非常下饭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-5.jpeg%3Fitok%3DAuXMspg6&q=75"></div><p align="center"><em>（摄影：吴淑慧）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-6.jpg%3Fitok%3DciwZjoFB&q=75"></div>
-
-干香猪颈肉（Pork Jowl with Ginger & Scallion，$12.80） 边缘微焦，咬下去爽脆带油脂香； 豉香排骨（Pork Ribs with Fermented Black Beans，$8.50） 入味又不柴，豉香和排骨的肉甜平衡得刚好。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-7.jpg%3Fitok%3DfUFiHZSu&q=75"></div>
-
-粤式酸甜炸蛋（ Canto Sweet & Sour Fried Eggs，$9.80 ）是四颗蛋一起炸，外皮酥脆、里面还是流心，酸甜酱汁开胃，视觉和口感都很有记忆点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-8.jpg%3Fitok%3DEzB6tHJP&q=75"></div>
-
-烤鸭伊面（Roast Duck Yee Fu Noodles，$24.80） 用的熟成烤鸭经过最多10天干式熟成，鸭味更浓、肉质更嫩，伊面吸满微甜酱汁，是整桌人都会想夹的一道。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_1.jpg%3Fitok%3DSaKeBGYo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_2.jpg%3Fitok%3D-kJpgCKz&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_3.jpg%3Fitok%3DnMSFmG6d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ls_zhen-shun-interior-_4.jpg%3Fitok%3DboSGrjjM&q=75"></div>
-
-蒸顺落地窗望出去就是圣淘沙，室内以深蓝、沙色、木饰面和藤背椅为主，还有岭南“满洲窗”灵感的彩色玻璃。开放式厨房让你可以看到师傅在铁锅前现蒸，圆桌和卡座都适合家庭聚餐。想吃顺德干蒸又不想飞广东，这间可以先记下来。
-
-地点：VivoCity，1 HarbourFront Walk，#01-169/170，Singapore 098585 时间：11am – 10pm
-
-標籤：蒸顺、Zhen Shun、VivoCity
-
-
----
-### 网络酸民哪里来的底气？损人不利己，他们图的是什么?
-
-*2026-12-30 16:44｜高明*
-
-摘要：网络酸民常借匿名环境卸下责任感，把猜测当事实、把恶意包装成直率，进而肆意攻击他人。
-
-酸民行为多源于嫉妒、幸灾乐祸、跟风围攻和刷存在感，也有人打着“正义”旗号发泄攻击欲。
-
-恶毒评论会带来真实心理伤害；言论自由不等于免责，批评应建立在事实与理据上。
-
-面对酸言酸语，无须过度纠缠，但应适时澄清事实、保留证据，理性维护自身权益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_01.jpg%3Fitok%3DLywFPPGF&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
-
-在这个人人都能发言的网络时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
-
-有些人躲在屏幕后面，仿佛戴上了匿名面具，便自以为拥有了批评天下、羞辱他人的权力。
-
-他们不问事实、不求证据，把猜测当真相，把恶意包装成“直言不讳”；一旦被要求负责，反而理直气壮地指责别人“没有雅量、开不起玩笑”。
-
-冷静下来想想，酸民费尽心思敲键盘去伤害一个素昧平生的人，其实既不能让自己多赚一分钱，也无法改善自己的生活。
-
-这种典型的“损人不利己”，究竟图的是什么？他们哪来的底气？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_02.jpg%3Fitok%3Devm-9bbr&q=75"></div>
-
-在现实生活中，恶言相向需要顾忌形象、承担人际或社会评价的代价。但到了网络世界，一个头像、一串昵称就成了“安全掩体”。在责任感极度松动的匿名环境里，平时受到约束的情绪、偏见与攻击性少了阻力，便一股脑儿地释放出来。然而，匿名不代表无责，隐藏身份也不意味着可以任意践踏他人。
-
-这类酸民最喜欢看别人跌倒——你成功，他说你是运气好；你风光，他便急着落井下石。这正是心理学所说的“幸灾乐祸”（Schadenfreude）。他们不需要努力让自己变强，只要看到优秀的人遭遇挫折，就能在心里获得“你看，你也不过如此”的隐秘快感。这种优越感极其廉价，却能暂时缓解他们内心的自卑与不平衡。
-
-每当有人被推上风口浪尖，评论区常出现一面倒的围攻。许多酸民连来龙去脉都没搞清，就跟着起哄谩骂。当大家都在骂时，跟着站队既安全又省去独立思考的麻烦。更现实的是，几句尖酸刻薄的话若换来点赞、转发或争吵，便能给发言者带来短暂的“被关注感”。可惜，人多不代表真相，声大也不代表正义。
-
-不少酸民并不觉得自己在害人，反而自以为在“替天行道”。把自己架上道德制高点，仿佛就能肆无忌惮地使用难听的字眼，把对方批得体无完肤。但指出问题需要理据，发泄情绪才会辱骂人格。真正有原则的人懂得保留尊重；急着审判别人的人，往往只是借着正义之名，满足自己的攻击欲。
-
-面对面说话时，对方的表情与语气能提醒我们言辞的分寸。但在屏幕前，活生生的人被简化成了一个头像和一段文字，共情能力随之断崖式下降。随手敲下的一句恶毒评论，可能毁掉别人一整天，甚至造成长期的心理创伤。当人不再把对方当成真实的人，残忍便变得轻率。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_lifetips_internet-trolls_03.jpg%3Fitok%3DKvX4-oGt&q=75"></div>
-
-社会当然需要批评，不同的声音也不应一概被贴上“酸民”的标签。但批评必须建立在事实与理据之上。言论自由保障的是表达的空间，而不是免除责任的护身符；若只顾着散播不实言论、恶意诋毁，却拒绝核实与道歉，自由便沦为了伤人的工具。
-
-我们需要的不是人人都说好话，而是每个人都懂得：说话有分寸，批评有根据，做人有底线。
-
-面对酸言酸语，我们不必每句都认真纠缠，以免陷入无休止的内耗；但沉默不代表纵容，必要时依然要澄清事实、保留证据，维护自身权益。
-
-標籤：网络酸民、酸民、键盘侠、网络霸凌、网络暴力、r人性、心理
-
-
----
-### 5种茶绝对不要喝
-
-*2026-12-30 15:19｜vibes by 8world*
-
-摘要：喝茶也有讲究，若冲泡、保存或选择不当，原本养生的茶饮可能变成健康负担。
-
-65°C以上的滚烫茶会反复刺激食道，增加风险；冰茶虽无毒，但肠胃敏感者或空腹饮用，容易腹痛、腹胀。
-
-含糖茶除了茶味，也摄入大量游离糖，可能造成血糖波动、肥胖和蛀牙；“瘦身茶”多靠泻药或利尿成分，长期喝恐致脱水和电解质失衡。
-
-隔夜茶并非一定“致癌”，关键在保存是否妥当；浓茶则因咖啡因和茶多酚较高，可能引发胃部不适、心悸失眠，并影响铁与钙吸收。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div><p align="center"><em>本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div><p align="center"><em>1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg%3Fitok%3DCJNopnfE&q=75"></div>
-
-忙碌之余泡上一杯清茶，是许多人生活中惬意又养生的习惯。然而，茶虽好喝，却并非随时随地、来者不拒。
-
-如果冲泡方式不对、存放不当，或是挑错了种类，一杯原本用来滋养身心的茶，反而可能悄悄变成健康的负担。
-
-从现代营养学和食品安全的角度来看，以下这5种茶各有不同的隐患，日常饮用时一定要多留个心眼。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg%3Fitok%3DpdwgPqV-&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
-
-“滚烫”的定义以高于65°C为准。世界卫生组织旗下的国际癌症研究机构已将65°C以上的热饮列为2A类致癌物。滚烫的茶水会反复烫伤食道黏膜，日积月累，便增加了食道癌的风险。
-
-冰茶本身并无“毒性”，只是低温容易刺激胃肠道黏膜。对于肠胃本就敏感的人，或是在空腹状态下，喝下去很容易招致腹痛、腹胀等不适。
-
-无论是街头的手摇茶还是超市的瓶装甜茶，喝下去的往往不只是茶香，还有大量的游离糖。它不仅容易引起血糖波动，也会悄悄带来肥胖、蛀牙和代谢负担。
-
-许多标榜排毒瘦身的茶饮，其实暗含番泻叶、决明子等泻药或利尿剂成分。它们减掉的只是水分，并非脂肪；长期饮用，反而会换来肠道功能紊乱、脱水与电解质失衡。
-
-隔夜茶常背负“致癌”的骂名，但只要保存得当（如密封冷藏），它的亚硝酸盐含量其实远低于安全标准；真正让人拉肚子的，是久置后滋生的细菌。
-
-浓茶则是咖啡因与茶多酚的“重灾区”，空腹饮用容易刺激胃酸、引发心悸或失眠，还会妨碍身体吸收铁与钙。
-
-標籤：茶、喝茶、品茗、养生、健康生活、饮食禁忌
-
-
----
-### 新加坡华乐团音乐厅年底闭馆翻新 乐团将移师全岛多地演出
-
-*2026-12-29 23:04｜vibes by 8world*
-
-摘要：新加坡华乐团音乐厅将于2026年12月31日起关闭翻新，预计2031年重开；期间乐团演出与社区推广活动照常进行。
-
-乐团将转到全岛不同场地演出，继续通过“关怀系列”和免费户外音乐会“绿荫乐鸣”接触公众。
-
-2027年1月，新加坡华乐团将在新传媒剧院举办“春花齐放2027：空中陪你过新年”；3月至6月另有8场售票演出，并计划稍后海外巡演。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ls_sco.jpg%3Fitok%3DbnOF6Cv1&q=75"></div>
-
-位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
-
-音乐厅关闭期间，新加坡华乐团将继续在全岛不同场地举办音乐会，为观众带来精彩的华乐演出。
-
-虽然新加坡华乐团音乐厅将暂时关闭，但乐团的演出与社区推广活动将持续进行。
-
-新加坡华乐团将继续通过不同形式的音乐会、艺术推广及社区活动，让华乐走出音乐厅，在全岛各地与观众相聚。
-
-2027年，华乐团将以年度品牌新春音乐会“ 春花齐放2027：空中陪你过新年 ” 揭开新一年的演出序幕。音乐会将于1月22日及23日在新传媒剧院（The Theatre at Mediacorp）举行，连同 CAPITAL 958 全体DJ，以喜庆洋溢的华乐迎接农历新年。
-
-除了舞台演出，乐团也将持续通过“关怀系列”走进医院及护理院舍，以熟悉动人的乐曲为不同群体送上音乐的温暖。深受公众喜爱的免费户外音乐会“绿荫乐鸣”也将继续举办，并于1月30日来到裕廊湖花园，让公众在大自然中近距离欣赏华乐。
-
-从3月至6月，华乐团将陆续呈献8场售票演出，包括广受欢迎的“母亲节音乐会 2027：妈妈的回忆”、适合亲子同乐的“儿童音乐会2027：红龟粿女孩与音乐的秘方”，以及以中国4大名著为主题的“乐游四大名著”等。
-
-除了在本地持续与观众见面，乐团也计划于2027年稍后展开海外巡演，将华乐带到国际舞台，与海外观众分享新加坡独特的华乐声音。
-
-標籤：新加坡华乐团、Singapore Chinese Orchestra
+標籤：陈芳语、Kimberley Chen
 
 
 ---
@@ -4896,9 +2438,9 @@ Shymbulak距市区约半小时，是中亚大型滑雪胜地之一；即使不�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg%3Fitok%3D2ZIgYwvV&q=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_kimberley_chen_01.jpg%3Fitok%3D4SYgM-q0&q=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_almaty_01.jpg%3Fitok%3D-asaeVhO&q=75"></div><p align="center"><em>Otkeldi Gorge步道入口（图：黄匡宁）</em></p>
 
@@ -4974,6 +2516,980 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 
 
 ---
+### 网传Johnny Depp有望回归演出“Jack Sparrow”！
+
+*2027-01-02 11:00｜vibes by 8world*
+
+摘要：网传迪士尼正筹备“Pirates of the Caribbean”新作，Johnny Depp疑似洽谈回归，再饰“Captain Jack Sparrow”。
+
+Margot Robbie有望担纲主演；报道指“Jack Sparrow”戏份或减少，但仍是推动剧情的重要角色，另计划加入年轻男演员搭档。
+
+系列上一部于2017年上映，第6部多年只闻楼梯响；Margot Robbie曾说女性主导衍生片停摆，如今新进展再为系列掀起关注。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_johnny_depp_01.jpg%3Fitok%3DPyZYJe6m&q=75"></div>
+
+（综合讯） 经典“Captain Jack Sparrow”有望回归大银幕！好莱坞巨星Johnny Depp近日传出正洽谈回归迪士尼经典电影系列“Pirates of the Caribbean”，再度饰演深受影迷喜爱的“Captain Jack Sparrow”，而新作据报将由“Barbie”女星Margot Robbie担纲主演，令不少影迷期待。
+
+据美媒报道，“Pirates of the Caribbean”系列续集目前正在筹备中，Margot Robbie有望领衔主演，而Johnny Depp也正在洽谈回归事宜。虽然“Captain Jack Sparrow”在新作中的戏份可能不如以往吃重，但仍将是推动故事发展的重要角色。制作团队也计划安排一名年轻男演员与Margot Robbie搭档演出。
+
+“Pirates of the Caribbean”系列上一部作品“Pirates of the Caribbean: Dead Men Tell No Tales”于2017年上映。此后，第6部电影的筹备消息不时传出，但历经多年，拍摄计划至今仍未正式落实。
+
+事实上，Margot Robbie早在2022年11月接受美国杂志“Vanity Fair”访问时，便曾透露原定由女性角色主导的“Pirates of the Caribbean”衍生电影已不再推进。
+
+如今再传Margot Robbie将领衔新作，加上Johnny Depp有望再度化身“Captain Jack Sparrow”，也让这个睽违大银幕近10年的经典电影系列再添话题。
+
+標籤：Johnny Depp、Margot Robbie、Pirates of the Caribbean
+
+
+---
+### 傅子纯首个冥诞，遗孀哽咽告白：老公生日快乐
+
+*2027-01-02 11:15｜vibes by 8world*
+
+摘要：2027年元旦是傅子纯离世后的首个冥诞，遗孀Corrinna公开原定跨年夜发布却未上传成功的视频，向傅子纯送上生日祝福。
+
+Corrinna回顾2026年时表示，这一年经历了美好、悲伤与感动，也努力以正面态度面对变化，并坦言十分想念傅子纯。
+
+Corrinna透露自己长途奔波后仍赶往教会参加跨年活动；她也忆起曾与傅子纯在泰国跨年庆生，所幸当晚有好友陪伴安慰。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_jun-fu-corrinna-lee_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Corrinna FB）</em></p>
+
+（综合讯）2027年元旦是已故台湾男星傅子纯的首个冥诞，遗孀Corrinna昨天（1日）深夜分享一段原定于跨年夜发布、却未能成功上传的视频。回顾过去一年的点点滴滴，她感恩家人及好友一路陪伴，谈及对丈夫的思念时，更忍不住哽咽，最后对着镜头送上飞吻，深情告白：“老公生日快乐，I LOVE YOU。”
+
+Corrinna在视频中透露，自己历经长途搭车、飞行及转机等待，奔波超过一天后，仍准备前往教会参加跨年活动。
+
+回顾2026年，她坦言这是相当不一样的一年，希望好好记录这一年发生的大大小小的事，无论是美好的、悲伤的、感动的，还是自己努力以正面积极态度面对的种种经历，都将随着跨年画下句点。
+
+她感性感谢身边的每一位朋友及家人，说到一半更突然哽咽：“特别就是很想念子纯。”
+
+由于隔天元旦就是傅子纯的生日，她也不忘向丈夫送上生日祝福，最后对着镜头献上飞吻，令人鼻酸。
+
+事实上，Corrinna早在昨天凌晨1.30am左右便已发文悼念丈夫：“老公生日快乐（第一个冥诞）”、“宝贝真的特别特别的想你，我们拥有彼此的独家记忆。”
+
+她透露，前一天在泰国转机时，想起昔日与傅子纯一起在当地跨年、庆祝生日的甜蜜回忆。
+
+当时的她甚至已在心中盘算，未来该如何替丈夫庆祝50岁生日，又该带他到哪里旅行，如今却只能感叹：“一切时间停留在你最帅的时刻。”
+
+所幸，Corrinna在教会参加跨年活动时，身边的好友纷纷给予她拥抱及安慰，让她感受到自己被稳稳接住。
+
+她最后也写下“我们的爱没有休止符”、“换个方式继续爱彼此”、“定位永远为你开着”，字里行间尽是对丈夫无尽的思念。
+
+標籤：傅子纯、Jun Fu
+
+
+---
+### 抗癌后又遇中风！张达明靠轮椅代步，曾上网查骨灰龛位
+
+*2027-01-02 12:25｜vibes by 8world*
+
+摘要：张达明首度透露，自己2025年8月突发中风，现阶段仍需坐轮椅，并靠物理治疗练习拄手杖走路。
+
+张达明出席郭富城主演电影《无名指》首映礼后，途中突感左耳失去知觉，送院后当晚确诊中风。
+
+张达明2011年患鼻咽癌，治疗后虽康复，却留下双脚麻木、肌肉萎缩、重影、听力下降等后遗症。
+
+经历多年抗病，张达明坦言曾忧虑医药费，如今更珍惜家人与朋友陪伴，努力以乐观心态面对康复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_cheung_tat_ming_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）香港男星张达明近日受访时，首度透露自己2025年8月突发中风，至今仍需依靠轮椅代步，目前正通过物理治疗练习拄手杖走路。曾患鼻咽癌、饱受治疗后遗症困扰的他，坦言至今仍未适应坐轮椅的生活，康复进展也相当有限，但依然保持乐观心态，勉励自己：“努力保持身体健康！”
+
+张达明回忆，2025年8月，他出席 郭富城 主演的电影《无名指》首映礼时，不慎撞伤脚，于是提前回家。
+
+没想到，途中他突然感觉左耳失去知觉，随即前往医院急诊，当晚确诊中风并住院接受治疗。
+
+经过一段时间的治疗，他已能借助助行架走路，不过出院后仍需以轮椅代步，目前正努力通过物理治疗改善行动能力。
+
+张达明2011年在排练舞台剧《花心大丈夫》期间，因频繁流鼻血而求医，随后确诊鼻咽癌。为了不影响演出，他坚持完成几场演出后，才将患癌的消息告诉家人。
+
+经过化疗及放疗，张达明成功战胜癌症，却留下不少后遗症。
+
+据他忆述，当年化疗导致体内铂含量严重超标，引发中毒，造成双脚麻木及肌肉萎缩等问题，后来还陆续出现视物重影、听力下降及口齿不清等情况。
+
+昔日以反应敏捷、口才了得见称的张达明坦言，自己并不怨天尤人，只是遗憾失去了昔日的强项，无法再像从前那样逗得观众哈哈大笑。
+
+回顾多年来的抗病经历，张达明透露，自己曾因担心没有足够的钱治病，甚至上网查询过骨灰龛位。
+
+如今的他更加珍惜家人及朋友的陪伴，也学会坦然面对身体的变化，“天塌下来也得接受。看清自己的病情，努力治疗，放松心情，慢慢适应”。
+
+在张达明看来，家人的问候与悉心照顾，就是最好的良药。
+
+標籤：张达明、Cheung Tat Ming
+
+
+---
+### 中国跨年晚会谁最忙？周深、白鹿获封“劳模”，肖战连唱3首歌
+
+*2027-01-02 12:04｜vibes by 8world*
+
+摘要：中国各大电视台12月31日举办跨年晚会，央视、东方卫视和湖南卫视分别主打强大明星阵容、热门艺人集结和荧幕CP同台，竞争激烈。
+
+因部分节目预录，多名艺人得以跨台演出；白鹿一晚登上4个表演舞台，成为当晚最忙女星。
+
+周深同晚现身央视、B站、北京卫视、江苏卫视4场晚会，还在广西南宁举行个人跨年演唱会，成为焦点之一。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_xiao-zhan-bai-lu_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）中国各大电视台12月31日举行跨年晚会，为争夺收视率各出奇招，有的打出 全AI生成的科技牌 ，有的则集结当红小生、花旦及实力唱将，陪伴观众迎接2027年。其中，白鹿一人包办4个表演舞台，堪称当晚最忙女星；周深则化身“跨年劳模”，不仅亮相4台跨年晚会，还举办个人跨年演唱会，让网友笑称：“遥控器都快按出火星了！”
+
+中国中央电视台跨年晚会阵容鼎盛，邀来白鹿、刘诗诗、成毅、关晓彤、孟子义、娜扎、谭松韵及王鹤棣等人气艺人助阵。
+
+东方卫视也不遑多让，集结肖战、杨紫、田曦薇、林允、龚俊、章若楠及宋雨琦等当红艺人。
+
+湖南卫视则有张凌赫坐镇，更邀来4对人气荧幕CP同台合唱，包括《兰香如故》的谭松韵与刘学义、《玉簟秋》的丞磊与徐若晗、《今天是太阳雨》的杨超越与董思成，以及《美顺与长生》的刘浩存与黄轩，加上五月天主唱阿信、陶喆及张靓颖等实力唱将，话题十足。
+
+由于部分节目事先录制，白鹿、关晓彤、孟子义、谭松韵、宋雨琦及鞠婧祎等人气女星得以亮相两台跨年晚会。
+
+其中，白鹿一人就包办4个表演舞台，除了在央视与侯明昊合唱《我要找到你》，也在浙江卫视独唱《爱你但不出口》，与范丞丞、宋雨琦及李昀锐合唱“R&B All Night”，并与跑男团合唱《夜空中最亮的星》，让粉丝大饱眼福及耳福。
+
+周深更堪称“跨年劳模”，一晚接连亮相央视、B站、北京卫视及江苏卫视4场跨年晚会，同时还在广西南宁举行个人跨年演唱会，陪伴歌迷迎接新一年。
+
+除了精彩演出，众星跨年造型也是一大看点。
+
+孟子义除了以中式造型亮相，还分别换上白色羽毛“天使”及黑色亮片“魔鬼”造型，展现截然不同的风格。谭松韵则换上纯白连身裙及墨绿色长裙，各具韵味。
+
+刘诗诗一袭中式长裙尽显东方美；杨紫身穿金色露肩宫廷风礼服，宛如皇后驾到，气势十足；田曦薇则以格纹迷你裙及黑色蕾丝短裙登场，大秀美腿，洋溢青春气息。
+
+湖南卫视跨年晚会由五月天主唱阿信打头阵，献唱《最好的一天》，瞬间炒热现场气氛。
+
+人气男神 张凌赫白西装、白网纱造型再度封神 ，除了献唱《玻璃》，也与闫妮合唱《你不要那样看着我的眼睛》。
+
+事实上，刚过完生日的张凌赫，早前在 生日直播 中坦言自己对唱歌感到相当焦虑，更提前向粉丝喊话：“希望大家听就行，就当是我去给大家助助兴就行了。”
+
+另一边，肖战在东方卫视跨年晚会上一连献唱《异想天开》、《重来》及《光点》3首歌曲。
+
+由于粉丝应援备受关注，东方卫视在晚会开始前特地发布声明，强调严禁粉丝在场馆周边聚集及应援，若不听劝阻，相关嘉宾的节目安排可能被取消。肖战工作室也转发声明，呼吁粉丝遵守活动规定。
+
+標籤：周深、白鹿、肖战、Xiao Zhan、张凌赫、Zhang Linghe
+
+
+---
+### 新年前送别父亲，黄美棋：你终于不必再痛了……
+
+*2027-01-02 10:24｜vibes by 8world*
+
+（综合讯）前TVB女星黄美棋于2026年12月31日在IG发长文，悲痛公开父亲离世的噩耗。她晒出一张紧握爸爸双手的黑白照片，透露父亲已于12月30日安详离世，字里行间流露出对父亲的感恩与万般不舍。黄美棋在长文中感谢父亲一生的付出，并透露在爸爸生命最后的日子里，自己有幸长时间陪伴在侧，向他说了许多心底话。从她分享的照片可见，父亲的手指上戴着血氧仪，而她则紧紧握着爸爸的手，画面令人鼻酸。黄美棋感激父亲一直忍着病痛，坚持陪伴家人度过冬至及圣诞节。虽然难忍离别之痛，但她也感恩爸爸终于不再受病痛折磨。痛失挚亲的黄美棋坦言，目前心情依然十分悲痛，需要时间慢慢平复。不过，她已答应父亲会努力继续向前迈进，拍摄更多优质影视作品及视频，也会牢记父亲的教诲，时刻保持谦卑。黄美棋最后向父亲深情告白，承诺往后将由子女们来守护他，并期盼有朝一日能与父亲在充满光芒的地方再度重聚。
+
+摘要：黄美棋2026年12月31日在IG发文，透露父亲已于前一天安详离世，并公开握着父亲双手的黑白照片悼念。
+
+黄美棋感谢父亲多年付出，也庆幸在父亲生命最后阶段能长时间陪伴，向父亲说出心底话。
+
+黄美棋提到父亲忍着病痛陪家人过冬至及圣诞节；虽然万分不舍，但也欣慰父亲终于不再受折磨。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div>
+
+“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+陈芳语2027年元旦报喜，点头嫁混血足球员男友！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_maggie_wong_01.jpg%3Fitok%3DBRTfxv2z&q=75"></div><p align="center"><em>（图：互联网、黄美棋IG）</em></p>
+
+前TVB女星黄美棋于2026年12月31日在IG发长文，悲痛公开父亲离世的噩耗。她晒出一张紧握爸爸双手的黑白照片，透露父亲已于12月30日安详离世，字里行间流露出对父亲的感恩与万般不舍。
+
+黄美棋在长文中感谢父亲一生的付出，并透露在爸爸生命最后的日子里，自己有幸长时间陪伴在侧，向他说了许多心底话。
+
+从她分享的照片可见，父亲的手指上戴着血氧仪，而她则紧紧握着爸爸的手，画面令人鼻酸。
+
+黄美棋感激父亲一直忍着病痛，坚持陪伴家人度过冬至及圣诞节。虽然难忍离别之痛，但她也感恩爸爸终于不再受病痛折磨。
+
+痛失挚亲的黄美棋坦言，目前心情依然十分悲痛，需要时间慢慢平复。
+
+不过，她已答应父亲会努力继续向前迈进，拍摄更多优质影视作品及视频，也会牢记父亲的教诲，时刻保持谦卑。
+
+黄美棋最后向父亲深情告白，承诺往后将由子女们来守护他，并期盼有朝一日能与父亲在充满光芒的地方再度重聚。
+
+標籤：黄美棋、Maggie Wong
+
+
+---
+### 本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功
+
+*2027-01-01 22:10｜吴淑慧*
+
+摘要：芳榕今天（2027年1月1日）在IG晒出巴厘岛求婚照和视频，宣布订婚，并以“sharing a piece of 2026”分享这份延续到2027的喜讯。
+
+画面显示求婚现场设于海景场地，布置温馨浪漫，芳榕戴上戒指出镜，圈中好友与粉丝随后留言送上祝福。
+
+芳榕7岁入行，演戏22年；她曾于2025年9月5日宣布暂别演艺圈，结合心理学背景，转向心理健康、正念与社会关怀领域。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div>
+
+“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+陈芳语2027年元旦报喜，点头嫁混血足球员男友！
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3D-2E0mHae&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+本地艺人芳榕今天（2027年1月1日）在IG晒出在巴厘岛被求婚成功的图集和视频，正式宣布订婚！她在文案中写着“to 2027 — 🤍 filled with love and intention sharing a piece of 2026 that was of great joy ☺️”，把2026年的一份大喜事，带到2027年跟大家分享。
+
+从图集可以看到，求婚场景设在巴厘岛，有蓝天、海景和精心布置的浪漫氛围，芳榕在镜头前又惊又喜，手上戴着戒指，脸上藏不住笑意。贴文一出，圈中好友和粉丝纷纷留言恭喜，祝福她和未婚夫接下来一起展开更多人生冒险。
+
+芳榕是本地观众熟悉的艺人，7岁就入行演戏，一演就是22年。她在 2025年9月5日发文表示决定，结合心理学背景转向心理健康、正念与社会关怀方向。这次在巴厘岛被求婚成功，也让2027年一开始就喜事连连。
+
+標籤：芳榕、Fang Rong
+
+
+---
+### 麦当劳神秘酱料揭晓：是香菜酱！1月7日起随餐加购，香菜派和反香菜派都要疯了
+
+*2027-01-01 13:28｜吴淑慧*
+
+摘要：麦当劳揭晓此前预告的“神秘新酱料”为香菜酱，将配合农历新年福气汉堡系列限时登场。
+
+香菜酱从2027年1月7日起开卖，同日回归的还有Sweet 'N Sour酱、辣味鸡块，以及$8.80的McDonaldland Pals盲盒。
+
+福气汉堡系列已开卖，经典福气鸡肉堡套餐从$8.95起，双层福气牛肉堡套餐从$10.85起。
+
+2027年1月14日起，麦当劳再推加入鲜蘑菇的全新Bountiful Prosperity系列，套餐从$10.55起。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_mcdonalds-1.png%3Fitok%3Dyfn-Tz7M&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+麦当劳 之前卖关子的“神秘新酱料” ，答案今天（2027年1月1日）终于揭晓——是香菜酱！配合农历新年福气汉堡系列，这款限时酱料将从2027年1月7日起登场，和回归的Sweet 'N Sour酱、辣味鸡块一起加入菜单。
+
+之前麦当劳只肯透露这是一款“全新、限时”的蘸酱，还卖关子问大家“猜猜看”，吊足胃口。现在谜底揭开，香菜酱正式加入福气汉堡阵容。对香菜控来说，这大概是新年最值得期待的一蘸；对反香菜派来说，大概也是新年最想绕开的一蘸。不管你是哪一派，1月7日起买餐时都可以加购试试看。
+
+福气汉堡系列 已经开卖，经典福气鸡肉堡套餐从$8.95起、双层福气牛肉堡套餐从$10.85起。2027年1月14日起还有全新的Bountiful Prosperity系列，在黑胡椒酱和洋葱之上再加鲜蘑菇，套餐从$10.55起。1月7日同一天回归的还有Sweet 'N Sour酱和辣味鸡块，以及$8.80的McDonaldland Pals盲盒。
+
+標籤：麦当劳、McDonald's、香菜、coriander、2027新春攻略
+
+
+---
+### 余仁生2027农历新年系列“花开纳福” 19款礼篮$138起，附刮刮乐总奖值$316,888
+
+*2027-01-01 12:25｜吴淑慧*
+
+摘要：余仁生新加坡推出以“花开纳福”为主题的2027农历新年系列，灵感取自卓锦万代兰，结合兰花包装、羊年设计与多款新春礼品，突出本地特色。
+
+品牌邀请欧萱主演微电影“When Love Blooms”，并穿上Opera Tang定制礼服，借一家团圆过年的画面呼应兰花盛放与亲情祝福。
+
+系列涵盖19款礼篮，售价从$138到$8888，也有多款创意礼盒；EuRewards会员可享5%折扣、免费送货，并附“Scratch & Redeem Sure-Win”刮刮卡及满额赠品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-2.jpg%3Fitok%3DfJFa4dv2&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+羊年将至，余仁生新加坡以“花开纳福”（Blessings in Full Bloom）为主题，推出2027农历新年系列。这次灵感来自新加坡国花卓锦万代兰（Vanda Miss Joaquim），把兰花的坚韧与美丽，比作需要时间、心思和关怀滋养的珍贵关系。从兰花主题包装、金色羊年图案，到礼篮和创意礼品，系列都带着浓浓的新加坡味。
+
+品牌也请来本地演员欧萱主演新年微电影“When Love Blooms”。影片以兰花含苞待放开场，欧萱挑选礼物、写下祝福，母亲准备团圆饭，一家人聚在一起过年，兰花也渐渐盛开，最后以一张新的全家福和盛开的兰花收尾。欧萱在微电影中穿的那件卓锦万代兰灵感礼服，由本地时尚创意人Opera Tang特别定制，把国花之美穿在身上。
+
+礼篮方面，余仁生推出19款新年礼篮，价格从$138到$8888，涵盖鲍鱼、燕窝、人参和传统保健品，也有素食和清真（halal-friendly）选项。EuRewards会员可享5%折扣、免费送货和指定赠品。今年每个礼篮还附一张“Scratch & Redeem Sure-Win”刮刮卡，总奖值$316,888，奖品来自余仁生、Dyson和OSIM，兑换期从2027年2月7日至4月30日，提醒收礼人趁新鲜打开礼篮。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-3.png%3Fitok%3D_41FaM7_&q=75"></div>
+
+创意礼品方面，有 $198 的 “Auspicious Harmony Gift Set” ，附一个复古唱片机造型蓝牙音箱； $288 的 “Abundance Blessings Gift Set” 用木框提篮装着节庆珍品；还有 $138 的 “Prosperity in Bloom” 、 $168 的 “Golden Blessings” 和 $528 的 “Fortune Chest” 宝箱礼盒，内含干邑和滋补品。系列也有燕窝、鸡精、鱼形礼盒和“Bucket of Gold”等选择。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_eu-yan-sang-4.png%3Fitok%3DAQTml5rB&q=75"></div>
+
+消费满$168送价值$18.80的限量三宝礼盒（Limited Edition Triple Prosperity Gift Set）；消费满$398送价值$69.90的50g花旗参片；消费满$728送价值$89.90的鲍鱼海鲜汤三罐；消费满$1288送价值$189.90的燕窝和1.2ℓ电子炖锅。另外，附限量版国花与羊年红包封套。
+
+余仁生2027年农历新年系列在余仁生门店、官网和手机App发售，想送一份有新加坡味的新春礼，这个系列可以慢慢挑。
+
+標籤：余仁生、Eu Yan Sang、欧萱、Jeanette Aw、2027新春攻略
+
+
+---
+### 肖战穿TOD'S羊年限定系列，米白配红太可以！
+
+*2027-01-01 09:57｜吴淑慧*
+
+羊年将至，TOD'S特别呈献2027农历新年限定系列，以温润米白与节庆红色为主调，融入灵动的羊年生肖元素，在经典意式设计中点缀新春意趣。品牌全球代言人肖战也倾情演绎节日影像，以细节特写和轻盈转场，把围巾、步履和衣装细节徐徐呈现，为羊年新岁揭开序幕。
+
+摘要：TOD'S推出2027农历新年限定系列，以米白、红色为主调，结合羊年生肖元素，延续品牌经典意式设计。
+
+品牌全球代言人肖战拍摄节日影像，呈现围巾、鞋履与服饰细节，为系列增添新春氛围。
+
+系列主打运动鞋、丝巾、T Signature手袋、手环及女士短袖上衣，结合羊首图案、红色缝线与金色T字细节。
+
+TOD'S表示，该系列已在全球指定TOD'S精品店及官网tods.com发售。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_xiao-zhan-tods-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_6.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_10.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_13.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_tods-_7.jpg?w=1200&ssl=1&quality=75"></div>
+
+系列中最吸睛的是米白色运动鞋（Tod’s lace-up sneakers），红色缝线沿鞋身和鞋带点缀，经典廓形融合复古与都市感，日常穿搭或节日出行都合适。丝巾（silk scarf）以米色铺陈，红色线条勾勒出灵巧的羊首图案，呼应新岁吉祥寓意，也为新春造型添一抹轻盈趣味。
+
+配件方面，T Signature手袋（Tod’s T Signature Bag）以浓郁红色皮革打造，金色缝线和标志性字母T点缀，精巧廓形配细腻质感，节日气氛自然融入举手投足；同色皮革手环以金色圆孔和字母T呼应，线条利落。
+
+女士成衣则是一件简洁短袖（refined short-sleeved T shirt），领口和袖口以鲜明红色饰边勾勒，胸前点缀羊首与品牌字母组合标识，利落剪裁中带出新春跃动气息。
+
+TOD'S这一系列把从容优雅与精湛工艺放在一起，用别致格调和创新巧思迎接农历新年。系列于全球指定TOD'S精品店及官网tods.com发售，想入手羊年单品的话，可以留意品牌最新消息。
+
+標籤：肖战、Xiao Zhan、Tod's、2027新春攻略
+
+
+---
+### 几许璀璨，终究，逃不过原生家庭的痛
+
+*2026-12-31 20:13｜杨嘉雯*
+
+摘要：TVB台庆剧《璀璨之城》虽经历停拍、易角及宣传争议，播出后仍成为自2025年以来首播首周收视最高的剧集。
+
+剧集由张智霖、吴卓羲、高海宁、张曦雯、姜大卫、江美仪、陈滢等主演，以澳门豪门“官家”权斗为主线，聚焦兄弟争权、婚姻算计与家族秘密。
+
+故事以多重反转和灰色人物关系制造追看性，但部分情节依赖回忆补充布局，令叙事逻辑显得单薄，带有“短剧长拍”的观感。
+
+《璀璨之城》在对白和长镜头运用上见争议，不过构图、造型与部分演员表演仍具亮点，提升了整体视觉吸引力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_04.jpg%3Fitok%3DLBj9yIUK&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_02.jpg%3Fitok%3DdWjTo1sg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_03.jpg%3Fitok%3D_ierLlkC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20261231_ent_this-city-never-sleeps_01.jpg%3Fitok%3DYaAnDebO&q=75"></div>
+
+2026年的TVB台庆剧之一《璀璨之城》，经历了停拍、易角、播出时闹出靠女演员的裸露戏份博眼球、主演被批矮化女演员之间的比较行为等风波后，依旧成为自2025年以来首播首周收视最高的剧集。
+
+据知，剧组早在2024年就找上了张智霖，这名披荆斩棘的TVB老熟人。和他同样在TVB打滚过、也上过《披荆斩棘的哥哥》节目的吴卓羲，这次饰演其弟弟，还有高海宁、张曦雯、姜大卫、江美仪、陈滢等人主演，单看演员卡士，其实颇为“璀璨”。
+
+剧名里的“城”，所指的当然是取景地澳门，但故事并没有围绕着人们所熟知的澳门博彩业而展开，而是发生在掌控着“尚利锋集团”的“官家”。集团的董事会主席“官志琛”（姜大卫饰）在宣告退位后，使手段安排了长子“官孝贤”（张智霖饰）和次子“官孝君”出任集团联席行政总裁，表面上让两兄弟平起平坐，实际上是想挑起两人的斗争，好让自己坐享渔翁之利，钻空子晋身成母公司的董事。
+
+为求出奇制胜，“官孝贤”竟然与弟弟的前女友兼香港检控官“洪海允”（高海宁饰）联姻，好利用女方的野心与不甘，以此削弱“官孝君”及妻子“王雪莹”（张曦雯饰）的势力。几番风起云涌，“官孝贤”已数次接近胜利，谁知在精神病院待了30年的官家正宫太太“丁丽明”（江美仪饰）被接获出院，而这名深知官家最大秘密的“大妈”，再度开启整个家族的权力游戏......
+
+站在故事的开头，豪门+兄弟内斗+闺蜜反目，这几种题材叠加在一起的结果，固然很juicy；豪门扭曲的人际关系、考验人性的欲望、不得不干的“必要之恶”......也打破了传统港剧里那种忠奸分明的人物塑造。但再猎奇的剧情、再出人意料的反转，也掩盖不了其轻轻一碰就倒的逻辑基底。
+
+首集的节奏虽快，但表现略觉拉跨。人物之间的对话，与其说感觉很尬，不如说演员把怀疑以华语写成的对白，转换成粤语念了出来。对白里的许多字眼，以看惯了港剧的观众角度来看，并不是日常的港式粤语，反而更像广东地区的用词。但考虑到剧情是发生在澳门，那这一点的“听不惯”也无可厚非。
+
+不能否认，反转再反转的剧情，确实很带动追剧时的爽感，但一经细想，不少峰回路转的情节，都是在剧情发生后，才通过回忆镜头来解释人物之前的部署。这种处理方式，宛如“短剧长拍”，一、两次还觉得有新鲜感，看多了就感觉如鲠在喉，那种被短剧算法死死拿捏的别扭感挥之不去。
+
+《璀璨之城》的故事底层逻辑，其实就建立在“官志琛”一角的为人夫、为人父的扭曲变态心理。前情乐见自己的正室和爱妾为了争宠和产下官家的第一名儿子而斗得一死一疯；后期更为两名亲生儿子建起斗兽场，激发出长子的癫狂控制欲、利用了次子想守护家庭的心理，更操控了两名儿媳、还有女儿与女婿的人生，诱发全员畸变的人格，人人都有“黑材料”，个个都离不开“君临舫”这个死结，可说是近年来人物性格的灰度相当浓厚的港剧。
+
+导演似乎格外中意一镜到底的镜头运用，锚定着人物而运行的镜头，带出了女演员们用心策划的造型和服妆道，亦突出了大结局时张智霖那场尤为亮眼的独角戏。但凡事过犹不及，长镜头用多了，反而有种“这场戏也有必要一镜到底吗？”的感觉，不过剧中构图出色，每一次的定格都能自成剧照，是这部台庆剧的一抹惊艳。
+
+標籤：璀璨之城、张智霖、姜大卫、江美仪、高海宁、张曦雯
+
+
+---
+### 节目表（1月4日至1月10日）
+
+*2026-12-30 23:09｜vibes by 8world*
+
+Portraits of Delusion寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。剧情讲述受到当局追捕的画家尹以浩，为了逃离京城的重重危机，躲进南门宾馆，并受托替宾馆隐居的主人绘制肖像。这间地处偏僻、与世隔绝的宾馆，长年笼罩在离奇死亡、骇人警告与难以言喻的诡异传闻之中。然而，当以浩初次见到宾馆主人美丽而神秘的孙女时，逃亡的念头便顿时被抛诸脑后。这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。1月4日，星期一，Disney+上线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_01_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Disney+）</em></p>
+
+寒冬将至，长夜渐深，一段交织着谜团、心碎与禁忌迷恋的神秘故事即将揭开序幕！由秀智、金宣虎主演的血色唯美韩剧“Portraits of Delusion”，邀请观众踏入一个眼见未必为凭的诡谲世界。
+
+剧情讲述受到当局追捕的画家尹以浩，为了逃离京城的重重危机，躲进南门宾馆，并受托替宾馆隐居的主人绘制肖像。
+
+这间地处偏僻、与世隔绝的宾馆，长年笼罩在离奇死亡、骇人警告与难以言喻的诡异传闻之中。 然而，当以浩初次见到宾馆主人美丽而神秘的孙女时，逃亡的念头便顿时被抛诸脑后。
+
+这名年轻画家深深为她的魅力所迷惑，同时试图揭开她过往的身世谜团，全然不知道自己将卷入一场关于吸血鬼的古老战争。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_02.jpg?w=1200&ssl=1&quality=75"></div>
+
+8频道新剧《早知道》由田铭耀、蔡琦慧、郭亮、胡煜诗、黃振隆、谢俊峰及卓芳娴主演。
+
+剧情讲述王海龙（田铭耀饰）是昔日龙虎武师，如今是停滞不前的汽车销售员。一次雷击后，他获得“早知道”的超能力，却有个限制：说出口就会发生，行动才可能改变。起初他借此翻身，但很快卷入危机。
+
+父亲被诈骗、妹妹婚变，妻子心智退化，婚姻形同不复存在。当他以为还能挽救，却梦见自己与弟弟将死于车祸。面对注定的结局，他还能改变命运吗？
+
+1月5日起，星期二， mewatch 上线。1月7日起，每逢星期一至五，9pm，8频道播出。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：星期二特写）</em></p>
+
+岛是一个很有意思的字。一只鸟停在一座山上，飞越海洋时，它需要一个落脚的地方。停下来，歇一歇，再继续出发。人与岛的关系，或许也是如此。
+
+《星期二特写》推出的新系列《海岛岁月》横跨8座离岛，毛广岛、韩都岛、圣约翰岛、拉扎鲁斯岛、乌敏岛、龟屿岛、圣淘沙和德光岛，透过不同世代的人与离岛结下的缘分，探寻岁月流转中，人与岛之间的记忆。
+
+在第1集中，潜水教练会带观众走进韩都岛绚丽的海洋世界，毛广岛的在职炼油公司职员讲述这座岛屿如何建立我国的炼油帝国。
+
+1月5日起，每逢星期二，8.30pm，8频道和 mewatch 上线。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261231_ent_tvhighlights_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
+
+韩国料理竞赛节目“Culinary Class Wars”第3季将首度不再由主厨个人单打独斗，而是改由餐厅作为参赛单位，展开“餐厅对决餐厅”的全新竞赛。由4位目前任职于同一家餐厅的主厨组队，将以餐厅之名出战，让过去展现个人实力的舞台，升级为团队共同捍卫荣誉、奋力求胜的生存之战。
+
+此外，同一品牌旗下、于不同地点营运的分店，也能合组一支队伍参赛。前两季的参赛者本季也代表餐厅出赛，包含李连福主厨的中餐厅“木兰”、米其林一星的怀石料理“GAGGEN”以及自2023年到2026年连续获得米其林二星的“Soign é”等都参与。
+
+標籤：节目表、TV Highlights
+
+
+---
+### 郑惠玉希望《三面夏娃》、《双天至尊》被翻拍，陈丽贞喊话要当赌后！
+
+*2026-12-29 18:22｜林家豪*
+
+摘要：新加坡华族文化中心与新传媒推出“闪耀四方：新加坡电视剧特展”，开放至2027年1月26日，带观众回顾本地电视剧黄金年代。
+
+郑惠玉盼《三面夏娃》重拍，也看好《双天至尊》，并希望《志在四方》第3季成真；若参演，她想在《双天至尊》客串赌艺高手。
+
+向云最想翻拍《戏班》；陈丽贞期待《双天至尊》翻拍或续集，点名想演“赌后”；黄炯耀则首选《雾锁南洋》，想挑战阿水一角。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_01.jpeg%3Fitok%3DB9wr63MJ&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+
+新加坡华族文化中心与新传媒携手打造的“闪耀四方：新加坡电视剧特展”开放至2027年1月26日，让观众重温新加坡电视剧的黄金年代。若能选一部本地经典剧翻拍，阿姐郑惠玉、向云、陈丽贞及黄炯耀各自的首选是哪部剧？
+
+郑惠玉告诉vibes，若能让经典剧以全新面貌与观众见面，她心中已有首选。“我觉得我可能有私心，我想看到《三面夏娃》重拍。剧中3个女生从小的遭遇不一样，她们的奋斗史和一路走来的经历，是蛮有启发性的一个故事。我觉得重拍的话，应该是蛮好看的。”
+
+除了《三》，郑惠玉也看好《双天至尊》翻拍，相信观众会喜欢，同时不忘许愿：“我也希望可以拍《志在四方》第3季。”
+
+若有机会参与经典剧翻拍，郑惠玉认为《三》围绕3名女孩各自的发展，似乎没有适合自己的角色。相较之下，她倒是有兴趣在《双天至尊》中客串，饰演挑战主角赌艺的高手。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_02.jpeg%3Fitok%3DyaACI-ya&q=75"></div>
+
+向云则希望1987年播出的《戏班》能再度搬上荧幕。当年一人分饰母女两角的她，至今仍对这部作品念念不忘。
+
+“这部戏真实记录了新加坡地方戏曲走入末期、面临生死存亡的故事，戏里戏外都让我有很多感触。”
+
+若有机会参与翻拍，向云笑言自己已不再年轻，如今只能饰演年长的角色，但她对角色并不设限。
+
+“我一定要演戏班里的一员，不管演什么角色都可以。因为这部剧讲述一个戏班的兴衰，还有花旦、小生之间的感情和爱恨纠葛。其实这真的是一部很好很好的电视剧。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_03.jpeg%3Fitok%3DciJQhuqu&q=75"></div>
+
+陈丽贞同样对《双》情有独钟，当年未能参与演出，至今仍留有遗憾。
+
+“那时候他们在开拍的时候，我就在想，哎呀，为什么制作组没有找我演？因为我很喜欢演这种有动作、又好玩的戏。所以如果有翻拍或者续集的话，我希望是《双天至尊》。”
+
+至于心仪的角色，陈丽贞毫不犹豫地说：“我就是要演赌后！”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_singaporetv_04.jpeg%3Fitok%3Dgjt84DrJ&q=75"></div>
+
+黄炯耀不假思索地表示，自己最想翻拍的经典剧是《雾锁南洋》。
+
+“我觉得这是一部很有代表性的新加坡本地制作，又能够带出我们本土的风土民情，绝对是首选。”
+
+若有机会参与翻拍，黄炯耀也早已锁定心仪的角色，笑言：“我当然想演阿水啊，可是不晓得公司愿不愿意让我演。”
+
+日期：至2027年1月26日 时间：10am-6pm 地点：新加坡华族文化中心创意室, 6楼 费用：入场免费 详情： singaporeccc.org.sg/zh-hans/
+
+標籤：闪耀四方：新加坡电视剧特展、Singapore TV: From Local to Global、郑惠玉、Zoe Tay、向云、Xiang Yun、陈丽贞、Aileen Tan、黄炯耀、Brandon Wong
+
+
+---
+### 本地歌手黄绣惠原创歌曲《茶骨南洋》登江苏春晚！2月8日香港开唱
+
+*2026-12-31 11:38｜高明*
+
+摘要：本地歌手黄绣惠宣布将于春节期间登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，迎来演艺事业新进展。
+
+黄绣惠将携手Lina Music Studio的小提琴乐队演唱原创歌曲《茶骨南洋》，借作品展现中华文化与南洋风情交融的特色。
+
+黄绣惠希望通过这次国际舞台，让更多海内外观众认识她的音乐创作与新加坡独有的南洋文化。
+
+结束春晚演出后，黄绣惠将于2月8日在香港沙田潮语浸信会举行个人原创音乐会，与当地观众分享《茶》背后的创作心意。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ent_music_joey-wee-original-song-to-feature-at-jiangsu-spring-festival-gala-and-hong_kong-show-on-feb-8.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+本地歌手黄绣惠迎来演艺事业新喜讯！她昨天（30日）在社媒上难掩兴奋地宣布：“我要上春晚啦！”
+
+春节期间，她将携手Lina Music Studio的小提琴乐队，登上江苏省广播电视总台国际频道《诗韵国风》新春盛典国际春晚分会场，演唱原创歌曲 《茶骨南洋》 。
+
+她在帖文中表示，能够获得这次演出机会深感荣幸，也希望借着原创作品，让世界各地的华人听见来自南洋的声音，感受中华文化底蕴与南洋风情交融的独特韵味。
+
+《茶》以“茶”为文化意象，结合南洋地域特色的创作构思，令人期待她如何将熟悉的文化情怀转化为具有地方色彩的音乐表达。而小提琴乐队的加入，更将以悠扬细腻的音色为歌曲增添层次，碰撞出别样的舞台魅力。 对本地歌手而言，能在国际春晚舞台唱响原创作品是难得的曝光机会。黄绣惠也希望借此让更多海内外观众认识她的音乐创作，以及新加坡独有的南洋文化特色。
+
+而在登上春晚后，她又将马不停蹄地于2月8日（大年初三），在香港沙田潮语浸信会举办个人原创音乐会。
+
+她特别邀请身在香港的朋友到场支持，希望能亲自为当地观众献唱《茶》，分享这首原创歌曲背后的音乐心意，并表示接下来会认真练歌、做好准备，期待现场与大家见面。
+
+標籤：黄绣惠、Joey Wee
+
+
+---
+### 王康乐助阵贺岁MV还“倒贴”老婆，张颖双甜曝夫妻已开拼“羊宝宝”！
+
+*2026-12-29 10:07｜林家豪*
+
+摘要：YES 933 DJ张颖双推出第4首原创羊年贺岁歌“G.O.A.T”，由许佳麟作曲，她包办填词和演唱，盼以年轻化方式推广华语音乐与中华文化。
+
+新歌制作连同MV约耗资4万5000新元，获Skechers部分赞助，丈夫王康乐也参与演出、和声及资助，夫妻还一起练舞拍摄。
+
+“G.O.A.T”结合羊年与“Greatest of All Time”双关，借家人化身佼佼者传递珍惜身边人的寓意；张颖双也透露已开始考虑生育，期待顺其自然迎接宝宝。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_01.jpg%3Fitok%3Dod3bibr2&q=75"></div><p align="center"><em>（图：张颖双提供）</em></p>
+
+继《SING A 龙 Dance A 龙》、《哎哟大过年的你 不要那么 LAZY》、《马马不虎虎》后， YES 933 DJ张颖双推出第4首原创羊年贺岁歌曲“G.O.A.T”，首次邀来马来西亚音乐创作人许佳麟作曲，自己则负责填词及演唱。她希望为传统节庆注入年轻元素，让更多年轻人感受到华语音乐及中华文化的魅力。
+
+张颖双接受vibes专访时分享新歌的创作幕后，透露许佳麟曾为她创作歌曲“I Do I Do”作为结婚礼物，也促成了这次的贺岁歌曲合作。“我跟他的缘分，还有这份友谊真的非常可贵。他有个称号叫‘新年歌曲制作机’，他写的曲子真的很棒。”
+
+连续4年亲力亲为制作贺岁歌曲，张颖双透露，这次从歌曲制作、MV拍摄到带领团队飞往马国，总费用约4万5000新元，部分费用则获得“金主爸爸” Skechers的赞助。
+
+笑称自己的贺岁歌曲至今仍未开始赚钱，张颖双今年获得老公的暖心支持，王康乐不仅参与MV演出及歌曲和声，还主动掏腰包赞助老婆。“今年他不只免费演出，他是倒贴哦！他说，‘老婆，你做新年歌太辛苦了，我转一点钱给你’。”
+
+王康乐继去年在马年贺岁歌曲《马》的MV中献出舞蹈首秀后，今年再度挑战舞蹈，张颖双更以“进步神速”4字形容老公的舞艺。夫妻俩先在家一起练习舞步，王康乐随后自行练习，正式上课时还获得舞蹈老师的肯定。
+
+新歌歌名巧妙结合羊年生肖及网络流行用语“Greatest of All Time”（史上最强）的双重含义，MV则安排家人化身各领域的佼佼者，传递珍惜身边人的寓意。“其实我们很多人都希望可以跟很优秀的人在一起，但是仔细一看，最优秀的人已经在我们身旁了，他们就是我们的家人。”
+
+歌曲也融入两首儿童歌谣“Baa Baa Black Sheep”及“Mary Had a Little Lamb”的旋律，并邀来亲友及小朋友献声，让张颖双倍感意义非凡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F29%2F20261229_ent_hazelleteo_02.jpg%3Fitok%3DNZgEwvnT&q=75"></div>
+
+在2026年6月结婚的张颖双，即将首次以人妻身份迎接农历新年，张颖双相当期待派红包，更放话小朋友若在街上遇见她，只要唱上两句“G.O.A.T“，就能获得红包。
+
+面对亲友可能出现的催生攻势，她不但毫不担心，反而乐于收下大家的祝福，更笑言已想好应对方式：“我就会说，我们已经在试了，有什么意见吗？把球丢回给他们！”
+
+张颖双大方透露，夫妻俩近期已开始有生育的打算，但现阶段仍抱持顺其自然的心态。她也不讳言期待在2027年升格当妈：“我其实希望我可以生个羊宝宝。”
+
+不过，比起生肖和性别，她更看重孩子的健康，“无论是什么年份、什么性别，还是希望宝宝健康平安就好了。”
+
+“G.O.A.T”在12月30日正式上线各大数码音乐平台。
+
+標籤：张颖双、Hazelle Teo、王康乐、James Wong、G.O.A.T、2027新春攻略
+
+
+---
+### 周杰伦、阿密特年末送惊喜！同日推出新歌
+
+*2026-12-30 13:54｜vibes by 8world*
+
+（综合讯）2026年即将结束，华语乐坛迎来两大惊喜！周杰伦今天（30日）推出全新单曲《摇滚圣徒》，将演唱会上的即兴改编化为正式作品；张惠妹则以“阿密特”（AMIT）的身份惊喜回归，时隔11年推出全新作品，更从1pm起，每隔一小时发布一首新歌，一连推出10首歌曲，让歌迷大饱耳福。周杰伦回应歌迷敲碗
+
+摘要：周杰伦在2026年尾推出新单曲《摇滚圣徒》，把“嘉年华II世界巡回演唱会”上的即兴摇滚改编正式录制成歌，回应歌迷期待。
+
+《摇滚圣徒》结合摇滚与嘻哈元素，柯有伦、杨瑞代和Hosea参与制作与改编，延续演唱会的热烈气氛。
+
+张惠妹在出道30周年之际，以阿密特（AMIT）身份回归，时隔11年带来全新作品，环球音乐也在歌曲录完后才知情。
+
+阿密特从1pm至10pm每小时发布一首新歌，共推出10首，并邀新世代音乐人合作，率先公开的是《谈日夜》。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261230_ent_jaychou_amit_amei.jpg%3Fitok%3D3WadVqKm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+（综合讯）2026年即将结束，华语乐坛迎来两大惊喜！
+
+周杰伦 今天（30日）推出全新单曲《摇滚圣徒》，将演唱会上的即兴改编化为正式作品；张惠妹则以“阿密特”（AMIT）的身份惊喜回归，时隔11年推出全新作品，更从1pm起，每隔一小时发布一首新歌，一连推出10首歌曲，让歌迷大饱耳福。
+
+周杰伦 今年展开“嘉年华II世界巡回演唱会”，期间突发奇想，将原本专辑中的《圣徒》即兴改编成摇滚版本，融合摇滚与嘻哈元素，搭配充满力量感的舞蹈，掀起现场高潮。
+
+没想到歌迷反应热烈，纷纷敲碗希望推出正式单曲，周杰伦也火速进入录音室，赶在年底前完成录制，将演唱会上的热血氛围保留下来，作为送给歌迷的新年惊喜。
+
+这次推出的《摇滚圣徒》更找来演唱会老班底柯有伦、杨瑞代助阵，两人拿起吉他，与周杰伦热血互飙，为歌曲增添摇滚气息。
+
+曾与派伟俊（Patrick Brasca）合作的饶舌歌手Hosea也参与改编部分歌词，巧妙串联周杰伦多首经典歌曲，向天王致敬。
+
+周杰伦也在FB分享新歌，表示希望透过摇滚与嘻哈融合的强劲曲风，让歌迷感受狂野的听觉能量，重现演唱会上的热血气氛。
+
+即将在2027年1月8日、9日和10日，一连三晚在新加坡国家体育场登场的周杰伦，到时候会不会演唱新曲呢？
+
+今年适逢张惠妹出道30周年，外界一直期待她推出全新专辑，没想到率先带来惊喜的，竟是她的音乐分身阿密特！
+
+距离2015年发行上一张专辑《AMIT 2》已过去11年，阿密特今天无预警推出全新作品，就连所属唱片公司环球音乐也是在歌曲全数录制完成后，才得知消息。
+
+对于这次突袭发歌，阿密特霸气表示：“歌录好了，没多想什么，就是想让大家听歌。”
+
+环球音乐昨天才在社媒神秘抛出一句“MAKE TIME FOR IT”，提醒歌迷为12月30日留点时间。如今谜底揭晓，原来“AMIT”4个英文字母早已藏在其中。
+
+为了让每首作品都能被好好聆听，阿密特决定从今天1pm至10pm，每逢整点推出一首新歌，让歌迷细细品味每首作品，享受“一整天的阿密特”。
+
+每首单曲也拥有专属的全新数码封面，封面上的“AMIT”标志随着歌曲陆续发布而不断变化，彼此呼应。
+
+出道30年的张惠妹依旧对新鲜的音乐元素充满好奇，这次更大胆起用多位乐坛新人，与新世代创作人碰撞出不同的音乐火花。
+
+1pm率先登场的新歌《谈日夜》，由曾担任乐团“乌鸦地板”及“草东没有派对”贝斯手、入围 第37届金曲奖 年度歌曲的创作人杨世暄（Sam Yang）包办词曲。
+
+阿密特从轻声低吟到极具穿透力的高音，展现熟悉却又多了几分岁月沉淀的嗓音，为这场年末音乐盛宴揭开序幕。
+
+標籤：周杰伦、Jay Chou、amit、阿密特、张惠妹
+
+
+---
+### 新年有“藕”，好运都有！海底捞推莲藕大骨汤底 点汤底抽2027幸运卡
+
+*2027-01-01 09:02｜吴淑慧*
+
+摘要：海底捞新加坡将于2027年1月4日至31日在15间门店推出“A Lotus of Luck”新年活动，主打限时“莲藕大骨汤”与多款莲藕创意菜。
+
+新汤底选用湖北洪湖莲藕和澳大利亚猪骨熬制，搭配藕片、酥炸藕盒、桂花糯米藕等，突出传统风味与新年主题。
+
+活动期间点莲藕大骨汤底可抽2027幸运签，并有机会兑换免费菜品或锅底；会员也可领取免费藕片券。
+
+顾客在IG、小红书或TikTok分享相关内容，有机会赢取$20餐券；海底捞捞鱼生也预计于2027年1月中旬推出。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-1.jpeg%3Fitok%3DFQ8Vb-FH&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+新年吃火锅，海底捞也来凑“藕”气！海底捞新加坡将从2027年1月4日至31日推出“A Lotus of Luck”新年活动，在15间参与门店带来全新莲藕大骨汤底、一系列莲藕创意菜，还有幸运卡抽奖、会员免费赠菜和社交媒体送餐券，让你用一碗热汤迎接好运。
+
+新汤底“莲藕大骨汤”（Lotus Root Soup Base）是限时供应，选用湖北洪湖莲藕，先把莲藕去皮切块煮软，一部分打成泥再混回汤里，汤底用澳大利亚猪骨大火滚90分钟，再慢火熬3小时，汤色奶白，莲藕的清甜和猪骨的浓郁融在一起。海底捞建议先喝一碗汤，再涮料，感受湖北传统风味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_3.jpeg%3Fitok%3DYbU9Rv_Y&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_1.jpeg%3Fitok%3DvYqoo8Uj&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_4.jpeg%3Fitok%3DO3jvIZ8r&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-_5.jpeg%3Fitok%3DkoYsmOLt&q=75"></div>
+
+配合新汤底，还有几道莲藕创意菜：切得像传统剪纸的藕片（Paper-Cut-Style Lotus Root Slices）、夹着咸香猪肉馅的酥炸藕盒（Crispy Fried Pork-Stuffed Lotus Root）、桂花糯米藕（Sweet Lotus Root with Osmanthus）、传统豆腐（Traditional Tofu）和芋泥猪肉滑（Taro Pork Paste）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ls_haidilao-2.jpeg%3Fitok%3DcrxOKLE2&q=75"></div>
+
+活动期间，点莲藕大骨汤底就能抽一张2027幸运签，无需最低消费。每张卡有新年祝福，部分还藏有奖励，可通过海底捞会员App兑换，包括免费藕片、酥炸藕盒、桂花糯米藕，或四宫格锅底中的免费莲藕汤底。奖励券限下次堂食使用，抽卡后30天内有效，最迟须在2027年2月28日使用。
+
+会员方面，1月4日起可在海底捞会员App领取免费藕片券，共2000张，每位会员限领一张，须堂食点莲藕汤底才能兑换，每桌限用一张，仅限星期一至星期五，不可与其他优惠或套餐同时使用。
+
+社交媒体方面，1月4日至31日，在IG、小红书或TikTok分享莲藕创意菜或幸运签照片，加上新年愿望或标签用餐同伴，并附上指定标签，每星期会选出5位创意贴文得主，各送$20餐券，4星期共20位。另外，海底捞的捞鱼生预计2027年1月中旬推出，适合一家人围炉捞起。
+
+海底捞这个新年把“藕”和“有”的好意头做足。想喝一碗奶白莲藕汤、抽一张幸运签，1月4日起到海底捞试试手气吧。
+
+標籤：海底捞、Haidilao、Hai Di Lao、2027新春攻略
+
+
+---
+### 网络酸民哪里来的底气？损人不利己，他们图的是什么?
+
+*2026-12-30 16:44｜高明*
+
+摘要：网络酸民常借匿名环境卸下责任感，把猜测当事实、把恶意包装成直率，进而肆意攻击他人。
+
+酸民行为多源于嫉妒、幸灾乐祸、跟风围攻和刷存在感，也有人打着“正义”旗号发泄攻击欲。
+
+恶毒评论会带来真实心理伤害；言论自由不等于免责，批评应建立在事实与理据上。
+
+面对酸言酸语，无须过度纠缠，但应适时澄清事实、保留证据，理性维护自身权益。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+在这个人人都能发言的网络时代，表达变得前所未有的容易，但也滋生了一个令人忧虑的族群——网络酸民（Internet Trolls）。
+
+有些人躲在屏幕后面，仿佛戴上了匿名面具，便自以为拥有了批评天下、羞辱他人的权力。
+
+他们不问事实、不求证据，把猜测当真相，把恶意包装成“直言不讳”；一旦被要求负责，反而理直气壮地指责别人“没有雅量、开不起玩笑”。
+
+冷静下来想想，酸民费尽心思敲键盘去伤害一个素昧平生的人，其实既不能让自己多赚一分钱，也无法改善自己的生活。
+
+这种典型的“损人不利己”，究竟图的是什么？他们哪来的底气？
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_02.jpg?w=1200&ssl=1&quality=75"></div>
+
+在现实生活中，恶言相向需要顾忌形象、承担人际或社会评价的代价。但到了网络世界，一个头像、一串昵称就成了“安全掩体”。在责任感极度松动的匿名环境里，平时受到约束的情绪、偏见与攻击性少了阻力，便一股脑儿地释放出来。然而，匿名不代表无责，隐藏身份也不意味着可以任意践踏他人。
+
+这类酸民最喜欢看别人跌倒——你成功，他说你是运气好；你风光，他便急着落井下石。这正是心理学所说的“幸灾乐祸”（Schadenfreude）。他们不需要努力让自己变强，只要看到优秀的人遭遇挫折，就能在心里获得“你看，你也不过如此”的隐秘快感。这种优越感极其廉价，却能暂时缓解他们内心的自卑与不平衡。
+
+每当有人被推上风口浪尖，评论区常出现一面倒的围攻。许多酸民连来龙去脉都没搞清，就跟着起哄谩骂。当大家都在骂时，跟着站队既安全又省去独立思考的麻烦。更现实的是，几句尖酸刻薄的话若换来点赞、转发或争吵，便能给发言者带来短暂的“被关注感”。可惜，人多不代表真相，声大也不代表正义。
+
+不少酸民并不觉得自己在害人，反而自以为在“替天行道”。把自己架上道德制高点，仿佛就能肆无忌惮地使用难听的字眼，把对方批得体无完肤。但指出问题需要理据，发泄情绪才会辱骂人格。真正有原则的人懂得保留尊重；急着审判别人的人，往往只是借着正义之名，满足自己的攻击欲。
+
+面对面说话时，对方的表情与语气能提醒我们言辞的分寸。但在屏幕前，活生生的人被简化成了一个头像和一段文字，共情能力随之断崖式下降。随手敲下的一句恶毒评论，可能毁掉别人一整天，甚至造成长期的心理创伤。当人不再把对方当成真实的人，残忍便变得轻率。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_lifetips_internet-trolls_03.jpg?w=1200&ssl=1&quality=75"></div>
+
+社会当然需要批评，不同的声音也不应一概被贴上“酸民”的标签。但批评必须建立在事实与理据之上。言论自由保障的是表达的空间，而不是免除责任的护身符；若只顾着散播不实言论、恶意诋毁，却拒绝核实与道歉，自由便沦为了伤人的工具。
+
+我们需要的不是人人都说好话，而是每个人都懂得：说话有分寸，批评有根据，做人有底线。
+
+面对酸言酸语，我们不必每句都认真纠缠，以免陷入无休止的内耗；但沉默不代表纵容，必要时依然要澄清事实、保留证据，维护自身权益。
+
+標籤：网络酸民、酸民、键盘侠、网络霸凌、网络暴力、r人性、心理
+
+
+---
+### 5种茶绝对不要喝
+
+*2026-12-30 15:19｜vibes by 8world*
+
+摘要：喝茶也有讲究，若冲泡、保存或选择不当，原本养生的茶饮可能变成健康负担。
+
+65°C以上的滚烫茶会反复刺激食道，增加风险；冰茶虽无毒，但肠胃敏感者或空腹饮用，容易腹痛、腹胀。
+
+含糖茶除了茶味，也摄入大量游离糖，可能造成血糖波动、肥胖和蛀牙；“瘦身茶”多靠泻药或利尿成分，长期喝恐致脱水和电解质失衡。
+
+隔夜茶并非一定“致癌”，关键在保存是否妥当；浓茶则因咖啡因和茶多酚较高，可能引发胃部不适、心悸失眠，并影响铁与钙吸收。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_bodysos_avoid-drinking-5-types-of-tea_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+忙碌之余泡上一杯清茶，是许多人生活中惬意又养生的习惯。然而，茶虽好喝，却并非随时随地、来者不拒。
+
+如果冲泡方式不对、存放不当，或是挑错了种类，一杯原本用来滋养身心的茶，反而可能悄悄变成健康的负担。
+
+从现代营养学和食品安全的角度来看，以下这5种茶各有不同的隐患，日常饮用时一定要多留个心眼。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/30/20261230_ls_bodysos_avoid-drinking-5-types-of-tea_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+“滚烫”的定义以高于65°C为准。世界卫生组织旗下的国际癌症研究机构已将65°C以上的热饮列为2A类致癌物。滚烫的茶水会反复烫伤食道黏膜，日积月累，便增加了食道癌的风险。
+
+冰茶本身并无“毒性”，只是低温容易刺激胃肠道黏膜。对于肠胃本就敏感的人，或是在空腹状态下，喝下去很容易招致腹痛、腹胀等不适。
+
+无论是街头的手摇茶还是超市的瓶装甜茶，喝下去的往往不只是茶香，还有大量的游离糖。它不仅容易引起血糖波动，也会悄悄带来肥胖、蛀牙和代谢负担。
+
+许多标榜排毒瘦身的茶饮，其实暗含番泻叶、决明子等泻药或利尿剂成分。它们减掉的只是水分，并非脂肪；长期饮用，反而会换来肠道功能紊乱、脱水与电解质失衡。
+
+隔夜茶常背负“致癌”的骂名，但只要保存得当（如密封冷藏），它的亚硝酸盐含量其实远低于安全标准；真正让人拉肚子的，是久置后滋生的细菌。
+
+浓茶则是咖啡因与茶多酚的“重灾区”，空腹饮用容易刺激胃酸、引发心悸或失眠，还会妨碍身体吸收铁与钙。
+
+標籤：茶、喝茶、品茗、养生、健康生活、饮食禁忌
+
+
+---
+### 新加坡华乐团音乐厅年底闭馆翻新 乐团将移师全岛多地演出
+
+*2026-12-29 23:04｜vibes by 8world*
+
+摘要：新加坡华乐团音乐厅将于2026年12月31日起关闭翻新，预计2031年重开；期间乐团演出与社区推广活动照常进行。
+
+乐团将转到全岛不同场地演出，继续通过“关怀系列”和免费户外音乐会“绿荫乐鸣”接触公众。
+
+2027年1月，新加坡华乐团将在新传媒剧院举办“春花齐放2027：空中陪你过新年”；3月至6月另有8场售票演出，并计划稍后海外巡演。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/29/20261229_ls_sco.jpg?w=1200&ssl=1&quality=75"></div>
+
+位于新加坡大会堂（Singapore Conference Hall）的新加坡华乐团音乐厅将于2026年12月31日起暂时关闭，以进行翻新工程，预计于2031年重新开放。
+
+音乐厅关闭期间，新加坡华乐团将继续在全岛不同场地举办音乐会，为观众带来精彩的华乐演出。
+
+虽然新加坡华乐团音乐厅将暂时关闭，但乐团的演出与社区推广活动将持续进行。
+
+新加坡华乐团将继续通过不同形式的音乐会、艺术推广及社区活动，让华乐走出音乐厅，在全岛各地与观众相聚。
+
+2027年，华乐团将以年度品牌新春音乐会“ 春花齐放2027：空中陪你过新年 ” 揭开新一年的演出序幕。音乐会将于1月22日及23日在新传媒剧院（The Theatre at Mediacorp）举行，连同 CAPITAL 958 全体DJ，以喜庆洋溢的华乐迎接农历新年。
+
+除了舞台演出，乐团也将持续通过“关怀系列”走进医院及护理院舍，以熟悉动人的乐曲为不同群体送上音乐的温暖。深受公众喜爱的免费户外音乐会“绿荫乐鸣”也将继续举办，并于1月30日来到裕廊湖花园，让公众在大自然中近距离欣赏华乐。
+
+从3月至6月，华乐团将陆续呈献8场售票演出，包括广受欢迎的“母亲节音乐会 2027：妈妈的回忆”、适合亲子同乐的“儿童音乐会2027：红龟粿女孩与音乐的秘方”，以及以中国4大名著为主题的“乐游四大名著”等。
+
+除了在本地持续与观众见面，乐团也计划于2027年稍后展开海外巡演，将华乐带到国际舞台，与海外观众分享新加坡独特的华乐声音。
+
+標籤：新加坡华乐团、Singapore Chinese Orchestra
+
+
+---
+### 跨年夜等来惊喜 ！配合2027年Pokémon世界锦标赛，无人机秀点亮滨海湾
+
+*2027-01-01 10:56｜吴淑慧*
+
+摘要：滨海湾跨年夜除了烟花，还惊喜上演Pokémon主题无人机秀，Pikachu和Solgaleo现身夜空，成为不少民众的跨年亮点。
+
+2027 Pokémon World Championships将首次落户新加坡，定于2027年8月13日至15日举行，主场设在新加坡博览中心。
+
+压轴“Championship Sunday”将在新加坡室内体育馆举行；赛事涵盖Pokémon集换式卡牌游戏、VGC和Pokémon GO，门票及周边详情未公布。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/01/20270101_ls_pokemon-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+跨年夜，在滨海湾等了4小时 烟花 ，结果收获意外惊喜！有网民在社交媒体分享，元旦的滨海湾夜空除了跨年烟花，还出现一场Pokémon主题无人机秀，Pikachu和Solgaleo等Pokémon在夜空中亮起，让现场大朋友、小朋友兴奋不已，直呼是跨年夜的亮点。
+
+这场无人机秀相信为2027年的Pokémon热潮暖场。一年一度的Pokémon World Championships确定将在 2027年首次来到新加坡 ，全球顶尖训练家届时齐聚狮城一较高下。赛事将于2027年8月13日至15日在新加坡博览中心举行，压轴的“Championship Sunday”则移师新加坡室内体育馆。
+
+消息是在美国时间8月30日、于旧金山举行的2026 Pokémon World Championships闭幕礼上宣布的。这不仅是世界级Pokémon赛事首度来到新加坡，也是新加坡第一次担任这项年度大赛的东道主。比赛项目包括Pokémon集换式卡牌游戏、Pokémon电子游戏锦标赛（VGC）和Pokémon GO，不论你是卡牌玩家、电玩高手，还是每天拿着手机抓宝的玩家，2027年8月都有理由先把这几天空下来。
+
+至于活动会不会有特别周边、粉丝体验活动、入场及售票安排，主办方目前尚未公布，详情有待日后揭晓。从跨年夜的无人机秀到8月的世界锦标赛，2027年对新加坡Pokémon迷来说，看来会是热闹的一年。
+
+標籤：2027 Pokémon World Championships、Pokémon
+
+
+---
 ### 滨海湾跨年倒数2027 4场烟花秀点亮夜空
 
 *2027-01-01 08:31｜吴淑慧*
@@ -4990,11 +3506,11 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_fang-rong-1.jpg%3Fitok%3DOY9kqwWn&q=75"></div><p align="center"><em>本地娱乐圈2027年喜事再+1 芳榕巴厘岛被求婚成功</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_shane-pow-and-valnice-yek-1.jpg%3Fitok%3DZhPiBLeW&q=75"></div><p align="center"><em>包勋评求婚成功 易佳憓点头嫁</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F31%2F20270101_ent_jan-kdrama_main.png%3Fitok%3DVQfPBoxl&q=75"></div><p align="center"><em>1月韩剧：吸血女王VS禁欲系神父！Suzy美得要命，李浚赫帅到救命</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -5041,3 +3557,261 @@ Shymbulak是中亚规模最大的滑雪胜地之一，也是价格相对亲民�
 跨年前几周，富丽敦酒店外墙从2026年12月26日至31日每晚亮起“点亮生命”灯光投影，展示十位残障艺术家的原创作品；Bayfront Event Space首次迎来PACX Nights，带来美食、音乐和粉丝文化；滨海艺术中心的Come Together免费演出也为跨年气氛加温。烟花、灯光、音乐和人潮，把2026年的最后一夜定格在滨海湾。
 
 標籤：Marina Bay Singapore Countdown 2027、滨海湾新加坡跨年倒数2027
+
+
+---
+### Eco Botanic新开烧腊店 百日鸡有什么特别？
+
+*2026-12-31 19:52｜李宛纹*
+
+摘要：新山Eco Botanic新开的良记烧腊，其实是Perling德记鸡饭的“分身”，由阿德师傅与徒弟阿良师傅联手经营，延续鸡饭与烧腊手艺。
+
+店里主打养殖100-120天的百日鸡，属本地甘榜鸡与大型鸡种的走地鸡，肉质厚实多汁，搭配炸葱和自制绿辣椒是招牌吃法。
+
+良记烧腊每天清晨4am开始备料，供应百日鸡、烧鸡、蜜汁叉烧和脆皮烧肉，均采用本地新鲜食材，由师傅亲自腌制烧烤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿德师傅在柏伶一家人咖啡店开档长达12年，后来创立了德记鸡饭。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百日鸡的肉质厚实饱满juicy，吃起来口感不同。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上桌前撒上炸葱，不需要加任何调味料已经很好吃。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰式炸豆腐（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南乳炸肉面（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang07.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>酸菜（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百日鸡一只平均1.9-2kg。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang08.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿德师傅VS徒弟阿良师傅，阿良师傅是西餐总厨厨师出身。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/31/20261231_ls_liang11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>良记烧腊位于新山Eco Botanic，2026年10月才开业。（图：李宛纹）</em></p>
+
+不是30天，而是100天！在新山Eco Botanic发现这里的鸡饭有养殖100天的百日鸡！不说不知，原来这家新开的良记烧腊是Perling德记鸡饭的“分身”！
+
+2004年，阿德师傅在柏伶一家人咖啡店开档长达12年，一脚踢每天3am到店处理食材。阿德师傅说，他在15、16岁就开始卖鸡饭了，当时是在姐夫的档口帮忙，也曾在新加坡打工，间中做过装修。婚后为了有稳定的生活，他开始创业，2015年从档口搬去店面，创立了德记鸡饭，主打鸡饭、叉烧和烧肉。他每天会准备15只鸡、5kg叉烧、6公斤烧肉，营业时间从7am-1pm，主要做本地客生意，卖完就关店（星期五休息）。
+
+目前良记烧腊是由徒弟阿良师傅负责打理，这里平均每天会供应15只百日鸡、20多只烧鸡、12-18kg叉烧、15-20kg烧肉，每天清晨4am就要开始准备。
+
+百日鸡是本地甘榜鸡和大型鸡种，在空地饲养100-120天的走地鸡，每只鸡只平均1.9-2kg。鸡肉肉质厚实饱满juicy，吃起来口感不同，上桌前撒上炸葱，不需要加任何调味料已经很好吃，特别推荐他们家的自制绿辣椒。
+
+店家的蜜汁叉烧和脆皮烧肉使用本地新鲜猪肉，叉烧每天早上腌制一小时，脆皮烧肉则需要腌制2-3天，外皮够干、烧出来才会脆，都是师傅自己亲自烤的。
+
+38, Jalan Eko Botani 3/6, Taman Eko Botani, 79100 Gelang Patah, Johor. 🕥 10.30am-9pm（星期一至五）、 10.30am-9pm（周末）
+
+標籤：烧腊、Eco Botanic、柔佛新山
+
+
+---
+### 电视剧界的“至暗时刻” 陈展鹏在视帝与主持人之间的转换
+
+*2027-01-01 14:13｜杨嘉雯*
+
+摘要：陈展鹏主持TVB AI记忆问答节目《弊家伙！有嘢唔见咗！》，由嘉宾分队比拼记忆力，首集请来《玫瑰战争》剧组争夺逾3万港元奖金。
+
+陈展鹏说，节目考验临场节奏掌控，也要提前了解嘉宾背景与风格；他希望带动气氛，突显每位嘉宾特色，让观众和参赛者都玩得开心。
+
+谈到《玫瑰战争》角色“何家俊”，陈展鹏调整成更贴近2020年代的富二代形象，强调开朗、敢作敢为，不受传统框架束缚。
+
+陈展鹏也表示，从《玫瑰战争》女性角色身上看到果断、表达清晰和职场优势，认为该剧不止讲争斗，也带来对自身的观察与反思。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_01.jpeg%3Fitok%3Di4D3TcPh&q=75"></div>
+
+一档AI记忆问答游戏节目正在TVB热播中，而主持人，正是在新加坡观众群里人气很高、曾在《城寨英雄》、《铁拳英雄》、《逆天奇案I、II》等剧集里贡献过精彩演技的三地（香港、新加坡、马来西亚）视帝陈展鹏。 无线电视艺员训练班出身的他，在转投亚洲电视期间就曾当过旅游、资讯和声音主持，重返无线电视后，拍剧之余也当过节目群像主持，甚至接过《2023香港小姐竞选决赛》、《善心满载仁爱堂》等大型晚会的主持棒。
+
+在娱乐圈大减产的“至暗时刻”，他依然获得机会首挑大梁，所主持的《 弊家伙！有嘢唔见咗！ 》是一档问答式游戏节目，每集由艺人来宾组成两支队伍，互相比拼记忆，AI 会把熟口熟面的剧集画面、歌曲或地标关键细节隐藏起来，参赛者要在四个回合中补齐缺漏，分数较高的一方再拼终极大奖。首集就获其有份参演的台庆剧《玫瑰战争》的剧组前来“撑场”，一起争夺逾3万港元（约4984新元）的奖金。
+
+被问及担任此节目主持人所面临的难度，陈展鹏表示，难就难在自己需重新找回以前做综艺时的感觉。因这次是一个临场游戏节目，节目的整体感觉和节奏，都需要由他自己来掌控，跟以往他所参与过的综艺有所不同，“这也可以说是一个属于我自己的节目。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_02.png%3Fitok%3DyjgQOSKK&q=75"></div>
+
+因节目邀请很多的明星嘉宾，对于他而言，要记住大家的名字、了解每个人的一些过往经历、甚至是艺人们各自的风格，都是需要自己认真对待的功课。“也不能说一定要非常熟悉（明星嘉宾），但至少要了解，这一点跟拍戏时需演绎不同的角色上很相似”。他希望在节目中能够突显每一位嘉宾的特色，同时也能尽快与大家建立友好的关系，轻松自在地一起玩游戏。
+
+“如果你问我什么是最重要的？那就是大家要玩得开心。无论是（电视前的）观众、现场观众，还是嘉宾。节目老少咸宜，小朋友和大人都可以一起参与。”
+
+他还补充道，这个节目也带来另一种感受。“现在大家都说，已很少坐在家里看电视了，因为有很多社交媒体、手机、平板电脑等。但这个节目，观众必须看着电视，才能够回答问题。” 这一点就跟其他戏剧和综艺有了差异，他自己亦觉得很好玩。
+
+谈到自己在《玫瑰战争》里的角色“何家俊”，陈展鹏透露，当初剧本中所描绘的“何家俊”，是一名90年代的富家子弟。但自己觉得这部剧毕竟是拍给现在的观众看，所以他尽量作出调整，“（我）希望让生活在2020年代的观众看到，现在的富家子弟具备什么特质。”
+
+“我觉得他们最大的特质就是比较开朗，也敢作敢为。不会因为家族的一些传统观念而局限了处事方式和生活模式。何家俊绝对就是这样的人。”
+
+“你可以说他比较独断独行，因为他有着这样的家庭背景和实力。这本就是一个优势，为什么要隐藏起来呢？那我就去做自己想做的事情。无需太过顾虑家里的生意，或因为家族有头有脸，所以做任何事情都要格外小心。应该怎么样，就怎么样。我又不做违法的事，为何不去尝试一下呢？” 陈展鹏如是描述自己所诠释的“何家俊”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F01%2F20270101_ent_rucochan_03.jpg%3Fitok%3DNiphGMu3&q=75"></div>
+
+《玫瑰故事》讲述的是娱乐圈女明星的故事，当被问道若以男性旁观者的身份来看这部“女人戏”，它反映出了什么？陈展鹏的回答亦坦荡。
+
+他不讳言自己很是欣赏女性，欣赏她们的果断、做事不拖泥带水。“很多时候，男性会优柔寡断，在面对某些事情时，未必能够那么决绝，或坚定地去做一件事情。无论男性还是女性，都各有自己的优缺点，但如果放在职场上，现今的女性无论在管理家庭方面，或是对自身状态的管理，甚至是外出洽谈生意，又接触一些国际化的事物、拓展国际视野，她们都比男性更具优势。”
+
+“尤其是在言语表达方面，她们的思路非常清晰。所以我觉得，观看《玫瑰战争》并不只是看她们如何明争暗斗、复仇那么简单。我同时也在观察，这群女演员今时今日在这个社会上立足，靠自己的能力打出一片天，她们究竟具备了哪些优点？自己与她们之间又有什么区别？”
+
+“在看戏的时候，也会希望自己能够像对方一样。” 无论是在参演和追看《玫瑰战争》，都让陈展鹏在这一群女同事身上，看到了很多值得反思的地方。
+
+標籤：陈展鹏、玫瑰战争
+
+
+---
+### 成为独立歌手后想“穿辣一点”，文慧如还想解锁唱跳技能！
+
+*2026-12-30 23:27｜林家豪*
+
+摘要：文慧如成为独立歌手后更敢突破，想尝试较性感造型，也希望挑战R&B、舞曲和唱跳路线；她表示老公张暐弘对此相当支持。
+
+文慧如借新歌《万人迷》鼓励大家肯定自我，不必依赖外界认同；面对网络评论时，她最在意专业意见，并持续调整心态。
+
+文慧如目前希望尽量每个月推出一首新歌，与歌迷保持联系；她也透露夫妻靠沟通和散步维系感情，婚后相处变化不大。
+
+文慧如曾跨界演戏，虽觉得拍摄节奏辛苦，但仍认可演戏的成就感；若遇到喜欢的角色或好剧本，她不排斥再接戏。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_01.jpeg%3Fitok%3D4rqKYs-Z&q=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+
+定居台湾的本地歌手文慧如成为独立歌手后，勇于突破过去的框架，除了想在造型上展现更性感的一面，未来也想挑战唱跳。
+
+文慧如接受vibes专访时透露，有些过去不能做的事情，如今终于可以放胆尝试。她笑说：“就是穿辣一点！但我觉得服装这方面有更多的自由度。”
+
+她认为，独立歌手也必须逐渐建立自己的审美、想法和观点。“当然今天想穿什么就穿什么，但也要经得起大家觉得我穿得好不好看，所以还是有主观和客观的东西在互相做平衡。”
+
+至于老公会不会介意她穿得性感？文慧如表示，另一半在这方面相当开明，“只要是我觉得有自信的东西，我穿得很舒服或者开心，其实他基本上都不会有什么意见。”
+
+拥有一颗摇滚魂的文慧如发现，R&B和舞曲是自己鲜少涉猎的音乐类型，希望未来有机会尝试。
+
+是否有信心挑战唱跳，成为下一个 蔡依林 ？她笑言：“蔡依林是没办法啦，但是我心目中自己的蔡依林是可以的，达到我自己的标准就可以了。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_02.jpg%3Fitok%3Degr-OJoD&q=75"></div><p align="center"><em>（图：文慧如FB）</em></p>
+
+文慧如早前推出新歌《万人迷》，希望借此鼓励大家找回自我价值，不必依赖他人的喜爱和肯定，成为自己最忠实的歌迷和影迷。
+
+她笑称自己顶多算是“百人迷”或“千人迷”，不敢自称万人迷。“出道那么久，我慢慢学习自洽，找到自己有自信的地方，然后更勇于把自己喜欢、有自信的事情表现出来。”
+
+早年凭翻唱视频走红，文慧如也曾被突如其来的网络评论吓到，如今已逐渐调整好心态。
+
+“我是一个很理智的人，如果他说我是丑八怪，我反而不会理他。但如果这个人给很专业的意见，觉得文慧如不适合某种曲风，我就会很走心。”
+
+现阶段，文慧如给自己定下尽量每个月推出一首新歌的目标，希望持续以作品与歌迷保持联系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_03.jpg%3Fitok%3D59qEi245&q=75"></div>
+
+与音乐制作人老公张暐弘从大学时期就相识，文慧如坦言，婚前婚后的生活模式和习惯并没有太大改变，笑称两人的相处“十年如一日”。
+
+除了多沟通、互相理解，她也推荐情侣一起散步。“我觉得这个过程又健康，而且我们在一起，可以分享很多有兴趣的事情。我觉得这是一个蛮好的活动。”
+
+夫妻相处的生活点滴偶尔也会成为她的创作灵感，身边朋友的故事、新闻事件，同样是她汲取创作养分的来源。
+
+在台北生活多年，文慧如已建立自己的朋友圈和支持网络，目前经常在新加坡和台湾两地往返。
+
+不过，台湾定时收垃圾的方式仍让她感到不便，工作时一旦错过垃圾车，就得再等上一两天。十分怕冷的她，每逢冬天也格外向往新加坡温暖的天气。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F30%2F20261231_ent_boonhuilu_04.jpg%3Fitok%3D8QFL4DoL&q=75"></div>
+
+曾尝试跨界演戏的文慧如，亲身体验过演员与歌手截然不同的工作节奏。
+
+她笑说：“后来发现演戏真的好累！你看我们唱歌，上台唱20分钟就下台了。可是演戏，5am就要化妆，然后可能一直待到7pm才能结束，我真的很敬佩我身边的演员朋友。”
+
+虽然拍摄过程辛苦，但与剧组人员共同完成一部作品，也让她体会到演戏独有的乐趣。
+
+“我觉得演好一个角色，会让你很有满足感，因为大家一起努力，会有那种革命情感。”
+
+文慧如对戏剧发展仍持开放态度。“如果有好的剧本，或者是我自己很喜欢、想尝试的角色，我也不排斥去演戏。”
+
+標籤：文慧如、Boon Hui Lu
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2027%2F01%2F02%2F20270102_ent_jackie-chan-julia-xiang_01.jpg%3Fitok%3DTDIQ0Z5n&q=75"></div><p align="center"><em>成龙与24岁女星贴脸合照疯传，亲昵互动掀热议！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ENT_Park-Bo-young-Gong-Myoung_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Dispatch”爆2027首对情侣！朴宝英恋上小4岁同门师弟孔明</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2027/01/02/20270102_ent_kimberley_chen_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈芳语2027年元旦报喜，点头嫁混血足球员男友！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+標籤：艾薇、Ivy Lee

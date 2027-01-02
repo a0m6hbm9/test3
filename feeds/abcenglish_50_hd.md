@@ -1,3 +1,33 @@
+### Alleged New Year's assault victim wakes from coma
+
+*2027-01-02 04:30｜Rani Fletcher*
+
+A man who was allegedly punched in the head in the early hours of New Year's Day while in Devonport has woken from a coma with multiple bone fractures in his skull and cheeks.
+
+標籤：Assault
+
+
+---
+### Community in shock after woman killed in random roadside attack
+
+*2027-01-02 04:07*
+
+A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.
+
+標籤：Crime、Police、Homicide、Assault
+
+
+---
+### NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve
+
+*2027-01-02 04:01｜Michael Doyle*
+
+The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.
+
+標籤：Basketball、Sport
+
+
+---
 ### Data centre satellites are shaping up to be the next space race
 
 *2027-01-02 03:40｜Maddie Nixon*
@@ -8,7 +38,7 @@ As tech companies face increasing pushback on building data centres on land, the
 
 
 ---
-### Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87
+### Carlton and AFL pay tribute to legend John Nicholls
 
 *2027-01-02 03:08｜Michael Doyle*
 
@@ -215,33 +245,3 @@ Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are b
 With her companion animal on her shoulder, Sharmaine Hondow dares to step outside her home and caring responsibilities to explore life again.
 
 標籤：Carers、Birds、Human Interest
-
-
----
-### Cuba says drones targeted in US strikes were for 'defensive' use
-
-*2027-01-01 20:32*
-
-Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier.
-
-標籤：World Politics
-
-
----
-### Sewage discharge in flooded waterways stops oyster harvesting
-
-*2027-01-01 20:03｜Giselle Wakatama and Piper Duffy*
-
-Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.
-
-標籤：Fishing and Aquaculture Industry、Food Safety、Floods、Recycling and Waste Management
-
-
----
-### Historical submarine engine and circus tank hidden beneath Sydney's theatres
-
-*2027-01-01 20:02｜Shannon Corvo*
-
-Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.
-
-標籤：Arts, Culture and Entertainment、History、Architecture、Theatre、Photography

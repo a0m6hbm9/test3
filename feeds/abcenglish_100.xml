@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-02T03:40:27+00:00</updated>
+  <updated>2027-01-02T04:30:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/devonport-nye-assault-victim-cody-medcraft-recovery/107551142</id>
+    <title>Alleged New Year's assault victim wakes from coma</title>
+    <updated>2027-01-02T04:30:41+00:00</updated>
+    <author>
+      <name>Rani Fletcher</name>
+    </author>
+    <content type="html"><![CDATA[<p>A man who was allegedly punched in the head in the early hours of New Year's Day while in Devonport has woken from a coma with multiple bone fractures in his skull and cheeks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/devonport-nye-assault-victim-cody-medcraft-recovery/107551142"/>
+    <summary>A man who was allegedly punched in the head in the early hours of New Year's Day while in Devonport has woken from a coma with multiple bone fractures in his skull and cheeks.</summary>
+    <category term="Assault"/>
+    <published>2027-01-02T04:30:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/wa-community-in-shock-after-wagin-dumbleyung-road-fatal-attack/107550538</id>
+    <title>Community in shock after woman killed in random roadside attack</title>
+    <updated>2027-01-02T04:07:10+00:00</updated>
+    <content type="html"><![CDATA[<p>A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/wa-community-in-shock-after-wagin-dumbleyung-road-fatal-attack/107550538"/>
+    <summary>A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.</summary>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <category term="Homicide"/>
+    <category term="Assault"/>
+    <published>2027-01-02T04:07:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294</id>
+    <title>NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve</title>
+    <updated>2027-01-02T04:01:47+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294"/>
+    <summary>The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.</summary>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2027-01-02T04:01:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488</id>
     <title>Data centre satellites are shaping up to be the next space race</title>
@@ -28,7 +71,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368</id>
-    <title>Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87</title>
+    <title>Carlton and AFL pay tribute to legend John Nicholls</title>
     <updated>2027-01-02T03:08:19+00:00</updated>
     <author>
       <name>Michael Doyle</name>
@@ -333,51 +376,5 @@
     <category term="Birds"/>
     <category term="Human Interest"/>
     <published>2027-01-01T20:33:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990</id>
-    <title>Cuba says drones targeted in US strikes were for 'defensive' use</title>
-    <updated>2027-01-01T20:32:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990"/>
-    <summary>Cuban authorities have led journalists through bombed-out military buildings near Havana's port, giving international media their first look at the targets of US strikes days earlier.</summary>
-    <category term="World Politics"/>
-    <published>2027-01-01T20:32:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456</id>
-    <title>Sewage discharge in flooded waterways stops oyster harvesting</title>
-    <updated>2027-01-01T20:03:31+00:00</updated>
-    <author>
-      <name>Giselle Wakatama and Piper Duffy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456"/>
-    <summary>Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.</summary>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Food Safety"/>
-    <category term="Floods"/>
-    <category term="Recycling and Waste Management"/>
-    <published>2027-01-01T20:03:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534</id>
-    <title>Historical submarine engine and circus tank hidden beneath Sydney's theatres</title>
-    <updated>2027-01-01T20:02:25+00:00</updated>
-    <author>
-      <name>Shannon Corvo</name>
-    </author>
-    <content type="html"><![CDATA[<p>Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534"/>
-    <summary>Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.</summary>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="History"/>
-    <category term="Architecture"/>
-    <category term="Theatre"/>
-    <category term="Photography"/>
-    <published>2027-01-01T20:02:25+00:00</published>
   </entry>
 </feed>

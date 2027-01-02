@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T11:25:00+08:00</updated>
+  <updated>2027-01-02T11:57:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,21 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm</id>
+    <title>葵涌有工人維修氣體供應期間發生爆炸　一人燒傷送院</title>
+    <updated>2027-01-02T11:57:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883757_1_20270102115742.jpg&q=75"/>
+</p>
+<p>葵涌有工人為氣體供應進行維修期間發生爆炸，警方表示，一名32歲男子燒傷送瑪嘉烈醫院救治。另一名工人懷疑受驚不適。 事發於早上近11時，現場是永基路嘉里貨運中心對開。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883757-20270102.htm"/>
+    <summary>葵涌有工人為氣體供應進行維修期間發生爆炸，警方表示，一名32歲男子燒傷送瑪嘉烈醫院救治。另一名工人懷疑受驚不適。 事發於早上近11時，現場是永基路嘉里貨運中心對開。 編輯：汪溟曦</summary>
+    <published>2027-01-02T11:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883754-20270102.htm</id>
     <title>葵涌祖堯邨電暖氈疑過熱起火　70人一度疏散無人傷</title>
-    <updated>2027-01-02T11:25:00+08:00</updated>
+    <updated>2027-01-02T03:25:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883754_1_20270102112552.jpg&q=75"/>
 </p>
 <p>葵涌祖堯邨有住戶使用電暖氈時懷疑過熱導致起火，消防到場將火救熄。警方說，事件無可疑，無人受傷。 事發於清晨5時許，現場是啟恒樓一個單位，火警期間一度有70人要疏散。
@@ -25,7 +37,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883752-20270102.htm</id>
     <title>以色列聲稱伊朗最高領袖已身亡　指身處建築物已被夷平</title>
-    <updated>2027-01-02T11:18:00+08:00</updated>
+    <updated>2027-01-02T03:18:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883752_1_20270102112029.jpg&q=75"/>
 </p>
 <p>以色列聲稱伊朗最高領袖已身亡。（路透社）
@@ -1366,19 +1378,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883627-20270101.htm"/>
     <summary>中國駐古巴大使華昕表示，目前所有在古中國同胞都安全。 華昕在記者會表示，駐古巴使館高度重視在古中國公民安全，已第一時間發布領事提醒，使館再次提醒在古中國公民密切關注形勢、加強自身防範，及時查看使館官網和微信公眾號最新消息。 華昕又說，中方反...</summary>
     <published>2027-01-01T05:29:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883625-20270101.htm</id>
-    <title>原油期貨價格急升　布油升逾7%</title>
-    <updated>2027-01-01T12:51:08.859497+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883625_1_20270101051630.jpg&q=75"/>
-</p>
-<p>外電測算紐約期油及布蘭特期油2026年累計升逾40%，成升幅最大的大宗商品。（法新社資料圖片）
-</p>
-<p>原油期貨價格顯著上升。美國總統特朗普的高級安全官員，開會討論對伊朗下一步行動，特朗普已多次警告，可能恢復打擊伊朗。胡塞武裝組織襲擊沙特阿拉伯，進一步加大油價上升壓力。 紐約2月期油收市報每桶80.87美元，升4.51美元，升幅5.91%。 布蘭特3月期油收市報每桶90.33美元，升6.01美元，升幅7.13%。 外電測算，紐約期油及布蘭特期油2026年累計都升逾40%，成為升幅最大的大宗商品。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883625-20270101.htm"/>
-    <summary>原油期貨價格顯著上升。美國總統特朗普的高級安全官員，開會討論對伊朗下一步行動，特朗普已多次警告，可能恢復打擊伊朗。胡塞武裝組織襲擊沙特阿拉伯，進一步加大油價上升壓力。 紐約2月期油收市報每桶80.87美元，升4.51美元，升幅5.91%。...</summary>
-    <published>2027-01-01T05:25:00+08:00</published>
   </entry>
 </feed>

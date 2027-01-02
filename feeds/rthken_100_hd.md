@@ -1,3 +1,15 @@
+### ‘Flu activity to stay high until after Lunar New Year’
+
+*2027-01-02 11:37*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883745_2_20270102113634.jpg&q=75"></div>
+
+Ivan Hung has urged high-risk groups – the elderly, children and people with chronic illnesses – to get vaccinated. File photo: RTHK
+
+An infectious diseases expert said on Saturday that influenza activity was expected to remain high over the next four to six weeks and might not ease until after the Lunar New Year. This came after the Centre for Health Protection reported a continued rise in influenza activity over the past few weeks, with 34 severe paediatric infections and five deaths occurring since late June. Ivan Hung, chair professor at the University of Hong Kong's Department of Medicine, warned that the summer and winter influenza seasons were overlapping. "What we are seeing is that the summer and winter influenza seasons are running back to back," he told a Commercial Radio programme. "We have reason to believe that this year's winter flu season will also be relatively long, and flu activity may only start easing after the Lunar New Year." He noted that it was unusual for H1N1 to be the dominant strain circulating in both summer and winter seasons. Hung, also a consultant at Queen Mary Hospital, said the bed occupancy rate there had exceeded 100 percent, with many elderly patients hospitalised due to flu infections or related complications. He urged high-risk groups – including the elderly, children and people with chronic illnesses – to get vaccinated, noting that it takes about two weeks to build protective antibodies. Hung added that some newer options, such as recombinant vaccines and nasal spray vaccines for children, offer better and longer-lasting protection. He also urged high-risk individuals to take extra precautions, such as avoiding crowded areas and wearing a mask on public transport.
+
+
+---
 ### Israel, region under attack as Iran responds
 
 *2027-01-02 11:13*
@@ -1213,11 +1225,3 @@ Britain cannot support the United States' strike on Cuba because it has not seen
 Personal data on the hospital's website was accessed without authorisation on Sunday. Photo courtesy of Matilda International Hospital's website
 
 The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its patients' personal data on its website. An investigation conducted by the private hospital on Mount Kellett Road showed the incident occurred on Sunday, with affected data covering patients' names, identity card numbers and phone numbers. The hospital said it had notified affected patients, as well as relevant law enforcement and regulatory authorities. The department said it is highly concerned and has launched an investigation, while asking the hospital to submit a detailed report within four weeks. It will also assess whether the hospital has contravened the Private Healthcare Facilities Ordinance or the Code of Practice for Private Hospitals and take actions if necessary. The department called on all private healthcare facilities to enhance their information security to protect patients' privacy.
-
-
----
-### Evening News on TV32 - Dec 29
-
-*2026-12-29 20:32*
-
-- A company director's arrested after an illegal worker was killed by falling mud and rocks. - Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building. - China denounces America's military strikes on Cuba.

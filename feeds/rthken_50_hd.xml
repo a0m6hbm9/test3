@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-02T11:13:00+08:00</updated>
+  <updated>2027-01-02T11:37:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883745-20270102.htm</id>
+    <title>‘Flu activity to stay high until after Lunar New Year’</title>
+    <updated>2027-01-02T11:37:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883745_2_20270102113634.jpg&q=75"/>
+</p>
+<p>Ivan Hung has urged high-risk groups – the elderly, children and people with chronic illnesses – to get vaccinated. File photo: RTHK
+</p>
+<p>An infectious diseases expert said on Saturday that influenza activity was expected to remain high over the next four to six weeks and might not ease until after the Lunar New Year. This came after the Centre for Health Protection reported a continued rise in influenza activity over the past few weeks, with 34 severe paediatric infections and five deaths occurring since late June. Ivan Hung, chair professor at the University of Hong Kong's Department of Medicine, warned that the summer and winter influenza seasons were overlapping. "What we are seeing is that the summer and winter influenza seasons are running back to back," he told a Commercial Radio programme. "We have reason to believe that this year's winter flu season will also be relatively long, and flu activity may only start easing after the Lunar New Year." He noted that it was unusual for H1N1 to be the dominant strain circulating in both summer and winter seasons. Hung, also a consultant at Queen Mary Hospital, said the bed occupancy rate there had exceeded 100 percent, with many elderly patients hospitalised due to flu infections or related complications. He urged high-risk groups – including the elderly, children and people with chronic illnesses – to get vaccinated, noting that it takes about two weeks to build protective antibodies. Hung added that some newer options, such as recombinant vaccines and nasal spray vaccines for children, offer better and longer-lasting protection. He also urged high-risk individuals to take extra precautions, such as avoiding crowded areas and wearing a mask on public transport.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883745-20270102.htm"/>
+    <summary>An infectious diseases expert said on Saturday that influenza activity was expected to remain high over the next four to...</summary>
+    <published>2027-01-02T11:37:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883750-20270102.htm</id>
     <title>Israel, region under attack as Iran responds</title>
@@ -731,24 +745,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883496-20261231.htm"/>
     <summary>With various large-scale New Year's Eve events planned for the city, authorities said they expect outbound passenge...</summary>
     <published>2026-12-31T12:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883503-20261231.htm</id>
-    <title>PMI climbs for China's manufacturing sector</title>
-    <updated>2026-12-31T04:55:06.088126+00:00</updated>
-    <author>
-      <name>Robert Yeap</name>
-    </author>
-    <content type="html"><![CDATA[<p>The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage...
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883503_1_20261231114838.jpg&q=75"/>
-</p>
-<p>China has extended a trade-in subsidy programme through 2027 to encourage household spending. File photo: Reuters
-</p>
-<p>The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage points from the November level, National Bureau of Statistics data showed on Thursday. That growth momentum could test policymakers' resolve in holding back large-scale stimulus and keeping the economy reliant on external demand. The PMI survey asks purchasing managers whether conditions improved, worsened or were unchanged in various areas compared with the previous month. Readings for subindexes showed that production expanded in December, with the gauge hitting a three-month high of 51.2, while the measure for new orders stayed in contraction, reflecting entrenched supply-demand imbalances. The gauge for the backlog of orders fell, suggesting production capacity has been partly directed towards clearing previously accumulated orders, said Wen Tao, an analyst with China Logistics Information Center. "December saw a combination of production expansion and weak demand, while pressures remained in aligning market supply and demand, and enterprises continued to face significant challenges in sales," Wen said. Imbalances also remained between China's advanced manufacturing sectors and other more traditional production, with the PMIs for equipment manufacturing and high-tech manufacturing sectors both pointing to continued expansion, according to National Bureau of Statistics data. The non-manufacturing PMI, which covers services and construction, stood at the 50 mark in December after two months of decline, while the composite PMI came in at 50.4. Economists expect China's annual gross domestic product for the year to grow within Beijing's 4.5 percent to five percent target range. However, that expansion has been unevenly supported by an AI-driven boom in exports, while investment slumped and domestic consumer spending remained tepid. Exports, however, face rising headwinds amid volatility in the global AI market and as China-US tensions mount over legislation in Washington that could further curb Beijing's access to American AI chips. The nation's top leaders had pledged to expand domestic demand, prioritise employment and strive to stabilise the property market in a key policy meeting this month, while also reiterating ambitions to "lead a new wave of technological revolution and industrial transformation". The government has extended a consumer trade-in subsidy programme through 2027 to encourage household spending on new energy vehicles, cleaning robots and other goods, and allocated a tranche of 40 billion yuan treasury bond proceeds to fund the scheme. (Xinhua & Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883503-20261231.htm"/>
-    <summary>The purchasing managers' index for China's manufacturing sector came in at 49.5 in December, up 0.1 percentage...</summary>
-    <published>2026-12-31T11:58:00+08:00</published>
   </entry>
 </feed>

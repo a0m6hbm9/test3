@@ -80,7 +80,7 @@ Chemist Warehouse 發言人表示，黑客首次存取公司的網上紀錄數�
 
 Published 1 January 2027 2:59 pm
 
-Updated 2 hrs ago, 12:20 pm
+Updated 3 hrs ago, 12:20 pm
 
 澳洲人仍然計劃前往峇里島及東京等旅遊勝地，但有旅遊公司指出，2027 年澳洲旅客對一些遠離傳統旅遊路線的目的地，興趣顯著增加。
 
@@ -170,7 +170,7 @@ Intrepid 預訂數據亦顯示，非傳統旅遊目的地日益受歡迎，但�
 
 Published 1 January 2027 12:08 pm
 
-Updated 2 hrs ago, 12:24 pm
+Updated 3 hrs ago, 12:24 pm
 
 澳洲民眾準備迎接 2027 年，不少人會嘗試為自己訂立新年目標。但真正的挑戰在於如何持之以恆。
 
@@ -228,7 +228,7 @@ Flinders University 心理學家兼作家弗伯博士 (Dr Gareth Furber) 表示�
 
 Published 1 January 2027 10:45 am
 
-Updated 3 hrs ago, 11:29 am
+Updated 4 hrs ago, 11:29 am
 
 美國政界人士早前以國家安全及就業問題為由，警告中國汽車進入美國市場可能帶來的影響。美國總統特朗普 (Donald Trump) 於澳洲東部夏令時間周四簽署法案，禁止中國汽車在美國市場銷售，禁令至少延續至 2042 年。
 
@@ -510,7 +510,7 @@ Kevin Tong 父親來自香港吉澳，1950 年代抵達位於西澳雅烏魯原�
 
 Published 2 January 2027 12:10 pm
 
-Updated 2 hrs ago, 12:34 pm
+Updated 3 hrs ago, 12:34 pm
 
 By Fujia Yang , Rachael Knowles
 
@@ -690,7 +690,7 @@ Chemist Source: Pixabay
 
 Published 2 January 2027 9:23 am
 
-Updated 5 hrs ago, 9:33 am
+Updated 6 hrs ago, 9:33 am
 
 睡衣品牌Peter Alexander、文具及配饰品牌Smiggle，以及汽车轮胎和维修服务企业MyCar Tyre and Auto，近几天也相继报告发生了数据泄露事件。
 

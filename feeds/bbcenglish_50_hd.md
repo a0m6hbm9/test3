@@ -1,11 +1,3 @@
-### Burnham urged alternative to Iran strikes in Trump call, No 10 says
-
-*2027-01-01 23:42*
-
-BBC News has been told British bases were not used in the US strikes on Friday evening.
-
-
----
 ### Analysis: Trump reignites Iran war and readies for fight with Congress
 
 *2027-01-02 03:28*
@@ -19,6 +11,14 @@ The president has launched major military actions in Cuba and Iran just days bef
 *2027-01-02 03:30*
 
 US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+
+
+---
+### Burnham urged alternative to Iran strikes in Trump call, No 10 says
+
+*2027-01-01 23:42*
+
+BBC News has been told British bases were not used in the US strikes on Friday evening.
 
 
 ---
@@ -86,14 +86,6 @@ There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot to
 
 
 ---
-### Littler to face Humphries in huge semi-final clash
-
-*2027-01-02 00:03*
-
-Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
-
-
----
 ### How Pepsi lost its fizz in the soda wars
 
 *2027-01-02 01:07*
@@ -150,6 +142,14 @@ The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on th
 
 
 ---
+### Littler to face Humphries in huge semi-final clash
+
+*2027-01-02 00:03*
+
+Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
+
+
+---
 ### Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup
 
 *2027-01-02 02:33*
@@ -166,19 +166,19 @@ Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after
 
 
 ---
-### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
-
-*2027-01-01 13:48*
-
-His bandmates paid tribute, saying "there are no words to express the depth of our loss."
-
-
----
 ### Truck explosion in New York City injures eight people
 
 *2027-01-01 20:38*
 
 The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+
+
+---
+### Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73
+
+*2027-01-01 13:48*
+
+His bandmates paid tribute, saying "there are no words to express the depth of our loss."
 
 
 ---
@@ -195,14 +195,6 @@ A man in his 30s is being questioned by detectives over the incident in the earl
 *2027-01-01 19:08*
 
 Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.
-
-
----
-### Two arrested after man dies in Slough triple stabbing
-
-*2027-01-01 06:39*
-
-Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2027-01-02T11:13:00+08:00</updated>
+  <updated>2027-01-02T11:37:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883745-20270102.htm</id>
+    <title>‘Flu activity to stay high until after Lunar New Year’</title>
+    <updated>2027-01-02T11:37:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883745_2_20270102113634.jpg&q=75"/>
+</p>
+<p>Ivan Hung has urged high-risk groups – the elderly, children and people with chronic illnesses – to get vaccinated. File photo: RTHK
+</p>
+<p>An infectious diseases expert said on Saturday that influenza activity was expected to remain high over the next four to six weeks and might not ease until after the Lunar New Year. This came after the Centre for Health Protection reported a continued rise in influenza activity over the past few weeks, with 34 severe paediatric infections and five deaths occurring since late June. Ivan Hung, chair professor at the University of Hong Kong's Department of Medicine, warned that the summer and winter influenza seasons were overlapping. "What we are seeing is that the summer and winter influenza seasons are running back to back," he told a Commercial Radio programme. "We have reason to believe that this year's winter flu season will also be relatively long, and flu activity may only start easing after the Lunar New Year." He noted that it was unusual for H1N1 to be the dominant strain circulating in both summer and winter seasons. Hung, also a consultant at Queen Mary Hospital, said the bed occupancy rate there had exceeded 100 percent, with many elderly patients hospitalised due to flu infections or related complications. He urged high-risk groups – including the elderly, children and people with chronic illnesses – to get vaccinated, noting that it takes about two weeks to build protective antibodies. Hung added that some newer options, such as recombinant vaccines and nasal spray vaccines for children, offer better and longer-lasting protection. He also urged high-risk individuals to take extra precautions, such as avoiding crowded areas and wearing a mask on public transport.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883745-20270102.htm"/>
+    <summary>An infectious diseases expert said on Saturday that influenza activity was expected to remain high over the next four to...</summary>
+    <published>2027-01-02T11:37:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883750-20270102.htm</id>
     <title>Israel, region under attack as Iran responds</title>
@@ -1462,18 +1476,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1883298-20261229.htm"/>
     <summary>The Department of Health on Tuesday said Matilda International Hospital has reported unauthorised access to some of its...</summary>
     <published>2026-12-29T21:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1883292-20261229.htm</id>
-    <title>Evening News on TV32 - Dec 29</title>
-    <updated>2026-12-30T00:10:38.102664+00:00</updated>
-    <content type="html"><![CDATA[
-<p>Evening News on TV32 - Dec 29
-</p>
-<p>- A company director's arrested after an illegal worker was killed by falling mud and rocks. - Queen Mary Hospital says it's fixed the faulty lifts in its new clinical building. - China denounces America's military strikes on Cuba.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1883292-20261229.htm"/>
-    <summary><![CDATA[<font style="font-size:110%" my="my"><b>Top stories for Tuesday, Dec 29, 2026</b>&...]]></summary>
-    <published>2026-12-29T20:32:00+08:00</published>
   </entry>
 </feed>

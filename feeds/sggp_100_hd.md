@@ -88,13 +88,49 @@
 
 
 ---
+### ART协定进一步拓展出口机遇
+
+*2027-01-02 11:10｜福厚—刘水*
+
+《越南—美国对等、公平与平衡贸易协定》（ART协定）签署后，将为出口和投资活动带来更多机遇，同时也在原产地透明度、原材料自主供应和提升越南企业竞争力等方面提出新要求。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/may-mac-9421jpg-6067.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兴安省兴河乡第十制衣总公司（May 10）所属兴河Veston公司生产出口美国市场的西装。图：光福</em></p>
+
+越南木材与林产品协会副主席兼秘书长吴士怀认为，由于ART协定尚未正式签署，目前还不清楚哪些商品将维持20%的对等关税、哪些产品类别将适用0%的对等关税。
+
+与此同时，许多企业希望尽早明确各项税率，以便在报价、采购原材料、安排劳动力和生产产能，从而提前核算成本，放心承接2027年长期订单。
+
+在果蔬行业方面，越南果蔬协会秘书长邓福原表示，2026年越南果蔬出口额预计约达100亿美元。其中，对美国市场的出口额预计达7亿美元。
+
+若能适用0%的税率，ART协定的谈判成果将为果蔬出口带来更多期待。然而，关税条件更加有利，并不意味着商品在未满足技术条件（植物检疫、食品安全、溯源以及美国的进口标准）的情况下也能通关。
+
+美国目前是越南纺织服装业最大的出口市场（占比近40%）。
+
+越南纺织服装集团董事长黎进长表示，若税率保持稳定，企业与采购商议价时的压力将减轻，也有条件制定长期生产计划。越南纺织服装集团既定2027年出口510亿美元的目标，但纺织服装业仍在很大程度上依赖进口面料和辅料。企业须发展国内供应源，投资织造、染色和后整理环节，并提高原材料自主供应比例。
+
+越南驻美国商务参赞、商务机关负责人杜玉兴表示，企业应注意其他贸易防御措施，提高合规能力，确保原产地透明、实现产品来源可追溯，满足进口市场标准。
+
+越南财务咨询协会经济专家吴智龙副教授、博士表示，不应将贸易平衡的要求理解为出口与进口之间的机械平衡。越南在生产、加工和出口方面具有优势，美国则在技术、能源、机械设备、原材料和高质量服务方面具有优势。增加进口服务于生产的产品，有助于越南企业改进技术、提高生产率和商品质量。
+
+持相同观点的工商部原副部长梁文嗣建议越南主动管理对美贸易平衡，根据实际需求，增加进口服务于生产的机械、设备、技术和原材料。
+
+与此同时，新加坡东南亚研究院（ISEAS - Yusof Ishak）专家阮克江博士提醒，ART协定进入实施阶段后，如果越南企业只是从第三国进口原材料，再在越南进行简单加工、组装，一旦美国机关怀疑存在转运或规避关税行为，就可能产生风险。
+
+财政部经济金融战略与政策研究院国际与融入政策处处长陈全胜博士：
+
+在等待ART协定正式签署期间，从现在到2027年2月左右，关税形势预计不会发生变化。越南应主动立即采取措施，稳住市场、吸引投资并提高国内价值。眼下，企业需要充分利用已有的市场优势，维护对美出口渠道。着眼长远，越南对美国的巨额贸易顺差反映了其在全球价值链中的经济结构差异。协定签署后，贸易顺差被用作调整政策依据的风险或将有所降低，但对进口原材料的依赖，也反映越南配套工业的局限，以及外国直接投资（FDI）企业与国内企业之间缺乏联系的问题。因此，企业必须主动革新发展模式，以提高国内价值。
+
+標籤：ART协定、出口、对等关税、原产地、原材料、越南木材与林产品协会、果蔬出口、纺织服装业、贸易平衡、供应链
+
+
+---
 ### 增值税恢复至10%：努力稳定春节前物价
 
 *2027-01-02 09:30｜诗红、光武、坚强*
 
 自2027年1月1日起，增值税（VAT）减征2个百分点的政策结束，多类商品和服务的税率恢复至10%。随着市场进入2027年丁未年春节前的购物旺季，企业及相关部门正努力稳定物价，减轻消费者负担。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_02%2Fimg-0119-2009.jpeg&q=75"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_02/img-0119-2009.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市MM Mega Market超市的顾客正在购物。诗红摄</em></p>
 
 最直接的影响体现在日常购物开支上。居住在胡志明市和兴坊的吴翠红女士表示，家中有7名成员，每月饮食开支约1500万元，其中在超市购物约1000万元，在市场购买生鲜食品约500万元。以每月在超市消费1000万元计算，过去按8%税率缴纳的增值税为80万元；如今税率升至10%，每月需多支付20万元，一年增加240万元。
 
@@ -128,7 +164,7 @@
 
 越南体育满怀期待步入2027年。从年轻人才的成长、经验丰富运动员展现的本领，到社群体育运动日益旺盛的生命力，多年培育的基础正在开启新的发展前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_02%2Fdaihoithethaotphcm-9795jpg-2815.jpg&q=75"></div><p align="center"><em>2026年全国体育大会开幕式在胡志明市西贡河畔公园举行。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_02/daihoithethaotphcm-9795jpg-2815.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年全国体育大会开幕式在胡志明市西贡河畔公园举行。图：黄朝</em></p>
 
 2026年末，射击运动员郑秋荣连续第三次当选全国最佳运动员，在这一荣誉的角逐中胜过前锋阮廷北。教练员陈氏巫和女子四人藤球队也在经历一年成功比赛后获得表彰。
 
@@ -164,7 +200,7 @@
 
 据越通社报道，在全球旅游业增长放缓的背景下，越南继续跻身全球国际游客增长最快的目的地行列。加之在多项国际奖项中斩获权威荣誉，这些成果正为越南旅游业扩大合作、吸引投资及开拓潜在客源市场创造更多优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0100-944.jpeg&q=75"></div><p align="center"><em>游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0100-944.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>游客们在山罗省木州高原欣赏洁白无瑕的李子花。图自越通社</em></p>
 
 据越南国家旅游局统计，2026年，全国预计接待国际游客2400万人次，同比增长13.2%；国内游客1.52亿人次，同比增长9.4%；旅游总收入预计达1125万亿元，同比增长12.5%。越南被联合国旅游组织评为全球国际游客增速最高的国家之一。
 
@@ -174,7 +210,7 @@
 
 与此同时，越南旅游业竞争力持续提升。根据世界经济论坛（WEF）发布的2026年《旅游业发展指数》（TTDI），越南在110个经济体中排名第52位，较2024年评估期上升7位，得分为4.15分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0101-7157.jpeg&q=75"></div><p align="center"><em>Du_lich</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2027_01_01/img-0101-7157.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Du_lich</em></p>
 
 夕阳西下映照在接吻桥上的壮丽景象，已成为富国岛的“宣传大使”，为富国岛增光添彩。图自越通社
 
@@ -235,100 +271,6 @@
 各项政策落地实施并得到民众积极认可，为本市迈入2027年增添了动力和信心。本市期待经济实现突破、保持可持续增长，继续维护社会稳定，保障有利于发展的环境，改善民众生活质量，并增强对企业界和国际友人的吸引力。
 
 標籤：胡志明市、陈留光、经济增长、可持续发展、社会保障、积压项目、投资资金、房地产、住房供应、健康检查
-
-
----
-### 富国：独具特色的海洋岛屿文化
-
-*2027-01-02 08:00*
-
-据越通社报道，富国不仅以秀丽的自然风光闻名，还拥有历史悠久、深深烙上海洋居民印记的文化生活。世世代代以来，当地居民一直保护并传承各种风俗习惯、信仰节庆和传统技艺，由此形成这座“珍珠岛”独特的文化特色。这些价值也丰富了游客的体验，帮助他们进一步了解富国风土人情。
-
-富国是多个民族群体共同生活的地方，形成了丰富多样的文化生活，在语言、服饰、风俗习惯和信仰等方面各具特色。其中，与海洋密切相连的居民文化尤为突出，反映了当地居民的劳动历程以及适应海岛自然环境的过程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fphuqoc-4-2946.jpg&q=75"></div><p align="center"><em>“珍珠岛”富国。图自越通社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fngu-dan-phu-quoc-6746.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fngudanphuquoc-8771.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fngu-dan-phu-quoc-7445-4691.jpg&q=75"></div><p align="center"><em>捕鱼和海产养殖是富国居民的生计方式。图自越通社</em></p>
-
-世世代代以来，捕鱼和水产养殖一直是富国居民熟悉的生计方式。与海洋风浪相伴的生活，塑造了当地居民豁达、重情义、热情好客的性格。大海不仅为人们提供生计来源，也深深融入社区的精神生活和信仰之中。世代延续的节庆和仪式，既表达了对祖先的敬意，也寄托着人们对出海平安、海面风平浪静以及生活富足的美好愿望。
-
-富国渔民信仰生活中具有代表性的节庆是求鱼节，又称迎翁节，通常于每年农历八月中旬举行。这是当地历史悠久的传统节庆之一，对沿海居民社区具有重要意义。
-
-根据民间观念，鲸鱼是渔民信仰中的神圣象征。相传，出海远洋捕鱼的人们遇到风暴时，鲸鱼常会出现并救助他们。基于这种信念，鲸鱼崇拜习俗逐渐形成，并延续至今，成为沿海居民，尤其是富国渔民文化生活的一部分。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F1phu-quoc-4228.jpg&q=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 5</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F4-phu-quoc-1991.jpg&q=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 7</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2F3-phu-quoc-5758.jpg&q=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 8</em></p>
-
-富国渔民信仰生活中具有代表性的节庆是求鱼节，又称迎翁节，通常于每年农历八月中旬举行。图：越通社
-
-求鱼节是当地居民表达敬意、感谢被认为始终庇佑海上从业者的神灵的机会。通过传统仪式，渔民寄托了对风调雨顺、出海平安、捕捞顺利和生活富足的期盼。这些朴素的愿望反映了人与海洋之间密切的联系，同时也体现了信仰在社区精神生活中的作用。
-
-不仅具有精神信仰意义，求鱼节也是居民共同开展文化活动的空间，各代人共同参与，保护并延续祖辈留下的习俗。凭借历经岁月传承的传统价值，这一节庆已成为富国海岛文化的一大特色，吸引游客前来了解和体验。
-
-此外，富国还有许多具有历史和精神信仰意义的文化活动。每年在民族英雄阮忠直祠举行的阮忠直节，是当地居民缅怀和感念其功绩的机会，同时也教育年轻一代传承爱国传统，增强维护海岛主权的意识。丁岑节于农历十月十五日至十六日举行，通过各种仪式尊崇玉娘娘及庇护渔民的诸神，祈求风调雨顺、大海平静。而赛船节通常在4月30日前后举行，展现团结精神，为社区营造热烈欢快的氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyentrungtruc-5565-1294.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-4698-9041.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-2457-5563.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyentrungtruc-3470.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-7021-3362.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnguyen-trung-truc-3112.jpg&q=75"></div><p align="center"><em>民族英雄阮忠直传统庙会。图：越通社</em></p>
-
-每个节庆都有自己的特色，但都反映了富国居民丰富的精神生活、对先辈的感恩之情以及对海岛的热爱。这些文化活动赋予这片土地深厚的文化内涵，使其魅力不仅来自自然景观，也来自社区世代守护的传统价值。
-
-如果说节庆反映了海岛居民的精神生活和信仰，那么传统手工艺村则讲述了富国居民劳动、创造以及适应自然环境的历程。许多传统行业已有数百年历史，成为当地居民谋生的方式、引以为豪的事业，也是地方文化特色的一部分。
-
-提到富国，人们自然会想到传统鱼露制作业。这一产品与珍珠岛的声誉密不可分。经过200多年的形成与发展，富国鱼露凭借精细的手工生产工艺和独特风味赢得了声誉。新鲜凤尾鱼和天然盐经过12至15个月的腌制发酵，制成具有独特色泽、香气和浓郁口感的产品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmam-phuquoc-1082-9770.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmam-phuquoc-6515.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocman-phu-quoc-5323.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmamphuquoc-3286.jpg&q=75"></div><p align="center"><em>富国黄科（Huỳnh Khoa）45度蛋白含量传统鱼露达到国家级五星级“一乡一品”产品标准。图：越通社</em></p>
-
-鱼露制作业不仅创造经济价值，也保存了世代相传的生产经验。这一传统行业的价值通过一系列重要里程碑得到认可：2012年，富国鱼露成为越南和东盟首个获得欧盟（EU）地理标志保护（PGI）的产品；2021年，“富国鱼露制作技艺”被列为国家级非物质文化遗产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fnuocmam-phu-quoc-3067.jpg&q=75"></div>
-
-富国鱼露制作业形成并发展已有200多年历史，并于2021年被列为国家级非物质文化遗产。图：越通社
-
-目前，富国仍有数十家鱼露酿造作坊（传统鱼露生产设施）维持生产，同时向游客开放，介绍鱼露制作工艺，为游客了解这一传统行业提供便利。这些场所不仅是生产基地，也已成为文化旅游景点，让历史悠久的传统技艺得到更广泛的传播。
-
-除了鱼露外，珍珠养殖和珍珠首饰加工也为富国增添了独特魅力。凭借适宜的自然条件，并结合澳大利亚、日本等国的先进养殖技术，当地珍珠贝养殖业不断发展。珍珠产品展现出海洋之美，深受游客喜爱，成为他们游览珍珠岛后选择的纪念品。
-
-另一项当地居民世代传承的传统产业是胡椒种植。富国被誉为“胡椒王国”，当地胡椒园已有数百年的形成和发展历史。连片的绿色胡椒园不仅带来经济价值，也构成了岛上独具特色的农业景观。
-
-富国胡椒是一种具有经济价值的产品，获得国家认可的国家品牌称号，并出口到世界多个国家。胡椒不仅是当地特色产品，也丰富了饮食文化，将珍珠岛的独特风味带给国际友人。
-
-从经过精心腌制发酵的滴滴鱼露，到凝聚海洋精华的珍珠产品，再到来自历史悠久的胡椒园、散发辛香的胡椒粒，每一种产品都留下了自然环境和富国居民劳动创造的印记。传统手工艺村不仅生产商品，也保存了世代相传的经验和文化价值。
-
-传统节庆和历史悠久的手工艺村是构成富国海岛文化特色的重要元素。如果说节庆反映了信仰、道德观念和社区凝聚力，那么传统手工艺村则保存了劳动生产经验以及当地特色产品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Ftt-vn-diem-den-ruby-9508.jpg&q=75"></div>
-
-将文化价值融入旅游活动，使游客不仅能够观光、休闲度假，还有机会了解当地风俗和信仰，体验居民的日常生活。从参加节庆活动，到参观鱼露酿造作坊、珍珠养殖场或传统胡椒园，每一种体验都让珍珠岛之旅更加丰富多彩。
-
-因此，保护和弘扬传统文化价值对富国的发展具有重要意义。当这些价值在社区生活中得到延续，并以适当方式融入旅游活动时，传统节庆和传统行业不仅能够继续传承下去，还将成为提升这一旅游目的地独特吸引力的重要资源。
-
-富国的独特魅力不仅体现在碧蓝的海水、美丽的沙滩和自然风光中，也体现在信仰、节庆以及世代伴随当地居民发展的传统行业之中。正是这些价值赋予珍珠岛深厚的文化内涵，使富国不仅作为休闲度假胜地为人们所熟知，也成为一片具有鲜明海岛文化特色的土地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcdhncuxjw%2F2027_01_01%2Fphuquoc-2078.jpg&q=75"></div>
-
-標籤：传统节庆、手工艺村、富国海岛、文化特色、鱼露、珍珠养殖、珍珠首饰加工、胡椒王国、民族英雄、阮忠直
 
 
 ---
@@ -474,6 +416,100 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
+### 富国：独具特色的海洋岛屿文化
+
+*2027-01-02 08:00*
+
+据越通社报道，富国不仅以秀丽的自然风光闻名，还拥有历史悠久、深深烙上海洋居民印记的文化生活。世世代代以来，当地居民一直保护并传承各种风俗习惯、信仰节庆和传统技艺，由此形成这座“珍珠岛”独特的文化特色。这些价值也丰富了游客的体验，帮助他们进一步了解富国风土人情。
+
+富国是多个民族群体共同生活的地方，形成了丰富多样的文化生活，在语言、服饰、风俗习惯和信仰等方面各具特色。其中，与海洋密切相连的居民文化尤为突出，反映了当地居民的劳动历程以及适应海岛自然环境的过程。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/phuqoc-4-2946.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“珍珠岛”富国。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/ngu-dan-phu-quoc-6746.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/ngudanphuquoc-8771.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/ngu-dan-phu-quoc-7445-4691.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>捕鱼和海产养殖是富国居民的生计方式。图自越通社</em></p>
+
+世世代代以来，捕鱼和水产养殖一直是富国居民熟悉的生计方式。与海洋风浪相伴的生活，塑造了当地居民豁达、重情义、热情好客的性格。大海不仅为人们提供生计来源，也深深融入社区的精神生活和信仰之中。世代延续的节庆和仪式，既表达了对祖先的敬意，也寄托着人们对出海平安、海面风平浪静以及生活富足的美好愿望。
+
+富国渔民信仰生活中具有代表性的节庆是求鱼节，又称迎翁节，通常于每年农历八月中旬举行。这是当地历史悠久的传统节庆之一，对沿海居民社区具有重要意义。
+
+根据民间观念，鲸鱼是渔民信仰中的神圣象征。相传，出海远洋捕鱼的人们遇到风暴时，鲸鱼常会出现并救助他们。基于这种信念，鲸鱼崇拜习俗逐渐形成，并延续至今，成为沿海居民，尤其是富国渔民文化生活的一部分。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/1phu-quoc-4228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 5</em></p>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/4-phu-quoc-1991.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 7</em></p>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/3-phu-quoc-5758.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国：独具特色的海洋岛屿文化 ảnh 8</em></p>
+
+富国渔民信仰生活中具有代表性的节庆是求鱼节，又称迎翁节，通常于每年农历八月中旬举行。图：越通社
+
+求鱼节是当地居民表达敬意、感谢被认为始终庇佑海上从业者的神灵的机会。通过传统仪式，渔民寄托了对风调雨顺、出海平安、捕捞顺利和生活富足的期盼。这些朴素的愿望反映了人与海洋之间密切的联系，同时也体现了信仰在社区精神生活中的作用。
+
+不仅具有精神信仰意义，求鱼节也是居民共同开展文化活动的空间，各代人共同参与，保护并延续祖辈留下的习俗。凭借历经岁月传承的传统价值，这一节庆已成为富国海岛文化的一大特色，吸引游客前来了解和体验。
+
+此外，富国还有许多具有历史和精神信仰意义的文化活动。每年在民族英雄阮忠直祠举行的阮忠直节，是当地居民缅怀和感念其功绩的机会，同时也教育年轻一代传承爱国传统，增强维护海岛主权的意识。丁岑节于农历十月十五日至十六日举行，通过各种仪式尊崇玉娘娘及庇护渔民的诸神，祈求风调雨顺、大海平静。而赛船节通常在4月30日前后举行，展现团结精神，为社区营造热烈欢快的氛围。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyentrungtruc-5565-1294.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-4698-9041.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-2457-5563.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyentrungtruc-3470.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-7021-3362.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nguyen-trung-truc-3112.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民族英雄阮忠直传统庙会。图：越通社</em></p>
+
+每个节庆都有自己的特色，但都反映了富国居民丰富的精神生活、对先辈的感恩之情以及对海岛的热爱。这些文化活动赋予这片土地深厚的文化内涵，使其魅力不仅来自自然景观，也来自社区世代守护的传统价值。
+
+如果说节庆反映了海岛居民的精神生活和信仰，那么传统手工艺村则讲述了富国居民劳动、创造以及适应自然环境的历程。许多传统行业已有数百年历史，成为当地居民谋生的方式、引以为豪的事业，也是地方文化特色的一部分。
+
+提到富国，人们自然会想到传统鱼露制作业。这一产品与珍珠岛的声誉密不可分。经过200多年的形成与发展，富国鱼露凭借精细的手工生产工艺和独特风味赢得了声誉。新鲜凤尾鱼和天然盐经过12至15个月的腌制发酵，制成具有独特色泽、香气和浓郁口感的产品。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmam-phuquoc-1082-9770.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmam-phuquoc-6515.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocman-phu-quoc-5323.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmamphuquoc-3286.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国黄科（Huỳnh Khoa）45度蛋白含量传统鱼露达到国家级五星级“一乡一品”产品标准。图：越通社</em></p>
+
+鱼露制作业不仅创造经济价值，也保存了世代相传的生产经验。这一传统行业的价值通过一系列重要里程碑得到认可：2012年，富国鱼露成为越南和东盟首个获得欧盟（EU）地理标志保护（PGI）的产品；2021年，“富国鱼露制作技艺”被列为国家级非物质文化遗产。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/nuocmam-phu-quoc-3067.jpg?w=1200&ssl=1&quality=75"></div>
+
+富国鱼露制作业形成并发展已有200多年历史，并于2021年被列为国家级非物质文化遗产。图：越通社
+
+目前，富国仍有数十家鱼露酿造作坊（传统鱼露生产设施）维持生产，同时向游客开放，介绍鱼露制作工艺，为游客了解这一传统行业提供便利。这些场所不仅是生产基地，也已成为文化旅游景点，让历史悠久的传统技艺得到更广泛的传播。
+
+除了鱼露外，珍珠养殖和珍珠首饰加工也为富国增添了独特魅力。凭借适宜的自然条件，并结合澳大利亚、日本等国的先进养殖技术，当地珍珠贝养殖业不断发展。珍珠产品展现出海洋之美，深受游客喜爱，成为他们游览珍珠岛后选择的纪念品。
+
+另一项当地居民世代传承的传统产业是胡椒种植。富国被誉为“胡椒王国”，当地胡椒园已有数百年的形成和发展历史。连片的绿色胡椒园不仅带来经济价值，也构成了岛上独具特色的农业景观。
+
+富国胡椒是一种具有经济价值的产品，获得国家认可的国家品牌称号，并出口到世界多个国家。胡椒不仅是当地特色产品，也丰富了饮食文化，将珍珠岛的独特风味带给国际友人。
+
+从经过精心腌制发酵的滴滴鱼露，到凝聚海洋精华的珍珠产品，再到来自历史悠久的胡椒园、散发辛香的胡椒粒，每一种产品都留下了自然环境和富国居民劳动创造的印记。传统手工艺村不仅生产商品，也保存了世代相传的经验和文化价值。
+
+传统节庆和历史悠久的手工艺村是构成富国海岛文化特色的重要元素。如果说节庆反映了信仰、道德观念和社区凝聚力，那么传统手工艺村则保存了劳动生产经验以及当地特色产品。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/tt-vn-diem-den-ruby-9508.jpg?w=1200&ssl=1&quality=75"></div>
+
+将文化价值融入旅游活动，使游客不仅能够观光、休闲度假，还有机会了解当地风俗和信仰，体验居民的日常生活。从参加节庆活动，到参观鱼露酿造作坊、珍珠养殖场或传统胡椒园，每一种体验都让珍珠岛之旅更加丰富多彩。
+
+因此，保护和弘扬传统文化价值对富国的发展具有重要意义。当这些价值在社区生活中得到延续，并以适当方式融入旅游活动时，传统节庆和传统行业不仅能够继续传承下去，还将成为提升这一旅游目的地独特吸引力的重要资源。
+
+富国的独特魅力不仅体现在碧蓝的海水、美丽的沙滩和自然风光中，也体现在信仰、节庆以及世代伴随当地居民发展的传统行业之中。正是这些价值赋予珍珠岛深厚的文化内涵，使富国不仅作为休闲度假胜地为人们所熟知，也成为一片具有鲜明海岛文化特色的土地。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cdhncuxjw/2027_01_01/phuquoc-2078.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：传统节庆、手工艺村、富国海岛、文化特色、鱼露、珍珠养殖、珍珠首饰加工、胡椒王国、民族英雄、阮忠直
+
+
+---
 ### 以军证实与美军对伊朗发起联合军事打击
 
 *2027-01-02 08:04*
@@ -529,36 +565,6 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 坎葆对双边关系的未来充满信心，认为2027年的各项纪念活动将成为开启新阶段的起点，推动两国开展更加活跃、务实和面向未来的合作，为两国人民带来切实利益，同时为地区和平、稳定与发展作出贡献。
 
 標籤：越南老挝、越老特殊关系、数字时代、老挝驻越南大使、坎葆·恩塔万、第四次工业革命、人口管理和公民身份识别系统、网络安全合作谅解备忘录、越老建交65周年、2027年越老团结友好年
-
-
----
-### APEC 2027：为海外越南人力量得到发挥拓展更多空间
-
-*2027-01-01 21:15*
-
-据越通社报道，越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0111-6371.jpeg&q=75"></div><p align="center"><em>韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄在2026年12月于首尔举办的2026年在韩越南人社群咨询员研讨会上发表讲话。图自越通社</em></p>
-
-在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。
-
-陶俊雄主席认为，为有效把握2027 APEC“越南年”带来的机遇，宣传越南的发展潜力和投资环境，提升国家地位，越南可以重点推进三个方向。首先是将国家品牌定位与创新发展相结合。
-
-其次是将多边外交与地方经济促进活动相结合。在多个省市举办系列APEC活动，将为各地方直接向国际企业界介绍投资环境、基础设施、旅游潜力和特色产品创造机会。
-
-谈及海外越南人社群对2027 APEC“越南年”成功举办所发挥的作用，陶俊雄主席认为，生活和工作在APEC成员经济体的越南知识分子、科技专家和企业家队伍，正是“民间大使”，同时也是能够直接参与东道国各项活动的战略资源。
-
-在经济领域，海外越南企业家协会可以与国内有关机构密切配合，联系并邀请所在国大型集团、行业协会和投资基金参加APEC工商领导人峰会（APEC CEO Summit）以及相关配套贸易和投资促进活动。
-
-另一个重要的贡献领域是知识支持和专业咨询。在科研院所、高校和科技集团工作的海外越南专家、科学家可以参与建言献策，分享国际经验，为越南在数字化转型、高素质人力资源发展和可持续供应链建设等方面的倡议作出贡献。
-
-除经济和知识资源外，陶俊雄主席特别强调，海外越南人社群在2027 APEC“越南年”筹备阶段就发挥传播信息、宣传国家形象的重要作用。
-
-陶俊雄主席表示，韩国越南人社群希望继续发挥桥梁作用，不仅致力于保护文化特色、心系祖国，还积极为国家发展以及越韩全面战略伙伴关系作出直接贡献。
-
-2027 APEC“越南年”为海外越南人社团、企业家、知识分子和专家发挥自身优势提供了机遇，有助于加强两国机构、组织和企业之间的联系，推动多边外交活动带来的机遇转化为双边合作的实际成果。
-
-標籤：APEC 2027、海外越南人、越南年、陶俊雄、韩国越南人总会、越南企业协会、韩国、越韩关系、经济合作、科技合作
 
 
 ---
@@ -886,6 +892,36 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
+### APEC 2027：为海外越南人力量得到发挥拓展更多空间
+
+*2027-01-01 21:15*
+
+据越通社报道，越南主办2027 APEC“越南年”，不仅为提升国家地位、促进经济合作和宣传国家形象带来机遇，也为海外越南人社群发挥知识、经验和国际关系网络等优势创造了更广阔的空间，使其能够为祖国发展作出切实贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0111-6371.jpeg&q=75"></div><p align="center"><em>韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄在2026年12月于首尔举办的2026年在韩越南人社群咨询员研讨会上发表讲话。图自越通社</em></p>
+
+在接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，他期待2027 APEC“越南年”成为推动越南与各成员经济体加强联系的动力，同时创造机遇，将海外越南人的资源转化为经济、科技和人力资源发展等领域的具体合作活动。
+
+陶俊雄主席认为，为有效把握2027 APEC“越南年”带来的机遇，宣传越南的发展潜力和投资环境，提升国家地位，越南可以重点推进三个方向。首先是将国家品牌定位与创新发展相结合。
+
+其次是将多边外交与地方经济促进活动相结合。在多个省市举办系列APEC活动，将为各地方直接向国际企业界介绍投资环境、基础设施、旅游潜力和特色产品创造机会。
+
+谈及海外越南人社群对2027 APEC“越南年”成功举办所发挥的作用，陶俊雄主席认为，生活和工作在APEC成员经济体的越南知识分子、科技专家和企业家队伍，正是“民间大使”，同时也是能够直接参与东道国各项活动的战略资源。
+
+在经济领域，海外越南企业家协会可以与国内有关机构密切配合，联系并邀请所在国大型集团、行业协会和投资基金参加APEC工商领导人峰会（APEC CEO Summit）以及相关配套贸易和投资促进活动。
+
+另一个重要的贡献领域是知识支持和专业咨询。在科研院所、高校和科技集团工作的海外越南专家、科学家可以参与建言献策，分享国际经验，为越南在数字化转型、高素质人力资源发展和可持续供应链建设等方面的倡议作出贡献。
+
+除经济和知识资源外，陶俊雄主席特别强调，海外越南人社群在2027 APEC“越南年”筹备阶段就发挥传播信息、宣传国家形象的重要作用。
+
+陶俊雄主席表示，韩国越南人社群希望继续发挥桥梁作用，不仅致力于保护文化特色、心系祖国，还积极为国家发展以及越韩全面战略伙伴关系作出直接贡献。
+
+2027 APEC“越南年”为海外越南人社团、企业家、知识分子和专家发挥自身优势提供了机遇，有助于加强两国机构、组织和企业之间的联系，推动多边外交活动带来的机遇转化为双边合作的实际成果。
+
+標籤：APEC 2027、海外越南人、越南年、陶俊雄、韩国越南人总会、越南企业协会、韩国、越韩关系、经济合作、科技合作
+
+
+---
 ### 2027年新年贺词：古巴国家主席呼吁团结一致、克服挑战
 
 *2027-01-01 20:50｜阮河/越通社*
@@ -1122,36 +1158,6 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
-### 青年造谣21人持凶器传播艾滋病遭羁押
-
-*2027-01-01 18:20｜阮新*
-
-胡志明市一名青年因发布虚假信息，捏造有人持凶器袭击民众、企图传播艾滋病，遭警方起诉并羁押。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0103-7901.jpeg&q=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
-
-1月1日，胡志明市公安厅调查警察机关表示，已对案件作出起诉，并对陈黄武（1998年出生，居住于东兴顺坊）就触犯《刑法》第288条第2款规定的“非法提供计算机网络、电信网络信息”罪作出疑犯起诉并签发暂拘令。
-
-此前，2026年12月24日上午，陈黄武在TikTok上看到一些不实帖文，称“有人持凶器袭击民众，企图在福门地区及原新政协坊一带传播艾滋病”。
-
-陈黄武认为这类信息容易引起关注，便保存了3张图片。当日中午，他未经核实便自行编写内容，并使用拥有约4900名追踪者的个人脸书账号“Vũ Trần Hoàng”，公开发布帖文及图片，捏造有21名艾滋病感染青年持凶器袭击民众，企图传播艾滋病。
-
-陈黄武还散布虚假消息，称公安正在追查并拘捕该团伙部分成员，借此“博取点赞”“吸引浏览量”，增加账号互动量和追踪者人数。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0104-1554.jpeg&q=75"></div><p align="center"><em>Phap_luat</em></p>
-
-陈黄武发布的信息引发大量评论和转发。图片：市公安厅供图
-
-帖文发布后迅速在网络上传播，吸引数千条评论和分享，引起民众担忧和恐慌，尤其是相关地区的家长和学生。
-
-经核查，职能部门确认，陈黄武发布的帖文所述事件并未发生。
-
-目前，胡志明市公安厅调查警察机关继续调查此案，并依法处理。
-
-標籤：胡志明市、陈黄武、艾滋病、虚假信息、网络造谣、持凶器、公安厅、调查警察机关、社交平台、脸书账号
-
-
----
 ### 胡志明市街头巷尾换新装迎新年
 
 *2027-01-01 18:06｜孟胜、维陈*
@@ -1214,13 +1220,43 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 
 ---
+### 青年造谣21人持凶器传播艾滋病遭羁押
+
+*2027-01-01 18:20｜阮新*
+
+胡志明市一名青年因发布虚假信息，捏造有人持凶器袭击民众、企图传播艾滋病，遭警方起诉并羁押。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0103-7901.jpeg&q=75"></div><p align="center"><em>胡志明市警方起诉并羁押陈黄武，展开调查。市公安厅供图</em></p>
+
+1月1日，胡志明市公安厅调查警察机关表示，已对案件作出起诉，并对陈黄武（1998年出生，居住于东兴顺坊）就触犯《刑法》第288条第2款规定的“非法提供计算机网络、电信网络信息”罪作出疑犯起诉并签发暂拘令。
+
+此前，2026年12月24日上午，陈黄武在TikTok上看到一些不实帖文，称“有人持凶器袭击民众，企图在福门地区及原新政协坊一带传播艾滋病”。
+
+陈黄武认为这类信息容易引起关注，便保存了3张图片。当日中午，他未经核实便自行编写内容，并使用拥有约4900名追踪者的个人脸书账号“Vũ Trần Hoàng”，公开发布帖文及图片，捏造有21名艾滋病感染青年持凶器袭击民众，企图传播艾滋病。
+
+陈黄武还散布虚假消息，称公安正在追查并拘捕该团伙部分成员，借此“博取点赞”“吸引浏览量”，增加账号互动量和追踪者人数。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2027_01_01%2Fimg-0104-1554.jpeg&q=75"></div><p align="center"><em>Phap_luat</em></p>
+
+陈黄武发布的信息引发大量评论和转发。图片：市公安厅供图
+
+帖文发布后迅速在网络上传播，吸引数千条评论和分享，引起民众担忧和恐慌，尤其是相关地区的家长和学生。
+
+经核查，职能部门确认，陈黄武发布的帖文所述事件并未发生。
+
+目前，胡志明市公安厅调查警察机关继续调查此案，并依法处理。
+
+標籤：胡志明市、陈黄武、艾滋病、虚假信息、网络造谣、持凶器、公安厅、调查警察机关、社交平台、脸书账号
+
+
+---
 ### 维持货车司机肇事致14岁女学生死亡案初审判决
 
 *2026-12-31 19:31｜珠豪*
 
 12月31日，永隆省人民法院结束复审庭，驳回全部上诉，维持对被告阮文宝忠（34岁，寓居永隆省三义乡）的初审判决。被告阮文宝忠是一起交通事故的货车司机，该事故导致永隆省一名14岁女生N.N.B.T.死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/9b10888f-bfc4-4cbe-93cf-812500d0bfbb-4774jpg-4467.jpg?w=1200&ssl=1&quality=75"></div>
 
 此前，10月15日，永隆省第四区域人民法院在初审庭上，对犯下“违反参加陆路交通规定” 罪名的被告阮文宝忠判处2年6个月有期徒刑。此外，审判委员会宣判被告向受害人家属赔偿逾2亿4600万元。
 
@@ -1250,7 +1286,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 
 胡志明市公安厅已暂时拘押脸书（Facebook）账号“Tần Nguyễn”持有人阮文秦（1974年出生），以调查其涉嫌非法提供或使用计算机网络、电信网络信息的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0061-4.jpeg&q=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0061-4.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>公安对阮文秦进行问话并录取口供。市公安厅供图</em></p>
 
 12月31日，胡志明市公安厅表示，刑警科正与网络安全科及相关业务单位配合调查，查明居住于胡志明市安庆坊的阮文秦发布损害越南社会主义共和国对外关系信息一事。
 
@@ -1372,7 +1408,7 @@ SJC 99.99%纯金戒（1钱、2钱和5钱规格）的买入价和卖出价也均�
 ---
 ### 华人画家积极参加“仁爱”慈善画展
 
-*2026-12-31 19:54｜心雨*
+*2026-12-31 19:54｜更新：2027-01-02 11:11｜心雨*
 
 值2027年元旦及农历新年即将来临之际，为弘扬仁爱精神，关怀生活困难的年长画家，胡志明市美术协会于2026年12月31日晚在该会会址（春和坊巴斯德街218A号）举行第22届“仁爱”慈善画展。
 
@@ -2278,7 +2314,7 @@ quangcaohoavan09@gmail.com;
 
 12月31日，中国发布国家主席习近平2027年新年贺词，内容涉及中国未来发展方向，以及在世界局势复杂多变背景下对国际合作的看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftmxpcwvo%2F2027_01_01%2F5ojkvmmx9vt7g5ac-1-8786.jpg&q=75"></div><p align="center"><em>新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表二〇二七年新年贺词。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/tmxpcwvo/2027_01_01/5ojkvmmx9vt7g5ac-1-8786.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表二〇二七年新年贺词。新华社发</em></p>
 
 12月31日，中国媒体发布国家主席习近平2027年新年贺词，回顾中国2026年取得的主要成就，同时阐述中国国内发展方向，以及在国际形势复杂多变背景下对国际合作的立场与主张。
 
@@ -2308,11 +2344,11 @@ quangcaohoavan09@gmail.com;
 
 越南时间2027年1月1日中午12时整——即美东标准时间（EST）1月1日零时——约百万名市民与来自全球的旅客齐聚纽约市时报广场（Times Square），在倒数声中见证水晶球缓缓降下，正式跨入2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-00-39-811-6837.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-12-00-39-811-6837.png?w=1200&ssl=1&quality=75"></div>
 
 当地时间2026年12月31日清晨起，尽管现场严格禁止携带背包、折叠椅与饮品，仍有数千名民众在曼哈顿核心区排队卡位 。不少旅客表示，他们自凌晨4时便到场守候，只为融入这场凝聚人心的跨年盛会，回顾起伏颇多的2026年，并对新的一年寄予厚望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-01-24-828-8363.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-01-24-828.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-12-01-24-828-8363.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-01-24-828.png</em></p>
 
 今年纽约跨年夜天候相当理想：天空干爽、无雨无雪，跨年 时刻气温微凉、约在华氏36度（约摄氏2度），为数十万名户外狂欢民众提供了顺畅的活动条件。
 
@@ -2320,13 +2356,13 @@ quangcaohoavan09@gmail.com;
 
 时报广场舞台集结流行、摇滚与乡村等多元卡司：Train、碧碧·雷克萨（Bebe Rexha）、卡莉·蕾·杰普森（Carly Rae Jepsen）、大人小孩双拍档（Boyz II Men）、Ashe 与 Fitz & The Tantrums 接力献唱，贯穿整晚。乡村乐坛焦点 莱妮·威尔森（Lainey Wilson） 担纲跨年倒数前压轴演出（当地时间晚间11时37分至11时45分）。午夜钟声敲响前数分钟，Fitz & The Tantrums 唱响经典曲目《Imagine》，为2027年传递和平与希望的讯息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-05-36-276-3112.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-05-36-276.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-12-05-36-276-3112.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-05-36-276.png</em></p>
 
 除纽约主场外，全美各地跨年活动同样热闹非凡，其中田纳西州的乡村音乐跨年盛会《Nashville's Big Bash》与芝加哥湖畔倒数活动尤受瞩目。
 
 为确保这场全球瞩目的跨年活动万无一失，纽约市警察局（NYPD）调派数千名警力戒备，自清晨起封锁周边干道，并对入场随身包袋实施严格安检。值得注意的是，在2027年跨年维安中，执法单位首度强力动用反无人机反制权限，以便即时处置闯入时报广场空域的违规飞行器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-12-04-49-548-8084.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-04-49-548.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-12-04-49-548-8084.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_12-04-49-548.png</em></p>
 
 时区备注： 由于美国横跨多个时区，继美东（纽约、华府——越南时间12时）之后，中部时区（芝加哥）、山地时区（丹佛）与美西（洛杉矶、旧金山）将分别于今日（2027年1月1日，越南时间）13时、14时与15时迎来2027年跨年时刻。
 
@@ -2340,21 +2376,21 @@ quangcaohoavan09@gmail.com;
 
 越南时间上午11时许，加拿大多伦多迎来跨年夜并上演烟花秀. 多伦多讯 — 随着2027年的钟声敲响，加拿大最大城市多伦多在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）举行了盛大的跨年烟花表演，吸引了众多市民和游客共同见证这一璀璨时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-26-50-679-3616.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-26-50-679-3616.png?w=1200&ssl=1&quality=75"></div>
 
 随着越南时间2027年1月1日上午11时许（当地时间12月31日晚跨年之际）到来，加拿大最大城市多伦多沉浸在喜迎2027年的热烈氛围中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-10-506-5880.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-10-506.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-25-10-506-5880.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-10-506.png</em></p>
 
 在市中心标志性建筑加拿大国家电视塔（CN Tower）及安大略湖畔（Waterfront）一带，璀璨的跨年烟花盛大绽放，迎接新年的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-25-26-163-3095.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-26-163.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-25-26-163-3095.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-25-26-163.png</em></p>
 
 夜幕下的多伦多灯火辉煌，五彩斑斓的烟花腾空而起，照亮了城市天际线与宁静的湖面。
 
 大批市民与游客汇聚在湖畔及周边广场，共同倒数计时、欢呼喝彩，用镜头记录下这一难忘的跨年时刻，并互致新年祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-28-55-368-7671.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-28-55-368.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-28-55-368-7671.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-28-55-368.png</em></p>
 
 这场精彩纷呈的烟花表演不仅为当地民众和游客献上了一场视觉盛宴，也标志着多伦多在希望与活力中正式开启2027年的新篇章。
 
@@ -2374,7 +2410,7 @@ quangcaohoavan09@gmail.com;
 
 据统计，这场耗费5个月筹备、由75名专业人员昼夜安装调试的表演规模空前： 共燃放超过12,000枚烟花，配合340多盏灯光与激光设备。 现场动用31吨设备、铺设18公里电缆与点火电路，包含5,000多个精准点火指令。由于观礼人潮汹涌，伦敦大都会警察局在午夜前夕出于安全考量，临时关闭了沃克斯豪尔桥（Vauxhall Bridge）的人行与车辆通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-04-22-814-6049.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-04-22-814-6049.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-04-22-814.png</em></p>
 
 今年的伦敦烟花秀融入了丰富的文化、环保与体育元素。获格莱美提名的伦敦南区歌手雷伊（Raye）献声助阵；英国著名自然纪录片制作人大卫·爱登堡爵士（Sir David Attenborough）通过旁白向全球发出气候危机警示：“自然不仅美丽、迷人，更是我们生存的关键…只有活在当下的人才能构建未来。”
 
@@ -2382,7 +2418,7 @@ quangcaohoavan09@gmail.com;
 
 伦敦市长萨迪克·汗（Sadiq Khan）盛赞这是“迄今为止最令人难以置信的跨年表演”，并表示演出向世界传递了“伦敦永远属于每一个人”的信念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2027_01_01%2Fanh-viber-2027-01-01-11-06-19-684-4512.png&q=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2027_01_01/anh-viber-2027-01-01-11-06-19-684-4512.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ảnh_Viber_2027-01-01_11-06-19-684.png</em></p>
 
 与此同时，苏格兰首府爱丁堡也举行了盛大的霍格莫内（Hogmanay）跨年庆典。在爱丁堡城堡上空，一场持续7分钟的绚烂烟花秀伴随着投射在城堡岩上的灯光与激光同步绽放。现场配乐选用了电子乐团Underworld的经典舞曲《Born Slippy (Nuxx)》，将古城夜空变成了一座沸腾的露天派对。
 
@@ -2448,15 +2484,15 @@ quangcaohoavan09@gmail.com;
 
 大批日本民众涌向首都东京的明治神宫，为自己和家人祈求健康、幸福与财运。日本迎接2027年新年的实况，焦点是位于京都的佛教寺院知恩院传统的除夕之钟（Joya no kane）仪式，同时涵盖东京的跨年倒计时活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-14-00-895-3770.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-21-14-00-895-3770.png?w=1200&ssl=1&quality=75"></div>
 
 直播画面呈现僧侣们在庄严氛围中协作敲响大钟的场景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-07-07-433-496.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-21-07-07-433-496.png?w=1200&ssl=1&quality=75"></div>
 
 除夕夜的东京寒意袭人，但聚集在这里的人们个个神采奕奕、精神振奋，在充满喜悦与期待的氛围中互致美好祝愿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-21-14-35-566-508.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-21-14-35-566-508.png?w=1200&ssl=1&quality=75"></div>
 
 据直播间观众分享，敲钟108次象征洗净一年积累的烦恼与欲望；知恩院在敲钟时通常会伴随传统呼号。
 
@@ -2472,7 +2508,7 @@ quangcaohoavan09@gmail.com;
 
 12月31日，美国正式退出联合国教科文组织（UNESCO），留下高达7亿5710万美元的未偿还欠款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fpotal-my-tai-gia-nhap-unesco-6811299-4055.jpeg&q=75"></div><p align="center"><em>位于法国巴黎总部的UNESCO标志。图：法新社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/potal-my-tai-gia-nhap-unesco-6811299-4055.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于法国巴黎总部的UNESCO标志。图：法新社/越通社</em></p>
 
 据半岛电视台12月31日报道，联合国教科文组织证实，美国目前仍拖欠该组织7亿5710万美元。这一数字比华盛顿2023年重返该组织时承诺逐步偿还的约6亿1900万美元欠款高出约1亿3800万美元。根据UNESCO章程，一国退出该组织并不意味着可免除已产生的财政义务。
 
@@ -2532,7 +2568,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 奥克兰市民及前往市中心的游客可在多个地点欣赏该活动，包括卡兰加广场（Karanga Plaza）、奥克兰港湾区域、维多利亚西街（Victoria Street West）以及奥蒂亚广场（Aotea Square）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcadwpqrnd%2F2026_12_31%2Fviber-image-2026-12-31-19-09-01-807-3789.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cadwpqrnd/2026_12_31/viber-image-2026-12-31-19-09-01-807-3789.png?w=1200&ssl=1&quality=75"></div>
 
 电视直播画面显示，新西兰通过烟花汇演和各类节日活动迎接2027年。
 
@@ -2568,7 +2604,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 *2026-12-31 18:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，12月31日，印度尼西亚东爪哇省近海发生强烈地震，造成多处建筑受损，并引发民众恐慌，纷纷跑出家门。
 
@@ -2588,7 +2624,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 据中新网报道，当地时间12月29日，朝鲜劳动党总书记、国务委员长金正恩表示，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2F1000021035-6470-5688jpg-9410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/1000021035-6470-5688jpg-9410.jpg?w=1200&ssl=1&quality=75"></div>
 
 朝鲜第十五届最高人民会议第二次会议12月28日至29日在平壤举行。金正恩在会议期间发表施政演说时作出上述表态。
 
@@ -2608,7 +2644,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月30日交易日，国际油价下跌约3%，但全年涨幅仍有望创下2021年以来最高水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0037-4958.jpeg&q=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0037-4958.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国新泽西州林登市的一家炼油厂。新华社</em></p>
 
 收盘时，布伦特原油价格下跌2.34美元（2.62%），至每桶87.03美元；美国西得克萨斯中质原油（WTI）价格下跌2.57美元（3.26%），至每桶76.36美元。全年布伦特原油价格上涨43%，美国原油价格上涨33%。
 
@@ -2634,7 +2670,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 白宫已正式向美国国会通报，美国军方根据总统唐纳德·特朗普本周初的命令，对古巴实施空袭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Fyqdxlbjwq%2F2026_12_31%2Fpotal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/yqdxlbjwq/2026_12_31/potal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-4-bau-cu-giua-nhiem-ky-lam-thay-doi-tuong-quan-quyen-luc-tai-my-9245312-9402.jpg?w=1200&ssl=1&quality=75"></div>
 
 据美国媒体12月30日报道，这封致代理参议院议长查克·格拉斯利的信件日期为12月29日，并由特朗普总统签署。
 
@@ -2656,7 +2692,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 当地时间12月30日，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，讨论古巴局势及乌克兰冲突解决进程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0021-512.jpeg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0021-512.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京在一次通话中。图片：Mikhail Metzel/TASS</em></p>
 
 据塔斯社报道，俄罗斯总统助理尤里·乌沙科夫表示，普京阐述了莫斯科对美国空袭哈瓦那港口的立场，并向特朗普转交古巴国家主席米格尔·迪亚斯-卡内尔提出的建议，以防止美古紧张局势进一步升级。
 
@@ -2678,7 +2714,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 俄罗斯与乌克兰新年停火协议于12月31日上午生效。这项由美国斡旋达成的协议预计持续48小时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0019-5606.jpeg&q=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0019-5606.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵在前线。图片：俄罗斯国际文传电讯社（RIA NOVOSTI）</em></p>
 
 俄罗斯国防部当天发表声明，确认停火令自12月31日0时01分（俄罗斯时间）起至2027年1月2日0时01分止，适用于乌克兰特别军事行动地区。
 
@@ -2944,13 +2980,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 2027年1月1日上午，共青团胡志明市市委举行2026年“胡志明市模范年轻公民”表彰仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg&q=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711191-414535983303502753-414535983303502753-d802ded5e4e1e0dcef793d3d517a58a1-9083jpg-9816.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>出席表彰仪式的代表与模范年轻公民榜样合影。图：越勇</em></p>
 
 胡志明市人委会主席黎国峰对2026年胡志明市模范年轻公民的成绩致以祝贺并表达钦佩。他表示，这一称号既是对年轻人努力与奉献的认可与推崇，同时提醒他们肩负的责任，更是激励他们朝着更高目标奋进、为本市和国家发展作出更大贡献的动力。
 
 胡志明市人委会主席强调，发现、培养和重用模范青年榜样及年轻人才，就是为本市建设长期战略资源。胡志明市不仅寄予期望，更有责任关照、支持并与年轻人同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg&q=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711127-414535983303502753-414535983303502753-739d19e8882f7a31f172cdd1e5bd7c3f-8423jpg-872.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>guong-cong-dan-tre-tieu-bieu</em></p>
 
 ﻿黎国峰主席发表讲话，向胡志明市模范年轻公民表示祝贺。图：越勇
 
@@ -2958,7 +2994,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 黎国峰主席强调：“本市将创造最有利的条件，让年轻公民获得研究、学习和创业资源；大胆给予机会，交付新的任务和艰巨的工作，让大家接受历练、不断成长。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2F1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/1798774711042-414535983303502753-414535983303502753-0b5a809a52af375296edbfbe236673c8-9689jpg-1516.jpg?w=1200&ssl=1&quality=75"></div>
 
 ﻿在仪式上接受表彰的“胡志明市模范年轻公民”。图：越勇
 
@@ -2974,7 +3010,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 值第16团成立81周年（1946.1.1—2027.1.1）纪念之际，该团传统联络处举行聚会，重温单位传统，并向荣军、病兵、贫困家庭赠送礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2027_01_01%2Fban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg&q=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2027_01_01/ban-lien-lac-trung-doan-16-tang-qua-dong-doi-8736jpg-4619.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第16团退伍军人参加聚会。</em></p>
 
 在聚会上，与会代表共同回顾了第16团历代干部、战士81年来建设、战斗和成长的历程，继续发挥“团结、坚强、忠勇、决胜”的传统。
 
@@ -2994,7 +3030,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 为落实党中央政治局2026年7月13日颁布关于“在新发展阶段加强学习、效法胡志明思想、道德与作风” 的第07号《指示》，以及胡志明市市委常务处2026年8月22日颁布关于在新发展阶段继续建设并有效发挥胡志明文化空间作用的第21号《指示》，重点从追求数量转向注重实效、深化内涵和应用数字化转型，《西贡解放报》推出数据新闻项目，助力胡伯伯的遗产与思想更加贴近国内外公众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-2562.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-2562.jpg?w=1200&ssl=1&quality=75"></div>
 
 2027年1月1日，《西贡解放报》在《西贡解放报》电子版推出“胡志明文化空间”专栏，网址： https://www.sggp.org.vn/khong-gian-van-hoa-hcm
 
@@ -3004,7 +3040,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 该专题页面设于“政治”栏目下的“胡志明文化空间”，并科学设置4个子栏目，根据内容及呈现方式进行分层编排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2027_01_01%2Fkhong-gian-van-hoa-hcm-1-6839.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2027_01_01/khong-gian-van-hoa-hcm-1-6839.jpg?w=1200&ssl=1&quality=75"></div>
 
 值此2027年新年伊始之际，《西贡解放报》电子版推出的“胡志明文化空间”，期待成为数字时代全国读者可信赖、内容丰富且生动的知识交流平台。
 
@@ -3018,7 +3054,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 据南部气象水文台预报， 12月31日晚上，胡志明市和南部各省市少云无雨，天气条件有利于民众参加迎接2027年新年的各项活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2Fthoi-tiet-tet-2954jpg-4446.jpg&q=75"></div><p align="center"><em>资料图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/thoi-tiet-tet-2954jpg-4446.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图。</em></p>
 
 12月31日下午，南部气象水文台预报，2027年元旦3天假期期间，南部地区普遍少雨，白天晴朗、天气干燥。其中，1月1日最高气温普遍为32至35摄氏度，南部东区气温可能超过35摄氏度。
 
@@ -3026,7 +3062,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 在北部地区，国家气象水文预报中心表示，冷空气已逼近北部边境，预计从12月31日晚上开始产生影响，并从1月2日起进一步增强。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1kb5r6rrd-8s14a0-6814jpeg-8512.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1kb5r6rrd-8s14a0-6814jpeg-8512.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年最后一天，河内街头无雨，天气寒冷。图：福厚
 
@@ -3042,7 +3078,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 *2026-12-31 20:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fimg-9923-9575.jpeg&q=75"></div><p align="center"><em>武胡大使向2026年作出积极贡献的咨询员颁发奖状予以表彰。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/img-9923-9575.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武胡大使向2026年作出积极贡献的咨询员颁发奖状予以表彰。图：越通社</em></p>
 
 据越通社报道，12月30日，越南驻韩国大使馆联合越南驻韩国劳动管理委员会和EPS劳务管理办公室举办2026年咨询员及社区代表研讨会，旨在加强各方沟通协作，分享基层工作经验，解决实际困难，提升对在韩越南劳动者的服务和权益保障水平。
 
@@ -3072,7 +3108,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 数以千计的民众陆续涌向胡志明市中心各大娱乐场所及街道，等待迎接新年跨年倒数活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0064-3685.png&q=75"></div><p align="center"><em>许多年轻人聚集在现场，等待欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0064-3685.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>许多年轻人聚集在现场，等待欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄</em></p>
 
 12月31日下午至晚上7时左右，来自各地的民众和游客陆续聚集在胡志明市中心，现场气氛热闹非凡。
 
@@ -3080,7 +3116,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 越靠近阮惠步行街及孙德胜街白藤公园一带，车流量越大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0065-8465.png&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0065-8465.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 孙德胜街一带车流密集。黄朝摄
 
@@ -3092,9 +3128,9 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 下午4时左右，音乐会观众区陆续坐满；至晚上6时左右，各活动观赏区几乎座无虚席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0066-9721.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0066-9721.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0067-4743.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/bajokv/2026_12_31/img-0067-4743.png?w=1200&ssl=1&quality=75"></div>
 
 年轻人等候欣赏Tiger Remix 2027—City of Dreams大型音乐会。黄朝摄
 
@@ -3120,7 +3156,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月31日上午，胡志明市人委会举行2026年市人委会主席与青年对话会议，主题为“胡志明市青年在数字化转型与创新创意中发挥先锋作用”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-3872.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-3872.jpg?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图：黄朝
 
@@ -3132,7 +3168,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 因此，他建议胡志明市建设科学技术与创新博物馆，为青少年提供实践体验空间并激发创新灵感。该博物馆还可设立“绿色创意银行”，将青年创意与有相关需求的企业及地方联系起来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-1-7196.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-1-7196.jpg?w=1200&ssl=1&quality=75"></div>
 
 何明俊同志在会上发表意见。图：黄朝
 
@@ -3142,7 +3178,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 通过这一平台，国内外大学生及学员可主动寻找符合自身能力的研究和实习机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-2-8935.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-2-8935.jpg?w=1200&ssl=1&quality=75"></div>
 
 梁阮贤贞同学发表意见。图：黄朝
 
@@ -3156,7 +3192,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 他希望每一位青年都清楚认识到，在数字化转型与创新创意中发挥先锋作用，不仅是一种责任，也是自我发展、提升职业能力、寻找就业机会、开展交流与融入国际社会的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-3-4420.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-3-4420.jpg?w=1200&ssl=1&quality=75"></div>
 
 黎国峰同志作会议总结致词。图：黄朝
 
@@ -3170,7 +3206,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 他希望青年为本市出谋划策，共同解决各大领域的问题，包括缓解交通拥堵、治水防淹、改善环境以及建设无毒品城市。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-4-5379.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-4-5379.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会领导与出席对话会的青年合影。图：黄朝
 
@@ -3180,7 +3216,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 与此同时，各单位应主动提供有关本市当前需要青年力量共同参与和贡献的任务及领域的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-5-8336.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-5-8336.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会副主席阮孟强在会议上发表讲话。图：黄朝
 
@@ -3194,7 +3230,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 《西贡解放报》 喜迎2027新年 —— 自主自强，迈向远方
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fthanh-nien-hien-ke-4-5379.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2027/trncmxjwq/2026_12_31/thanh-nien-hien-ke-4-5379.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国峰向青年征集良策，共解城市四大难题
 
@@ -3208,17 +3244,17 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月31日上午，广治省兆丰乡党部、人民议会、人委会和越南祖国阵线委员会在兆丰烈士陵园举行40具烈士遗骸吊唁、追悼并安葬仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F1-7880.jpg&q=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/1-7880.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武装力量代表缅怀英雄烈士。</em></p>
 
 这些遗骸是广治省军事指挥部第二烈士遗骸搜与寻归集队的干部、战士在开展“推进寻找、归集和确认烈士遗骸500个昼夜战役”第二阶段期间寻获并归集。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F2-9434.jpg&q=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/2-9434.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>anh-hung-liet-si</em></p>
 
 送别英雄烈士前往兆丰烈士陵园安息。
 
 兆丰乡人委会副主席陶氏明红在仪式上致悼词时强调，近期烈士遗骸搜寻与归集工作得到了地方党委、政府、历史见证者和民众的积极配合与辅助，同时也离不开第二烈士遗骸搜寻与归集队干部、战士的努力。每一具被寻获的烈士遗骸，都代表着一段人生、一个命运，以及一段为祖国英勇牺牲的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fcqjwqcadl%2F2026_12_31%2F3-9318.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/cqjwqcadl/2026_12_31/3-9318.jpg?w=1200&ssl=1&quality=75"></div>
 
 广治省领导送别各位英雄烈士前往兆丰烈士陵园安息。
 
@@ -3236,13 +3272,13 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 12月31日上午，胡志明市第14竞赛组举行2026年竞赛、奖励工作总结会议，并部署2027年工作方向与任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-8752.jpg&q=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/cum-thi-dua-14-8752.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富教乡人委会主席武海理在会议上发表讲话。图：阮明</em></p>
 
 2026年，竞赛组中各地方已同步开展爱国竞赛运动，成为推动社经发展的动力。
 
 多个乡取得令人瞩目的增长成果：油曳乡生产总值预计增长12.44%，富教乡财政预算总收入估计超过9740亿元（超出调整后预算目标20%，公共投资资金拨付超过6850亿元（达到调整后资金计划的100%）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-1-5301.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/cum-thi-dua-14-1-5301.jpg?w=1200&ssl=1&quality=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -3252,7 +3288,7 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 
 富教乡已向45个受影响民户中的44户支付场地回收补偿款项，总额1340亿元，并移环瓦溪（suối Vàm Vá）整饬项目超过90%场地。途经该乡的平阳1—真诚500千伏输电线项目，也通过动员工作完成100%场地面积移交，以服务工程施工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Ftrncmxjwq%2F2026_12_31%2Fcum-thi-dua-14-2-2055.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2027/trncmxjwq/2026_12_31/cum-thi-dua-14-2-2055.jpg?w=1200&ssl=1&quality=75"></div>
 
 第14竞赛组各乡代表出席会议。
 
@@ -3267,31 +3303,3 @@ UNESCO肯定，仍将与美国的大学、民间社会组织和企业保持合�
 第14竞赛组由12个乡组成，包括富教乡、常新乡、福和乡、福成乡、安隆乡、除文兔（Trừ Văn Thố）乡、油曳乡、清安乡、隆和乡、北新渊乡、宝鹏乡和明盛乡。
 
 標籤：胡志明市、第14竞赛组、重点项目、爱国竞赛运动、胡志明市—土龙木—真诚高速公路、环市四路、环瓦溪 suối Vàm Vá、平阳1—真诚500千伏输电线项目、行政改革、数字化转型
-
-
----
-### 胡志明市多条道路实施交通管制
-
-*2026-12-31 14:36｜坚强*
-
-为确保2027年新年文艺演出及烟花表演期间交通秩序与安全，胡志明市公安厅交警科通报，将对市内多条道路实施交通管制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2027%2Fbajokv%2F2026_12_31%2Fimg-0059-1599.jpg&q=75"></div><p align="center"><em>观众在2026年元旦期间，于阮惠步行街观看大型音乐会及跨年倒数活动。组委会提供</em></p>
-
-在胡志明市中心区域，2026年12月31日下午2时起至2027年1月1日活动结束，阮惠街（黎圣宗街至孙德胜街路段）及黎利街（巴斯德街至崛起街路段）禁止所有车辆通行。
-
-12月31日晚上7时起，交警将根据实际交通情况，暂时禁止车辆通行以下道路的部分路段：崛起街、孙德胜街、阮友景街、武文杰街、吴文伍街、阮超街、阮必成街、咸宜街、海潮街、阮涉街、黄叔抗街、阮公著街、宗室帖街、莫氏柚街、二征夫人街、胡松茂街、尊室淡街，以及糜铃广场周边道路。
-
-此外，有关部门还将暂时禁止车辆通行R12路（巴逊桥桥脚至N6路段）、阮善成街，以及巴逊桥、庆会桥的上下桥通道。
-
-民众往返各区域，可选择经守添桥、西贡河隧道、翁领桥、西贡桥，以及奠边府街、阮氏明开街和武氏六街等道路绕行。
-
-在平阳坊区域，12月31日晚上7时起，交警将视实际情况，禁止车辆通行雄王街和黄叔抗街（两条道路均为长沙街至黎利街路段）。
-
-在头顿坊三胜塔区域，12月31日晚上7时起，垂云街（段忠昆街至诗策街路段）及黎鸿峰街（烈士纪念碑环岛至垂云街路段）禁止车辆通行。车辆可改经诗策街、武氏六街、黄花探街和张公定街绕行。
-
-胡志明市公安厅交警科提醒民众，不要在守添桥、芒桥、卡尔梅特桥、翁领桥、富美桥、西贡桥、迪碟桥、阮友景高架桥及杭青十字路口高架桥等处停车、停放车辆或聚集观看烟花。
-
-交警将根据实际情况调整道路管制时间及范围，并采取适当的交通分流措施，尽量减少对民众出行和日常生活的影响。
-
-標籤：胡志明市、交通管制、道路调整、交警科、新年活动、烟花表演、阮惠街、黎利街、崛起街、平阳坊
