@@ -1,8 +1,8 @@
-### Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+### Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
-*2027-01-01 23:06*
+*2027-01-01 23:42*
 
-The move came before reports in Iran of explosions in cities across the country on Friday night.
+BBC News has been told British bases were not used in the US strikes on Friday evening.
 
 
 ---
@@ -78,6 +78,14 @@ There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot to
 
 
 ---
+### Truck explosion in New York City injures eight people
+
+*2027-01-01 20:38*
+
+The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+
+
+---
 ### As war drags on, what are Russians' hopes and fears for 2027?
 
 *2027-01-01 14:39*
@@ -118,14 +126,6 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-### Truck explosion in New York City injures eight people
-
-*2027-01-01 20:38*
-
-The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
-
-
----
 ### Five-year-old boy dies in parents' arms after developing sepsis
 
 *2027-01-01 21:48*
@@ -163,14 +163,6 @@ Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious h
 *2027-01-01 06:39*
 
 Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.
-
-
----
-### New Year's Day parade brings colour to London
-
-*2027-01-01 15:23*
-
-Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.
 
 
 ---
@@ -222,6 +214,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Moyes 'knows Everton DNA' - but can he stop their slump?
+
+*2027-01-01 23:51*
+
+Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?
+
+
+---
 ### My family received death threats - Calvert-Lewin
 
 *2027-01-01 23:00*
@@ -232,7 +232,7 @@ Leeds United striker Dominic Calvert-Lewin says that his family received death t
 ---
 ### Littler to face Humphries in huge semi-final clash
 
-*2027-01-01 22:49*
+*2027-01-02 00:03*
 
 Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
 

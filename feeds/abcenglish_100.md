@@ -1,3 +1,33 @@
+### Police at scene of incident in Adelaide's north-east
+
+*2027-01-02 00:27*
+
+Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.
+
+標籤：Police
+
+
+---
+### Sport steeped in tradition makes bid to feature at Brisbane Olympics
+
+*2027-01-02 00:17｜Tom Wildie*
+
+Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.
+
+標籤：Sport、Olympic Games、Archery、Equestrian
+
+
+---
+### Summer showcases the extremes of life in Western Australia
+
+*2027-01-02 00:03｜Tabarak Al Jrood*
+
+After a hot end to spring, December wasted little time reminding Western Australians just how intense summer can be — and our readers' photographs tell the story.
+
+標籤：Weather、Photography
+
+
+---
 ### Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm
 
 *2027-01-01 23:08*
@@ -215,31 +245,3 @@ A spate of violence targeting Palestinians in Israel has left some fearing for t
 The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.
 
 標籤：Communities、Choral Music、Folk Music
-
-
----
-### World Cup, new films and big birthdays: can you ace our 2027 quiz?
-
-*2027-01-01 18:30*
-
-Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?
-
-
----
-### How Australian Milo became a household name in South-East Asia
-
-*2027-01-01 18:30｜Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat*
-
-It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
-
-標籤：Food and Drink、Human Interest、Community and Society
-
-
----
-### What Dr Karl learnt filming the latest series of How Things Work
-
-*2027-01-01 18:30｜Georgia Hitch*
-
-From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
-
-標籤：Television、Human Interest、Scientific Research

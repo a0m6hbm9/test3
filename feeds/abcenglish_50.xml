@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2027-01-01T23:08:27+00:00</updated>
+  <updated>2027-01-02T00:27:18+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154</id>
+    <title>Police at scene of incident in Adelaide's north-east</title>
+    <updated>2027-01-02T00:27:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154"/>
+    <summary>Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.</summary>
+    <category term="Police"/>
+    <published>2027-01-02T00:27:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252</id>
+    <title>Sport steeped in tradition makes bid to feature at Brisbane Olympics</title>
+    <updated>2027-01-02T00:17:33+00:00</updated>
+    <author>
+      <name>Tom Wildie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252"/>
+    <summary>Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.</summary>
+    <category term="Sport"/>
+    <category term="Olympic Games"/>
+    <category term="Archery"/>
+    <category term="Equestrian"/>
+    <published>2027-01-02T00:17:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2027-01-02/december-weather-western-australia-picture-wrap/107543902</id>
+    <title>Summer showcases the extremes of life in Western Australia</title>
+    <updated>2027-01-02T00:03:42+00:00</updated>
+    <author>
+      <name>Tabarak Al Jrood</name>
+    </author>
+    <content type="html"><![CDATA[<p>After a hot end to spring, December wasted little time reminding Western Australians just how intense summer can be — and our readers' photographs tell the story.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2027-01-02/december-weather-western-australia-picture-wrap/107543902"/>
+    <summary>After a hot end to spring, December wasted little time reminding Western Australians just how intense summer can be — and our readers' photographs tell the story.</summary>
+    <category term="Weather"/>
+    <category term="Photography"/>
+    <published>2027-01-02T00:03:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110</id>
     <title>Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm</title>
@@ -332,48 +375,6 @@
     <category term="Communities"/>
     <category term="Choral Music"/>
     <category term="Folk Music"/>
-    <published>2027-01-01T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320</id>
-    <title>World Cup, new films and big birthdays: can you ace our 2027 quiz?</title>
-    <updated>2027-01-01T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320"/>
-    <summary>Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?</summary>
-    <published>2027-01-01T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832</id>
-    <title>How Australian Milo became a household name in South-East Asia</title>
-    <updated>2027-01-01T18:30:00+00:00</updated>
-    <author>
-      <name>Erin Handley, Raffa Athallah, and Supattra Vimonsuknopparat</name>
-    </author>
-    <content type="html"><![CDATA[<p>It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832"/>
-    <summary>It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.</summary>
-    <category term="Food and Drink"/>
-    <category term="Human Interest"/>
-    <category term="Community and Society"/>
-    <published>2027-01-01T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840</id>
-    <title>What Dr Karl learnt filming the latest series of How Things Work</title>
-    <updated>2027-01-01T18:30:00+00:00</updated>
-    <author>
-      <name>Georgia Hitch</name>
-    </author>
-    <content type="html"><![CDATA[<p>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840"/>
-    <summary>From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.</summary>
-    <category term="Television"/>
-    <category term="Human Interest"/>
-    <category term="Scientific Research"/>
     <published>2027-01-01T18:30:00+00:00</published>
   </entry>
 </feed>

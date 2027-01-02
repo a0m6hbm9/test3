@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2027-01-01T22:46:00+00:00</updated>
+  <updated>2027-01-01T23:52:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,12 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-army-say/a-80333203?maca=en-rss-en-all-1573-rdf</id>
-    <title>US, Israel launch strikes on Iran, Trump and Israeli army say</title>
+    <id>https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf</id>
+    <title>US, Israel launch new strikes on Iran</title>
+    <updated>2027-01-01T23:52:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US.</summary>
+    <category term="News"/>
+    <published>2027-01-01T23:52:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf</id>
+    <title>US, Israel launch strikes on Iran, Trump and Israeli military say</title>
     <updated>2027-01-01T22:46:00+00:00</updated>
     <content type="html"><![CDATA[<p>Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.
 </p>]]></content>
-    <link href="https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-army-say/a-80333203?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf"/>
     <summary>Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.</summary>
     <category term="News"/>
     <published>2027-01-01T22:46:00+00:00</published>
@@ -218,17 +229,6 @@
     <summary>A growing start-up sector and rising investment have yet to make India a major force in the global space market.</summary>
     <category term="World"/>
     <published>2026-12-31T18:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf</id>
-    <title>US: Trump signs aviation safety bill after deadly midair collision</title>
-    <updated>2026-12-31T16:18:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.</summary>
-    <category term="News"/>
-    <published>2026-12-31T16:18:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf</id>

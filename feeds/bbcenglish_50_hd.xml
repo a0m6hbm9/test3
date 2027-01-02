@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2027-01-01T23:21:41+00:00</updated>
+  <updated>2027-01-02T00:03:42+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv4gg681zw37o</id>
-    <title>Staff temporarily pulled out of UK embassy in Iran, says Foreign Office</title>
-    <updated>2027-01-01T23:06:33+00:00</updated>
-    <content type="html"><![CDATA[<p>The move came before reports in Iran of explosions in cities across the country on Friday night.
+    <title>Burnham urged alternative to Iran strikes in Trump call, No 10 says</title>
+    <updated>2027-01-01T23:42:46+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC News has been told British bases were not used in the US strikes on Friday evening.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o"/>
-    <summary>The move came before reports in Iran of explosions in cities across the country on Friday night.</summary>
-    <published>2027-01-01T23:06:33+00:00</published>
+    <summary>BBC News has been told British bases were not used in the US strikes on Friday evening.</summary>
+    <published>2027-01-01T23:42:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo</id>
@@ -111,6 +111,16 @@
     <published>2027-01-01T22:20:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
+    <title>Truck explosion in New York City injures eight people</title>
+    <updated>2027-01-01T20:38:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"/>
+    <summary>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.</summary>
+    <published>2027-01-01T20:38:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cwj0092nq370o</id>
     <title>As war drags on, what are Russians' hopes and fears for 2027?</title>
     <updated>2027-01-01T14:39:55+00:00</updated>
@@ -161,16 +171,6 @@
     <published>2026-12-31T17:03:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck3008qlzrg3o</id>
-    <title>Truck explosion in New York City injures eight people</title>
-    <updated>2027-01-01T20:38:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"/>
-    <summary>The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.</summary>
-    <published>2027-01-01T20:38:39+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko</id>
     <title>Five-year-old boy dies in parents' arms after developing sepsis</title>
     <updated>2027-01-01T21:48:58+00:00</updated>
@@ -219,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"/>
     <summary>Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.</summary>
     <published>2027-01-01T06:39:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3dxxkr5780ro</id>
-    <title>New Year's Day parade brings colour to London</title>
-    <updated>2027-01-01T15:23:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3dxxkr5780ro"/>
-    <summary>Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.</summary>
-    <published>2027-01-01T15:23:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c920x27re746o</id>
@@ -291,6 +281,16 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o</id>
+    <title>Moyes 'knows Everton DNA' - but can he stop their slump?</title>
+    <updated>2027-01-01T23:51:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o"/>
+    <summary>Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?</summary>
+    <published>2027-01-01T23:51:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no</id>
     <title>My family received death threats - Calvert-Lewin</title>
     <updated>2027-01-01T23:00:55+00:00</updated>
@@ -303,12 +303,12 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o</id>
     <title>Littler to face Humphries in huge semi-final clash</title>
-    <updated>2027-01-01T22:49:28+00:00</updated>
+    <updated>2027-01-02T00:03:42+00:00</updated>
     <content type="html"><![CDATA[<p>Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o"/>
     <summary>Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.</summary>
-    <published>2027-01-01T22:49:28+00:00</published>
+    <published>2027-01-02T00:03:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o</id>

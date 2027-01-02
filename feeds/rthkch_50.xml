@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2027-01-02T07:00:00+08:00</updated>
+  <updated>2027-01-02T08:22:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm</id>
+    <title>警方接報指青衣水泥廠起火　到場證實卸載水泥掀起塵埃</title>
+    <updated>2027-01-02T08:22:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883737_1_20270102082234.jpg&q=75"/>
+</p>
+<p>警方早上7時許接報，青衣担杆山路100號一間水泥廠懷疑發生火警，冒出大量濃煙並傳出爆炸聲，消防到場。 事後其後證實是誤會，警方表示，相信是現場卸載水泥掀起大量塵埃，事件中無人受傷。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm"/>
+    <summary>警方早上7時許接報，青衣担杆山路100號一間水泥廠懷疑發生火警，冒出大量濃煙並傳出爆炸聲，消防到場。 事後其後證實是誤會，警方表示，相信是現場卸載水泥掀起大量塵埃，事件中無人受傷。 編輯：汪溟曦</summary>
+    <published>2027-01-02T08:22:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883735-20270102.htm</id>
+    <title>特朗普：美國對伊朗發動新一輪打擊</title>
+    <updated>2027-01-02T07:53:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883735_1_20270102080426.jpg&q=75"/>
+</p>
+<p>耶路撒冷上空出現一枚來自伊朗的火箭。（路透社）
+</p>
+<p>美國總統特朗普在社交媒體發文宣佈，美國對伊朗發動新一輪打擊。 特朗普説：美國對伊朗發動導彈、戰機與無人機聯合打擊。他警告若伊朗發動任何波及區域安全基礎設施的報復行動，都將導致伊朗經濟「徹底毀滅」，重申伊朗永遠不會擁有核武。 以色列國防軍發言人辦公室證實，與美軍針對伊朗境內目標發起聯合軍事打擊。聲明稱，首輪目標是伊朗境內的軍事資產，包括軍事指揮官、導彈發射陣地以及位於伊朗中部和西部的防空系統。 傳媒說，美國和以色列對伊朗境內多個目標發動襲擊。 伊朗傳媒則說，首都德黑蘭、馬什哈德以及伊斯法罕等多處傳出爆炸聲。又報道，伊朗武裝部隊已向目標開火作為回應。 較早前有報道指，特朗普同以色列總理艾森科特通話，討論伊朗相關議題。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883735-20270102.htm"/>
+    <summary>美國總統特朗普在社交媒體發文宣佈，美國對伊朗發動新一輪打擊。 特朗普説：美國對伊朗發動導彈、戰機與無人機聯合打擊。他警告若伊朗發動任何波及區域安全基礎設施的報復行動，都將導致伊朗經濟「徹底毀滅」，重申伊朗永遠不會擁有核武。 以色列國防軍發言...</summary>
+    <published>2027-01-02T07:53:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883732-20270102.htm</id>
     <title>美媒：美國和以色列對伊朗境內多個目標發動新一輪襲擊</title>
-    <updated>2027-01-02T07:00:00+08:00</updated>
+    <updated>2027-01-01T23:00:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883732_1_20270102071026.jpg&q=75"/>
 </p>
 <p>美國傳媒引述消息報道，美國和以色列對伊朗境內多個目標，發動新一輪襲擊。新華社報道，伊朗首都德黑蘭在當地星期六凌晨傳出爆炸聲。 外國通訊社報道，第二大城市馬什哈德亦傳出多下爆炸聲。美國阿克西奧斯新聞網站說，以色列試圖透過空襲擊殺一名伊朗高層領導人。 央視記者獲悉，美國總統特朗普已經下令對伊朗發動新一輪大規模空襲。一名了解軍事行動的消息人士透露，美國國會議員已接到相關通知，軍事打擊已經展開。 以色列國防軍發表聲明，指全國多處響起警報，相關防禦指令已直接推送至民眾的手機，要求全國居民立即採取行動提高戒備，保持警惕，並遵照官方指令行事。聲明說，今次警報屬於主動預警，旨在讓公眾為以色列境內可能遭遇導彈襲擊做好準備。 傳媒較早時報道，特朗普星期五召集國家安全核心團隊，再次召開針對伊朗問題的會議。伊朗最高國家安全委員會秘書雷扎伊警告，如果敵人發動新的侵略，他們將面臨來自伊朗武裝部隊的前所未有攻擊。 英國外交部宣布，鑑於當前形勢，決定撤離在伊朗的工作人員。
@@ -25,8 +51,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883731-20270102.htm</id>
     <title>普捷天奴：滿意麥佳亞及梳爾表現　惟不是談續約時候</title>
-    <updated>2027-01-01T22:39:00+00:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2027-01-02T00:33:26.340267+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883731_1_20270102080519.jpg&q=75"/>
+</p>
+<p>曼聯領隊普捷天奴強調現時不是談續約的時候。（路透社資料圖片）
+</p>
 <p>在英超取得兩連勝的曼聯，領隊普捷天奴讚賞兩位後衛麥佳亞和梳爾的表現，但強調現時不是談續約的時候。 兩人的合約將在夏季屆滿，麥佳亞有延長一年的條款。他們近3場鎮守曼聯中路，繼首仗鬥阿仙奴失3球後，之後兩場鬥諾定咸森林和新特蘭，都為球隊守住清白之身，助球隊取得兩連勝，脫離降班區。 曼聯將在今晚作客白禮頓，普捷天奴表示，球隊目前的處境並不適合進行合約談判。他認為，球員希望能專注於提升表現，爭取好成績，強調未來肯定有時間討論合約問題。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883731-20270102.htm"/>
@@ -675,30 +704,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883674-20270101.htm"/>
     <summary>美國紐約時報廣場，估計100萬人觀賞跨年倒數水晶球降球儀式，鑑於美國對伊朗的軍事行動，當局加強保安。 世界各地較早前亦先後迎接2027年。 率先踏入2027年的包括新西蘭和澳洲，都有大型煙花匯演。 而北京天安門廣場早上七點半舉行元旦升旗儀式...</summary>
     <published>2027-01-01T13:19:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883673-20270101.htm</id>
-    <title>去年本港平均氣溫24.8度　自1884年以來其中一個最暖年份</title>
-    <updated>2027-01-01T05:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883673_1_20270101133634.jpg&q=75"/>
-</p>
-<p>天文台表示，2026年全年平均氣溫達24.8度，成為本港自1884年以來其中一個最暖年份。(天文台社交專頁)
-</p>
-<p>天文台表示，2026年全年平均氣溫達24.8度，成為本港自1884年以來其中一個最暖年份。 天文台預測，本港今年1至3月氣溫正常至偏高，雨量正常至偏多。 天文台說，受冬季季候風及廣闊雲帶影響，未來一兩日廣東沿岸漸轉寒冷，呼籲公眾注意保暖。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883673-20270101.htm"/>
-    <summary>天文台表示，2026年全年平均氣溫達24.8度，成為本港自1884年以來其中一個最暖年份。 天文台預測，本港今年1至3月氣溫正常至偏高，雨量正常至偏多。 天文台說，受冬季季候風及廣闊雲帶影響，未來一兩日廣東沿岸漸轉寒冷，呼籲公眾注意保暖。...</summary>
-    <published>2027-01-01T13:09:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883672-20270101.htm</id>
-    <title>多名嬰兒元旦日在公立醫院出生</title>
-    <updated>2027-01-01T06:48:02.317083+00:00</updated>
-    <content type="html"><![CDATA[
-<p>元旦日多名嬰兒在公立醫院出生，首名是在東區醫院、零時07分出生的女嬰，重3.19公斤。 女嬰的父親形容，女兒的到來是最好的新年禮物，他和太太都感到很開心。他說已為女兒改好名，期望女兒日後一展抱負，自由發展，不會有太大壓力，最重要健康和開心。 至於伊利沙伯醫院在零時10分及零時15分，先後有一名女嬰及一名男嬰出生，瑪麗醫院則有一名男嬰在零時19分出生。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883672-20270101.htm"/>
-    <summary>元旦日多名嬰兒在公立醫院出生，首名是在東區醫院、零時07分出生的女嬰，重3.19公斤。 女嬰的父親形容，女兒的到來是最好的新年禮物，他和太太都感到很開心。他說已為女兒改好名，期望女兒日後一展抱負，自由發展，不會有太大壓力，最重要健康和開心。...</summary>
-    <published>2027-01-01T12:51:00+08:00</published>
   </entry>
 </feed>

@@ -216,34 +216,6 @@ MCMC表示，这项年龄验证措施也是落实儿童保护守则（CPC）的�
 
 
 ---
-### Tiada lesen dan cukai jalan, penunggang motosikal bahayakan isteri, bayi
-
-*2026-12-31 23:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FPIXX-20270101-PERAI-TVS-MOTOSIKAL-BAHAYA.jpg&q=75"></div>
-
-PERAI, 1 Jan: Hasrat pasangan suami isteri muda membawa bayi mereka meraikan ambang Tahun Baharu terbantut apabila motosikal dinaiki mereka disita Jabatan Pengangkutan Jalan (JPJ) dalam operasi di Plaza Tol Jambatan Pulau Pinang dekat sini malam tadi.
-
-Tindakan itu diambil selepas JPJ mendapati motosikal yang dinaiki mereka sejauh kira-kira 60 kilometer dari Gurun, Kedah berkenaan tiada cukai jalan dan insurans sejak dua tahun lalu, selain penunggangnya tidak mempunyai lesen memandu.
-
-Pengarah JPJ Pulau Pinang, Zulkifly Ismail berkata, tindakan penunggang lelaki berusia 20-an itu bukan sahaja membahayakan dirinya sendiri, malah keselamatan isteri dan bayi mereka yang berusia setahun.
-
-Menurutnya, lelaki terbabit tidak mempunyai lesen memandu kerana disenarai hitam berikutan kegagalannya menjelaskan saman tertunggak sebelum ini.
-
-“Mereka mendakwa mahu bersiar-siar di Pulau Pinang pada malam Tahun Baharu, namun perjalanan yang agak jauh dari Gurun dengan motosikal yang tiada cukai jalan dan perlindungan insurans, sambil membawa bayi kecil adalah tindakan yang berbahaya.
-
-“Kita telah menyita motosikal itu yang didakwa milik arwah bapanya berikutan cukai jalan telah tamat tempoh pada 2025,” katanya.
-
-Beliau berkata demikian kepada pemberita semasa meninjau pelaksanaan Ops Khas Motosikal Ambang Tahun Baharu 2027.
-
-Sementara itu, Zulkifly berkata, dalam operasi itu, pihaknya telah melakukan pemeriksaan ke atas 1,734 buah motosikal.
-
-“Sebanyak 524 buah motosikal diambil tindakan, dengan kesalahan paling tinggi ialah tiada lesen memandu iaitu 140 kes, tidak mempamerkan lesen percubaan (56), tiada cukai jalan (34) dan tiada perlindungan insurans (32).
-
-“Selain itu, 387 notis dikeluarkan, manakala empat penunggang ditahan Agensi Antidadah Kebangsaan (AADK) kerana disyaki positif dadah,” katanya. – TVS
-
-
----
 ### Wanita cedera kereta terbabas, terbalik di Sibu
 
 *2027-01-01 08:07｜TVS*
@@ -261,6 +233,28 @@ Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan
 Mangsa ditemukan dalam keadaan separa sedar dengan kecederaan serta pendarahan di bahagian muka.
 
 Wanita itu diberikan bantuan awal bagi menstabilkan keadaannya sebelum diserahkan kepada pasukan ambulans Kementerian Kesihatan Malaysia (KKM) untuk rawatan lanjut.
+
+
+---
+### Wanita, kanak-kanak lelaki maut dalam kemalangan di Sri Aman
+
+*2027-01-01 12:53｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2027%2F01%2FNOOOOO-WATERMARK-2027-01-01T190540.560.jpg&q=75"></div>
+
+SRI AMAN, 1 Jan: Seorang wanita dan kanak-kanak lelaki berusia enam tahun maut, manakala dua lagi cedera selepas kereta dinaiki mereka terbabit dalam kemalangan kendiri di Kampung Gua Dalam, Simanggang, di sini, hari ini.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak dalam kenyataan memaklumkan mangsa yang maut ialah Hii Siew Ling, 34, dan Harry Toh Hong Xuan, enam tahun.
+
+“Pasukan bomba bertindak mengeluarkan mangsa perempuan (penumpang hadapan) yang tersepit menggunakan peralatan menyelamat sehingga berjaya dikeluarkan,” katanya.
+
+Pasukan dari Balai Bomba dan Penyelamat (BBP) Sri Aman menerima panggilan kecemasan pada jam 4.47 petang sebelum tiba di lokasi kejadian pada jam 5.18 petang.
+
+Kedua-dua mangsa disahkan meninggal dunia oleh petugas Kementerian Kesihatan Malaysia (KKM) sebelum diserahkan kepada polis untuk tindakan lanjut.
+
+Operasi membabitkan enam anggota bomba itu ditamatkan pada jam 6.40 petang.
+
+“Manakala mangsa yang cedera, iaitu seorang lelaki dewasa dan seorang kanak-kanak lelaki (umur 10 tahun), telah dibawa oleh ambulans KKM untuk tindakan lanjut,” katanya.
 
 
 ---

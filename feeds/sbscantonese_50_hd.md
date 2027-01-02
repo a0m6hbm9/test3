@@ -2,7 +2,7 @@
 
 *2027-01-02 10:29*
 
-近年澳洲掀起一股塔州旅遊熱，除了本地旅客，原來如今香港及台灣亦視之為熱門旅遊目的地，到底塔州有何吸引之處？ #sbsaudiopodcast #sbscantonese #cantonese
+近年澳洲掀起一股塔州旅遊熱，本地旅客外，香港及台灣亦視之為熱門旅遊目的地，塔州到底有何吸引之處？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---

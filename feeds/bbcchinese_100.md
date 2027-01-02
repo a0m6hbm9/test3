@@ -206,7 +206,7 @@
 
 法院同時對恆大集團與恆大地產罰款合共158.2億元人民幣（23.52億美元；749.45億元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c3c%2Flive%2F861cc6f0-0395-11f2-961e-b970dd85c568.jpg.webp&q=75"></div><p align="center"><em>一名年幼男童坐在黃色寶座上，身穿黃色長袍，戴著尖頂頭帽，肩上斜披一條紅色飾帶——蒙古藏傳佛教第十世哲布尊丹巴呼圖克圖坐床典禮在烏蘭巴托舉行（29/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8687%2Flive%2Fe8f144a0-0538-11f2-8e14-a1e28a27d465.png.webp&q=75"></div><p align="center"><em>並排對比的喬治·安東尼·理查森與布比·艾克照片</em></p>
 
 彭博社（Bloomberg）分析稱，頒令恆大地產清盤的裁決說明，在歷經多年的債務違約、資產遭凍結以及子公司破產後，恆大債權人所能獲得的剩餘資產已寥寥無幾。
 

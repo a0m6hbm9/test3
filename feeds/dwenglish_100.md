@@ -1,4 +1,14 @@
-### US, Israel launch strikes on Iran, Trump and Israeli army say
+### US, Israel launch new strikes on Iran
+
+*2027-01-01 23:52*
+
+Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US.
+
+標籤：News
+
+
+---
+### US, Israel launch strikes on Iran, Trump and Israeli military say
 
 *2027-01-01 22:46*
 
@@ -185,16 +195,6 @@ Pakistan's military said 45 militants and 23 soldiers were killed in two separat
 A growing start-up sector and rising investment have yet to make India a major force in the global space market.
 
 標籤：World
-
-
----
-### US: Trump signs aviation safety bill after deadly midair collision
-
-*2026-12-31 16:18*
-
-The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.
-
-標籤：News
 
 
 ---
